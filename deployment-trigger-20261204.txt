@@ -1,0 +1,3 @@
+Cloudflare production deployment trigger for LAW NOAH homepage hero refresh.
+Target main commit before trigger: d4ca5e9563867d51dead692b6526a0b4fc52a92a
+Created: 2026-12-04
