@@ -1,0 +1,42 @@
+name: Verify LAW NOAH live top navigation
+
+on:
+  push:
+    branches:
+      - top-navigation-20261204
+    paths:
+      - '.github/workflows/verify-top-navigation-live.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify production pages and stylesheet
+        shell: bash
+        run: |
+          set -euo pipefail
+          nonce="$(date +%s)"
+          for page in \
+            'https://lawnoah.com/' \
+            'https://www.lawnoah.com/' \
+            'https://lawnoah.pages.dev/' \
+            'https://lawnoah.com/insights/2026-personal-data-safeguards-guide.html'; do
+            tmp="$(mktemp)"
+            curl --fail-with-body -sSL --connect-timeout 15 --max-time 45 \
+              -H 'Cache-Control: no-cache' "${page}?verify=${nonce}" -o "$tmp"
+            grep -q '/assets/top-navigation.css?v=1.0' "$tmp"
+            grep -q 'class="sidebar"' "$tmp"
+            echo "PASS: $page"
+            rm -f "$tmp"
+          done
+
+          css="$(mktemp)"
+          curl --fail-with-body -sSL --connect-timeout 15 --max-time 45 \
+            -H 'Cache-Control: no-cache' "https://lawnoah.com/assets/top-navigation.css?v=1.0&verify=${nonce}" -o "$css"
+          grep -q -- '--top-navigation-height:68px' "$css"
+          grep -q 'border-bottom:1px solid rgba(55,45,40,.065)' "$css"
+          grep -q "background:url('logo-burgundy-horizontal.png')" "$css"
+          echo 'PASS: production top navigation stylesheet'
