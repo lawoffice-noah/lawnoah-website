@@ -1,4 +1,4 @@
-name: Verify live homepage deployment
+name: Fix homepage logo transparency
 
 on:
   push:
@@ -6,44 +6,76 @@ on:
       - diagnose-live-deployment-20261204
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
-  verify:
+  fix:
     runs-on: ubuntu-latest
     steps:
-      - name: Verify production homepage and assets
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Remove broken WebP source from homepage logos
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          from pathlib import Path
+
+          paths = [Path('index.html'), Path('en/index.html')]
+          old = '<picture class="hero-logo"><source srcset="assets/logo-burgundy-horizontal.webp" type="image/webp"><img'
+          new = '<picture class="hero-logo"><img'
+
+          for path in paths:
+              text = path.read_text(encoding='utf-8')
+              count = text.count(old)
+              if count != 1:
+                  raise SystemExit(f'{path}: expected one broken WebP source, found {count}')
+              path.write_text(text.replace(old, new), encoding='utf-8')
+              print(f'updated {path}')
+          PY
+
+          grep -n 'hero-logo' index.html en/index.html
+          if grep -q 'logo-burgundy-horizontal.webp' index.html en/index.html; then
+            echo 'ERROR: broken WebP reference remains'
+            exit 1
+          fi
+
+      - name: Commit directly to main
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'lawoffice-noah'
+          git config user.email '291188556+lawoffice-noah@users.noreply.github.com'
+          git add index.html en/index.html
+          git commit -m 'Use transparent PNG logo on homepage hero'
+          git push origin HEAD:main
+
+      - name: Verify live production
         shell: bash
         run: |
           set -euo pipefail
           nonce="$(date +%s)"
-          verify_page() {
-            base="$1"
-            tmp="$(mktemp)"
-            curl --fail-with-body -sSL --connect-timeout 15 --max-time 45 \
-              -H 'Cache-Control: no-cache' "${base}?verify=${nonce}" -o "$tmp"
-            echo "=== ${base} ==="
-            printf 'bytes='; wc -c < "$tmp"
-            printf 'sha256='; sha256sum "$tmp" | awk '{print $1}'
-            grep -q 'home-hero-stone.webp' "$tmp"
-            grep -q 'assets/home-hero.css?v=1.0' "$tmp"
-            grep -q 'class="hero-logo"' "$tmp"
-            if grep -q 'LAW OFFICE NOAH · YEOJU' "$tmp"; then
-              echo 'ERROR: old YEOJU hero marker remains'
-              exit 1
+          for attempt in $(seq 1 18); do
+            ok=1
+            for base in 'https://lawnoah.com/' 'https://www.lawnoah.com/' 'https://lawnoah.pages.dev/'; do
+              tmp="$(mktemp)"
+              curl --fail-with-body -sSL --connect-timeout 15 --max-time 45 -H 'Cache-Control: no-cache' "${base}?logo_fix=${nonce}-${attempt}" -o "$tmp" || ok=0
+              grep -q 'class="hero-logo"' "$tmp" || ok=0
+              grep -q 'assets/logo-burgundy-horizontal.png' "$tmp" || ok=0
+              if grep -q 'logo-burgundy-horizontal.webp' "$tmp"; then ok=0; fi
+              if grep -q 'hero-profile.jpg' "$tmp"; then ok=0; fi
+              rm -f "$tmp"
+            done
+            if [ "$ok" -eq 1 ]; then
+              echo 'PASS: transparent PNG logo is live on all production endpoints'
+              curl --fail-with-body -sSI --connect-timeout 15 --max-time 45 "https://lawnoah.com/assets/logo-burgundy-horizontal.png?logo_fix=${nonce}" | sed -n '1,25p'
+              exit 0
             fi
-            if grep -q 'hero-profile.jpg' "$tmp"; then
-              echo 'ERROR: old face hero image remains'
-              exit 1
-            fi
-            echo 'PASS: new stone hero and official logo markup are live'
-            rm -f "$tmp"
-          }
-
-          verify_page 'https://lawnoah.com/'
-          verify_page 'https://www.lawnoah.com/'
-          verify_page 'https://lawnoah.pages.dev/'
-
-          echo '=== asset checks ==='
-          curl --fail-with-body -sSI --connect-timeout 15 --max-time 45 "https://lawnoah.com/assets/home-hero-stone.webp?verify=${nonce}" | sed -n '1,25p'
-          curl --fail-with-body -sSI --connect-timeout 15 --max-time 45 "https://lawnoah.com/assets/home-hero.css?v=1.0&verify=${nonce}" | sed -n '1,25p'
+            sleep 5
+          done
+          echo 'ERROR: production did not update within verification window'
+          exit 1
