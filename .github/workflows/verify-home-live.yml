@@ -1,0 +1,58 @@
+name: Verify LAW NOAH live homepage
+
+on:
+  push:
+    branches:
+      - homepage-editorial-refresh-20261204
+    paths:
+      - '.github/workflows/verify-home-live.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify production markup and assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          verify_page() {
+            base="$1"
+            for attempt in $(seq 1 18); do
+              tmp="$(mktemp)"
+              if curl --fail-with-body -sSL --connect-timeout 15 --max-time 45 -H 'Cache-Control: no-cache' "${base}?verify=${GITHUB_SHA}-${attempt}" -o "$tmp"; then
+                if grep -q 'home-editorial.css?v=1.0' "$tmp" \
+                  && grep -q 'home-practice-editorial' "$tmp" \
+                  && grep -q 'home-insights-editorial' "$tmp" \
+                  && grep -q 'lawnoah-practice-editorial.webp' "$tmp" \
+                  && grep -q 'lawnoah-insights-editorial.webp' "$tmp"; then
+                  if grep -Eq 'practice-preview-grid|method-grid|insight-links|consult-cta' "$tmp"; then
+                    echo "ERROR: stale homepage markup remains at $base"
+                    exit 1
+                  fi
+                  echo "PASS: editorial homepage is live at $base"
+                  rm -f "$tmp"
+                  return 0
+                fi
+              fi
+              rm -f "$tmp"
+              echo "Attempt $attempt: production not updated yet for $base"
+              sleep 5
+            done
+            echo "ERROR: production did not expose the editorial homepage at $base"
+            exit 1
+          }
+
+          verify_page 'https://lawnoah.com/'
+          verify_page 'https://www.lawnoah.com/'
+          verify_page 'https://lawnoah.pages.dev/'
+
+          for asset in \
+            'https://lawnoah.com/assets/lawnoah-practice-editorial.webp' \
+            'https://lawnoah.com/assets/lawnoah-insights-editorial.webp' \
+            'https://lawnoah.com/assets/home-editorial.css?v=1.0'; do
+            curl --fail-with-body -sSI --connect-timeout 15 --max-time 45 "$asset" | grep -q '200'
+            echo "PASS: $asset"
+          done
