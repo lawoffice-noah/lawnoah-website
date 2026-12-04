@@ -1,0 +1,55 @@
+name: Apply LAW NOAH classic homepage polish
+
+on:
+  push:
+    branches:
+      - homepage-classic-gold-polish-20261204
+    paths:
+      - '.github/workflows/apply-home-classic-polish.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: homepage-classic-gold-polish-20261204
+      - name: Link cache-busted classic polish stylesheet
+        shell: python
+        run: |
+          from pathlib import Path
+
+          replacements = {
+              Path('index.html'): (
+                  '  <link rel="stylesheet" href="assets/home-editorial.css?v=1.0"/>',
+                  '  <link rel="stylesheet" href="assets/home-editorial.css?v=1.0"/>\n  <link rel="stylesheet" href="assets/home-classic-polish.css?v=1.0"/>'
+              ),
+              Path('en/index.html'): (
+                  '  <link rel="stylesheet" href="../assets/home-editorial.css?v=1.0"/>',
+                  '  <link rel="stylesheet" href="../assets/home-editorial.css?v=1.0"/>\n  <link rel="stylesheet" href="../assets/home-classic-polish.css?v=1.0"/>'
+              ),
+          }
+
+          for path, (old, new) in replacements.items():
+              text = path.read_text(encoding='utf-8')
+              if 'home-classic-polish.css?v=1.0' in text:
+                  continue
+              if old not in text:
+                  raise SystemExit(f'Marker not found in {path}')
+              path.write_text(text.replace(old, new, 1), encoding='utf-8')
+      - name: Commit homepage links
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'lawoffice-noah'
+          git config user.email '291188556+lawoffice-noah@users.noreply.github.com'
+          git add index.html en/index.html
+          if git diff --cached --quiet; then
+            echo 'No changes required.'
+          else
+            git commit -m 'Link classic gold homepage polish'
+            git push origin HEAD:homepage-classic-gold-polish-20261204
+          fi
