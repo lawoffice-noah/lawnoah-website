@@ -8,63 +8,35 @@ on:
 permissions:
   contents: read
   checks: read
+  deployments: read
 
 jobs:
   diagnose:
     runs-on: ubuntu-latest
     env:
+      GH_TOKEN: ${{ github.token }}
       CLOUDFLARE_API_TOKEN_PRIMARY: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID_PRIMARY: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       CLOUDFLARE_PROJECT_NAME_PRIMARY: ${{ secrets.CLOUDFLARE_PROJECT_NAME }}
       CF_API_TOKEN_ALT: ${{ secrets.CF_API_TOKEN }}
       CF_ACCOUNT_ID_ALT: ${{ secrets.CF_ACCOUNT_ID }}
-      CF_PROJECT_NAME_ALT: ${{ secrets.CF_PROJECT_NAME }}
       CLOUDFLARE_DEPLOY_HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
-      GH_TOKEN: ${{ github.token }}
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
 
-      - name: Inspect live endpoints and deployment configuration
+      - name: Inspect live endpoints
         shell: bash
         run: |
-          set -u
-
-          present() {
-            local name="$1"
-            local value="${!name:-}"
-            if [ -n "$value" ]; then
-              echo "$name=present"
-            else
-              echo "$name=missing"
-            fi
-          }
-
-          echo '=== secret presence (values are never printed) ==='
-          for key in \
-            CLOUDFLARE_API_TOKEN_PRIMARY \
-            CLOUDFLARE_ACCOUNT_ID_PRIMARY \
-            CLOUDFLARE_PROJECT_NAME_PRIMARY \
-            CF_API_TOKEN_ALT \
-            CF_ACCOUNT_ID_ALT \
-            CF_PROJECT_NAME_ALT \
-            CLOUDFLARE_DEPLOY_HOOK; do
-            present "$key"
-          done
-
-          echo '=== repository expected markers ==='
+          set -euo pipefail
+          echo '=== Expected repository markers ==='
           grep -nE 'home-hero-stone|hero-logo|YEOJU|hero-profile' index.html || true
-          sha256sum index.html assets/home-hero-stone.webp assets/home-hero.css || true
 
           for base in 'https://lawnoah.com/' 'https://www.lawnoah.com/' 'https://lawnoah.pages.dev/'; do
             url="${base}?deployment_diag=${GITHUB_SHA}"
-            echo "=== HEAD $url ==="
-            curl --fail-with-body -sSIL --connect-timeout 15 --max-time 45 -H 'Cache-Control: no-cache' "$url" | sed -n '1,40p' || true
             tmp="$(mktemp)"
-            echo "=== BODY MARKERS $url ==="
             curl --fail-with-body -sSL --connect-timeout 15 --max-time 45 -H 'Cache-Control: no-cache' "$url" -o "$tmp" || true
+            echo "=== $base ==="
             if [ -s "$tmp" ]; then
               printf 'bytes='; wc -c < "$tmp"
               printf 'sha256='; sha256sum "$tmp" | awk '{print $1}'
@@ -73,48 +45,33 @@ jobs:
             rm -f "$tmp"
           done
 
-          token="${CLOUDFLARE_API_TOKEN_PRIMARY:-${CF_API_TOKEN_ALT:-}}"
-          account="${CLOUDFLARE_ACCOUNT_ID_PRIMARY:-${CF_ACCOUNT_ID_ALT:-}}"
-          project="${CLOUDFLARE_PROJECT_NAME_PRIMARY:-${CF_PROJECT_NAME_ALT:-lawnoah}}"
-
-          if [ -n "$token" ] && [ -n "$account" ]; then
-            export CLOUDFLARE_API_TOKEN="$token"
-            export CLOUDFLARE_ACCOUNT_ID="$account"
-            echo "=== Cloudflare Pages projects (authenticated; no secrets printed) ==="
-            npx --yes wrangler@latest pages project list || true
-            echo "=== Cloudflare Pages deployments for project: $project ==="
-            npx --yes wrangler@latest pages deployment list --project-name "$project" || true
-          else
-            echo 'Cloudflare API credentials are not available as repository secrets.'
-          fi
-
-      - name: Trace Cloudflare production deployment history
+      - name: Inspect GitHub deployment records and Cloudflare check context
         shell: bash
         run: |
           set -euo pipefail
-          echo '=== Cloudflare checks on recent commits reachable from main ==='
-          gh api "repos/${GITHUB_REPOSITORY}/commits?sha=main&per_page=100" --jq '.[].sha' > /tmp/main-shas
+          echo '=== Repository secrets available (values not printed) ==='
+          for key in CLOUDFLARE_API_TOKEN_PRIMARY CLOUDFLARE_ACCOUNT_ID_PRIMARY CLOUDFLARE_PROJECT_NAME_PRIMARY CF_API_TOKEN_ALT CF_ACCOUNT_ID_ALT CLOUDFLARE_DEPLOY_HOOK; do
+            if [ -n "${!key:-}" ]; then echo "$key=present"; else echo "$key=missing"; fi
+          done
 
-          count=0
-          while read -r sha; do
-            [ -n "$sha" ] || continue
-            runs="$(gh api -H 'Accept: application/vnd.github+json' "repos/${GITHUB_REPOSITORY}/commits/${sha}/check-runs?per_page=100")"
-            echo "$runs" | jq -c '.check_runs[] | select(.name == "Cloudflare Pages") | {id,check_suite_id:.check_suite.id,started_at,conclusion,summary:.output.summary}' | while read -r row; do
-              suite_id="$(echo "$row" | jq -r '.check_suite_id')"
-              branch="$(gh api "repos/${GITHUB_REPOSITORY}/check-suites/${suite_id}" --jq '.head_branch // "unknown"')"
-              summary="$(echo "$row" | jq -r '.summary // ""')"
-              mode='PRODUCTION'
-              if grep -q 'Branch Preview URL' <<< "$summary"; then mode='PREVIEW'; fi
-              started="$(echo "$row" | jq -r '.started_at')"
-              conclusion="$(echo "$row" | jq -r '.conclusion')"
-              printf '%s %s sha=%s branch=%s conclusion=%s\n' "$started" "$mode" "${sha:0:12}" "$branch" "$conclusion"
-              if [ "$mode" = 'PRODUCTION' ]; then
-                echo "$summary" | sed -E "s/<[^>]+>/ /g; s/&nbsp;/ /g" | tr -s ' ' | head -4
-              fi
-            done
-            count=$((count+1))
-            [ "$count" -lt 100 ] || break
-          done < /tmp/main-shas
+          echo '=== Recent GitHub deployment objects ==='
+          gh api --paginate "repos/${GITHUB_REPOSITORY}/deployments?per_page=100" \
+            --jq '.[] | [.created_at,.environment,.ref,.sha,.task,.creator.login,.id] | @tsv' | head -80 || true
 
-          echo '=== Current branch heads ==='
-          gh api --paginate "repos/${GITHUB_REPOSITORY}/branches?per_page=100" --jq '.[] | [.name,.commit.sha] | @tsv' | sort
+          echo '=== Statuses of recent deployment objects ==='
+          gh api "repos/${GITHUB_REPOSITORY}/deployments?per_page=30" --jq '.[].id' | while read -r id; do
+            [ -n "$id" ] || continue
+            dep="$(gh api "repos/${GITHUB_REPOSITORY}/deployments/${id}")"
+            ref="$(echo "$dep" | jq -r '.ref')"
+            sha="$(echo "$dep" | jq -r '.sha[0:12]')"
+            env="$(echo "$dep" | jq -r '.environment')"
+            status="$(gh api "repos/${GITHUB_REPOSITORY}/deployments/${id}/statuses?per_page=1" --jq '.[0].state // "none"')"
+            printf 'deployment=%s environment=%s ref=%s sha=%s status=%s\n' "$id" "$env" "$ref" "$sha" "$status"
+          done
+
+          echo '=== Known successful production-era Cloudflare check suite ==='
+          gh api "repos/${GITHUB_REPOSITORY}/check-suites/94265992115" --jq '{head_branch,head_sha,status,conclusion,app:.app.slug}' || true
+
+          echo '=== Current main commit Cloudflare checks ==='
+          gh api -H 'Accept: application/vnd.github+json' "repos/${GITHUB_REPOSITORY}/commits/main/check-runs?per_page=100" \
+            --jq '.check_runs[] | select(.name == "Cloudflare Pages") | {id,started_at,conclusion,summary:.output.summary,check_suite_id:.check_suite.id}' || true
