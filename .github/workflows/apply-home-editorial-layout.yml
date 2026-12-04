@@ -1,0 +1,125 @@
+name: Apply LAW NOAH homepage editorial layout
+
+on:
+  push:
+    branches:
+      - homepage-editorial-refresh-20261204
+    paths:
+      - '.tmp-layout/**'
+      - '.github/workflows/apply-home-editorial-layout.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out working branch
+        uses: actions/checkout@v4
+        with:
+          ref: homepage-editorial-refresh-20261204
+          fetch-depth: 0
+
+      - name: Apply Korean and English editorial layouts
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          from pathlib import Path
+
+          def update_page(path_str, lower_path, footer_path, hero_css, editorial_css):
+              path = Path(path_str)
+              text = path.read_text(encoding='utf-8')
+              lower = Path(lower_path).read_text(encoding='utf-8').strip()
+              footer = Path(footer_path).read_text(encoding='utf-8').strip()
+
+              if editorial_css not in text:
+                  if hero_css not in text:
+                      raise SystemExit(f'{path}: hero stylesheet marker not found')
+                  text = text.replace(hero_css, hero_css + '\n  ' + editorial_css, 1)
+
+              start = text.index('<section class="credibility-strip"')
+              end = text.index('</main>', start)
+              text = text[:start] + lower + '\n' + text[end:]
+
+              footer_start = text.index('<footer class="footer')
+              footer_end = text.index('</footer>', footer_start) + len('</footer>')
+              text = text[:footer_start] + footer + text[footer_end:]
+
+              old_image = '"image":"https://lawnoah.com/assets/home-hero-stone.webp",'
+              new_image = '"image":["https://lawnoah.com/assets/home-hero-stone.webp","https://lawnoah.com/assets/lawnoah-practice-editorial.webp","https://lawnoah.com/assets/lawnoah-insights-editorial.webp"],'
+              if old_image in text:
+                  text = text.replace(old_image, new_image, 1)
+              elif new_image not in text:
+                  raise SystemExit(f'{path}: structured image marker not found')
+
+              required = ['home-proof', 'home-practice-editorial', 'home-attorney-editorial', 'home-method-editorial', 'home-insights-editorial', 'home-contact-editorial', 'home-footer-editorial']
+              for marker in required:
+                  if text.count(marker) < 1:
+                      raise SystemExit(f'{path}: missing {marker}')
+              stale = ['practice-preview-grid', 'method-grid', 'insight-links', 'consult-cta']
+              for marker in stale:
+                  if marker in text:
+                      raise SystemExit(f'{path}: stale marker remains: {marker}')
+              path.write_text(text, encoding='utf-8')
+              print(f'updated {path}')
+
+          update_page(
+              'index.html',
+              '.tmp-layout/ko-lower.html',
+              '.tmp-layout/ko-footer.html',
+              '<link rel="stylesheet" href="assets/home-hero.css?v=1.0"/>',
+              '<link rel="stylesheet" href="assets/home-editorial.css?v=1.0"/>'
+          )
+          update_page(
+              'en/index.html',
+              '.tmp-layout/en-lower.html',
+              '.tmp-layout/en-footer.html',
+              '<link rel="stylesheet" href="../assets/home-hero.css?v=1.0"/>',
+              '<link rel="stylesheet" href="../assets/home-editorial.css?v=1.0"/>'
+          )
+
+          sitemap = Path('sitemap.xml')
+          sm = sitemap.read_text(encoding='utf-8')
+          if 'xmlns:image=' not in sm:
+              sm = sm.replace(
+                  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+                  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">',
+                  1
+              )
+
+          ko_old = '''  <url>\n    <loc>https://lawnoah.com/</loc>\n  </url>'''
+          ko_new = '''  <url>\n    <loc>https://lawnoah.com/</loc>\n    <image:image><image:loc>https://lawnoah.com/assets/home-hero-stone.webp</image:loc><image:caption>법률사무소 노아 홈페이지</image:caption></image:image>\n    <image:image><image:loc>https://lawnoah.com/assets/lawnoah-practice-editorial.webp</image:loc><image:caption>사건 기록과 법률문서를 정리한 이미지</image:caption></image:image>\n    <image:image><image:loc>https://lawnoah.com/assets/lawnoah-insights-editorial.webp</image:loc><image:caption>법률 리포트와 문서 검토를 표현한 이미지</image:caption></image:image>\n  </url>'''
+          en_old = '''  <url>\n    <loc>https://lawnoah.com/en/</loc>\n  </url>'''
+          en_new = '''  <url>\n    <loc>https://lawnoah.com/en/</loc>\n    <image:image><image:loc>https://lawnoah.com/assets/home-hero-stone.webp</image:loc><image:caption>Law Office Noah homepage</image:caption></image:image>\n    <image:image><image:loc>https://lawnoah.com/assets/lawnoah-practice-editorial.webp</image:loc><image:caption>Organized case files and legal documents</image:caption></image:image>\n    <image:image><image:loc>https://lawnoah.com/assets/lawnoah-insights-editorial.webp</image:loc><image:caption>Editorial review of legal reports and documents</image:caption></image:image>\n  </url>'''
+
+          if ko_new not in sm:
+              if ko_old not in sm:
+                  raise SystemExit('sitemap: Korean home URL marker not found')
+              sm = sm.replace(ko_old, ko_new, 1)
+          if en_new not in sm:
+              if en_old not in sm:
+                  raise SystemExit('sitemap: English home URL marker not found')
+              sm = sm.replace(en_old, en_new, 1)
+          sitemap.write_text(sm, encoding='utf-8')
+          print('updated sitemap.xml')
+          PY
+
+          test -s assets/lawnoah-practice-editorial.webp
+          test -s assets/lawnoah-insights-editorial.webp
+          grep -q 'home-editorial.css?v=1.0' index.html
+          grep -q 'home-editorial.css?v=1.0' en/index.html
+          grep -q 'xmlns:image=' sitemap.xml
+
+      - name: Commit final layout and remove temporary files
+        shell: bash
+        run: |
+          set -euo pipefail
+          rm -rf .tmp-layout
+          rm -f .github/workflows/apply-home-editorial-layout.yml
+          git config user.name 'lawoffice-noah'
+          git config user.email '291188556+lawoffice-noah@users.noreply.github.com'
+          git add -A
+          git commit -m 'Redesign LAW NOAH homepage with editorial visual rhythm'
+          git push origin HEAD:homepage-editorial-refresh-20261204
