@@ -1,4 +1,4 @@
-/* LAW NOAH desktop top navigation — thin, quiet and classic */
+/* LAW NOAH desktop top navigation — thin, quiet and softly dissolved */
 @media (min-width:821px){
   :root{
     --top-navigation-height:68px;
@@ -23,13 +23,32 @@
     display:grid;
     grid-template-columns:auto minmax(0,1fr) auto;
     align-items:center;
-    background:rgba(247,243,237,.94);
+    overflow:visible;
+    background:rgba(247,243,237,.92);
     border-right:0;
-    border-bottom:1px solid rgba(55,45,40,.065);
-    box-shadow:0 1px 10px rgba(48,39,34,.018);
-    backdrop-filter:blur(14px) saturate(108%);
-    -webkit-backdrop-filter:blur(14px) saturate(108%);
+    border-bottom:0;
+    box-shadow:none;
+    backdrop-filter:blur(14px) saturate(106%);
+    -webkit-backdrop-filter:blur(14px) saturate(106%);
     z-index:100;
+  }
+
+  /* The lower edge dissolves into the page instead of ending on a visible rule. */
+  .sidebar:after{
+    content:'';
+    position:absolute;
+    left:0;
+    right:0;
+    top:100%;
+    height:28px;
+    pointer-events:none;
+    background:
+      radial-gradient(ellipse at 10% 0%,rgba(247,243,237,.30) 0%,rgba(247,243,237,0) 68%),
+      radial-gradient(ellipse at 44% 0%,rgba(247,243,237,.20) 0%,rgba(247,243,237,0) 60%),
+      radial-gradient(ellipse at 82% 0%,rgba(247,243,237,.26) 0%,rgba(247,243,237,0) 65%),
+      linear-gradient(to bottom,rgba(247,243,237,.24) 0%,rgba(247,243,237,.10) 48%,rgba(247,243,237,0) 100%);
+    filter:blur(2.6px);
+    opacity:.92;
   }
 
   .sidebar .brand{
@@ -126,7 +145,6 @@
     font-weight:800;
   }
 
-  /* The navigation now carries the brand; keep the hero logo quieter. */
   .hero-home .hero-logo{
     width:min(276px,30vw);
     margin-bottom:30px;
