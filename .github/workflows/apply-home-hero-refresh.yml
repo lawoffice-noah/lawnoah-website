@@ -1,0 +1,114 @@
+name: Apply homepage hero refresh
+
+on:
+  push:
+    branches:
+      - homepage-hero-stone-logo-20261204
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out hero branch
+        uses: actions/checkout@v4
+        with:
+          ref: homepage-hero-stone-logo-20261204
+          fetch-depth: 0
+
+      - name: Apply Korean and English homepage updates
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from pathlib import Path
+
+          def update_home(path: str, english: bool) -> None:
+              p = Path(path)
+              text = p.read_text(encoding='utf-8')
+              prefix = '../' if english else ''
+
+              old_css = f'<link rel="stylesheet" href="{prefix}styles.css?v=14.8"/>'
+              new_css = (
+                  f'<link rel="preload" as="image" href="{prefix}assets/home-hero-stone.webp" type="image/webp"/>\n'
+                  f'  <link rel="stylesheet" href="{prefix}styles.css?v=14.9"/>\n'
+                  f'  <link rel="stylesheet" href="{prefix}assets/home-hero.css?v=1.0"/>'
+              )
+              if old_css not in text:
+                  raise SystemExit(f'Missing stylesheet marker in {path}')
+              text = text.replace(old_css, new_css, 1)
+
+              text = text.replace(
+                  'https://lawnoah.com/assets/hero-profile.jpg',
+                  'https://lawnoah.com/assets/home-hero-stone.webp'
+              )
+
+              card_marker = '<meta name="twitter:card" content="summary_large_image"/>'
+              if card_marker in text and 'name="twitter:image"' not in text:
+                  extra = (
+                      card_marker + '\n'
+                      '  <meta property="og:image:width" content="1152"/>\n'
+                      '  <meta property="og:image:height" content="648"/>\n'
+                      '  <meta property="og:image:alt" content="Law Office Noah — 생각이 정리되면, 분쟁은 달라집니다."/>\n'
+                      '  <meta name="twitter:image" content="https://lawnoah.com/assets/home-hero-stone.webp"/>'
+                  )
+                  text = text.replace(card_marker, extra, 1)
+
+              if english:
+                  old = '<span class="eyebrow">LAW OFFICE NOAH · YEOJU, KOREA</span>'
+                  logo = (
+                      '<picture class="hero-logo">'
+                      '<source srcset="../assets/logo-burgundy-horizontal.webp" type="image/webp">'
+                      '<img src="../assets/logo-burgundy-horizontal.png" '
+                      'alt="Law Office Noah · 법률사무소 노아" decoding="async">'
+                      '</picture>'
+                  )
+              else:
+                  old = '<span class="eyebrow">LAW OFFICE NOAH · YEOJU</span>'
+                  logo = (
+                      '<picture class="hero-logo">'
+                      '<source srcset="assets/logo-burgundy-horizontal.webp" type="image/webp">'
+                      '<img src="assets/logo-burgundy-horizontal.png" '
+                      'alt="법률사무소 노아 · Law Office Noah" decoding="async">'
+                      '</picture>'
+                  )
+              if old not in text:
+                  raise SystemExit(f'Missing hero eyebrow marker in {path}')
+              text = text.replace(old, logo, 1)
+
+              p.write_text(text, encoding='utf-8')
+
+          update_home('index.html', False)
+          update_home('en/index.html', True)
+          PY
+
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+
+          for path in ('index.html', 'en/index.html'):
+              text = Path(path).read_text(encoding='utf-8')
+              hero = re.search(r'<section class="hero hero-home">([\s\S]*?)</section>', text)
+              if not hero:
+                  raise SystemExit(f'Hero not found: {path}')
+              block = hero.group(1)
+              if 'hero-logo' not in block:
+                  raise SystemExit(f'Official logo missing from hero: {path}')
+              if 'YEOJU' in block.upper():
+                  raise SystemExit(f'Yeoju remains in first-screen hero: {path}')
+              if 'home-hero.css' not in text or 'home-hero-stone.webp' not in text:
+                  raise SystemExit(f'Hero assets not wired: {path}')
+          PY
+
+          rm -f .github/workflows/apply-home-hero-refresh.yml
+          rmdir .github/workflows 2>/dev/null || true
+          rmdir .github 2>/dev/null || true
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Refresh homepage hero with stone image and official logo"
+          git push origin HEAD:homepage-hero-stone-logo-20261204
