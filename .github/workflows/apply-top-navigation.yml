@@ -1,0 +1,58 @@
+name: Apply LAW NOAH top navigation
+
+on:
+  push:
+    branches:
+      - top-navigation-20261204
+    paths:
+      - '.github/workflows/apply-top-navigation.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: top-navigation-20261204
+      - name: Link thin top navigation stylesheet
+        shell: python
+        run: |
+          from pathlib import Path
+          import re
+
+          stylesheet = '<link rel="stylesheet" href="/assets/top-navigation.css?v=1.0"/>'
+          changed = []
+          skipped = []
+
+          for path in sorted(Path('.').rglob('*.html')):
+              text = path.read_text(encoding='utf-8')
+              if 'top-navigation.css?v=1.0' in text:
+                  continue
+              pattern = re.compile(r'(<link[^>]+href=["\'][^"\']*styles\.css\?v=[^"\']+["\'][^>]*\/?>)', re.I)
+              match = pattern.search(text)
+              if not match:
+                  skipped.append(str(path))
+                  continue
+              text = text[:match.end()] + '\n  ' + stylesheet + text[match.end():]
+              path.write_text(text, encoding='utf-8')
+              changed.append(str(path))
+
+          print(f'Updated {len(changed)} HTML files.')
+          if skipped:
+              print('No base stylesheet marker:', *skipped, sep='\n- ')
+      - name: Commit navigation links
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'lawoffice-noah'
+          git config user.email '291188556+lawoffice-noah@users.noreply.github.com'
+          git add '*.html' '**/*.html'
+          if git diff --cached --quiet; then
+            echo 'No HTML changes required.'
+          else
+            git commit -m 'Apply thin top navigation across site'
+            git push origin HEAD:top-navigation-20261204
+          fi
