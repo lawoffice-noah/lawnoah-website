@@ -1,7 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://lawnoah.com/</loc>
+    <image:image><image:loc>https://lawnoah.com/assets/home-hero-stone.webp</image:loc><image:caption>법률사무소 노아 홈페이지</image:caption></image:image>
+    <image:image><image:loc>https://lawnoah.com/assets/lawnoah-practice-editorial.webp</image:loc><image:caption>사건 기록과 법률문서를 정리한 이미지</image:caption></image:image>
+    <image:image><image:loc>https://lawnoah.com/assets/lawnoah-insights-editorial.webp</image:loc><image:caption>법률 리포트와 문서 검토를 표현한 이미지</image:caption></image:image>
   </url>
   <url>
     <loc>https://lawnoah.com/attorney.html</loc>
@@ -20,6 +23,9 @@
   </url>
   <url>
     <loc>https://lawnoah.com/en/</loc>
+    <image:image><image:loc>https://lawnoah.com/assets/home-hero-stone.webp</image:loc><image:caption>Law Office Noah homepage</image:caption></image:image>
+    <image:image><image:loc>https://lawnoah.com/assets/lawnoah-practice-editorial.webp</image:loc><image:caption>Organized case files and legal documents</image:caption></image:image>
+    <image:image><image:loc>https://lawnoah.com/assets/lawnoah-insights-editorial.webp</image:loc><image:caption>Editorial review of legal reports and documents</image:caption></image:image>
   </url>
   <url>
     <loc>https://lawnoah.com/en/attorney.html</loc>
