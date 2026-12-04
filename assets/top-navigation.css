@@ -1,0 +1,156 @@
+/* LAW NOAH desktop top navigation — thin, quiet and classic */
+@media (min-width:821px){
+  :root{
+    --top-navigation-height:68px;
+    --sidebar:0px;
+  }
+
+  html{
+    scroll-padding-top:88px;
+  }
+
+  .page{
+    margin-left:0;
+    padding-top:var(--top-navigation-height);
+  }
+
+  .sidebar{
+    position:fixed;
+    inset:0 0 auto 0;
+    width:100%;
+    height:var(--top-navigation-height);
+    padding:0 clamp(26px,4.8vw,76px);
+    display:grid;
+    grid-template-columns:auto minmax(0,1fr) auto;
+    align-items:center;
+    background:rgba(247,243,237,.94);
+    border-right:0;
+    border-bottom:1px solid rgba(55,45,40,.065);
+    box-shadow:0 1px 10px rgba(48,39,34,.018);
+    backdrop-filter:blur(14px) saturate(108%);
+    -webkit-backdrop-filter:blur(14px) saturate(108%);
+    z-index:100;
+  }
+
+  .sidebar .brand{
+    width:clamp(184px,17vw,226px);
+    height:36px;
+    display:block;
+    margin:0;
+    padding:0;
+    overflow:hidden;
+    background:url('logo-burgundy-horizontal.png') left center/contain no-repeat;
+    color:transparent;
+    font-size:0;
+    line-height:0;
+    letter-spacing:0;
+    white-space:nowrap;
+  }
+
+  .sidebar .brand span,
+  .sidebar .brand small{
+    display:none;
+  }
+
+  .sidebar nav{
+    display:flex;
+    flex-direction:row;
+    justify-content:flex-end;
+    align-items:center;
+    gap:clamp(20px,2.7vw,38px);
+    margin:0;
+    padding:0;
+    font-size:12px;
+    font-weight:650;
+    letter-spacing:.018em;
+  }
+
+  .sidebar nav a{
+    position:relative;
+    width:auto;
+    padding:7px 0;
+    color:#4d4742;
+    transition:color .2s ease;
+  }
+
+  .sidebar nav a:after{
+    content:'';
+    position:absolute;
+    left:50%;
+    right:50%;
+    bottom:0;
+    height:1px;
+    background:#aa8d55;
+    transition:left .2s ease,right .2s ease;
+  }
+
+  .sidebar nav a:hover,
+  .sidebar nav a.active,
+  .sidebar nav a[aria-current='page']{
+    color:#5c1d31;
+  }
+
+  .sidebar nav a:hover:after,
+  .sidebar nav a.active:after,
+  .sidebar nav a[aria-current='page']:after{
+    left:0;
+    right:0;
+  }
+
+  .side-bottom{
+    margin:0 0 0 clamp(18px,2.4vw,34px);
+    color:#746d67;
+    font-size:10px;
+    line-height:1;
+  }
+
+  .side-bottom>div{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    margin:0;
+    padding:0;
+    border-top:0;
+  }
+
+  .side-bottom>small{
+    display:none;
+  }
+
+  .side-bottom a{
+    padding:8px 1px;
+  }
+
+  .side-bottom a[aria-current='page']{
+    color:#6b1f35;
+    font-weight:800;
+  }
+
+  /* The navigation now carries the brand; keep the hero logo quieter. */
+  .hero-home .hero-logo{
+    width:min(276px,30vw);
+    margin-bottom:30px;
+    opacity:.92;
+  }
+
+  .footer{
+    margin-left:0;
+  }
+}
+
+@media (min-width:821px) and (max-width:1040px){
+  .sidebar{
+    padding-left:28px;
+    padding-right:28px;
+  }
+  .sidebar .brand{
+    width:174px;
+  }
+  .sidebar nav{
+    gap:18px;
+    font-size:11px;
+  }
+  .side-bottom{
+    margin-left:18px;
+  }
+}
