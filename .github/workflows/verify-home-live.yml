@@ -45,14 +45,21 @@ jobs:
             exit 1
           }
 
+          verify_asset() {
+            url="$1"
+            marker="$2"
+            tmp="$(mktemp)"
+            curl --fail-with-body -sSL --connect-timeout 15 --max-time 45 -H 'Cache-Control: no-cache' "$url" -o "$tmp"
+            test -s "$tmp"
+            if [ -n "$marker" ]; then grep -q "$marker" "$tmp"; fi
+            printf 'PASS: %s (%s bytes)\n' "$url" "$(wc -c < "$tmp")"
+            rm -f "$tmp"
+          }
+
           verify_page 'https://lawnoah.com/'
           verify_page 'https://www.lawnoah.com/'
           verify_page 'https://lawnoah.pages.dev/'
 
-          for asset in \
-            'https://lawnoah.com/assets/lawnoah-practice-editorial.webp' \
-            'https://lawnoah.com/assets/lawnoah-insights-editorial.webp' \
-            'https://lawnoah.com/assets/home-editorial.css?v=1.0'; do
-            curl --fail-with-body -sSI --connect-timeout 15 --max-time 45 "$asset" | grep -q '200'
-            echo "PASS: $asset"
-          done
+          verify_asset 'https://lawnoah.com/assets/lawnoah-practice-editorial.webp?verify=2' ''
+          verify_asset 'https://lawnoah.com/assets/lawnoah-insights-editorial.webp?verify=2' ''
+          verify_asset 'https://lawnoah.com/assets/home-editorial.css?verify=2' 'home-practice-editorial'
