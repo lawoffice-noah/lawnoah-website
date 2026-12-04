@@ -24,17 +24,17 @@ jobs:
           set -euo pipefail
           python - <<'PY'
           from pathlib import Path
+          import re
 
           paths = [Path('index.html'), Path('en/index.html')]
-          old = '<picture class="hero-logo"><source srcset="assets/logo-burgundy-horizontal.webp" type="image/webp"><img'
-          new = '<picture class="hero-logo"><img'
+          pattern = re.compile(r'<source srcset="(?:\.\./)?assets/logo-burgundy-horizontal\.webp" type="image/webp">')
 
           for path in paths:
               text = path.read_text(encoding='utf-8')
-              count = text.count(old)
+              text2, count = pattern.subn('', text)
               if count != 1:
                   raise SystemExit(f'{path}: expected one broken WebP source, found {count}')
-              path.write_text(text.replace(old, new), encoding='utf-8')
+              path.write_text(text2, encoding='utf-8')
               print(f'updated {path}')
           PY
 
@@ -65,7 +65,7 @@ jobs:
               tmp="$(mktemp)"
               curl --fail-with-body -sSL --connect-timeout 15 --max-time 45 -H 'Cache-Control: no-cache' "${base}?logo_fix=${nonce}-${attempt}" -o "$tmp" || ok=0
               grep -q 'class="hero-logo"' "$tmp" || ok=0
-              grep -q 'assets/logo-burgundy-horizontal.png' "$tmp" || ok=0
+              grep -q 'logo-burgundy-horizontal.png' "$tmp" || ok=0
               if grep -q 'logo-burgundy-horizontal.webp' "$tmp"; then ok=0; fi
               if grep -q 'hero-profile.jpg' "$tmp"; then ok=0; fi
               rm -f "$tmp"
