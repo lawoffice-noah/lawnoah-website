@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: read
+  checks: read
 
 jobs:
   diagnose:
@@ -19,9 +20,12 @@ jobs:
       CF_ACCOUNT_ID_ALT: ${{ secrets.CF_ACCOUNT_ID }}
       CF_PROJECT_NAME_ALT: ${{ secrets.CF_PROJECT_NAME }}
       CLOUDFLARE_DEPLOY_HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
+      GH_TOKEN: ${{ github.token }}
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Inspect live endpoints and deployment configuration
         shell: bash
@@ -65,7 +69,6 @@ jobs:
               printf 'bytes='; wc -c < "$tmp"
               printf 'sha256='; sha256sum "$tmp" | awk '{print $1}'
               grep -Eo 'home-hero-stone\.webp|home-hero\.css\?v=[^" ]+|hero-profile\.(jpg|webp)|hero-logo|LAW OFFICE NOAH · YEOJU|당신의 권리를 지키는 가장 정확한 방법|민사·가사·형사·상속 등 다양한 분쟁에서' "$tmp" | sort -u || true
-              sed -n '1,35p' "$tmp" | sed -E 's/<[^>]+>/ /g' | tr -s ' ' | head -20 || true
             fi
             rm -f "$tmp"
           done
@@ -84,3 +87,34 @@ jobs:
           else
             echo 'Cloudflare API credentials are not available as repository secrets.'
           fi
+
+      - name: Trace Cloudflare production deployment history
+        shell: bash
+        run: |
+          set -euo pipefail
+          echo '=== Cloudflare checks on recent commits reachable from main ==='
+          gh api "repos/${GITHUB_REPOSITORY}/commits?sha=main&per_page=100" --jq '.[].sha' > /tmp/main-shas
+
+          count=0
+          while read -r sha; do
+            [ -n "$sha" ] || continue
+            runs="$(gh api -H 'Accept: application/vnd.github+json' "repos/${GITHUB_REPOSITORY}/commits/${sha}/check-runs?per_page=100")"
+            echo "$runs" | jq -c '.check_runs[] | select(.name == "Cloudflare Pages") | {id,check_suite_id:.check_suite.id,started_at,conclusion,summary:.output.summary}' | while read -r row; do
+              suite_id="$(echo "$row" | jq -r '.check_suite_id')"
+              branch="$(gh api "repos/${GITHUB_REPOSITORY}/check-suites/${suite_id}" --jq '.head_branch // "unknown"')"
+              summary="$(echo "$row" | jq -r '.summary // ""')"
+              mode='PRODUCTION'
+              if grep -q 'Branch Preview URL' <<< "$summary"; then mode='PREVIEW'; fi
+              started="$(echo "$row" | jq -r '.started_at')"
+              conclusion="$(echo "$row" | jq -r '.conclusion')"
+              printf '%s %s sha=%s branch=%s conclusion=%s\n' "$started" "$mode" "${sha:0:12}" "$branch" "$conclusion"
+              if [ "$mode" = 'PRODUCTION' ]; then
+                echo "$summary" | sed -E "s/<[^>]+>/ /g; s/&nbsp;/ /g" | tr -s ' ' | head -4
+              fi
+            done
+            count=$((count+1))
+            [ "$count" -lt 100 ] || break
+          done < /tmp/main-shas
+
+          echo '=== Current branch heads ==='
+          gh api --paginate "repos/${GITHUB_REPOSITORY}/branches?per_page=100" --jq '.[] | [.name,.commit.sha] | @tsv' | sort
