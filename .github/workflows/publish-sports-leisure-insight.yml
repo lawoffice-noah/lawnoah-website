@@ -1,0 +1,183 @@
+name: Publish sports leisure agency insight
+
+on:
+  push:
+    branches:
+      - insight-sports-leisure-agency-20261205
+    paths:
+      - '.github/workflows/publish-sports-leisure-insight.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: insight-sports-leisure-agency-20261205
+      - name: Update insight indexes and metadata
+        shell: python
+        run: |
+          from pathlib import Path
+          import json
+          import re
+
+          slug = '2026-sports-leisure-standard-agency-agreement'
+          date = '2026-12-05'
+
+          ko_card = '''<a class="ni-card" href="/insights/2026-sports-leisure-standard-agency-agreement.html"><div class="ni-card-meta"><span>기업·거래</span><span>2026-12-05</span></div><h3>2026년 스포츠레저 업종 표준대리점계약서 제정 — 인테리어 강요·계약해지·갱신은 어떻게 달라지나</h3><p>공정위가 스포츠·레저용품 제조사·수입사와 판매대리점 사이의 표준계약서를 마련했습니다. 인테리어, 4년 갱신요청권, 해지절차, 지연이자·담보·판촉비용과 실제 제재 위험을 정리합니다.</p><div class="ni-card-footer"><span>리포트 읽기 →</span><span class="ni-card-number">01</span></div></a>'''
+          en_card = '''<a class="ni-card" href="/en/insights/2026-sports-leisure-standard-agency-agreement.html"><div class="ni-card-meta"><span>Corporate &amp; Commercial</span><span>2026-12-05</span></div><h3>South Korea’s 2026 Standard Agency Agreement for the Sports and Leisure Sector</h3><p>The KFTC’s new model addresses store renovation, a four-year renewal request, termination procedures, late-payment interest, collateral and promotion costs, and enforcement exposure.</p><div class="ni-card-footer"><span>Read report →</span><span class="ni-card-number">01</span></div></a>'''
+          ko_home = '''<a class="home-insight-item" href="insights/2026-sports-leisure-standard-agency-agreement.html"><div class="home-insight-meta"><span>기업·거래</span><span>2026.12.05</span></div><div><h3>2026년 스포츠레저 업종 표준대리점계약서 제정</h3><p>인테리어 강요, 4년 갱신요청권, 계약해지 절차, 지연이자와 담보·판촉비용의 합리적 분담기준을 정리합니다.</p></div><span class="arrow">→</span></a>'''
+          en_home = '''<a class="home-insight-item" href="insights/2026-sports-leisure-standard-agency-agreement.html"><div class="home-insight-meta"><span>Corporate &amp; Commercial</span><span>2026.12.05</span></div><div><h3>South Korea’s Standard Agency Agreement for Sports and Leisure Goods</h3><p>Store renovation, a four-year renewal request, contract termination, late interest and the allocation of collateral and promotion costs.</p></div><span class="arrow">→</span></a>'''
+
+          card_re = re.compile(r'<a class="ni-card" href="[^"]+">.*?</a>', re.S)
+          home_re = re.compile(r'<a class="home-insight-item" href="[^"]+">.*?</a>', re.S)
+
+          def div_bounds(text, marker):
+              start = text.index(marker)
+              tag_end = text.index('>', start) + 1
+              depth = 0
+              for match in re.finditer(r'<div\b|</div>', text[start:]):
+                  token = match.group(0)
+                  if token.startswith('<div'):
+                      depth += 1
+                  else:
+                      depth -= 1
+                      if depth == 0:
+                          close_start = start + match.start()
+                          close_end = start + match.end()
+                          return start, tag_end, close_start, close_end
+              raise RuntimeError(f'Unmatched div for {marker}')
+
+          def get_inner(text, marker):
+              _, inner_start, close_start, _ = div_bounds(text, marker)
+              return text[inner_start:close_start]
+
+          def replace_inner(text, marker, inner):
+              start, inner_start, close_start, close_end = div_bounds(text, marker)
+              return text[:inner_start] + inner + text[close_start:]
+
+          def href(block):
+              return re.search(r'href="([^"]+)"', block).group(1)
+
+          def dedupe(blocks):
+              out, seen = [], set()
+              for block in blocks:
+                  key = href(block)
+                  if key not in seen:
+                      out.append(block)
+                      seen.add(key)
+              return out
+
+          def renumber(block, number):
+              return re.sub(r'<span class="ni-card-number">\d+</span>', f'<span class="ni-card-number">{number:02d}</span>', block)
+
+          def pager(page, total, english=False):
+              prefix = '/en/' if english else '/'
+              items = []
+              if page > 1:
+                  prev = f'{prefix}note.html' if page == 2 else f'{prefix}note-page-{page-1}.html'
+                  items.append(f'<a href="{prev}">{"← Previous" if english else "← 이전"}</a>')
+              items.append(f'<span>{page} / {total}</span>')
+              if page < total:
+                  nxt = f'{prefix}note-page-{page+1}.html'
+                  items.append(f'<a href="{nxt}">{"Next →" if english else "다음 →"}</a>')
+              return '<nav aria-label="Pagination" class="ni-pager">' + ''.join(items) + '</nav>'
+
+          def update_paginated(paths, new_card, english=False):
+              all_cards = []
+              for path in paths:
+                  text = path.read_text(encoding='utf-8')
+                  all_cards.extend(card_re.findall(get_inner(text, '<div class="ni-cards">')))
+              cards = dedupe([new_card] + all_cards)
+              assert len(cards) == 27, (len(cards), [href(c) for c in cards])
+              cards = [renumber(card, i + 1) for i, card in enumerate(cards)]
+              total = len(paths)
+              for index, path in enumerate(paths, start=1):
+                  text = path.read_text(encoding='utf-8')
+                  page_cards = cards[(index-1)*4:index*4]
+                  text = replace_inner(text, '<div class="ni-cards">', ''.join(page_cards))
+                  count = '27 reports' if english else '27개 리포트'
+                  text = re.sub(r'(<div class="ni-list-head"><h2>.*?</h2><p>).*?(</p></div>)', lambda m: m.group(1) + count + m.group(2), text, count=1, flags=re.S)
+                  p_start = text.index('<nav aria-label="Pagination" class="ni-pager">')
+                  p_end = text.index('</nav>', p_start) + len('</nav>')
+                  text = text[:p_start] + pager(index, total, english) + text[p_end:]
+                  path.write_text(text, encoding='utf-8')
+              return cards
+
+          ko_paths = [Path('note.html')] + [Path(f'note-page-{i}.html') for i in range(2, 8)]
+          en_paths = [Path('en/note.html')] + [Path(f'en/note-page-{i}.html') for i in range(2, 8)]
+          ko_all = update_paginated(ko_paths, ko_card, False)
+          en_all = update_paginated(en_paths, en_card, True)
+
+          def update_topic(path, new_card, count_text):
+              text = path.read_text(encoding='utf-8')
+              cards = dedupe([new_card] + card_re.findall(get_inner(text, '<div class="ni-cards">')))
+              assert len(cards) == 15, len(cards)
+              cards = [renumber(card, i + 1) for i, card in enumerate(cards)]
+              text = replace_inner(text, '<div class="ni-cards">', ''.join(cards))
+              text = re.sub(r'(<div class="ni-list-head"><h2>.*?</h2><p>).*?(</p></div>)', lambda m: m.group(1) + count_text + m.group(2), text, count=1, flags=re.S)
+              path.write_text(text, encoding='utf-8')
+
+          update_topic(Path('insights/topics/corporate.html'), ko_card, '15개 리포트')
+          update_topic(Path('en/insights/topics/corporate.html'), en_card, '15 reports')
+
+          def update_home(path, new_item):
+              text = path.read_text(encoding='utf-8')
+              current = home_re.findall(get_inner(text, '<div class="home-insights-list">'))
+              items = dedupe([new_item] + current)[:3]
+              assert len(items) == 3
+              text = replace_inner(text, '<div class="home-insights-list">', ''.join(items))
+              path.write_text(text, encoding='utf-8')
+
+          update_home(Path('index.html'), ko_home)
+          update_home(Path('en/index.html'), en_home)
+
+          manifest_path = Path('.insights-manifest.json')
+          manifest = json.loads(manifest_path.read_text(encoding='utf-8'))
+          for item in [
+              'insights/2026-sports-leisure-standard-agency-agreement.html',
+              'en/insights/2026-sports-leisure-standard-agency-agreement.html',
+          ]:
+              if item not in manifest['paths']:
+                  manifest['paths'].append(item)
+          manifest['paths'] = sorted(manifest['paths'])
+          manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+
+          sitemap_path = Path('sitemap.xml')
+          sitemap = sitemap_path.read_text(encoding='utf-8')
+          entries = [
+              ('https://lawnoah.com/insights/2026-sports-leisure-standard-agency-agreement', '2026년 스포츠레저 업종 표준대리점계약서'),
+              ('https://lawnoah.com/en/insights/2026-sports-leisure-standard-agency-agreement', 'South Korea’s standard agency agreement for sports and leisure goods'),
+          ]
+          additions = []
+          for loc, caption in entries:
+              if f'<loc>{loc}</loc>' not in sitemap:
+                  additions.append(f'  <url>\n    <loc>{loc}</loc>\n    <lastmod>{date}</lastmod>\n    <image:image><image:loc>https://lawnoah.com/assets/lawnoah-insights-editorial.webp</image:loc><image:caption>{caption}</image:caption></image:image>\n  </url>\n')
+          if additions:
+              sitemap = sitemap.replace('</urlset>', ''.join(additions) + '</urlset>')
+              sitemap_path.write_text(sitemap, encoding='utf-8')
+
+          # Publication gates
+          ko_article = Path(f'insights/{slug}.html').read_text(encoding='utf-8')
+          en_article = Path(f'en/insights/{slug}.html').read_text(encoding='utf-8')
+          assert 'utm_source=chatgpt.com' not in ko_article + en_article
+          assert 'LAW NOAH Analysis' in ko_article and 'LAW NOAH Analysis' in en_article
+          assert sum(len(card_re.findall(get_inner(path.read_text(encoding='utf-8'), '<div class="ni-cards">'))) for path in ko_paths) == 27
+          assert sum(len(card_re.findall(get_inner(path.read_text(encoding='utf-8'), '<div class="ni-cards">'))) for path in en_paths) == 27
+          assert slug in Path('sitemap.xml').read_text(encoding='utf-8')
+          assert slug in Path('.insights-manifest.json').read_text(encoding='utf-8')
+          assert slug in Path('index.html').read_text(encoding='utf-8')
+          assert slug in Path('en/index.html').read_text(encoding='utf-8')
+          print('PUBLICATION_GATE_PASS')
+      - name: Commit publication files
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'lawoffice-noah'
+          git config user.email '291188556+lawoffice-noah@users.noreply.github.com'
+          git add .insights-manifest.json sitemap.xml index.html en/index.html note*.html en/note*.html insights/topics/corporate.html en/insights/topics/corporate.html
+          git commit -m 'Publish sports leisure standard agency agreement insight'
+          git push origin HEAD:insight-sports-leisure-agency-20261205
