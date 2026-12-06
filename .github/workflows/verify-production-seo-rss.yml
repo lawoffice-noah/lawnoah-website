@@ -1,0 +1,173 @@
+name: Verify production SEO and RSS
+
+on:
+  push:
+    branches:
+      - seo/naver-index-audit-20261206
+    paths:
+      - '.github/workflows/verify-production-seo-rss.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --quiet requests beautifulsoup4 lxml
+      - name: Verify production crawlability, canonical URLs and feeds
+        shell: python
+        run: |
+          import concurrent.futures
+          import json
+          import xml.etree.ElementTree as ET
+          from urllib.parse import urlparse
+          import requests
+          from bs4 import BeautifulSoup
+
+          BASE = 'https://lawnoah.com'
+          UAS = {
+              'browser':'Mozilla/5.0 (compatible; LAW-NOAH-SEO-Production-Audit/1.0; +https://lawnoah.com/)',
+              'yeti':'Mozilla/5.0 (compatible; Yeti/1.1; +http://naver.me/spd)',
+              'googlebot':'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)',
+          }
+
+          def get(url, ua='browser', redirects=True):
+              return requests.get(
+                  url,
+                  headers={
+                      'User-Agent':UAS[ua],
+                      'Accept':'text/html,application/xhtml+xml,application/rss+xml,application/xml;q=0.9,*/*;q=0.8',
+                      'Accept-Language':'ko-KR,ko;q=0.9,en;q=0.6',
+                      'Cache-Control':'no-cache',
+                  },
+                  timeout=30,
+                  allow_redirects=redirects,
+              )
+
+          sitemap_response = get(BASE + '/sitemap.xml')
+          assert sitemap_response.status_code == 200, sitemap_response.status_code
+          root = ET.fromstring(sitemap_response.content)
+          ns = {'sm':'http://www.sitemaps.org/schemas/sitemap/0.9'}
+          locs = [node.text.strip() for node in root.findall('sm:url/sm:loc', ns)]
+          assert len(locs) == 94, len(locs)
+          assert len(set(locs)) == 94
+
+          def inspect(loc, ua):
+              response = get(loc, ua)
+              issue = ''
+              try:
+                  if response.status_code != 200:
+                      raise AssertionError(f'HTTP {response.status_code}')
+                  if response.url != loc:
+                      raise AssertionError(f'final URL {response.url}')
+                  if 'noindex' in response.headers.get('x-robots-tag','').lower():
+                      raise AssertionError('X-Robots-Tag noindex')
+                  if 'html' in response.headers.get('content-type','').lower():
+                      soup = BeautifulSoup(response.text,'lxml')
+                      canonical = soup.find('link', rel=lambda value: value and 'canonical' in value)
+                      if canonical is None or canonical.get('href') != loc:
+                          raise AssertionError(f'canonical={canonical.get("href") if canonical else None}')
+                      robots = soup.find('meta', attrs={'name':'robots'})
+                      if robots and 'noindex' in robots.get('content','').lower():
+                          raise AssertionError('meta noindex')
+                      if '/insights/' in urlparse(loc).path and '/topics/' not in loc:
+                          article = soup.select_one('article.ni-body')
+                          if article is None or len(article.get_text(' ',strip=True)) < 500:
+                              raise AssertionError('Insight body unavailable without JavaScript')
+                      feed = soup.find('link', attrs={'type':'application/rss+xml'})
+                      if feed is None:
+                          raise AssertionError('RSS autodiscovery missing')
+              except Exception as exc:
+                  issue = str(exc)
+              return {
+                  'url':loc,
+                  'ua':ua,
+                  'status':response.status_code,
+                  'final_url':response.url,
+                  'content_type':response.headers.get('content-type',''),
+                  'x_robots_tag':response.headers.get('x-robots-tag',''),
+                  'issue':issue,
+              }
+
+          tasks = [(loc,ua) for loc in locs for ua in ('browser','yeti','googlebot')]
+          with concurrent.futures.ThreadPoolExecutor(max_workers=14) as pool:
+              results = list(pool.map(lambda args: inspect(*args), tasks))
+          failures = [result for result in results if result['issue']]
+          if failures:
+              raise SystemExit(json.dumps(failures[:30],ensure_ascii=False,indent=2))
+
+          media_ns = {'media':'http://search.yahoo.com/mrss/'}
+          feed_summary = {}
+          for path in ('/rss.xml','/en/rss.xml'):
+              for ua in ('browser','yeti','googlebot'):
+                  response = get(BASE + path,ua)
+                  assert response.status_code == 200, (path,ua,response.status_code)
+                  assert response.url == BASE + path, (path,response.url)
+                  assert 'application/rss+xml' in response.headers.get('content-type','').lower(), response.headers
+                  assert 'noindex' not in response.headers.get('x-robots-tag','').lower()
+                  feed_root = ET.fromstring(response.content)
+                  assert feed_root.tag == 'rss' and feed_root.get('version') == '2.0'
+                  items = feed_root.findall('./channel/item')
+                  assert len(items) == 29, (path,len(items))
+                  for item in items:
+                      title = (item.findtext('title') or '').strip()
+                      link = (item.findtext('link') or '').strip()
+                      guid = (item.findtext('guid') or '').strip()
+                      pubdate = (item.findtext('pubDate') or '').strip()
+                      description = item.findtext('description') or ''
+                      assert title and pubdate
+                      assert urlparse(link).netloc == 'lawnoah.com'
+                      assert not link.endswith('.html')
+                      assert guid == link
+                      assert len(description) >= 500
+                      assert item.find('media:content',media_ns) is not None
+                  feed_summary[f'{path}:{ua}'] = {
+                      'status':response.status_code,
+                      'items':len(items),
+                      'content_type':response.headers.get('content-type'),
+                      'bytes':len(response.content),
+                  }
+
+          robots = get(BASE + '/robots.txt','yeti')
+          assert robots.status_code == 200
+          assert 'Sitemap: https://lawnoah.com/sitemap.xml' in robots.text
+          assert 'User-agent: *' in robots.text and 'Allow: /' in robots.text
+
+          redirects = {}
+          for source,target in {
+              '/attorney.html':'/attorney',
+              '/en/attorney.html':'/en/attorney',
+              '/insights/2026-specific-building-regularization.html':'/insights/2026-specific-building-regularization',
+              '/en/insights/2026-specific-building-regularization.html':'/en/insights/2026-specific-building-regularization',
+          }.items():
+              response = get(BASE + source, redirects=False)
+              assert response.status_code in (301,302,307,308), (source,response.status_code,response.headers)
+              location = response.headers.get('location','')
+              assert urlparse(location).path == target, (source,location,target)
+              redirects[source] = {'status':response.status_code,'location':location}
+
+          www_checks = {}
+          for path in ('/','/rss.xml','/insights/2026-specific-building-regularization?source=www-test'):
+              response = get('https://www.lawnoah.com' + path, redirects=False)
+              assert response.status_code in (301,308), (path,response.status_code,response.headers)
+              location = response.headers.get('location','')
+              parsed = urlparse(location)
+              assert parsed.scheme == 'https' and parsed.netloc == 'lawnoah.com'
+              assert parsed.path == urlparse(path).path
+              assert parsed.query == urlparse(path).query
+              www_checks[path] = {'status':response.status_code,'location':location}
+
+          print(json.dumps({
+              'PRODUCTION_SEO_RSS_GATE':'PASS',
+              'sitemap_urls':len(locs),
+              'page_requests':len(results),
+              'feed_summary':feed_summary,
+              'html_redirects':redirects,
+              'www_redirects':www_checks,
+              'robots_yeti_status':robots.status_code,
+          },ensure_ascii=False,indent=2))
