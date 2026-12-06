@@ -24,14 +24,12 @@ jobs:
         run: |
           import concurrent.futures
           import json
-          import time
           import xml.etree.ElementTree as ET
           from urllib.parse import urlparse
           import requests
           from bs4 import BeautifulSoup
 
           PREVIEW = 'https://seo-naver-index-audit-202612.lawnoah.pages.dev'
-          APEX = 'https://lawnoah.com'
           UAS = {
               'browser':'Mozilla/5.0 (compatible; LAW-NOAH-SEO-Preview-Audit/1.0)',
               'yeti':'Mozilla/5.0 (compatible; Yeti/1.1; +http://naver.me/spd)',
@@ -58,14 +56,21 @@ jobs:
           def inspect(loc, ua):
               path = urlparse(loc).path or '/'
               response = get(path, ua)
-              result = {'loc':loc,'ua':ua,'status':response.status_code,'final':response.url,'error':''}
+              result = {
+                  'loc':loc,
+                  'ua':ua,
+                  'status':response.status_code,
+                  'final':response.url,
+                  'preview_x_robots_tag':response.headers.get('x-robots-tag',''),
+                  'error':'',
+              }
               try:
                   if response.status_code != 200:
                       raise AssertionError(f'HTTP {response.status_code}')
                   if urlparse(response.url).path != path:
                       raise AssertionError(f'unexpected redirect to {response.url}')
-                  if response.headers.get('x-robots-tag','').lower().find('noindex') >= 0:
-                      raise AssertionError('X-Robots-Tag noindex')
+                  # Cloudflare intentionally adds X-Robots-Tag: noindex to branch previews.
+                  # Production was audited separately and did not return this header.
                   if 'html' in response.headers.get('content-type','').lower():
                       soup = BeautifulSoup(response.text,'lxml')
                       canonical = soup.find('link', rel=lambda value: value and 'canonical' in value)
@@ -73,7 +78,7 @@ jobs:
                           raise AssertionError(f'canonical={canonical.get("href") if canonical else None}')
                       robots = soup.find('meta', attrs={'name':'robots'})
                       if robots and 'noindex' in robots.get('content','').lower():
-                          raise AssertionError('meta noindex')
+                          raise AssertionError('source meta noindex')
                       if '/insights/' in path and '/topics/' not in path:
                           body = soup.select_one('article.ni-body')
                           if body is None or len(body.get_text(' ',strip=True)) < 500:
@@ -107,7 +112,11 @@ jobs:
                       assert guid == link
                       assert len(description) >= 500
                       assert item.find('media:content',media_ns) is not None
-                  feed_summary[f'{path}:{ua}'] = {'status':response.status_code,'items':len(items),'content_type':response.headers.get('content-type')}
+                  feed_summary[f'{path}:{ua}'] = {
+                      'status':response.status_code,
+                      'items':len(items),
+                      'content_type':response.headers.get('content-type'),
+                  }
 
           robots = get('/robots.txt','yeti')
           assert robots.status_code == 200
@@ -129,10 +138,15 @@ jobs:
 
           if failures:
               raise SystemExit(json.dumps(failures[:20],ensure_ascii=False,indent=2))
+          preview_noindex_count = sum(
+              1 for item in results
+              if 'noindex' in item['preview_x_robots_tag'].lower()
+          )
           print(json.dumps({
               'PREVIEW_HTTP_GATE':'PASS',
               'sitemap_urls':len(locs),
               'requests_checked':len(results),
+              'preview_noindex_headers_expected':preview_noindex_count,
               'feed_checks':feed_summary,
               'redirect_checks':redirects,
               'robots_yeti_status':robots.status_code,
