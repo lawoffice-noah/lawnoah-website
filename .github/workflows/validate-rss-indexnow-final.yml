@@ -93,7 +93,8 @@ jobs:
 
           forbidden = list(Path('.github/workflows').glob('apply-rss-indexnow-upgrade*.yml'))
           assert not forbidden, forbidden
-          assert not list(Path('scripts').rglob('*.pyc'))
+          tracked_pyc = subprocess.check_output(['git', 'ls-files', '*.pyc'], text=True).strip()
+          assert not tracked_pyc, tracked_pyc
 
           print({
               'FINAL_RSS_INDEXNOW_GATE': 'PASS',
