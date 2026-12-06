@@ -1,0 +1,102 @@
+name: Validate IndexNow deletion and redirect handling
+
+on:
+  push:
+    branches:
+      - seo/indexnow-deletion-redirect-verification-20261207
+    paths:
+      - 'scripts/indexnow_notify.py'
+      - 'tests/test_indexnow_notify.py'
+      - '.github/workflows/indexnow-notify.yml'
+      - '.github/workflows/validate-indexnow-state-patch.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install validation dependencies
+        run: python -m pip install --quiet beautifulsoup4 lxml pyyaml
+      - name: Run IndexNow state regression tests
+        run: |
+          python -m py_compile scripts/indexnow_notify.py scripts/seo_normalize.py tests/test_indexnow_notify.py
+          python -m unittest discover -s tests -p 'test_indexnow_notify.py' -v
+      - name: Preserve SEO and RSS generated outputs
+        run: |
+          python scripts/seo_normalize.py --normalize
+          git diff --exit-code -- .insights-manifest.json sitemap.xml rss.xml en/rss.xml '*.html' 'en/*.html' 'insights/**/*.html' 'en/insights/**/*.html'
+      - name: Validate existing SEO artifacts and workflow syntax
+        run: |
+          python - <<'PY'
+          import subprocess
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+          from urllib.parse import urlparse
+          import yaml
+
+          dc = 'http://purl.org/dc/elements/1.1/'
+          media = 'http://search.yahoo.com/mrss/'
+          totals = {}
+          for feed in ('rss.xml', 'en/rss.xml'):
+              root = ET.parse(feed).getroot()
+              assert root.tag == 'rss' and root.get('version') == '2.0'
+              items = root.findall('./channel/item')
+              assert len(items) == 29, (feed, len(items))
+              for item in items:
+                  link = (item.findtext('link') or '').strip()
+                  assert link and urlparse(link).netloc == 'lawnoah.com'
+                  assert not link.endswith('.html')
+                  assert (item.findtext('guid') or '').strip() == link
+                  assert (item.findtext(f'{{{dc}}}creator') or '').strip()
+                  assert (item.findtext(f'{{{dc}}}publisher') or '').strip()
+                  assert (item.findtext('category') or '').strip()
+                  assert len(item.findtext('description') or '') >= 500
+                  assert item.find(f'{{{media}}}content') is not None
+              totals[feed] = len(items)
+
+          sitemap = ET.parse('sitemap.xml').getroot()
+          ns = {'sm': 'http://www.sitemaps.org/schemas/sitemap/0.9'}
+          locs = [node.text.strip() for node in sitemap.findall('sm:url/sm:loc', ns)]
+          assert len(locs) == 94 and len(set(locs)) == 94
+
+          for workflow in (
+              '.github/workflows/indexnow-notify.yml',
+              '.github/workflows/seo-production-smoke.yml',
+              '.github/workflows/seo-content-sync.yml',
+          ):
+              parsed = yaml.safe_load(Path(workflow).read_text(encoding='utf-8'))
+              assert isinstance(parsed, dict) and isinstance(parsed.get('jobs'), dict)
+
+          changed = set(
+              subprocess.check_output(
+                  ['git', 'diff', '--name-only', 'origin/main...HEAD'],
+                  text=True,
+              ).splitlines()
+          )
+          allowed = {
+              'scripts/indexnow_notify.py',
+              'tests/test_indexnow_notify.py',
+              '.github/workflows/indexnow-notify.yml',
+              '.github/workflows/validate-indexnow-state-patch.yml',
+          }
+          assert changed == allowed, (changed, allowed)
+          print({
+              'INDEXNOW_STATE_PATCH_GATE': 'PASS',
+              'unit_tests': 9,
+              'rss_items_ko': totals['rss.xml'],
+              'rss_items_en': totals['en/rss.xml'],
+              'sitemap_urls': len(locs),
+              'changed_files': sorted(changed),
+          })
+          PY
