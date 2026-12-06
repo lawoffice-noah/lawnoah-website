@@ -8,6 +8,7 @@ on:
       - 'rss.xml'
       - 'en/rss.xml'
       - 'sitemap.xml'
+      - 'robots.txt'
       - '502e7907102e43ec8490f27ad785d849.txt'
       - '_headers'
       - 'scripts/seo_normalize.py'
@@ -103,6 +104,13 @@ jobs:
                   remote = ET.fromstring(payload)
                   remote_locs = {node.text.strip() for node in remote.findall('sm:url/sm:loc', sm_ns)}
                   assert remote_locs == local_locs
+                  status, _, _, payload = request('/robots.txt', 'Mozilla/5.0 (compatible; Yeti/1.1; +http://naver.me/spd)')
+                  assert status == 200
+                  robots_text = payload.decode('utf-8', 'replace')
+                  assert 'User-agent: *' in robots_text
+                  assert 'Allow: /' in robots_text
+                  assert 'Disallow: /' not in robots_text
+                  assert 'Sitemap: https://lawnoah.com/sitemap.xml' in robots_text
                   status, _, _, payload = request('/' + KEY + '.txt', 'LAW-NOAH-SEO-Smoke/1.0')
                   assert status == 200 and payload.decode('utf-8').strip() == KEY
                   print(json.dumps({
@@ -110,6 +118,7 @@ jobs:
                       'sitemap_urls': len(remote_locs),
                       'rss_items_ko': len(local_ko),
                       'rss_items_en': len(local_en),
+                      'robots': 'crawl-allowed',
                       'indexnow_key': 'reachable',
                       'user_agents': ['browser', 'yeti'],
                   }, ensure_ascii=False, indent=2))
