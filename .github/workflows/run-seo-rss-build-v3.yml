@@ -1,0 +1,123 @@
+name: Apply SEO normalization and RSS build v3
+
+on:
+  push:
+    branches:
+      - seo/naver-index-audit-20261206
+    paths:
+      - '.github/workflows/run-seo-rss-build-v3.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: seo/naver-index-audit-20261206
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Patch anchor-only URL normalization
+        shell: python
+        run: |
+          from pathlib import Path
+          import re
+
+          path = Path('scripts/seo_normalize.py')
+          text = path.read_text(encoding='utf-8')
+          if '"en/404.html",' not in text:
+              text = text.replace(
+                  '    "404.html",\n',
+                  '    "404.html",\n    "en/404.html",\n',
+                  1,
+              )
+          replacement = r'''def rewrite_site_hrefs(text: str, page_url: str, html_to_clean: dict[str, str], clean_paths: set[str]) -> str:
+    pattern = re.compile(
+        r"(?P<prefix><a\\b[^>]*?\\bhref\\s*=\\s*)(?P<quote>[\\\"'])(?P<value>.*?)(?P=quote)",
+        re.I | re.S,
+    )
+
+    def repl(match: re.Match) -> str:
+        raw = match.group("value").strip()
+        if not raw or raw.startswith(("#", "mailto:", "tel:", "javascript:", "data:")):
+            return match.group(0)
+        absolute = urljoin(page_url, raw)
+        parsed = urlparse(absolute)
+        if parsed.netloc.lower() not in {"lawnoah.com", "www.lawnoah.com"}:
+            return match.group(0)
+        path = parsed.path or "/"
+        target = html_to_clean.get(path)
+        if target is None and path in clean_paths:
+            target = path
+        if target is None and path.endswith("/index.html"):
+            candidate = path[:-10] + "/"
+            if candidate in clean_paths:
+                target = candidate
+        if target is None:
+            return match.group(0)
+        value = target
+        if parsed.query:
+            value += "?" + parsed.query
+        if parsed.fragment:
+            value += "#" + parsed.fragment
+        return match.group("prefix") + match.group("quote") + value + match.group("quote")
+
+    return pattern.sub(repl, text)
+'''
+          text, count = re.subn(
+              r'def rewrite_site_hrefs\(.*?\n\ndef set_hreflang',
+              replacement + '\n\ndef set_hreflang',
+              text,
+              count=1,
+              flags=re.S,
+          )
+          if count != 1:
+              raise SystemExit('rewrite_site_hrefs function not found')
+          path.write_text(text, encoding='utf-8')
+      - run: python -m pip install --quiet beautifulsoup4 lxml
+      - name: Normalize metadata and generate feeds
+        run: |
+          python -m py_compile scripts/seo_normalize.py
+          python scripts/seo_normalize.py --normalize
+      - name: Add RSS response headers
+        shell: bash
+        run: |
+          if ! grep -q '^/rss.xml$' _headers; then
+            printf '\n/rss.xml\n  Content-Type: application/rss+xml; charset=utf-8\n  Cache-Control: public, max-age=300, must-revalidate\n\n/en/rss.xml\n  Content-Type: application/rss+xml; charset=utf-8\n  Cache-Control: public, max-age=300, must-revalidate\n' >> _headers
+          fi
+      - name: Validate Naver RSS requirements
+        shell: python
+        run: |
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+          from urllib.parse import urlparse
+          media = {'media':'http://search.yahoo.com/mrss/'}
+          for name in ('rss.xml','en/rss.xml'):
+              p=Path(name)
+              assert p.exists() and p.stat().st_size < 10*1024*1024
+              root=ET.parse(p).getroot()
+              assert root.tag=='rss' and root.get('version')=='2.0'
+              items=root.findall('./channel/item')
+              assert items
+              for item in items:
+                  link=item.findtext('link') or ''
+                  assert urlparse(link).netloc=='lawnoah.com'
+                  assert not link.endswith('.html')
+                  assert item.findtext('guid')==link
+                  assert len(item.findtext('description') or '') >= 500
+                  assert item.find('media:content',media) is not None
+          print('NAVER_RSS_GATE_PASS')
+      - name: Commit generated site metadata and feeds
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'lawoffice-noah'
+          git config user.email '291188556+lawoffice-noah@users.noreply.github.com'
+          git add -A
+          git commit -m 'Normalize canonical URLs and build automatic Insight RSS feeds'
+          git push origin HEAD:seo/naver-index-audit-20261206
