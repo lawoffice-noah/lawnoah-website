@@ -1,0 +1,314 @@
+name: Apply RSS metadata and IndexNow files v3
+
+on:
+  push:
+    branches:
+      - seo/rss-metadata-indexnow-20261206
+    paths:
+      - '.github/workflows/apply-rss-indexnow-upgrade-v3.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  upgrade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: seo/rss-metadata-indexnow-20261206
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Patch RSS generator metadata
+        shell: python
+        run: |
+          from pathlib import Path
+
+          path = Path('scripts/seo_normalize.py')
+          text = path.read_text(encoding='utf-8')
+
+          old = '''        canonical = canonical_from_html(text)
+                  soup = BeautifulSoup(text, "lxml")
+                  body = soup.select_one("article.ni-body")
+          '''.replace('        ', '', 1)
+          new = '''        canonical = canonical_from_html(text)
+                  soup = BeautifulSoup(text, "lxml")
+                  author_data = data.get("author") if isinstance(data.get("author"), dict) else {}
+                  publisher_data = data.get("publisher") if isinstance(data.get("publisher"), dict) else {}
+                  author = str(author_data.get("name") or ("Bokyung Kim" if english else "김보경"))
+                  publisher = str(publisher_data.get("name") or ("LAW OFFICE NOAH" if english else "법률사무소 노아"))
+                  meta_spans = soup.select(".ni-article-meta span")
+                  category = str(
+                      data.get("articleSection")
+                      or (meta_spans[1].get_text(" ", strip=True) if len(meta_spans) >= 2 else "")
+                      or ("Legal Insights" if english else "법률 인사이트")
+                  )
+                  body = soup.select_one("article.ni-body")
+          '''.replace('        ', '', 1)
+          if old not in text:
+              raise SystemExit('rss metadata extraction anchor not found')
+          text = text.replace(old, new, 1)
+
+          old = '''        items.append({
+                      "title": title,
+                      "link": canonical,
+                      "body": body_html,
+                      "image": image,
+                      "published": pub_dt,
+                      "modified": mod_dt,
+                  })
+          '''.replace('        ', '', 1)
+          new = '''        items.append({
+                      "title": title,
+                      "link": canonical,
+                      "body": body_html,
+                      "image": image,
+                      "author": author,
+                      "publisher": publisher,
+                      "category": category,
+                      "published": pub_dt,
+                      "modified": mod_dt,
+                  })
+          '''.replace('        ', '', 1)
+          if old not in text:
+              raise SystemExit('rss item dictionary anchor not found')
+          text = text.replace(old, new, 1)
+
+          old = '''            f'<dc:date>{item["modified"].isoformat()}</dc:date>',
+                      f'<description>{cdata(item["body"])}</description>',
+          '''.replace('        ', '', 1)
+          new = '''            f'<dc:date>{item["modified"].isoformat()}</dc:date>',
+                      f'<dc:creator>{html.escape(item["author"])}</dc:creator>',
+                      f'<dc:publisher>{html.escape(item["publisher"])}</dc:publisher>',
+                      f'<category>{html.escape(item["category"])}</category>',
+                      f'<description>{cdata(item["body"])}</description>',
+          '''.replace('        ', '', 1)
+          if old not in text:
+              raise SystemExit('rss item XML anchor not found')
+          text = text.replace(old, new, 1)
+
+          old = '''            if item.find("media:content", media_ns) is None:
+                          issues.append(f"RSS image missing: {feed} {link}")
+                      for required in ("title", "link", "guid", "pubDate", "description"):
+          '''.replace('        ', '', 1)
+          new = '''            if item.find("media:content", media_ns) is None:
+                          issues.append(f"RSS image missing: {feed} {link}")
+                      creator = (item.findtext("{http://purl.org/dc/elements/1.1/}creator") or "").strip()
+                      publisher = (item.findtext("{http://purl.org/dc/elements/1.1/}publisher") or "").strip()
+                      category = (item.findtext("category") or "").strip()
+                      if not creator:
+                          issues.append(f"RSS creator missing: {feed} {link}")
+                      if not publisher:
+                          issues.append(f"RSS publisher missing: {feed} {link}")
+                      if not category:
+                          issues.append(f"RSS category missing: {feed} {link}")
+                      for required in ("title", "link", "guid", "pubDate", "description"):
+          '''.replace('        ', '', 1)
+          if old not in text:
+              raise SystemExit('rss validation anchor not found')
+          text = text.replace(old, new, 1)
+
+          path.write_text(text, encoding='utf-8')
+          print('RSS_METADATA_PATCH_PASS')
+      - name: Add and test IndexNow notifier
+        shell: bash
+        run: |
+          cat > scripts/indexnow_notify.py <<'PY'
+          #!/usr/bin/env python3
+          from __future__ import annotations
+
+          import argparse
+          import json
+          import re
+          import subprocess
+          import time
+          from dataclasses import dataclass
+          from urllib.error import HTTPError, URLError
+          from urllib.parse import urlparse
+          from urllib.request import Request, urlopen
+
+          BASE = "https://lawnoah.com"
+          DEFAULT_ENDPOINT = "https://searchadvisor.naver.com/indexnow"
+          EXCLUDED_HTML = {
+              "404.html",
+              "en/404.html",
+              "google7d598adf83393e38.html",
+              "naver1e5d8d3348763c6758fed7d9841740bc.html",
+          }
+
+          @dataclass(frozen=True)
+          class ChangedUrl:
+              url: str
+              status: str
+
+          def canonical_url_for_path(path: str) -> str | None:
+              rel = path.replace("\\", "/").lstrip("./")
+              if rel in EXCLUDED_HTML or not rel.endswith(".html"):
+                  return None
+              if rel == "index.html":
+                  return BASE + "/"
+              if rel == "en/index.html":
+                  return BASE + "/en/"
+              return BASE + "/" + rel[:-5]
+
+          def git_changed_paths(before: str, after: str) -> list[tuple[str, str]]:
+              zero_before = not before or set(before) == {"0"}
+              command = (
+                  ["git", "diff-tree", "--root", "--no-commit-id", "--name-status", "-r", after]
+                  if zero_before
+                  else ["git", "diff", "--name-status", f"{before}..{after}", "--"]
+              )
+              output = subprocess.check_output(command, text=True, encoding="utf-8")
+              changed: list[tuple[str, str]] = []
+              for raw in output.splitlines():
+                  parts = raw.split("\t")
+                  if len(parts) < 2:
+                      continue
+                  status = parts[0]
+                  if status.startswith("R") and len(parts) >= 3:
+                      changed.append((parts[1], "D"))
+                      changed.append((parts[2], "A"))
+                  else:
+                      changed.append((parts[-1], status[:1]))
+              return changed
+
+          def changed_urls(before: str, after: str) -> list[ChangedUrl]:
+              seen: dict[str, str] = {}
+              for path, status in git_changed_paths(before, after):
+                  url = canonical_url_for_path(path)
+                  if url:
+                      seen[url] = status
+              return [ChangedUrl(url, seen[url]) for url in sorted(seen)]
+
+          def fetch(url: str, timeout: int = 20) -> tuple[int, str, bytes]:
+              request = Request(
+                  url,
+                  headers={
+                      "User-Agent": "LAW-NOAH-IndexNow/1.0",
+                      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+                      "Cache-Control": "no-cache",
+                  },
+              )
+              with urlopen(request, timeout=timeout) as response:
+                  return response.status, response.geturl(), response.read()
+
+          def wait_until_live(urls: list[ChangedUrl], attempts: int, delay: int) -> None:
+              pending = [entry for entry in urls if entry.status != "D"]
+              last_errors: dict[str, str] = {}
+              for attempt in range(1, attempts + 1):
+                  remaining: list[ChangedUrl] = []
+                  for entry in pending:
+                      try:
+                          status, final_url, body = fetch(entry.url)
+                          expected = urlparse(entry.url)
+                          actual = urlparse(final_url)
+                          if status != 200:
+                              raise RuntimeError(f"HTTP {status}")
+                          if (actual.scheme, actual.netloc, actual.path) != (expected.scheme, expected.netloc, expected.path):
+                              raise RuntimeError(f"unexpected final URL {final_url}")
+                          if b"<html" not in body[:4096].lower() and b"<!doctype html" not in body[:4096].lower():
+                              raise RuntimeError("response is not HTML")
+                          last_errors.pop(entry.url, None)
+                      except Exception as exc:
+                          last_errors[entry.url] = str(exc)
+                          remaining.append(entry)
+                  if not remaining:
+                      return
+                  pending = remaining
+                  if attempt < attempts:
+                      time.sleep(delay)
+              raise SystemExit("IndexNow live readiness failed: " + json.dumps(last_errors, ensure_ascii=False))
+
+          def submit(endpoint: str, host: str, key: str, key_location: str, urls: list[str]) -> dict:
+              payload = {"host": host, "key": key, "keyLocation": key_location, "urlList": urls}
+              request = Request(
+                  endpoint,
+                  data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
+                  headers={"Content-Type": "application/json; charset=utf-8", "User-Agent": "LAW-NOAH-IndexNow/1.0"},
+                  method="POST",
+              )
+              try:
+                  with urlopen(request, timeout=30) as response:
+                      status = response.status
+                      body = response.read().decode("utf-8", "replace")
+              except HTTPError as exc:
+                  status = exc.code
+                  body = exc.read().decode("utf-8", "replace")
+              except URLError as exc:
+                  raise SystemExit(f"IndexNow network error: {exc}") from exc
+              if status not in {200, 202}:
+                  raise SystemExit(f"IndexNow rejected request: HTTP {status} {body[:500]}")
+              return {"status": status, "response": body[:500], "submitted": len(urls)}
+
+          def main() -> None:
+              parser = argparse.ArgumentParser()
+              parser.add_argument("--before", required=True)
+              parser.add_argument("--after", required=True)
+              parser.add_argument("--key", required=True)
+              parser.add_argument("--key-location", required=True)
+              parser.add_argument("--endpoint", default=DEFAULT_ENDPOINT)
+              parser.add_argument("--attempts", type=int, default=20)
+              parser.add_argument("--delay", type=int, default=30)
+              parser.add_argument("--dry-run", action="store_true")
+              args = parser.parse_args()
+              if not re.fullmatch(r"[A-Fa-f0-9-]{8,128}", args.key):
+                  raise SystemExit("Invalid IndexNow key format")
+              entries = changed_urls(args.before, args.after)
+              urls = [entry.url for entry in entries]
+              if not urls:
+                  print(json.dumps({"indexnow": "SKIP", "reason": "no changed indexable HTML"}, ensure_ascii=False))
+                  return
+              result = {"indexnow": "DRY_RUN" if args.dry_run else "READY", "urls": urls, "statuses": {entry.url: entry.status for entry in entries}}
+              if args.dry_run:
+                  print(json.dumps(result, ensure_ascii=False, indent=2))
+                  return
+              wait_until_live(entries, args.attempts, args.delay)
+              result.update(submit(args.endpoint, urlparse(BASE).netloc, args.key, args.key_location, urls))
+              result["indexnow"] = "ACCEPTED"
+              print(json.dumps(result, ensure_ascii=False, indent=2))
+
+          if __name__ == "__main__":
+              main()
+          PY
+          chmod +x scripts/indexnow_notify.py
+          printf '%s\n' '502e7907102e43ec8490f27ad785d849' > 502e7907102e43ec8490f27ad785d849.txt
+      - name: Regenerate and validate feeds
+        run: |
+          python -m pip install --quiet beautifulsoup4 lxml
+          python -m py_compile scripts/seo_normalize.py scripts/indexnow_notify.py
+          python scripts/seo_normalize.py --normalize
+          python - <<'PY'
+          import sys
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+          sys.path.insert(0, 'scripts')
+          import indexnow_notify as module
+          assert module.canonical_url_for_path('index.html') == 'https://lawnoah.com/'
+          assert module.canonical_url_for_path('insights/example.html') == 'https://lawnoah.com/insights/example'
+          assert module.canonical_url_for_path('en/insights/example.html') == 'https://lawnoah.com/en/insights/example'
+          assert module.canonical_url_for_path('404.html') is None
+          dc = 'http://purl.org/dc/elements/1.1/'
+          for name in ('rss.xml', 'en/rss.xml'):
+              root = ET.parse(name).getroot()
+              items = root.findall('./channel/item')
+              assert len(items) == 29
+              for item in items:
+                  assert (item.findtext(f'{{{dc}}}creator') or '').strip()
+                  assert (item.findtext(f'{{{dc}}}publisher') or '').strip()
+                  assert (item.findtext('category') or '').strip()
+          assert Path('502e7907102e43ec8490f27ad785d849.txt').read_text(encoding='utf-8').strip() == '502e7907102e43ec8490f27ad785d849'
+          print('RSS_METADATA_INDEXNOW_FILES_GATE_PASS')
+          PY
+      - name: Commit non-workflow files
+        shell: bash
+        run: |
+          set -euo pipefail
+          rm -rf scripts/__pycache__
+          git config user.name 'lawoffice-noah'
+          git config user.email '291188556+lawoffice-noah@users.noreply.github.com'
+          git add scripts/seo_normalize.py scripts/indexnow_notify.py rss.xml en/rss.xml 502e7907102e43ec8490f27ad785d849.txt
+          git commit -m 'Add RSS authorship metadata and IndexNow notifier'
+          git push origin HEAD:seo/rss-metadata-indexnow-20261206
