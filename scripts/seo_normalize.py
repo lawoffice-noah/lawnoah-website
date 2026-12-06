@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 KST = timezone(timedelta(hours=9))
 EXCLUDED_HTML = {
     "404.html",
+    "en/404.html",
     "google7d598adf83393e38.html",
     "naver1e5d8d3348763c6758fed7d9841740bc.html",
 }
@@ -114,7 +115,10 @@ def clean_absolute_site_url(url: str) -> str:
 
 
 def rewrite_site_hrefs(text: str, page_url: str, html_to_clean: dict[str, str], clean_paths: set[str]) -> str:
-    pattern = re.compile(r"(?P<prefix>\bhref\s*=\s*)(?P<quote>[\"'])(?P<value>.*?)(?P=quote)", re.I | re.S)
+    pattern = re.compile(
+        r"(?P<prefix><a\b[^>]*?\bhref\s*=\s*)(?P<quote>[\"'])(?P<value>.*?)(?P=quote)",
+        re.I | re.S,
+    )
 
     def repl(match: re.Match) -> str:
         raw = match.group("value").strip()
@@ -124,12 +128,12 @@ def rewrite_site_hrefs(text: str, page_url: str, html_to_clean: dict[str, str], 
         parsed = urlparse(absolute)
         if parsed.netloc.lower() not in {"lawnoah.com", "www.lawnoah.com"}:
             return match.group(0)
-        path = parsed.path or "/"
-        target = html_to_clean.get(path)
-        if target is None and path in clean_paths:
-            target = path
-        if target is None and path.endswith("/index.html"):
-            candidate = path[:-10] + "/"
+        path_value = parsed.path or "/"
+        target = html_to_clean.get(path_value)
+        if target is None and path_value in clean_paths:
+            target = path_value
+        if target is None and path_value.endswith("/index.html"):
+            candidate = path_value[:-10] + "/"
             if candidate in clean_paths:
                 target = candidate
         if target is None:
