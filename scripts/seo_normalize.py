@@ -515,6 +515,16 @@ def rss_items(english: bool) -> list[dict]:
             continue
         canonical = canonical_from_html(text)
         soup = BeautifulSoup(text, "lxml")
+        author_data = data.get("author") if isinstance(data.get("author"), dict) else {}
+        publisher_data = data.get("publisher") if isinstance(data.get("publisher"), dict) else {}
+        author = str(author_data.get("name") or ("Bokyung Kim" if english else "김보경"))
+        publisher = str(publisher_data.get("name") or ("LAW OFFICE NOAH" if english else "법률사무소 노아"))
+        meta_spans = soup.select(".ni-article-meta span")
+        category = str(
+            data.get("articleSection")
+            or (meta_spans[1].get_text(" ", strip=True) if len(meta_spans) >= 2 else "")
+            or ("Legal Insights" if english else "법률 인사이트")
+        )
         body = soup.select_one("article.ni-body")
         if body is None:
             continue
@@ -541,6 +551,9 @@ def rss_items(english: bool) -> list[dict]:
             "link": canonical,
             "body": body_html,
             "image": image,
+            "author": author,
+            "publisher": publisher,
+            "category": category,
             "published": pub_dt,
             "modified": mod_dt,
         })
@@ -584,6 +597,9 @@ def build_rss(english: bool) -> None:
             f'<guid isPermaLink="true">{html.escape(item["link"])}</guid>',
             f'<pubDate>{format_datetime(item["published"])}</pubDate>',
             f'<dc:date>{item["modified"].isoformat()}</dc:date>',
+            f'<dc:creator>{html.escape(item["author"])}</dc:creator>',
+            f'<dc:publisher>{html.escape(item["publisher"])}</dc:publisher>',
+            f'<category>{html.escape(item["category"])}</category>',
             f'<description>{cdata(item["body"])}</description>',
             f'<content:encoded>{cdata(item["body"])}</content:encoded>',
         ])
@@ -670,6 +686,15 @@ def validate() -> None:
                 issues.append(f"RSS lacks full body: {feed} {link}")
             if item.find("media:content", media_ns) is None:
                 issues.append(f"RSS image missing: {feed} {link}")
+            creator = (item.findtext("{http://purl.org/dc/elements/1.1/}creator") or "").strip()
+            publisher = (item.findtext("{http://purl.org/dc/elements/1.1/}publisher") or "").strip()
+            category = (item.findtext("category") or "").strip()
+            if not creator:
+                issues.append(f"RSS creator missing: {feed} {link}")
+            if not publisher:
+                issues.append(f"RSS publisher missing: {feed} {link}")
+            if not category:
+                issues.append(f"RSS category missing: {feed} {link}")
             for required in ("title", "link", "guid", "pubDate", "description"):
                 if not (item.findtext(required) or "").strip():
                     issues.append(f"RSS missing {required}: {feed} {link}")
