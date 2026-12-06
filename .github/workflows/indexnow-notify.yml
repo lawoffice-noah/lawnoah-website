@@ -9,6 +9,9 @@ on:
       - 'en/*.html'
       - 'insights/**/*.html'
       - 'en/insights/**/*.html'
+      - 'scripts/indexnow_notify.py'
+      - 'tests/test_indexnow_notify.py'
+      - '.github/workflows/indexnow-notify.yml'
   workflow_dispatch:
 
 permissions:
@@ -22,6 +25,8 @@ jobs:
   notify:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
     steps:
       - uses: actions/checkout@v4
         with:
@@ -29,6 +34,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Verify IndexNow URL-state handling
+        run: python -m unittest discover -s tests -p 'test_indexnow_notify.py' -v
       - name: Notify Naver IndexNow after production is live
         env:
           INDEXNOW_KEY: '502e7907102e43ec8490f27ad785d849'
