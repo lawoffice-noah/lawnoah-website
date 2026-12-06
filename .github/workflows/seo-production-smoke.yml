@@ -1,0 +1,121 @@
+name: Verify production SEO feeds
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'rss.xml'
+      - 'en/rss.xml'
+      - 'sitemap.xml'
+      - '502e7907102e43ec8490f27ad785d849.txt'
+      - '_headers'
+      - 'scripts/seo_normalize.py'
+      - '.github/workflows/seo-production-smoke.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: seo-production-smoke-main
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Wait for Cloudflare deployment and verify production
+        shell: python
+        run: |
+          import json
+          import time
+          import xml.etree.ElementTree as ET
+          from urllib.parse import urlparse
+          from urllib.request import Request, urlopen
+
+          BASE = 'https://lawnoah.com'
+          KEY = '502e7907102e43ec8490f27ad785d849'
+          DC = 'http://purl.org/dc/elements/1.1/'
+          MEDIA = 'http://search.yahoo.com/mrss/'
+
+          def request(path, ua):
+              req = Request(
+                  BASE + path + ('&' if '?' in path else '?') + 'seo_smoke=' + str(time.time_ns()),
+                  headers={
+                      'User-Agent': ua,
+                      'Accept': 'text/html,application/rss+xml,application/xml;q=0.9,*/*;q=0.8',
+                      'Cache-Control': 'no-cache',
+                  },
+              )
+              with urlopen(req, timeout=30) as response:
+                  return response.status, response.geturl(), response.headers, response.read()
+
+          def validate_feed(payload, expected_items):
+              root = ET.fromstring(payload)
+              assert root.tag == 'rss' and root.get('version') == '2.0'
+              items = root.findall('./channel/item')
+              assert len(items) == expected_items, (len(items), expected_items)
+              for item in items:
+                  link = (item.findtext('link') or '').strip()
+                  assert urlparse(link).netloc == 'lawnoah.com' and not link.endswith('.html')
+                  assert (item.findtext('guid') or '').strip() == link
+                  assert (item.findtext(f'{{{DC}}}creator') or '').strip()
+                  assert (item.findtext(f'{{{DC}}}publisher') or '').strip()
+                  assert (item.findtext('category') or '').strip()
+                  assert len(item.findtext('description') or '') >= 500
+                  assert item.find(f'{{{MEDIA}}}content') is not None
+              return items
+
+          local_ko = ET.parse('rss.xml').getroot().findall('./channel/item')
+          local_en = ET.parse('en/rss.xml').getroot().findall('./channel/item')
+          local_sitemap = ET.parse('sitemap.xml').getroot()
+          sm_ns = {'sm': 'http://www.sitemaps.org/schemas/sitemap/0.9'}
+          local_locs = {node.text.strip() for node in local_sitemap.findall('sm:url/sm:loc', sm_ns)}
+          errors = []
+          for attempt in range(1, 21):
+              try:
+                  for ua in (
+                      'Mozilla/5.0 (compatible; LAW-NOAH-SEO-Smoke/1.0)',
+                      'Mozilla/5.0 (compatible; Yeti/1.1; +http://naver.me/spd)',
+                  ):
+                      status, _, headers, payload = request('/rss.xml', ua)
+                      assert status == 200
+                      assert 'application/rss+xml' in headers.get('Content-Type', '').lower()
+                      ko_items = validate_feed(payload, len(local_ko))
+                      status, _, headers, payload = request('/en/rss.xml', ua)
+                      assert status == 200
+                      assert 'application/rss+xml' in headers.get('Content-Type', '').lower()
+                      validate_feed(payload, len(local_en))
+                      latest = (ko_items[0].findtext('link') or '').strip()
+                      latest_path = urlparse(latest).path
+                      status, final_url, headers, body = request(latest_path, ua)
+                      assert status == 200 and urlparse(final_url).path == latest_path
+                      assert 'noindex' not in headers.get('X-Robots-Tag', '').lower()
+                      assert b'article class="ni-body"' in body
+                  status, _, _, payload = request('/sitemap.xml', 'LAW-NOAH-SEO-Smoke/1.0')
+                  assert status == 200
+                  remote = ET.fromstring(payload)
+                  remote_locs = {node.text.strip() for node in remote.findall('sm:url/sm:loc', sm_ns)}
+                  assert remote_locs == local_locs
+                  status, _, _, payload = request('/' + KEY + '.txt', 'LAW-NOAH-SEO-Smoke/1.0')
+                  assert status == 200 and payload.decode('utf-8').strip() == KEY
+                  print(json.dumps({
+                      'PRODUCTION_SEO_GATE': 'PASS',
+                      'sitemap_urls': len(remote_locs),
+                      'rss_items_ko': len(local_ko),
+                      'rss_items_en': len(local_en),
+                      'indexnow_key': 'reachable',
+                      'user_agents': ['browser', 'yeti'],
+                  }, ensure_ascii=False, indent=2))
+                  break
+              except Exception as exc:
+                  errors.append(f'attempt {attempt}: {exc}')
+                  if attempt == 20:
+                      raise SystemExit('\n'.join(errors[-5:]))
+                  time.sleep(30)

@@ -1,0 +1,55 @@
+name: Notify IndexNow of changed pages
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '*.html'
+      - 'en/*.html'
+      - 'insights/**/*.html'
+      - 'en/insights/**/*.html'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow-main
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Notify Naver IndexNow after production is live
+        env:
+          INDEXNOW_KEY: '502e7907102e43ec8490f27ad785d849'
+          INDEXNOW_KEY_LOCATION: 'https://lawnoah.com/502e7907102e43ec8490f27ad785d849.txt'
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ "$(git log -1 --pretty=%B)" == *"[seo-sync]"* ]]; then
+            echo 'Skip duplicate notification for generated SEO sync commit.'
+            exit 0
+          fi
+          BEFORE_SHA="$(python - <<'PY'
+          import json
+          import os
+          with open(os.environ['GITHUB_EVENT_PATH'], encoding='utf-8') as handle:
+              event = json.load(handle)
+          print(event.get('before') or os.environ['GITHUB_SHA'])
+          PY
+          )"
+          python scripts/indexnow_notify.py \
+            --before "$BEFORE_SHA" \
+            --after "$GITHUB_SHA" \
+            --key "$INDEXNOW_KEY" \
+            --key-location "$INDEXNOW_KEY_LOCATION"
