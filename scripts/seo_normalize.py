@@ -149,7 +149,12 @@ def rewrite_site_hrefs(text: str, page_url: str, html_to_clean: dict[str, str], 
 
 
 def set_hreflang(text: str, pair: tuple[str, str] | None) -> str:
-    text = re.sub(r"\s*<link\b(?=[^>]*\bhreflang\s*=)[^>]*>\s*", "\n", text, flags=re.I)
+    text = re.sub(
+        r"<link\b(?=[^>]*\bhreflang\s*=)[^>]*>\s*",
+        "",
+        text,
+        flags=re.I,
+    )
     if pair is None:
         return text
     ko, en = pair
@@ -158,9 +163,14 @@ def set_hreflang(text: str, pair: tuple[str, str] | None) -> str:
         f'<link rel="alternate" hreflang="en" href="{en}"/>\n'
         f'<link rel="alternate" hreflang="x-default" href="{ko}"/>\n'
     )
-    canonical = re.search(r"<link\b(?=[^>]*\brel\s*=\s*[\"'][^\"']*canonical)[^>]*>", text, re.I)
+    canonical = re.search(
+        r"<link\b(?=[^>]*\brel\s*=\s*[\"'][^\"']*canonical)[^>]*>",
+        text,
+        re.I,
+    )
     if canonical:
-        return text[:canonical.end()] + "\n" + block + text[canonical.end():]
+        tail = text[canonical.end():].lstrip(" \t\r\n")
+        return text[:canonical.end()] + "\n" + block + tail
     return text.replace("</head>", block + "</head>", 1)
 
 
