@@ -24,6 +24,8 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
     steps:
       - uses: actions/checkout@v4
         with:
@@ -34,9 +36,7 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install --quiet beautifulsoup4 lxml
       - name: Regenerate canonical metadata, sitemap, manifest and RSS
-        run: |
-          python -m py_compile scripts/seo_normalize.py
-          python scripts/seo_normalize.py --normalize
+        run: python scripts/seo_normalize.py --normalize
       - name: Commit generated outputs
         shell: bash
         run: |
