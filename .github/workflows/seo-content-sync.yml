@@ -5,10 +5,10 @@ on:
     branches:
       - main
     paths:
+      - '*.html'
+      - 'en/*.html'
       - 'insights/**/*.html'
       - 'en/insights/**/*.html'
-      - 'note*.html'
-      - 'en/note*.html'
       - '.insights-manifest.json'
       - 'scripts/seo_normalize.py'
   workflow_dispatch:
@@ -22,7 +22,6 @@ concurrency:
 
 jobs:
   sync:
-    if: ${{ !contains(github.event.head_commit.message || '', '[seo-sync]') }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
