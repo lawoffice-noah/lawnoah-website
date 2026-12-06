@@ -1,0 +1,114 @@
+name: Validate final RSS and IndexNow upgrade
+
+on:
+  push:
+    branches:
+      - seo/rss-metadata-indexnow-20261206
+    paths:
+      - '.github/workflows/validate-rss-indexnow-final.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: seo/rss-metadata-indexnow-20261206
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate generators, feeds, notifier and workflows
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m pip install --quiet beautifulsoup4 lxml pyyaml
+          python -m py_compile scripts/seo_normalize.py scripts/indexnow_notify.py
+          python scripts/seo_normalize.py --normalize
+          git diff --exit-code -- scripts/seo_normalize.py rss.xml en/rss.xml sitemap.xml .insights-manifest.json '*.html' 'en/*.html' 'insights/*.html' 'en/insights/*.html'
+          python - <<'PY'
+          import subprocess
+          import sys
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+          from urllib.parse import urlparse
+          import yaml
+
+          sys.path.insert(0, 'scripts')
+          import indexnow_notify
+
+          assert indexnow_notify.canonical_url_for_path('index.html') == 'https://lawnoah.com/'
+          assert indexnow_notify.canonical_url_for_path('en/index.html') == 'https://lawnoah.com/en/'
+          assert indexnow_notify.canonical_url_for_path('insights/example.html') == 'https://lawnoah.com/insights/example'
+          assert indexnow_notify.canonical_url_for_path('en/insights/example.html') == 'https://lawnoah.com/en/insights/example'
+          assert indexnow_notify.canonical_url_for_path('404.html') is None
+
+          dc = 'http://purl.org/dc/elements/1.1/'
+          media = 'http://search.yahoo.com/mrss/'
+          totals = {}
+          for feed in ('rss.xml', 'en/rss.xml'):
+              root = ET.parse(feed).getroot()
+              assert root.tag == 'rss' and root.get('version') == '2.0'
+              items = root.findall('./channel/item')
+              assert len(items) == 29, (feed, len(items))
+              links = []
+              for item in items:
+                  link = (item.findtext('link') or '').strip()
+                  assert link and not link.endswith('.html') and urlparse(link).netloc == 'lawnoah.com'
+                  assert (item.findtext('guid') or '').strip() == link
+                  assert (item.findtext(f'{{{dc}}}creator') or '').strip()
+                  assert (item.findtext(f'{{{dc}}}publisher') or '').strip()
+                  assert (item.findtext('category') or '').strip()
+                  assert (item.findtext('pubDate') or '').strip()
+                  assert (item.findtext(f'{{{dc}}}date') or '').strip()
+                  assert len(item.findtext('description') or '') >= 500
+                  image = item.find(f'{{{media}}}content')
+                  assert image is not None and (image.get('url') or '').startswith('https://lawnoah.com/')
+                  links.append(link)
+              assert len(links) == len(set(links))
+              totals[feed] = len(items)
+
+          key = '502e7907102e43ec8490f27ad785d849'
+          assert Path(key + '.txt').read_text(encoding='utf-8').strip() == key
+
+          workflow_paths = [
+              Path('.github/workflows/indexnow-notify.yml'),
+              Path('.github/workflows/seo-production-smoke.yml'),
+          ]
+          for workflow_path in workflow_paths:
+              parsed = yaml.safe_load(workflow_path.read_text(encoding='utf-8'))
+              assert isinstance(parsed, dict) and isinstance(parsed.get('jobs'), dict)
+
+          indexnow_yaml = yaml.safe_load(workflow_paths[0].read_text(encoding='utf-8'))
+          indexnow_run = indexnow_yaml['jobs']['notify']['steps'][-1]['run']
+          subprocess.run(['bash', '-n'], input=indexnow_run, text=True, check=True)
+
+          smoke_yaml = yaml.safe_load(workflow_paths[1].read_text(encoding='utf-8'))
+          smoke_run = smoke_yaml['jobs']['verify']['steps'][-1]['run']
+          compile(smoke_run, 'seo-production-smoke-inline.py', 'exec')
+
+          forbidden = list(Path('.github/workflows').glob('apply-rss-indexnow-upgrade*.yml'))
+          assert not forbidden, forbidden
+          assert not list(Path('scripts').rglob('*.pyc'))
+
+          print({
+              'FINAL_RSS_INDEXNOW_GATE': 'PASS',
+              'rss_items_ko': totals['rss.xml'],
+              'rss_items_en': totals['en/rss.xml'],
+              'indexnow_key': 'valid',
+              'workflow_yaml': 'valid',
+              'indexnow_shell': 'valid',
+              'production_smoke_python': 'valid',
+              'generator_idempotence': 'pass',
+          })
+          PY
+          python scripts/indexnow_notify.py \
+            --before "$(git rev-parse HEAD)" \
+            --after "$(git rev-parse HEAD)" \
+            --key '502e7907102e43ec8490f27ad785d849' \
+            --key-location 'https://lawnoah.com/502e7907102e43ec8490f27ad785d849.txt' \
+            --dry-run
