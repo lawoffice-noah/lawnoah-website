@@ -1,0 +1,220 @@
+name: Publish specific building regularization Insight
+
+on:
+  push:
+    branches:
+      - insight-specific-building-regularization-20261206
+    paths:
+      - '.github/workflows/publish-specific-building-regularization-insight.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: insight-specific-building-regularization-20261206
+      - name: Update Insight listings and metadata
+        shell: python
+        run: |
+          from pathlib import Path
+          import json
+          import re
+
+          KO_SLUG = '/insights/2026-specific-building-regularization.html'
+          EN_SLUG = '/en/insights/2026-specific-building-regularization.html'
+          TOTAL = 29
+          PAGES = 8
+
+          ko_card = '''<a class="ni-card" href="/insights/2026-specific-building-regularization.html"><div class="ni-card-meta"><span>규제·제도</span><span>2026-12-06</span></div><h3>2026년 위반건축물 양성화 특별법 시행 — 근생주택·방쪼개기·무단증축, 우리 집도 사용승인을 받을 수 있을까</h3><p>2026년 12월 17일부터 일정한 소규모 주거용 위반건축물에 한해 한시적인 사용승인 절차가 열립니다. 대상요건, 안전·주차 기준, 과태료와 신고 준비사항을 정리합니다.</p><div class="ni-card-footer"><span>리포트 읽기 →</span><span class="ni-card-number">00</span></div></a>'''
+          en_card = '''<a class="ni-card" href="/en/insights/2026-specific-building-regularization.html"><div class="ni-card-meta"><span>Regulation &amp; Institutions</span><span>2026-12-06</span></div><h3>South Korea’s 2026 Special Act for Regularizing Certain Unauthorized Buildings</h3><p>A time-limited use-approval route for certain small residential unauthorized buildings, including eligibility, converted facilities, subdivided units, safety, parking, fines and filing steps.</p><div class="ni-card-footer"><span>Read report →</span><span class="ni-card-number">00</span></div></a>'''
+
+          def existing_page_paths(prefix=''):
+              return [Path(prefix + 'note.html')] + [Path(prefix + f'note-page-{i}.html') for i in range(2, 8)]
+
+          def all_page_paths(prefix=''):
+              return [Path(prefix + 'note.html')] + [Path(prefix + f'note-page-{i}.html') for i in range(2, 9)]
+
+          def card_href(card):
+              m = re.search(r'href="([^"]+)"', card)
+              if not m:
+                  raise RuntimeError('Card without href')
+              return m.group(1)
+
+          def extract_cards(paths):
+              cards = []
+              seen = set()
+              for path in paths:
+                  text = path.read_text(encoding='utf-8')
+                  for card in re.findall(r'<a class="ni-card" href="[^"]+">.*?</a>', text, flags=re.S):
+                      href = card_href(card)
+                      if href not in seen:
+                          seen.add(href)
+                          cards.append(card)
+              return cards
+
+          def number_cards(cards):
+              return [re.sub(r'<span class="ni-card-number">\d+</span>', f'<span class="ni-card-number">{i:02d}</span>', card) for i, card in enumerate(cards, 1)]
+
+          def pager(page, english=False):
+              if english:
+                  prev_label, next_label, prefix = '← Previous', 'Next →', '/en/'
+              else:
+                  prev_label, next_label, prefix = '← 이전', '다음 →', '/'
+              parts = []
+              if page > 1:
+                  prev_href = prefix + ('note.html' if page == 2 else f'note-page-{page-1}.html')
+                  parts.append(f'<a href="{prev_href}">{prev_label}</a>')
+              parts.append(f'<span>{page} / {PAGES}</span>')
+              if page < PAGES:
+                  parts.append(f'<a href="{prefix}note-page-{page+1}.html">{next_label}</a>')
+              return '<nav aria-label="Pagination" class="ni-pager">' + ''.join(parts) + '</nav>'
+
+          def create_page8(template_path, target_path, english=False):
+              text = template_path.read_text(encoding='utf-8')
+              text = text.replace('note-page-7', 'note-page-8')
+              if english:
+                  text = re.sub(r'<title>.*?</title>', '<title>Insights | Law Office Noah · 8</title>', text, count=1, flags=re.S)
+                  text = re.sub(r'<meta content="[^"]*" property="og:title"/>', '<meta content="Insights | Law Office Noah · 8" property="og:title"/>', text, count=1)
+              else:
+                  text = re.sub(r'<title>.*?</title>', '<title>인사이트 | 법률사무소 노아 · 8</title>', text, count=1, flags=re.S)
+                  text = re.sub(r'<meta content="[^"]*" property="og:title"/>', '<meta content="인사이트 | 법률사무소 노아 · 8" property="og:title"/>', text, count=1)
+              target_path.write_text(text, encoding='utf-8')
+
+          def replace_page(path, cards, page, english=False):
+              text = path.read_text(encoding='utf-8')
+              text = re.sub(r'\d+개 리포트', f'{TOTAL}개 리포트', text)
+              text = re.sub(r'\d+ reports', f'{TOTAL} reports', text)
+              start = text.index('<div class="ni-cards">')
+              pstart = text.index('<nav aria-label="Pagination" class="ni-pager">', start)
+              pend = text.index('</nav>', pstart) + len('</nav>')
+              replacement = '<div class="ni-cards">' + ''.join(cards) + '</div>' + pager(page, english)
+              path.write_text(text[:start] + replacement + text[pend:], encoding='utf-8')
+
+          ko_existing_paths = existing_page_paths()
+          en_existing_paths = existing_page_paths('en/')
+          ko_existing = extract_cards(ko_existing_paths)
+          en_existing = extract_cards(en_existing_paths)
+          ko_all = [ko_card] + [c for c in ko_existing if card_href(c) != KO_SLUG]
+          en_all = [en_card] + [c for c in en_existing if card_href(c) != EN_SLUG]
+          if len(ko_all) != TOTAL or len(en_all) != TOTAL:
+              raise RuntimeError(f'Unexpected total cards: KO={len(ko_all)}, EN={len(en_all)}')
+          ko_all = number_cards(ko_all)
+          en_all = number_cards(en_all)
+
+          create_page8(Path('note-page-7.html'), Path('note-page-8.html'), False)
+          create_page8(Path('en/note-page-7.html'), Path('en/note-page-8.html'), True)
+          for page, path in enumerate(all_page_paths(), 1):
+              replace_page(path, ko_all[(page-1)*4:page*4], page, False)
+          for page, path in enumerate(all_page_paths('en/'), 1):
+              replace_page(path, en_all[(page-1)*4:page*4], page, True)
+
+          def update_topic(path, new_card, href, expected_count):
+              text = path.read_text(encoding='utf-8')
+              existing = re.findall(r'<a class="ni-card" href="[^"]+">.*?</a>', text, flags=re.S)
+              cards = [new_card] + [c for c in existing if card_href(c) != href]
+              if len(cards) != expected_count:
+                  raise RuntimeError(f'Unexpected topic card count in {path}: {len(cards)}')
+              cards = number_cards(cards)
+              text = re.sub(r'\d+개 리포트', f'{expected_count}개 리포트', text)
+              text = re.sub(r'\d+ reports', f'{expected_count} reports', text)
+              start = text.index('<div class="ni-cards">')
+              channel = text.index('<section class="ni-channel-section">', start)
+              close = text.rfind('</div></section>', start, channel)
+              if close < 0:
+                  raise RuntimeError(f'Could not locate topic close in {path}')
+              close += len('</div></section>')
+              replacement = '<div class="ni-cards">' + ''.join(cards) + '</div></section>'
+              path.write_text(text[:start] + replacement + text[close:], encoding='utf-8')
+
+          update_topic(Path('insights/topics/regulatory.html'), ko_card, KO_SLUG, 4)
+          update_topic(Path('en/insights/topics/regulatory.html'), en_card, EN_SLUG, 4)
+
+          ko_home_cards = '''<div class="home-insights-list">
+              <a class="home-insight-item" href="insights/2026-specific-building-regularization.html"><div class="home-insight-meta"><span>규제·제도</span><span>2026.12.06</span></div><div><h3>2026년 위반건축물 양성화 특별법 시행</h3><p>근생주택·방쪼개기·무단증축의 대상요건, 안전·주차 기준, 과태료와 신고 준비사항을 정리합니다.</p></div><span class="arrow">→</span></a>
+              <a class="home-insight-item" href="insights/2026-airfare-total-price-disclosure.html"><div class="home-insight-meta"><span>기업·거래</span><span>2026.12.05</span></div><div><h3>항공권 가격이 결제 단계에서 올라갔다면</h3><p>항공사업법상 총액운임 표시의무, 전자상거래법상 다크패턴 규제와 소비자 대응방법을 정리합니다.</p></div><span class="arrow">→</span></a>
+              <a class="home-insight-item" href="insights/2026-sports-leisure-standard-agency-agreement.html"><div class="home-insight-meta"><span>기업·거래</span><span>2026.12.05</span></div><div><h3>2026년 스포츠레저 업종 표준대리점계약서 제정</h3><p>인테리어, 계약갱신·해지, 지연이자·담보·판촉비용과 실제 제재 위험을 살펴봅니다.</p></div><span class="arrow">→</span></a>
+            </div>
+          </div>
+          '''
+          en_home_cards = '''<div class="home-insights-list">
+              <a class="home-insight-item" href="insights/2026-specific-building-regularization.html"><div class="home-insight-meta"><span>Regulation &amp; Institutions</span><span>2026.12.06</span></div><div><h3>South Korea’s 2026 Special Act for Regularizing Certain Unauthorized Buildings</h3><p>Eligibility, converted facilities, subdivided units, safety, parking, fines and filing steps.</p></div><span class="arrow">→</span></a>
+              <a class="home-insight-item" href="insights/2026-airfare-total-price-disclosure.html"><div class="home-insight-meta"><span>Corporate &amp; Commercial</span><span>2026.12.05</span></div><div><h3>When an Airfare Rises at Checkout</h3><p>South Korea’s total-price disclosure rules, dark-pattern restrictions and practical consumer remedies.</p></div><span class="arrow">→</span></a>
+              <a class="home-insight-item" href="insights/2026-sports-leisure-standard-agency-agreement.html"><div class="home-insight-meta"><span>Corporate &amp; Commercial</span><span>2026.12.05</span></div><div><h3>South Korea’s 2026 Sports &amp; Leisure Standard Agency Agreement</h3><p>Store refurbishment, renewal, termination, late interest, security and promotional expenses.</p></div><span class="arrow">→</span></a>
+            </div>
+          </div>
+          '''
+
+          def update_home(path, block):
+              text = path.read_text(encoding='utf-8')
+              start = text.index('<div class="home-insights-list">')
+              end = text.index('<nav class="home-channel-bar"', start)
+              path.write_text(text[:start] + block + text[end:], encoding='utf-8')
+
+          update_home(Path('index.html'), ko_home_cards)
+          update_home(Path('en/index.html'), en_home_cards)
+
+          manifest_path = Path('.insights-manifest.json')
+          manifest = json.loads(manifest_path.read_text(encoding='utf-8'))
+          for item in ['insights/2026-specific-building-regularization.html', 'en/insights/2026-specific-building-regularization.html']:
+              if item not in manifest['paths']:
+                  manifest['paths'].append(item)
+          manifest['paths'] = sorted(manifest['paths'])
+          manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+
+          sitemap_path = Path('sitemap.xml')
+          sitemap = sitemap_path.read_text(encoding='utf-8')
+          additions = '''  <url>
+            <loc>https://lawnoah.com/insights/2026-specific-building-regularization</loc>
+            <lastmod>2026-12-06</lastmod>
+            <image:image><image:loc>https://lawnoah.com/assets/lawnoah-insights-editorial.webp</image:loc><image:caption>2026년 위반건축물 양성화 특별법 대상과 신고절차</image:caption></image:image>
+          </url>
+          <url>
+            <loc>https://lawnoah.com/en/insights/2026-specific-building-regularization</loc>
+            <lastmod>2026-12-06</lastmod>
+            <image:image><image:loc>https://lawnoah.com/assets/lawnoah-insights-editorial.webp</image:loc><image:caption>South Korea 2026 regularization of certain unauthorized residential buildings</image:caption></image:image>
+          </url>
+          '''
+          if '2026-specific-building-regularization' not in sitemap:
+              sitemap = sitemap.replace('</urlset>', additions + '</urlset>')
+          sitemap_path.write_text(sitemap, encoding='utf-8')
+
+          assert Path('insights/2026-specific-building-regularization.html').exists()
+          assert Path('en/insights/2026-specific-building-regularization.html').exists()
+          for path in [Path('insights/2026-specific-building-regularization.html'), Path('en/insights/2026-specific-building-regularization.html')]:
+              text = path.read_text(encoding='utf-8')
+              assert 'utm_source=chatgpt.com' not in text
+              assert '1차 원고' not in text and 'first draft' not in text.lower()
+          for paths, expected in [(all_page_paths(), KO_SLUG), (all_page_paths('en/'), EN_SLUG)]:
+              cards = extract_cards(paths)
+              assert len(cards) == TOTAL
+              assert card_href(cards[0]) == expected
+              nums = [int(x) for x in re.findall(r'<span class="ni-card-number">(\d+)</span>', ''.join(cards))]
+              assert nums == list(range(1, TOTAL + 1))
+              counts = []
+              for path in paths:
+                  counts.append(len(re.findall(r'<a class="ni-card" href="[^"]+">.*?</a>', path.read_text(encoding='utf-8'), flags=re.S)))
+              assert counts == [4,4,4,4,4,4,4,1], counts
+          assert '4개 리포트' in Path('insights/topics/regulatory.html').read_text(encoding='utf-8')
+          assert '4 reports' in Path('en/insights/topics/regulatory.html').read_text(encoding='utf-8')
+          assert '2026-specific-building-regularization' in sitemap_path.read_text(encoding='utf-8')
+          assert '29개 리포트' in Path('note.html').read_text(encoding='utf-8')
+          assert '29 reports' in Path('en/note.html').read_text(encoding='utf-8')
+          print('PUBLISH_GATE_PASS')
+
+      - name: Commit publication files
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'lawoffice-noah'
+          git config user.email '291188556+lawoffice-noah@users.noreply.github.com'
+          git add .insights-manifest.json sitemap.xml index.html en/index.html note*.html en/note*.html insights/topics/regulatory.html en/insights/topics/regulatory.html
+          if git diff --cached --quiet; then
+            echo 'No publication changes required.'
+          else
+            git commit -m 'Publish specific building regularization Insight across site'
+            git push origin HEAD:insight-specific-building-regularization-20261206
+          fi
