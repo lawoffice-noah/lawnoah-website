@@ -46,12 +46,14 @@ replacement = '''def rewrite_site_hrefs(text: str, page_url: str, html_to_clean:
     return pattern.sub(repl, text)
 '''
 
-text, count = re.subn(
+pattern = re.compile(
     r'def rewrite_site_hrefs\(.*?\n\ndef set_hreflang',
-    replacement + '\n\ndef set_hreflang',
+    flags=re.S,
+)
+text, count = pattern.subn(
+    lambda _match: replacement + '\n\ndef set_hreflang',
     text,
     count=1,
-    flags=re.S,
 )
 if count != 1:
     raise SystemExit('rewrite_site_hrefs function not found')

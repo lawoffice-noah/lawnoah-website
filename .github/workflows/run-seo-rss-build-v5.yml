@@ -1,11 +1,11 @@
-name: Apply SEO normalization and RSS build
+name: Apply SEO normalization and RSS build v5
 
 on:
   push:
     branches:
       - seo/naver-index-audit-20261206
     paths:
-      - '.github/workflows/run-seo-rss-build.yml'
+      - '.github/workflows/run-seo-rss-build-v5.yml'
 
 permissions:
   contents: write
@@ -22,29 +22,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Patch anchor-only URL normalization
+        run: python scripts/fix_anchor_normalization.py
       - run: python -m pip install --quiet beautifulsoup4 lxml
       - name: Normalize metadata and generate feeds
         run: |
           python -m py_compile scripts/seo_normalize.py
           python scripts/seo_normalize.py --normalize
       - name: Add RSS response headers
-        shell: python
+        shell: bash
         run: |
-          from pathlib import Path
-          path = Path('_headers')
-          text = path.read_text(encoding='utf-8')
-          block = '''
-/rss.xml
-  Content-Type: application/rss+xml; charset=utf-8
-  Cache-Control: public, max-age=300, must-revalidate
-
-/en/rss.xml
-  Content-Type: application/rss+xml; charset=utf-8
-  Cache-Control: public, max-age=300, must-revalidate
-'''
-          if '\n/rss.xml\n' not in '\n' + text:
-              text = text.rstrip() + '\n' + block
-          path.write_text(text, encoding='utf-8')
+          if ! grep -q '^/rss.xml$' _headers; then
+            printf '\n/rss.xml\n  Content-Type: application/rss+xml; charset=utf-8\n  Cache-Control: public, max-age=300, must-revalidate\n\n/en/rss.xml\n  Content-Type: application/rss+xml; charset=utf-8\n  Cache-Control: public, max-age=300, must-revalidate\n' >> _headers
+          fi
       - name: Validate Naver RSS requirements
         shell: python
         run: |
