@@ -28,6 +28,16 @@ jobs:
         run: |
           set -euo pipefail
           cat .publish-tmp/publisher.* > /tmp/publisher.py
+          printf '%s  %s\n' 'a44bd894e909364255943023cea4ab8479c7d0ebd4f64dd70a4da849d24554fc' /tmp/publisher.py | sha256sum -c -
+          python - <<'PY'
+          from pathlib import Path
+          path = Path('/tmp/publisher.py')
+          text = path.read_text(encoding='utf-8')
+          old = "ko_payload = ''.join(Path(f'.publish-tmp/ko.{i:02d}').read_text(encoding='ascii') for i in range(3))"
+          new = "ko_payload = ''.join(Path(f'.publish-tmp/ko00.{i:02d}').read_text(encoding='ascii') for i in range(3)) + Path('.publish-tmp/ko.01').read_text(encoding='ascii') + Path('.publish-tmp/ko.02').read_text(encoding='ascii')"
+          assert old in text
+          path.write_text(text.replace(old, new, 1), encoding='utf-8')
+          PY
           python /tmp/publisher.py
       - name: Commit publication files
         shell: bash
