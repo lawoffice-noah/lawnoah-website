@@ -43,3 +43,4 @@ jobs:
             git commit -m 'Update indexes for Insight 32'
             git push origin HEAD:publish-insight-32-pg-settlement-protection
           fi
+# workflow trigger refresh
