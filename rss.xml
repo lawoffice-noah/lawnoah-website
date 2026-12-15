@@ -6,12 +6,177 @@
 <description>법률사무소 노아가 법률·제도 변화와 실무적 의미를 분석합니다.</description>
 <language>ko-KR</language>
 <atom:link href="https://lawnoah.com/rss.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 14 Dec 2026 09:00:00 +0900</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 09:00:00 +0900</lastBuildDate>
 <image>
 <url>https://lawnoah.com/assets/logo-burgundy-horizontal.png</url>
 <title>법률사무소 노아 인사이트</title>
 <link>https://lawnoah.com/note</link>
 </image>
+<item>
+<title>2026년 전자금융거래법 개정 — PG 정산자금 외부관리 시행, 첫해 60%와 판매자 보호 범위</title>
+<link>https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection</link>
+<guid isPermaLink="true">https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection</guid>
+<pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+<dc:date>2026-12-15T09:00:00+09:00</dc:date>
+<dc:creator>김보경</dc:creator>
+<dc:publisher>법률사무소 노아</dc:publisher>
+<category>기업·거래</category>
+<description><![CDATA[<p><img src="https://lawnoah.com/assets/lawnoah-insights-editorial.webp" alt="2026년 전자금융거래법 개정 — PG 정산자금 외부관리 시행, 첫해 60%와 판매자 보호 범위"/></p><aside class="ni-keypoints"><h2>핵심 요약</h2><ul><li>시행 첫해 외부관리 비율은 법정 정산대상금액의 60% 이상입니다.</li><li>60%는 개별 판매자가 미정산금의 60%를 받는다는 의미가 아닙니다.</li><li>PG사 단계의 정산자금과 플랫폼 단계의 미정산 판매대금은 구별해야 합니다.</li><li>외부관리 재산에는 압류·상계·담보 제공 제한과 우선변제 구조가 적용됩니다.</li><li>정산기한·목적 외 사용·외부관리 위반에는 시정명령, 과태료, 업무정지 또는 형사처벌이 문제될 수 있습니다.</li></ul></aside>
+<p>2026년 12월 17일부터 전자지급결제대행업자, 이른바 <strong>PG사</strong>가 판매자에게 지급하거나 이용자에게 환불하기 위해 보유하는 정산자금에 외부관리 의무가 시행됩니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-1">[1]</a></sup><sup><a aria-label="Source 5" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-5">[5]</a></sup></p>
+<p>법률의 최종 원칙은 정산대상금액 전액을 신탁·예치·지급보증보험 방식으로 외부관리하는 것입니다. 다만 시행 첫 1년에는 60% 이상, 그다음 1년에는 80% 이상을 적용하고, 시행 후 2년이 지나면 전액 외부관리 원칙이 적용됩니다.<sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-2">[2]</a></sup></p>
+<blockquote><p><strong>첫해 60%는 판매자의 회수율이 아닙니다.</strong> PG사가 법정 산정방식에 따라 계산한 전체 정산대상금액 중 최소 얼마를 외부관리해야 하는지를 정한 비율입니다.</p></blockquote>
+<p>판매자가 실제로 보호받을 수 있는 범위는 누가 정산채무자인지, 판매자가 PG사에 직접 청구권을 갖는지, 해당 자금이 법정 정산대상금액인지, 실제로 얼마가 외부관리됐는지에 따라 달라집니다.</p>
+<h2 id="section-1">01. 먼저 ‘누가 판매자에게 돈을 지급해야 하는지’ 확인해야 합니다</h2>
+<p>온라인 결제에 PG사가 관여했다고 해서 모든 판매자가 그 PG사에 직접 정산금을 청구할 수 있는 것은 아닙니다.</p>
+<h3>PG사가 판매자에게 직접 정산하는 구조</h3><blockquote><p>소비자 → 카드사·결제기관 → PG사 → 판매자</p></blockquote><p>판매자가 PG사와 직접 계약하고 PG사가 판매자에게 지급의무를 부담한다면, 판매자의 미정산금과 외부관리 재산의 관계를 검토할 수 있습니다.</p>
+<h3>플랫폼이 판매자에게 다시 정산하는 구조</h3><blockquote><p>소비자 → 카드사·PG사 → 플랫폼 → 입점 판매자</p></blockquote><p>상위 PG사의 계약 상대방과 정산 상대방이 플랫폼이고, 입점 판매자에게 돈을 지급할 의무는 플랫폼이 부담할 수 있습니다. 이 경우 PG사가 플랫폼에 지급하기 전의 자금과 플랫폼이 지급받은 뒤 판매자에게 지급하기 전의 자금은 서로 다른 구간입니다.</p>
+<p>계약서상 정산채무자, 실제 입금 명의, 정산명세서 발행자, 자금 유보·공제 권한을 먼저 확인해야 합니다. 결제에 PG사가 관여했다는 사실과 판매자가 그 PG사에 직접 정산채권을 갖는다는 사실은 동일하지 않습니다.</p>
+<h2 id="section-2">02. 외부관리 비율은 판매자별 미정산금이 아니라 ‘법정 정산대상금액’에 적용됩니다</h2>
+<p>개정법은 PG사가 판매자 정산이나 이용자 환불 등을 위해 일시적으로 보유·관리하는 자금을 정산대상금액으로 규정하고, 구체적인 산정방법은 대통령령에 위임합니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-1">[1]</a></sup></p>
+<div aria-label="정산대상금액 대비 최소 외부관리 비율" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="정산대상금액 대비 최소 외부관리 비율"><thead><tr><th scope="col">적용 시기</th><th scope="col">최소 외부관리 비율</th></tr></thead><tbody><tr><td>2026년 12월 17일부터 첫 1년간</td><td><strong>60% 이상</strong></td></tr><tr><td>그다음 1년간</td><td><strong>80% 이상</strong></td></tr><tr><td>시행 후 2년이 지난 뒤</td><td><strong>100%</strong></td></tr></tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<p>법정 산정방식에 따른 정산대상금액이 100억원이라고 가정하면 첫해에는 60억원 이상, 다음 1년에는 80억원 이상, 그 이후에는 100억원을 외부관리해야 합니다. 특정 판매자의 1억원 중 6천만원이 개별적으로 분리 보관된다는 뜻은 아닙니다.</p>
+<p>부칙이 단계적으로 완화한 것은 외부관리 비율입니다. 외부관리되지 않은 나머지 부분을 일반 운영자금으로 자유롭게 써도 된다는 뜻은 아닙니다. 개정법은 정산대상금액을 전자지급결제대행 외의 다른 목적으로 사용하지 못하도록 합니다.<sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-3">[3]</a></sup></p>
+<h2 id="section-3">03. 외부관리는 신탁·예치·지급보증보험 중 하나로 이루어집니다</h2>
+<h3>신탁</h3><p>정산자금을 신탁업자에게 신탁해 PG사의 일반 재산과 구별하여 관리하는 방식입니다.</p>
+<h3>예치</h3><p>은행 등 법령이 정한 정산자금관리기관에 자금을 예치하는 방식입니다. PG사 내부에서 계좌만 구분하는 것과는 다릅니다.</p>
+<h3>지급보증보험</h3><p>보험계약에서 정한 사고가 발생했을 때 정산금 지급을 보장하는 방식입니다. 신탁·예치와 달리 정산금 전액이 외부계좌에 현금으로 보관된다는 뜻은 아니며, 지급사유·청구권자·보장한도와 청구절차를 확인해야 합니다.</p>
+<p>2026년 6월 입법예고안은 은행·체신관서, 신탁업자, 보증보험사 등을 관리기관으로 제시하고, 신탁자금 등의 운용을 안전자산 중심으로 제한하는 방안을 담았습니다. PG사 파산 등 법정 사유가 발생하면 관리기관이 지급액과 청구권자 정보를 확인해 우선 지급하는 절차도 제시됐습니다.<sup><a aria-label="Source 6" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-6">[6]</a></sup></p>
+<p>다만 이는 입법예고안의 내용입니다. 실제 적용에는 최종 시행령과 감독규정의 문언을 확인해야 합니다.</p>
+<h2 id="section-4">04. 외부관리된 자금에는 압류·상계·담보 제공 제한이 적용됩니다</h2>
+<ul><li><strong>상계 제한:</strong> PG사나 관리기관에 다른 채권을 가진 사람이 정산자금과 자신의 채권을 임의로 상계하는 것을 제한합니다.</li><li><strong>압류·가압류 제한:</strong> PG사의 일반채권자가 외부관리된 정산자금을 압류하거나 가압류하는 것을 제한합니다.</li><li><strong>양도·담보 제공 제한:</strong> 합병·영업양도 등 법정 예외가 아니라면 PG사가 외부관리된 정산자금을 양도하거나 담보로 제공하는 것을 제한합니다.</li><li><strong>우선변제:</strong> 정산대상금액에 대한 법정 청구권자는 외부관리된 재산에서 다른 채권자보다 우선하여 변제받을 수 있습니다.</li></ul>
+<p>이 제도는 파산 뒤의 배당순서만 바꾸는 데 그치지 않습니다. 외부관리 재산이 파산 전에 PG사의 대출담보나 다른 채권자의 집행대상으로 소진되는 위험도 줄이는 구조입니다.<sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-3">[3]</a></sup><sup><a aria-label="Source 5" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-5">[5]</a></sup></p>
+<h2 id="section-5">05. 우선변제권이 있어도 미정산금 전액 회수가 보장되는 것은 아닙니다</h2>
+<p>PG사가 파산했다고 해서 모든 판매자가 자기 미정산금의 60% 또는 전액을 자동으로 돌려받는 것은 아닙니다. 우선변제는 법률이 정한 청구권자가 외부관리된 재산에서 다른 채권자보다 앞서 변제받을 수 있다는 뜻입니다.</p>
+<p>실제 회수액은 정산채무자, PG사에 대한 직접 청구권, 청구금액, 법정 정산대상금액 해당 여부, 외부관리 재산 규모, 관리방식별 지급요건, 다른 청구권자의 총청구액에 따라 달라집니다.</p>
+<blockquote><p><strong>첫해 60%는 PG사의 외부관리 의무 기준입니다. 판매자가 실제로 얼마를 돌려받을 수 있는지는 정산채무자와 보호대상 자금부터 확인해야 합니다.</strong></p></blockquote>
+<h2 id="section-6">06. 플랫폼이 직접 보유한 판매대금은 같은 보호를 받는다고 단정할 수 없습니다</h2>
+<p>개정법은 제3자 사이의 거래에서 전자지급수단으로 지급되는 대가를 수수하고 정산을 대행하는 업무를 PG업으로 규정하되, 통신판매중개 등 다른 사업을 영위하면서 부수적으로 대금을 수수·정산하는 경우는 제외합니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-1">[1]</a></sup></p>
+<p>PG사가 플랫폼에 지급을 완료한 뒤 플랫폼이 자기 사업 과정에서 판매자에게 지급할 돈을 보유하고 있다면, 그 구간은 PG 정산자금 외부관리 제도만으로 자동 보호된다고 보기 어렵습니다.</p>
+<div aria-label="자금 보유 구간별 확인사항" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="자금 보유 구간별 확인사항"><thead><tr><th scope="col">자금 보유 구간</th><th scope="col">주요 확인사항</th></tr></thead><tbody><tr><td>PG사가 보유하는 동안</td><td>전자금융거래법상 정산대상금액과 외부관리 여부</td></tr><tr><td>플랫폼이 PG사로부터 받은 뒤</td><td>플랫폼과 판매자 계약, 별도 적용 법률과 플랫폼 지급능력</td></tr></tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<p>판매자는 등록 PG사를 사용한다는 사실만 확인할 것이 아니라, PG사에서 플랫폼으로 돈이 넘어간 뒤 입점 판매자에게 입금되기까지 누가 자금을 보유하는지까지 확인해야 합니다.</p>
+<h2 id="section-7">07. PG사는 계약할 때 보호조치의 내용을 고지해야 합니다</h2>
+<p>PG사는 전자지급결제대행 계약을 체결할 때 정산대상금액 보호조치의 내용을 계약 상대방에게 고지해야 합니다.<sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-3">[3]</a></sup></p>
+<p>다만 직접 고지의 상대방은 PG사와 계약하는 사람입니다. PG사가 플랫폼과 계약하고 입점 판매자는 플랫폼과만 계약한다면 판매자가 PG사로부터 직접 고지를 받는 구조가 아닐 수 있습니다.</p>
+<p>판매자는 법정 고지와 별도로 정산채무자, 자금 보유구간, 외부관리 방식과 기관, 부실 시 문의처, 정산명세서 제공, 유보·공제 사유, 계약 종료 뒤 잔여금 지급기한을 계약상 확인할 필요가 있습니다. 이 모든 항목이 법정 고지사항이라는 뜻은 아닙니다.</p>
+<h2 id="section-8">08. 계약에서 정한 정산기한을 지켜야 합니다</h2>
+<p>개정법은 PG사가 전자지급결제대행 계약에서 정한 기한 안에 수수한 대가를 정산하여 지급하도록 명시합니다. 대통령령이 정하는 정당한 사유가 있으면 예외가 인정될 수 있고, 금융위원회는 위반 시 기간을 정해 시정을 명할 수 있습니다.<sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-3">[3]</a></sup></p>
+<p>계약서에는 정산 기준일, 영업일 계산, 취소·환불·차지백, 보류금과 유보금, 부정거래 의심 시 정산정지, 정산 지연 통지, 계약 종료 후 최종 정산기한, 자료 제공, 지연이자·해지권 등을 명확히 정하는 것이 좋습니다.</p>
+<h2 id="section-9">09. 위반 유형에 따라 형사처벌·과태료·업무정지가 적용될 수 있습니다</h2>
+<div aria-label="정산자금 보호의무 위반 제재" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="정산자금 보호의무 위반 제재"><thead><tr><th scope="col">위반 유형</th><th scope="col">가능한 제재</th></tr></thead><tbody><tr><td>정산대상금액을 외부관리하지 않고 목적 외 사용</td><td>10년 이하 징역 또는 1억원 이하 벌금</td></tr><tr><td>외부관리 의무 위반</td><td>5천만원 이하 과태료, 최대 6개월의 관련 업무정지</td></tr><tr><td>법정 예외 없는 양도·담보 제공</td><td>5천만원 이하 과태료</td></tr><tr><td>정산기한 위반 후 시정명령 미이행</td><td>5천만원 이하 과태료</td></tr><tr><td>공시의무 위반</td><td>법령상 과태료 대상 가능</td></tr></tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<p>정산 지연이 발생하면 계약상 지급기한, 실제 지급일, 일부 지급내역, 지연 통지와 고객센터 답변을 문서로 남겨야 합니다.<sup><a aria-label="Source 4" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-4">[4]</a></sup><sup><a aria-label="Source 5" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-5">[5]</a></sup></p>
+<h2 id="section-10">10. 모든 플랫폼이 PG사로 분류되는 것은 아닙니다</h2>
+<p>판단의 핵심은 플랫폼의 명칭이 아니라 실제 사업구조와 자금 흐름입니다. 누가 소비자·판매자와 계약하는지, 대금을 수령하는지, 정산주기와 지급 여부를 결정하는지, 환불·차지백을 부담하는지, 결제·정산 서비스가 독립된 사업인지 또는 본업에 부수되는지를 봐야 합니다.</p>
+<p>계약서에 “PG서비스가 아니다”라고 적었다는 이유만으로 규제가 배제되는 것도 아니고, 대금을 거쳐 갔다는 사실만으로 곧바로 PG업이 되는 것도 아닙니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-1">[1]</a></sup></p>
+<h2 id="section-11">11. 자본금은 세 구간으로 나뉩니다</h2>
+<p>개정법은 분기별 전자금융거래 총액에 따라 자본금·출자총액 또는 기본재산 기준을 세 구간으로 나눕니다.</p>
+<div aria-label="법률상 자본금 하한" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="법률상 자본금 하한"><thead><tr><th scope="col">분기별 거래총액</th><th scope="col">법률상 하한</th></tr></thead><tbody><tr><td>30억원 이하</td><td>3억원 이상으로 대통령령이 정하는 금액</td></tr><tr><td>30억원 초과 300억원 이하</td><td>5억원 이상으로 대통령령이 정하는 금액</td></tr><tr><td>300억원 초과</td><td>10억원 이상으로 대통령령이 정하는 금액</td></tr></tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<p>법률상 하한이 곧 최종 요구금액은 아닙니다. 2026년 6월 입법예고안은 각각 3억원·10억원·20억원을 제시했지만, 실제 적용금액은 최종 시행령을 확인해야 합니다.<sup><a aria-label="Source 6" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-6">[6]</a></sup></p>
+<p>기존 등록사업자에게는 시행일부터 1년의 경과기간이 있고, 하위 구간 사업자가 등록 후 2분기 이상 계속 상위 기준을 초과하면 신고와 요건 보완이 필요합니다.</p>
+<h2 id="section-12">12. 대주주가 바뀌면 15일 이내 절차를 밟아야 합니다</h2>
+<p>전자금융업자의 대주주가 변경되면 사유 발생일부터 15일 이내에 변경허가를 받거나 변경등록을 해야 합니다. 결격 대주주 때문에 변경허가·등록을 받지 못했는데도 계속 영업하면 허가·등록 취소가 문제될 수 있습니다.<sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-3">[3]</a></sup></p>
+<p>전자금융업자 지분 인수, 신주 투자, 합병, 분할·현물출자, 지주구조 개편, 의결권 약정이나 주주간계약 변경에서는 법률상 대주주 변경 여부, 허가·등록 구분, 결격사유, 제출자료와 실패 시 조치를 미리 검토해야 합니다. 모든 지분거래가 사전승인 대상이라는 뜻은 아닙니다.</p>
+<h2 id="section-13">13. 공시와 반복 위반 기준은 최종 하위규정을 확인해야 합니다</h2>
+<p>개정법은 전자금융업자의 이용자 보호 관련 공시와 금융위원회의 정산자금 관리상황 점검 근거를 마련했습니다. 금융위원회의 점검, 사업자의 감독당국 보고, 시장에 대한 공시는 서로 다른 절차입니다.</p>
+<p>2026년 6월 입법예고안은 경영지도기준·외부관리 준수 현황·정산주기의 분기별 공시, 결제수수료의 반기별 공시, 5년 이내 동일 사유로 3회 이상 업무정지명령을 받은 경우의 허가·등록 취소 기준을 제시했습니다. 이는 최종 하위규정이 아니라 입법예고안이므로 실제 시행 문언을 다시 확인해야 합니다.<sup><a aria-label="Source 6" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-6">[6]</a></sup></p>
+<h2 id="stakeholders">판매자·플랫폼·PG사가 확인할 사항</h2>
+<h3>판매자</h3><ul><li>계약서상 정산채무자와 실제 입금 명의</li><li>PG사 직접 정산인지 플랫폼 재정산인지</li><li>외부관리 방식·기관과 부실 시 문의처</li><li>정산 기준일·지급기한·유보금 요건</li><li>주문·취소·정산명세서·실제 입금내역 보존</li></ul>
+<h3>플랫폼</h3><ul><li>자체 정산업무의 PG업 해당 여부</li><li>상위 PG사 지급 후 판매자 지급까지의 자금관리</li><li>유보·상계·공제 조항과 정산기한</li><li>PG사 부실과 플랫폼 부실을 구분한 비상계획</li></ul>
+<h3>PG사</h3><ul><li>정산대상금액 산정 시스템과 첫해 60% 외부관리</li><li>목적 외 사용·압류·상계·담보 제공 차단</li><li>신탁·예치·지급보증보험 계약</li><li>정산기한, 고지, 공시·보고·점검 대응체계</li><li>거래규모별 자본금과 대주주 변경 관리</li></ul>
+<h3>투자자·인수인</h3><ul><li>등록범위와 실제 업무의 일치 여부</li><li>정산부채와 외부관리자산의 대사</li><li>외부관리 부족·목적 외 사용·정산 지연 내역</li><li>자본금 요건, 대주주 변경절차와 제재 이력</li></ul>
+<h2 id="faq">자주 묻는 질문</h2>
+<h3>첫해 60% 외부관리는 판매자가 미정산금의 60%를 받는다는 뜻입니까</h3><p>아닙니다. PG사의 전체 법정 정산대상금액 중 최소 외부관리 비율입니다. 개별 판매자의 회수율은 정산채무자, 직접 청구권, 외부관리 재산과 지급절차에 따라 달라집니다.</p>
+<h3>외부관리란 돈을 모두 별도계좌에 넣는 것입니까</h3><p>아닙니다. 신탁·예치 외에 지급보증보험도 허용됩니다. 보험방식은 별도계좌에 현금을 보관하는 구조와 다릅니다.</p>
+<h3>PG사가 파산하면 판매자는 무조건 돈을 돌려받습니까</h3><p>외부관리 재산에서는 법정 청구권자가 우선변제를 받을 수 있지만, 직접 청구권·청구액·외부관리 재산 규모와 지급요건을 별도로 확인해야 합니다.</p>
+<h3>플랫폼 입점 판매자도 상위 PG사에 직접 청구할 수 있습니까</h3><p>자동으로 그렇지는 않습니다. PG사가 플랫폼에 정산하고 플랫폼이 입점 판매자에게 다시 지급하는 구조라면 판매자의 정산채권은 플랫폼에 대한 채권일 수 있습니다.</p>
+<h3>정산기한을 넘기면 바로 형사처벌됩니까</h3><p>아닙니다. 금융위원회의 시정명령과 그 불이행에 대한 과태료 체계가 적용될 수 있습니다. 목적 외 사용과는 제재 구조가 다릅니다.</p>
+<h2 id="law-noah-analysis">LAW NOAH Analysis — 결제회사가 아니라 자금 보유구간을 봐야 합니다</h2>
+<h3>1. 이번 개정은 PG사에 있는 돈과 플랫폼에 있는 돈을 구분하게 만듭니다</h3><p>판매자에게 중요한 것은 결제수단의 이름이 아니라 자금이 현재 누구에게 있는지입니다. PG사의 법정 정산대상금액이면 외부관리와 우선변제가 적용될 수 있지만, PG사가 플랫폼에 지급을 끝낸 뒤의 자금은 다른 위험구간일 수 있습니다.</p>
+<h3>2. 첫해 60%는 위험을 줄이지만 없애지는 않습니다</h3><p>60%는 개별 판매자 잔액이 아니라 PG사의 전체 법정 정산대상금액을 기준으로 합니다. 특정 사업자에 매출을 집중하거나 정산주기가 길다면 외부관리 시행 뒤에도 신용위험이 남습니다.</p>
+<h3>3. PG 계약은 단순한 결제서비스 계약이 아닙니다</h3><p>PG 계약은 API·수수료 계약이면서 현금흐름과 신용위험을 정하는 자금관리계약입니다. 정산채무자, 정산기한, 외부관리, 유보금, 부실 시 청구, 지연 시 해지와 최종 정산을 핵심 조항으로 다뤄야 합니다.</p>
+<h3>4. 전자금융업자 M&amp;A에서는 정산부채가 핵심 실사항목입니다</h3><p>실사에서는 법정 정산대상금액, 외부관리 금액, 관리기관 잔액, 판매자별 정산부채와 실제 지급내역을 독립적으로 대사해야 합니다. 외부관리 부족이나 목적 외 사용은 가격조정만이 아니라 거래종결 가능성과 업무정지·등록취소 위험의 문제입니다.</p>
+<h2 id="checklist">판매자·플랫폼·PG사 체크리스트</h2><div aria-label="판매자·플랫폼·PG사 체크리스트" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="판매자·플랫폼·PG사 체크리스트"><thead><tr><th scope="col">점검 영역</th><th scope="col">확인사항</th></tr></thead><tbody><tr><td>정산채무자</td><td>계약서상 내게 돈을 지급할 사업자가 누구인지</td></tr><tr><td>실제 입금자</td><td>정산금이 누구 명의로 입금되는지</td></tr><tr><td>자금 보유 구간</td><td>PG사에서 플랫폼으로 지급된 뒤 추가 정산기간이 있는지</td></tr><tr><td>보호 대상</td><td>내 정산채권이 법정 정산대상금액과 연결되는지</td></tr><tr><td>외부관리 방식</td><td>신탁·예치·지급보증보험 중 어떤 방식인지</td></tr><tr><td>정산기한</td><td>정산 기준일과 지급기한이 명확한지</td></tr><tr><td>유보금</td><td>정산 보류·공제 조건과 기간이 명확한지</td></tr><tr><td>증빙</td><td>정산명세서·입금내역·지연 통지를 보존했는지</td></tr><tr><td>플랫폼 위험</td><td>PG 정산 뒤 플랫폼이 보유하는 구간이 있는지</td></tr><tr><td>자본금</td><td>거래규모에 맞는 요건을 갖추는지</td></tr><tr><td>대주주 변경</td><td>투자·M&amp;A로 변경절차가 발생하는지</td></tr><tr><td>비상계획</td><td>정산중단 시 대체 PG·결제수단·현금흐름 계획이 있는지</td></tr></tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<h2 id="sources">근거자료</h2><ol class="ni-sources"><li id="source-1"><a href="https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261217&amp;lsiSeq=280277" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 「전자금융거래법」 법률 제21205호, 2026년 12월 17일 시행 예정판</a></li><li id="source-2"><a href="https://www.law.go.kr/LSW/lsInfoP.do?ancNo=21205&amp;ancYd=20251216&amp;efYd=20261217" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 법률 제21205호 일부개정법률 및 부칙</a></li><li id="source-3"><a href="https://www.law.go.kr/법령/전자금융거래법" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 「전자금융거래법」 제25조의4·제25조의5·제30조·제33조의3·제36조의3·제43조·제49조·제51조</a></li><li id="source-4"><a href="https://fsc.go.kr/po010101/85751" rel="noopener noreferrer" target="_blank">금융위원회 — 「PG업자의 가맹점 정산자금을 안전하게 보호하고 PG업자의 건전경영을 위한 관리·감독 장치를 마련하였습니다」, 2025. 11. 27.</a></li><li id="source-5"><a href="https://www.fsc.go.kr/no010101/85855" rel="noopener noreferrer" target="_blank">금융위원회 — 「PG업자의 정산자금 보호 및 관리·감독 장치 마련을 위한 전자금융거래법 개정법률안 공포」, 2025. 12. 16.</a></li><li id="source-6"><a href="https://www.fsc.go.kr/no010101/87151" rel="noopener noreferrer" target="_blank">금융위원회 — 「PG업 정산자금 보호 및 관리·감독 강화 관련 전자금융거래법 시행령 및 감독규정 개정안 입법예고」, 2026. 6. 19.</a></li><li id="source-7"><a href="https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260428&amp;lsiSeq=285727" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 「전자금융거래법 시행령」 2026년 4월 28일 시행판</a></li></ol>
+<p class="ni-source-note">이 글은 2026년 12월 15일 확인한 법령과 공개자료를 기준으로 작성되었습니다. 개정 전자금융거래법의 주요 규정은 2026년 12월 17일 시행 예정입니다. 정산자금관리기관·자본금·공시주기·반복 업무정지 기준 등 입법예고안의 세부내용은 실제 적용 전에 최종 시행령과 감독규정을 다시 확인해야 합니다.</p>]]></description>
+<content:encoded><![CDATA[<p><img src="https://lawnoah.com/assets/lawnoah-insights-editorial.webp" alt="2026년 전자금융거래법 개정 — PG 정산자금 외부관리 시행, 첫해 60%와 판매자 보호 범위"/></p><aside class="ni-keypoints"><h2>핵심 요약</h2><ul><li>시행 첫해 외부관리 비율은 법정 정산대상금액의 60% 이상입니다.</li><li>60%는 개별 판매자가 미정산금의 60%를 받는다는 의미가 아닙니다.</li><li>PG사 단계의 정산자금과 플랫폼 단계의 미정산 판매대금은 구별해야 합니다.</li><li>외부관리 재산에는 압류·상계·담보 제공 제한과 우선변제 구조가 적용됩니다.</li><li>정산기한·목적 외 사용·외부관리 위반에는 시정명령, 과태료, 업무정지 또는 형사처벌이 문제될 수 있습니다.</li></ul></aside>
+<p>2026년 12월 17일부터 전자지급결제대행업자, 이른바 <strong>PG사</strong>가 판매자에게 지급하거나 이용자에게 환불하기 위해 보유하는 정산자금에 외부관리 의무가 시행됩니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-1">[1]</a></sup><sup><a aria-label="Source 5" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-5">[5]</a></sup></p>
+<p>법률의 최종 원칙은 정산대상금액 전액을 신탁·예치·지급보증보험 방식으로 외부관리하는 것입니다. 다만 시행 첫 1년에는 60% 이상, 그다음 1년에는 80% 이상을 적용하고, 시행 후 2년이 지나면 전액 외부관리 원칙이 적용됩니다.<sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-2">[2]</a></sup></p>
+<blockquote><p><strong>첫해 60%는 판매자의 회수율이 아닙니다.</strong> PG사가 법정 산정방식에 따라 계산한 전체 정산대상금액 중 최소 얼마를 외부관리해야 하는지를 정한 비율입니다.</p></blockquote>
+<p>판매자가 실제로 보호받을 수 있는 범위는 누가 정산채무자인지, 판매자가 PG사에 직접 청구권을 갖는지, 해당 자금이 법정 정산대상금액인지, 실제로 얼마가 외부관리됐는지에 따라 달라집니다.</p>
+<h2 id="section-1">01. 먼저 ‘누가 판매자에게 돈을 지급해야 하는지’ 확인해야 합니다</h2>
+<p>온라인 결제에 PG사가 관여했다고 해서 모든 판매자가 그 PG사에 직접 정산금을 청구할 수 있는 것은 아닙니다.</p>
+<h3>PG사가 판매자에게 직접 정산하는 구조</h3><blockquote><p>소비자 → 카드사·결제기관 → PG사 → 판매자</p></blockquote><p>판매자가 PG사와 직접 계약하고 PG사가 판매자에게 지급의무를 부담한다면, 판매자의 미정산금과 외부관리 재산의 관계를 검토할 수 있습니다.</p>
+<h3>플랫폼이 판매자에게 다시 정산하는 구조</h3><blockquote><p>소비자 → 카드사·PG사 → 플랫폼 → 입점 판매자</p></blockquote><p>상위 PG사의 계약 상대방과 정산 상대방이 플랫폼이고, 입점 판매자에게 돈을 지급할 의무는 플랫폼이 부담할 수 있습니다. 이 경우 PG사가 플랫폼에 지급하기 전의 자금과 플랫폼이 지급받은 뒤 판매자에게 지급하기 전의 자금은 서로 다른 구간입니다.</p>
+<p>계약서상 정산채무자, 실제 입금 명의, 정산명세서 발행자, 자금 유보·공제 권한을 먼저 확인해야 합니다. 결제에 PG사가 관여했다는 사실과 판매자가 그 PG사에 직접 정산채권을 갖는다는 사실은 동일하지 않습니다.</p>
+<h2 id="section-2">02. 외부관리 비율은 판매자별 미정산금이 아니라 ‘법정 정산대상금액’에 적용됩니다</h2>
+<p>개정법은 PG사가 판매자 정산이나 이용자 환불 등을 위해 일시적으로 보유·관리하는 자금을 정산대상금액으로 규정하고, 구체적인 산정방법은 대통령령에 위임합니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-1">[1]</a></sup></p>
+<div aria-label="정산대상금액 대비 최소 외부관리 비율" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="정산대상금액 대비 최소 외부관리 비율"><thead><tr><th scope="col">적용 시기</th><th scope="col">최소 외부관리 비율</th></tr></thead><tbody><tr><td>2026년 12월 17일부터 첫 1년간</td><td><strong>60% 이상</strong></td></tr><tr><td>그다음 1년간</td><td><strong>80% 이상</strong></td></tr><tr><td>시행 후 2년이 지난 뒤</td><td><strong>100%</strong></td></tr></tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<p>법정 산정방식에 따른 정산대상금액이 100억원이라고 가정하면 첫해에는 60억원 이상, 다음 1년에는 80억원 이상, 그 이후에는 100억원을 외부관리해야 합니다. 특정 판매자의 1억원 중 6천만원이 개별적으로 분리 보관된다는 뜻은 아닙니다.</p>
+<p>부칙이 단계적으로 완화한 것은 외부관리 비율입니다. 외부관리되지 않은 나머지 부분을 일반 운영자금으로 자유롭게 써도 된다는 뜻은 아닙니다. 개정법은 정산대상금액을 전자지급결제대행 외의 다른 목적으로 사용하지 못하도록 합니다.<sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-3">[3]</a></sup></p>
+<h2 id="section-3">03. 외부관리는 신탁·예치·지급보증보험 중 하나로 이루어집니다</h2>
+<h3>신탁</h3><p>정산자금을 신탁업자에게 신탁해 PG사의 일반 재산과 구별하여 관리하는 방식입니다.</p>
+<h3>예치</h3><p>은행 등 법령이 정한 정산자금관리기관에 자금을 예치하는 방식입니다. PG사 내부에서 계좌만 구분하는 것과는 다릅니다.</p>
+<h3>지급보증보험</h3><p>보험계약에서 정한 사고가 발생했을 때 정산금 지급을 보장하는 방식입니다. 신탁·예치와 달리 정산금 전액이 외부계좌에 현금으로 보관된다는 뜻은 아니며, 지급사유·청구권자·보장한도와 청구절차를 확인해야 합니다.</p>
+<p>2026년 6월 입법예고안은 은행·체신관서, 신탁업자, 보증보험사 등을 관리기관으로 제시하고, 신탁자금 등의 운용을 안전자산 중심으로 제한하는 방안을 담았습니다. PG사 파산 등 법정 사유가 발생하면 관리기관이 지급액과 청구권자 정보를 확인해 우선 지급하는 절차도 제시됐습니다.<sup><a aria-label="Source 6" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-6">[6]</a></sup></p>
+<p>다만 이는 입법예고안의 내용입니다. 실제 적용에는 최종 시행령과 감독규정의 문언을 확인해야 합니다.</p>
+<h2 id="section-4">04. 외부관리된 자금에는 압류·상계·담보 제공 제한이 적용됩니다</h2>
+<ul><li><strong>상계 제한:</strong> PG사나 관리기관에 다른 채권을 가진 사람이 정산자금과 자신의 채권을 임의로 상계하는 것을 제한합니다.</li><li><strong>압류·가압류 제한:</strong> PG사의 일반채권자가 외부관리된 정산자금을 압류하거나 가압류하는 것을 제한합니다.</li><li><strong>양도·담보 제공 제한:</strong> 합병·영업양도 등 법정 예외가 아니라면 PG사가 외부관리된 정산자금을 양도하거나 담보로 제공하는 것을 제한합니다.</li><li><strong>우선변제:</strong> 정산대상금액에 대한 법정 청구권자는 외부관리된 재산에서 다른 채권자보다 우선하여 변제받을 수 있습니다.</li></ul>
+<p>이 제도는 파산 뒤의 배당순서만 바꾸는 데 그치지 않습니다. 외부관리 재산이 파산 전에 PG사의 대출담보나 다른 채권자의 집행대상으로 소진되는 위험도 줄이는 구조입니다.<sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-3">[3]</a></sup><sup><a aria-label="Source 5" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-5">[5]</a></sup></p>
+<h2 id="section-5">05. 우선변제권이 있어도 미정산금 전액 회수가 보장되는 것은 아닙니다</h2>
+<p>PG사가 파산했다고 해서 모든 판매자가 자기 미정산금의 60% 또는 전액을 자동으로 돌려받는 것은 아닙니다. 우선변제는 법률이 정한 청구권자가 외부관리된 재산에서 다른 채권자보다 앞서 변제받을 수 있다는 뜻입니다.</p>
+<p>실제 회수액은 정산채무자, PG사에 대한 직접 청구권, 청구금액, 법정 정산대상금액 해당 여부, 외부관리 재산 규모, 관리방식별 지급요건, 다른 청구권자의 총청구액에 따라 달라집니다.</p>
+<blockquote><p><strong>첫해 60%는 PG사의 외부관리 의무 기준입니다. 판매자가 실제로 얼마를 돌려받을 수 있는지는 정산채무자와 보호대상 자금부터 확인해야 합니다.</strong></p></blockquote>
+<h2 id="section-6">06. 플랫폼이 직접 보유한 판매대금은 같은 보호를 받는다고 단정할 수 없습니다</h2>
+<p>개정법은 제3자 사이의 거래에서 전자지급수단으로 지급되는 대가를 수수하고 정산을 대행하는 업무를 PG업으로 규정하되, 통신판매중개 등 다른 사업을 영위하면서 부수적으로 대금을 수수·정산하는 경우는 제외합니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-1">[1]</a></sup></p>
+<p>PG사가 플랫폼에 지급을 완료한 뒤 플랫폼이 자기 사업 과정에서 판매자에게 지급할 돈을 보유하고 있다면, 그 구간은 PG 정산자금 외부관리 제도만으로 자동 보호된다고 보기 어렵습니다.</p>
+<div aria-label="자금 보유 구간별 확인사항" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="자금 보유 구간별 확인사항"><thead><tr><th scope="col">자금 보유 구간</th><th scope="col">주요 확인사항</th></tr></thead><tbody><tr><td>PG사가 보유하는 동안</td><td>전자금융거래법상 정산대상금액과 외부관리 여부</td></tr><tr><td>플랫폼이 PG사로부터 받은 뒤</td><td>플랫폼과 판매자 계약, 별도 적용 법률과 플랫폼 지급능력</td></tr></tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<p>판매자는 등록 PG사를 사용한다는 사실만 확인할 것이 아니라, PG사에서 플랫폼으로 돈이 넘어간 뒤 입점 판매자에게 입금되기까지 누가 자금을 보유하는지까지 확인해야 합니다.</p>
+<h2 id="section-7">07. PG사는 계약할 때 보호조치의 내용을 고지해야 합니다</h2>
+<p>PG사는 전자지급결제대행 계약을 체결할 때 정산대상금액 보호조치의 내용을 계약 상대방에게 고지해야 합니다.<sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-3">[3]</a></sup></p>
+<p>다만 직접 고지의 상대방은 PG사와 계약하는 사람입니다. PG사가 플랫폼과 계약하고 입점 판매자는 플랫폼과만 계약한다면 판매자가 PG사로부터 직접 고지를 받는 구조가 아닐 수 있습니다.</p>
+<p>판매자는 법정 고지와 별도로 정산채무자, 자금 보유구간, 외부관리 방식과 기관, 부실 시 문의처, 정산명세서 제공, 유보·공제 사유, 계약 종료 뒤 잔여금 지급기한을 계약상 확인할 필요가 있습니다. 이 모든 항목이 법정 고지사항이라는 뜻은 아닙니다.</p>
+<h2 id="section-8">08. 계약에서 정한 정산기한을 지켜야 합니다</h2>
+<p>개정법은 PG사가 전자지급결제대행 계약에서 정한 기한 안에 수수한 대가를 정산하여 지급하도록 명시합니다. 대통령령이 정하는 정당한 사유가 있으면 예외가 인정될 수 있고, 금융위원회는 위반 시 기간을 정해 시정을 명할 수 있습니다.<sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-3">[3]</a></sup></p>
+<p>계약서에는 정산 기준일, 영업일 계산, 취소·환불·차지백, 보류금과 유보금, 부정거래 의심 시 정산정지, 정산 지연 통지, 계약 종료 후 최종 정산기한, 자료 제공, 지연이자·해지권 등을 명확히 정하는 것이 좋습니다.</p>
+<h2 id="section-9">09. 위반 유형에 따라 형사처벌·과태료·업무정지가 적용될 수 있습니다</h2>
+<div aria-label="정산자금 보호의무 위반 제재" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="정산자금 보호의무 위반 제재"><thead><tr><th scope="col">위반 유형</th><th scope="col">가능한 제재</th></tr></thead><tbody><tr><td>정산대상금액을 외부관리하지 않고 목적 외 사용</td><td>10년 이하 징역 또는 1억원 이하 벌금</td></tr><tr><td>외부관리 의무 위반</td><td>5천만원 이하 과태료, 최대 6개월의 관련 업무정지</td></tr><tr><td>법정 예외 없는 양도·담보 제공</td><td>5천만원 이하 과태료</td></tr><tr><td>정산기한 위반 후 시정명령 미이행</td><td>5천만원 이하 과태료</td></tr><tr><td>공시의무 위반</td><td>법령상 과태료 대상 가능</td></tr></tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<p>정산 지연이 발생하면 계약상 지급기한, 실제 지급일, 일부 지급내역, 지연 통지와 고객센터 답변을 문서로 남겨야 합니다.<sup><a aria-label="Source 4" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-4">[4]</a></sup><sup><a aria-label="Source 5" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-5">[5]</a></sup></p>
+<h2 id="section-10">10. 모든 플랫폼이 PG사로 분류되는 것은 아닙니다</h2>
+<p>판단의 핵심은 플랫폼의 명칭이 아니라 실제 사업구조와 자금 흐름입니다. 누가 소비자·판매자와 계약하는지, 대금을 수령하는지, 정산주기와 지급 여부를 결정하는지, 환불·차지백을 부담하는지, 결제·정산 서비스가 독립된 사업인지 또는 본업에 부수되는지를 봐야 합니다.</p>
+<p>계약서에 “PG서비스가 아니다”라고 적었다는 이유만으로 규제가 배제되는 것도 아니고, 대금을 거쳐 갔다는 사실만으로 곧바로 PG업이 되는 것도 아닙니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-1">[1]</a></sup></p>
+<h2 id="section-11">11. 자본금은 세 구간으로 나뉩니다</h2>
+<p>개정법은 분기별 전자금융거래 총액에 따라 자본금·출자총액 또는 기본재산 기준을 세 구간으로 나눕니다.</p>
+<div aria-label="법률상 자본금 하한" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="법률상 자본금 하한"><thead><tr><th scope="col">분기별 거래총액</th><th scope="col">법률상 하한</th></tr></thead><tbody><tr><td>30억원 이하</td><td>3억원 이상으로 대통령령이 정하는 금액</td></tr><tr><td>30억원 초과 300억원 이하</td><td>5억원 이상으로 대통령령이 정하는 금액</td></tr><tr><td>300억원 초과</td><td>10억원 이상으로 대통령령이 정하는 금액</td></tr></tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<p>법률상 하한이 곧 최종 요구금액은 아닙니다. 2026년 6월 입법예고안은 각각 3억원·10억원·20억원을 제시했지만, 실제 적용금액은 최종 시행령을 확인해야 합니다.<sup><a aria-label="Source 6" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-6">[6]</a></sup></p>
+<p>기존 등록사업자에게는 시행일부터 1년의 경과기간이 있고, 하위 구간 사업자가 등록 후 2분기 이상 계속 상위 기준을 초과하면 신고와 요건 보완이 필요합니다.</p>
+<h2 id="section-12">12. 대주주가 바뀌면 15일 이내 절차를 밟아야 합니다</h2>
+<p>전자금융업자의 대주주가 변경되면 사유 발생일부터 15일 이내에 변경허가를 받거나 변경등록을 해야 합니다. 결격 대주주 때문에 변경허가·등록을 받지 못했는데도 계속 영업하면 허가·등록 취소가 문제될 수 있습니다.<sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-3">[3]</a></sup></p>
+<p>전자금융업자 지분 인수, 신주 투자, 합병, 분할·현물출자, 지주구조 개편, 의결권 약정이나 주주간계약 변경에서는 법률상 대주주 변경 여부, 허가·등록 구분, 결격사유, 제출자료와 실패 시 조치를 미리 검토해야 합니다. 모든 지분거래가 사전승인 대상이라는 뜻은 아닙니다.</p>
+<h2 id="section-13">13. 공시와 반복 위반 기준은 최종 하위규정을 확인해야 합니다</h2>
+<p>개정법은 전자금융업자의 이용자 보호 관련 공시와 금융위원회의 정산자금 관리상황 점검 근거를 마련했습니다. 금융위원회의 점검, 사업자의 감독당국 보고, 시장에 대한 공시는 서로 다른 절차입니다.</p>
+<p>2026년 6월 입법예고안은 경영지도기준·외부관리 준수 현황·정산주기의 분기별 공시, 결제수수료의 반기별 공시, 5년 이내 동일 사유로 3회 이상 업무정지명령을 받은 경우의 허가·등록 취소 기준을 제시했습니다. 이는 최종 하위규정이 아니라 입법예고안이므로 실제 시행 문언을 다시 확인해야 합니다.<sup><a aria-label="Source 6" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection#source-6">[6]</a></sup></p>
+<h2 id="stakeholders">판매자·플랫폼·PG사가 확인할 사항</h2>
+<h3>판매자</h3><ul><li>계약서상 정산채무자와 실제 입금 명의</li><li>PG사 직접 정산인지 플랫폼 재정산인지</li><li>외부관리 방식·기관과 부실 시 문의처</li><li>정산 기준일·지급기한·유보금 요건</li><li>주문·취소·정산명세서·실제 입금내역 보존</li></ul>
+<h3>플랫폼</h3><ul><li>자체 정산업무의 PG업 해당 여부</li><li>상위 PG사 지급 후 판매자 지급까지의 자금관리</li><li>유보·상계·공제 조항과 정산기한</li><li>PG사 부실과 플랫폼 부실을 구분한 비상계획</li></ul>
+<h3>PG사</h3><ul><li>정산대상금액 산정 시스템과 첫해 60% 외부관리</li><li>목적 외 사용·압류·상계·담보 제공 차단</li><li>신탁·예치·지급보증보험 계약</li><li>정산기한, 고지, 공시·보고·점검 대응체계</li><li>거래규모별 자본금과 대주주 변경 관리</li></ul>
+<h3>투자자·인수인</h3><ul><li>등록범위와 실제 업무의 일치 여부</li><li>정산부채와 외부관리자산의 대사</li><li>외부관리 부족·목적 외 사용·정산 지연 내역</li><li>자본금 요건, 대주주 변경절차와 제재 이력</li></ul>
+<h2 id="faq">자주 묻는 질문</h2>
+<h3>첫해 60% 외부관리는 판매자가 미정산금의 60%를 받는다는 뜻입니까</h3><p>아닙니다. PG사의 전체 법정 정산대상금액 중 최소 외부관리 비율입니다. 개별 판매자의 회수율은 정산채무자, 직접 청구권, 외부관리 재산과 지급절차에 따라 달라집니다.</p>
+<h3>외부관리란 돈을 모두 별도계좌에 넣는 것입니까</h3><p>아닙니다. 신탁·예치 외에 지급보증보험도 허용됩니다. 보험방식은 별도계좌에 현금을 보관하는 구조와 다릅니다.</p>
+<h3>PG사가 파산하면 판매자는 무조건 돈을 돌려받습니까</h3><p>외부관리 재산에서는 법정 청구권자가 우선변제를 받을 수 있지만, 직접 청구권·청구액·외부관리 재산 규모와 지급요건을 별도로 확인해야 합니다.</p>
+<h3>플랫폼 입점 판매자도 상위 PG사에 직접 청구할 수 있습니까</h3><p>자동으로 그렇지는 않습니다. PG사가 플랫폼에 정산하고 플랫폼이 입점 판매자에게 다시 지급하는 구조라면 판매자의 정산채권은 플랫폼에 대한 채권일 수 있습니다.</p>
+<h3>정산기한을 넘기면 바로 형사처벌됩니까</h3><p>아닙니다. 금융위원회의 시정명령과 그 불이행에 대한 과태료 체계가 적용될 수 있습니다. 목적 외 사용과는 제재 구조가 다릅니다.</p>
+<h2 id="law-noah-analysis">LAW NOAH Analysis — 결제회사가 아니라 자금 보유구간을 봐야 합니다</h2>
+<h3>1. 이번 개정은 PG사에 있는 돈과 플랫폼에 있는 돈을 구분하게 만듭니다</h3><p>판매자에게 중요한 것은 결제수단의 이름이 아니라 자금이 현재 누구에게 있는지입니다. PG사의 법정 정산대상금액이면 외부관리와 우선변제가 적용될 수 있지만, PG사가 플랫폼에 지급을 끝낸 뒤의 자금은 다른 위험구간일 수 있습니다.</p>
+<h3>2. 첫해 60%는 위험을 줄이지만 없애지는 않습니다</h3><p>60%는 개별 판매자 잔액이 아니라 PG사의 전체 법정 정산대상금액을 기준으로 합니다. 특정 사업자에 매출을 집중하거나 정산주기가 길다면 외부관리 시행 뒤에도 신용위험이 남습니다.</p>
+<h3>3. PG 계약은 단순한 결제서비스 계약이 아닙니다</h3><p>PG 계약은 API·수수료 계약이면서 현금흐름과 신용위험을 정하는 자금관리계약입니다. 정산채무자, 정산기한, 외부관리, 유보금, 부실 시 청구, 지연 시 해지와 최종 정산을 핵심 조항으로 다뤄야 합니다.</p>
+<h3>4. 전자금융업자 M&amp;A에서는 정산부채가 핵심 실사항목입니다</h3><p>실사에서는 법정 정산대상금액, 외부관리 금액, 관리기관 잔액, 판매자별 정산부채와 실제 지급내역을 독립적으로 대사해야 합니다. 외부관리 부족이나 목적 외 사용은 가격조정만이 아니라 거래종결 가능성과 업무정지·등록취소 위험의 문제입니다.</p>
+<h2 id="checklist">판매자·플랫폼·PG사 체크리스트</h2><div aria-label="판매자·플랫폼·PG사 체크리스트" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="판매자·플랫폼·PG사 체크리스트"><thead><tr><th scope="col">점검 영역</th><th scope="col">확인사항</th></tr></thead><tbody><tr><td>정산채무자</td><td>계약서상 내게 돈을 지급할 사업자가 누구인지</td></tr><tr><td>실제 입금자</td><td>정산금이 누구 명의로 입금되는지</td></tr><tr><td>자금 보유 구간</td><td>PG사에서 플랫폼으로 지급된 뒤 추가 정산기간이 있는지</td></tr><tr><td>보호 대상</td><td>내 정산채권이 법정 정산대상금액과 연결되는지</td></tr><tr><td>외부관리 방식</td><td>신탁·예치·지급보증보험 중 어떤 방식인지</td></tr><tr><td>정산기한</td><td>정산 기준일과 지급기한이 명확한지</td></tr><tr><td>유보금</td><td>정산 보류·공제 조건과 기간이 명확한지</td></tr><tr><td>증빙</td><td>정산명세서·입금내역·지연 통지를 보존했는지</td></tr><tr><td>플랫폼 위험</td><td>PG 정산 뒤 플랫폼이 보유하는 구간이 있는지</td></tr><tr><td>자본금</td><td>거래규모에 맞는 요건을 갖추는지</td></tr><tr><td>대주주 변경</td><td>투자·M&amp;A로 변경절차가 발생하는지</td></tr><tr><td>비상계획</td><td>정산중단 시 대체 PG·결제수단·현금흐름 계획이 있는지</td></tr></tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<h2 id="sources">근거자료</h2><ol class="ni-sources"><li id="source-1"><a href="https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261217&amp;lsiSeq=280277" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 「전자금융거래법」 법률 제21205호, 2026년 12월 17일 시행 예정판</a></li><li id="source-2"><a href="https://www.law.go.kr/LSW/lsInfoP.do?ancNo=21205&amp;ancYd=20251216&amp;efYd=20261217" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 법률 제21205호 일부개정법률 및 부칙</a></li><li id="source-3"><a href="https://www.law.go.kr/법령/전자금융거래법" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 「전자금융거래법」 제25조의4·제25조의5·제30조·제33조의3·제36조의3·제43조·제49조·제51조</a></li><li id="source-4"><a href="https://fsc.go.kr/po010101/85751" rel="noopener noreferrer" target="_blank">금융위원회 — 「PG업자의 가맹점 정산자금을 안전하게 보호하고 PG업자의 건전경영을 위한 관리·감독 장치를 마련하였습니다」, 2025. 11. 27.</a></li><li id="source-5"><a href="https://www.fsc.go.kr/no010101/85855" rel="noopener noreferrer" target="_blank">금융위원회 — 「PG업자의 정산자금 보호 및 관리·감독 장치 마련을 위한 전자금융거래법 개정법률안 공포」, 2025. 12. 16.</a></li><li id="source-6"><a href="https://www.fsc.go.kr/no010101/87151" rel="noopener noreferrer" target="_blank">금융위원회 — 「PG업 정산자금 보호 및 관리·감독 강화 관련 전자금융거래법 시행령 및 감독규정 개정안 입법예고」, 2026. 6. 19.</a></li><li id="source-7"><a href="https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260428&amp;lsiSeq=285727" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 「전자금융거래법 시행령」 2026년 4월 28일 시행판</a></li></ol>
+<p class="ni-source-note">이 글은 2026년 12월 15일 확인한 법령과 공개자료를 기준으로 작성되었습니다. 개정 전자금융거래법의 주요 규정은 2026년 12월 17일 시행 예정입니다. 정산자금관리기관·자본금·공시주기·반복 업무정지 기준 등 입법예고안의 세부내용은 실제 적용 전에 최종 시행령과 감독규정을 다시 확인해야 합니다.</p>]]></content:encoded>
+<media:content url="https://lawnoah.com/assets/lawnoah-insights-editorial.webp" medium="image" type="image/webp"/>
+<media:thumbnail url="https://lawnoah.com/assets/lawnoah-insights-editorial.webp"/>
+<media:title>2026년 전자금융거래법 개정 — PG 정산자금 외부관리 시행, 첫해 60%와 판매자 보호 범위</media:title>
+</item>
 <item>
 <title>2026년 아청법 개정 — 해바라기센터 신고의무·피해지원·친권상실 청구 절차</title>
 <link>https://lawnoah.com/insights/2026-youth-sexual-protection-act-sunflower-center</link>
@@ -4652,97 +4817,6 @@
 <media:content url="https://lawnoah.com/assets/hero-profile.jpg" medium="image" type="image/jpeg"/>
 <media:thumbnail url="https://lawnoah.com/assets/hero-profile.jpg"/>
 <media:title>2026년 학교폭력예방법 개정 — 장애학생 심의에서 전문가 의견청취가 달라집니다</media:title>
-</item>
-<item>
-<title>2026년 스토킹방지법 개정 — 현장조사 방해가 형사처벌 대상으로 바뀌었습니다</title>
-<link>https://lawnoah.com/insights/2026-stalking-field-investigation-amendments</link>
-<guid isPermaLink="true">https://lawnoah.com/insights/2026-stalking-field-investigation-amendments</guid>
-<pubDate>Thu, 17 Sep 2026 09:00:00 +0900</pubDate>
-<dc:date>2026-09-17T09:00:00+09:00</dc:date>
-<dc:creator>김보경</dc:creator>
-<dc:publisher>법률사무소 노아</dc:publisher>
-<category>개인·가족·재산</category>
-<description><![CDATA[<p><img src="https://lawnoah.com/assets/hero-profile.jpg" alt="2026년 스토킹방지법 개정 — 현장조사 방해가 형사처벌 대상으로 바뀌었습니다"/></p><aside class="ni-keypoints"><h2>핵심 요약</h2><ul><li>현장조사 방해 관련 새 벌칙은 2026년 8월 13일부터 시행되었습니다.</li><li>정당한 사유 없는 법정 현장조사 방해는 1년 이하 징역 또는 1천만원 이하 벌금의 대상입니다.</li><li>시행 전 위반행위에 관한 과태료는 부칙에 따라 종전 규정을 적용합니다.</li><li>신고내용, 조사 범위, 실제 대응과 정당한 사유를 각각 구분하여 확인해야 합니다.</li></ul></aside><h2 id="section-1">01. 현장조사 방해에 대한 제재가 과태료에서 형사처벌로 바뀌었습니다</h2>
-<p>2026년 8월 13일부터 개정 「스토킹방지 및 피해자보호 등에 관한 법률」이 시행되었습니다. 핵심은 정당한 사유 없이 사법경찰관리의 현장조사를 거부하는 등 업무 수행을 방해한 행위에 대한 제재를 과태료에서 형사처벌로 전환한 것입니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments#source-2">[2]</a></sup></p>
-<p>개정 제16조제2항제1호는 제14조제5항을 위반한 해당 행위에 대해 <strong>1년 이하의 징역 또는 1천만원 이하의 벌금</strong>을 규정합니다. 종전 과태료 조항인 제18조는 삭제되었습니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments#source-2">[2]</a></sup></p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">구분</th><th scope="col">종전</th><th scope="col">2026년 8월 13일부터</th></tr></thead><tbody><tr><td>제재 방식</td><td>1천만원 이하 과태료</td><td>1년 이하 징역 또는 1천만원 이하 벌금</td></tr><tr><td>관련 조항</td><td>종전 제18조</td><td>제16조제2항제1호</td></tr><tr><td>핵심 확인사항</td><td>현장조사 방해 여부</td><td>방해행위, 정당한 사유, 해당 법정 요건을 형사절차에서 검토</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>금액의 상한만 보면 비슷해 보일 수 있지만, <strong>과태료와 형사상 벌금은 같은 제재가 아닙니다.</strong> 이번 개정을 단순히 ‘과태료 액수가 올라갔다’고 설명하는 것은 정확하지 않습니다.<sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments#source-3">[3]</a></sup></p>
-<h2 id="section-2">02. 스토킹 자체에 대한 처벌과 현장조사 방해를 구별해야 합니다</h2>
-<p>이 글이 다루는 개정은 「스토킹방지 및 피해자보호 등에 관한 법률」의 현장조사 방해 관련 조항입니다. 이를 스토킹 범죄 자체의 모든 처벌이나 보호조치가 8월 13일에 일괄 변경되었다는 의미로 확대해서는 안 됩니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments#source-1">[1]</a></sup></p>
-<p>실무적으로는 적어도 <strong>신고된 스토킹 관련 행위와 현장조사 과정에서의 별도 행위</strong>를 나누어 기록할 필요가 있습니다. 앞의 사건에 대해 어떤 입장을 가지고 있는지와, 뒤의 현장에서 누가 어떤 요청에 어떻게 대응했는지는 서로 다른 사실 문제입니다.</p>
-<p>예를 들어 본래 신고내용을 부인한다는 사정과 조사 현장에서 물리적으로 통행을 막았다는 주장은 각각 검토해야 합니다. 이는 특정 행동이 항상 범죄라는 결론이 아니라, 사건의 쟁점을 혼동하지 않기 위한 구분입니다.</p>
-<h2 id="section-3">03. 모든 이견이나 질문이 곧바로 방해죄가 되는 것은 아닙니다</h2>
-<p>처벌의 전제가 되는 제14조제5항은 <strong>누구든지 정당한 사유 없이 제2항에 따른 사법경찰관리의 현장조사를 거부하는 등 업무 수행을 방해해서는 안 된다는 금지 규정</strong>입니다. 이를 ‘조사받는 사람은 경찰의 모든 요구에 따라야 한다’는 포괄적인 협조의무로 확대하여 설명해서는 안 됩니다.<sup><a aria-label="Source 4" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments#source-4">[4]</a></sup></p>
-<p>제14조제2항은 현장에 출동한 사법경찰관리가 피해자 보호를 위하여 신고된 현장 또는 관련 장소에 출입하여 관계인에게 조사·질문하는 절차를 규정합니다. 제16조제2항제1호의 새 벌칙은 이 법정 현장조사를 정당한 사유 없이 거부하는 등 방해한 행위와 연결됩니다. 따라서 어떤 법적 근거와 범위에서 이루어진 현장조사인지부터 확인해야 합니다.<sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments#source-2">[2]</a></sup><sup><a aria-label="Source 4" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments#source-4">[4]</a></sup></p>
-<p>법이 <strong>‘정당한 사유 없이’</strong>라는 요건을 두고 있으므로, 단순히 경찰과 의견이 다르거나 설명을 요구했다는 사정만으로 처벌 대상이라고 단정할 수 없습니다. 반대로 본래 신고내용을 부인한다는 이유만으로 현장조사 방해가 모두 정당화되는 것도 아닙니다.<sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments#source-2">[2]</a></sup><sup><a aria-label="Source 4" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments#source-4">[4]</a></sup></p>
-<p>실무적으로는 구체적인 조사 범위와 절차, 요청 내용, 실제로 한 말과 행동, 거부·제한의 이유 및 당시 사정을 함께 정리하여 판단할 필요가 있습니다. 이는 개별 사안의 검토 방향이며, 특정 사유가 언제나 정당한 사유가 된다거나 이미 확립된 판례상 판단기준이라는 의미는 아닙니다.</p>
-<p>현장에서 설명이 필요하다면 담당자의 소속과 요청 취지를 확인하고, 어려운 사정을 구체적으로 전달하며, 필요한 법률조력을 구하는 방식으로 대응하는 편이 좋습니다. 이 과정과 물리적 방해·위협은 구분해야 하며, 이번 개정이 모든 자료의 무제한 제출이나 모든 질문에 대한 답변의무를 새로 만든 것으로 보아서는 안 됩니다.</p>
-<h2 id="section-4">04. 처벌 기준은 ‘신고일’만으로 정하지 않습니다</h2>
-<p>부칙은 시행 전 제14조제5항 위반행위에 과태료를 적용할 때에는 종전 규정을 따르도록 명시합니다. 따라서 과거의 방해행위를 시행 후에 조사하거나 처리한다고 해서 일률적으로 새 형사처벌 규정을 적용하는 것은 아닙니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments#source-1">[1]</a></sup></p>
-<aside class="ni-callout"><strong>현장조사 방해행위가 언제 있었는지 확인합니다</strong><p>스토킹 신고가 접수된 날과 문제 되는 방해행위가 발생한 날은 다를 수 있습니다. 이번 개정의 적용을 검토할 때에는 방해행위의 구체적인 일시를 따로 확인해야 합니다. 시행 전후에 여러 행위가 있었다면 각 행위를 구분하여 검토할 필요가 있습니다.</p></aside>
-<p>기록을 정리할 때에는 신고 시점, 현장 출동 시점, 담당자의 요청, 문제 된 대응, 후속 조치가 각각 언제 있었는지 나누어 적는 것이 좋습니다. 사건 전체에 날짜 하나만 붙이면 적용법 검토가 흐려질 수 있습니다.</p>
-<h2 id="section-5">05. 피해자와 신고자는 위험 상황과 현장 경과를 구분해 전달합니다</h2>
-<p>다음은 개정 조항을 전제로 한 실무적 기록·소통 방안입니다. 법령이 정한 필수 신고서식이나 피해자의 추가 의무를 뜻하지 않습니다.</p>
-<p>당장 위험이 있는 상황에서는 기록을 완벽하게 남기는 것보다 안전 확보와 경찰의 도움을 받는 일이 우선입니다. 위험을 감수하면서 상대방을 직접 제지하거나 촬영을 계속할 필요는 없습니다.</p>
-<p>가능한 범위에서는 신고된 행위와 현장조사 방해 정황을 나누어 설명하는 편이 좋습니다. 메시지·통화내역·기존 영상 등 이미 가지고 있는 자료는 원본을 보존하고, 직접 본 내용과 다른 사람에게 들은 내용을 구별하여 적을 수 있습니다.</p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">정리 영역</th><th scope="col">기록할 수 있는 내용</th></tr></thead><tbody><tr><td>본래 신고 내용</td><td>언제, 어디서, 누가 어떤 행동을 했는지</td></tr><tr><td>조사 현장</td><td>담당자의 요청과 당시 주변 상황</td></tr><tr><td>문제 된 대응</td><td>실제 말이나 행동, 행위자와 시간</td></tr><tr><td>확인 가능한 자료</td><td>기존 메시지·영상·목격자 등</td></tr><tr><td>현재의 위험</td><td>접촉·위협의 지속 여부와 필요한 도움</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>새 벌칙이 마련되었다고 해서 피해자 보호가 신고만으로 모두 완료된다고 생각해서는 안 됩니다. 현재 위험과 필요한 지원을 담당자에게 구체적으로 전달하는 과정은 별도로 필요합니다.</p>
-<h2 id="section-6">06. 사업장에서는 연락체계와 실제 현장 대응을 점검합니다</h2>
-<p>사업장이나 관리시설에서 신고 관련 현장 대응이 이루어지는 경우를 대비해, 경비·안내·인사 담당자가 누구에게 연락하고 어떤 절차로 협조 범위를 확인할지 정리해 두는 것이 좋습니다. 이는 이번 개정이 모든 기업에 동일한 매뉴얼 작성 의무를 신설했다는 뜻은 아닙니다.</p>
-<p>‘담당자가 올 때까지 무조건 거부한다’는 식의 일률적 대응보다, 현장 담당자가 소속·요청 취지를 확인하고 책임자와 신속하게 연결할 수 있는 구조가 실무적으로 적절합니다. 실제 제공하거나 보존한 자료의 종류, 요청자, 처리 시점도 기록할 수 있습니다.</p>
-<p>피해나 신고 사실을 조직 전체에 공유하는 방식은 피하고, 필요한 대응과 관련된 사람에게 필요한 정보가 전달되도록 범위를 검토하는 것이 좋습니다. 신고자나 피해자에 대한 불이익조치 문제 역시 조사 협조 문제와 구분하여 살펴야 합니다. <strong>불이익조치에 관한 기존 제16조제1항의 벌칙은 이번에 신설된 현장조사 방해 벌칙과 별개</strong>입니다.<sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments#source-2">[2]</a></sup></p>
-<h2 id="section-7">07. LAW NOAH Analysis — 형사처벌 전환에 맞추어 사실관계를 분리합니다</h2>
-<h3 id="section-7-1">1) 본래 사건과 현장 대응을 한 문장으로 설명하지 않습니다</h3>
-<p>“신고가 잘못되었으므로 협조하지 않았다” 또는 “신고가 있었으므로 모든 거부가 위법하다”는 식의 설명은 모두 필요한 검토를 생략합니다. 신고내용의 진위, 조사 범위, 실제 대응, 정당한 이유를 각각 확인해야 합니다.</p>
-<h3 id="section-7-2">2) 처벌 수위보다 구체적 요청과 행동이 먼저입니다</h3>
-<p>법정형을 확인하는 것만으로 사건 평가가 끝나지 않습니다. 누구의 어떤 요청에 누가 어떻게 대응했는지를 기록해야 어떤 법적 문제가 있는지 검토할 수 있습니다.</p>
-<h3 id="section-7-3">3) 현장 대응과 사후 기록을 연결합니다</h3>
-<p>안전 확보와 적절한 협조를 우선하면서, 가능한 범위에서 시간·요청·응답을 기록하는 방식이 필요합니다. 사업장에서는 담당자 개인에게 판단을 모두 떠넘기지 않도록 연락체계와 역할을 정리하는 것이 좋습니다.</p>
-<h2 id="section-8">08. 현장조사 대응 체크리스트</h2>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">점검 영역</th><th scope="col">주요 확인사항</th></tr></thead><tbody><tr><td>법률 구분</td><td>이번 글의 대상이 스토킹방지법상 현장조사 방해 조항임을 이해했는지</td></tr><tr><td>행위 시점</td><td>문제 되는 방해행위가 2026년 8월 13일 전인지 후인지</td></tr><tr><td>사실관계</td><td>담당자의 요청과 실제 대응을 구체적으로 확인했는지</td></tr><tr><td>이유·절차</td><td>조사 범위와 정당한 사유에 관한 자료가 있는지</td></tr><tr><td>안전</td><td>현재 위험과 필요한 도움을 별도로 전달했는지</td></tr><tr><td>자료</td><td>기존 자료를 보존하고 추측과 직접 경험을 구분했는지</td></tr><tr><td>사업장</td><td>현장 담당자와 책임자의 연락체계가 작동하는지</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>이번 개정은 <strong>현장조사 방해가 과태료 문제에 그치지 않고 형사책임으로 이어질 수 있음을 명확히 한 변화</strong>입니다. 다만 적용 여부는 법정형의 숫자만이 아니라, 구체적인 조사와 행위, 정당한 사유 및 시행 시점을 함께 검토하여 판단해야 합니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments#source-2">[2]</a></sup></p><section class="ni-sources" id="sources"><h2>근거자료</h2><ol><li id="source-1"><a href="https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=014392&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 스토킹방지 및 피해자보호 등에 관한 법률 일부개정법률 제21628호(2026. 5. 12.; 8. 13. 시행) 및 부칙 ↗</a></li><li id="source-2"><a href="https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1029565511" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 스토킹방지 및 피해자보호 등에 관한 법률 제16조(벌칙) ↗</a></li><li id="source-3"><a href="https://opinion.lawmaking.go.kr/gcom/ogLmPp/87058" rel="noopener noreferrer" target="_blank">국민참여입법센터 — 스토킹방지법 시행령 일부개정령안 입법예고(2026. 6. 9.) 중 모법 개정에 관한 설명 ↗</a></li><li id="source-4"><a href="https://law.go.kr/lsInfoP.do?lsiSeq=285901&amp;viewCls=lsRvsDocInfoR" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 스토킹방지 및 피해자보호 등에 관한 법률 제14조(현장조사), 특히 제2항·제5항 ↗</a></li></ol></section><div class="ni-editor-note"><p>이 글은 2026년 9월 17일 확인한 법령과 공식 안내를 기준으로 작성되었습니다. 이후 개정 또는 실무 변경 여부를 별도로 확인해야 합니다.</p><p>이 콘텐츠는 일반적인 법률정보이며 개별 사건에 대한 법률자문이 아닙니다. 적용 법령과 구체적인 사실관계에 따라 판단이 달라질 수 있습니다.</p></div><div class="ni-article-bottom"><a href="https://lawnoah.com/note">← 인사이트 목록으로</a><a href="https://lawnoah.com/contact">법률상담 문의 →</a></div>]]></description>
-<content:encoded><![CDATA[<p><img src="https://lawnoah.com/assets/hero-profile.jpg" alt="2026년 스토킹방지법 개정 — 현장조사 방해가 형사처벌 대상으로 바뀌었습니다"/></p><aside class="ni-keypoints"><h2>핵심 요약</h2><ul><li>현장조사 방해 관련 새 벌칙은 2026년 8월 13일부터 시행되었습니다.</li><li>정당한 사유 없는 법정 현장조사 방해는 1년 이하 징역 또는 1천만원 이하 벌금의 대상입니다.</li><li>시행 전 위반행위에 관한 과태료는 부칙에 따라 종전 규정을 적용합니다.</li><li>신고내용, 조사 범위, 실제 대응과 정당한 사유를 각각 구분하여 확인해야 합니다.</li></ul></aside><h2 id="section-1">01. 현장조사 방해에 대한 제재가 과태료에서 형사처벌로 바뀌었습니다</h2>
-<p>2026년 8월 13일부터 개정 「스토킹방지 및 피해자보호 등에 관한 법률」이 시행되었습니다. 핵심은 정당한 사유 없이 사법경찰관리의 현장조사를 거부하는 등 업무 수행을 방해한 행위에 대한 제재를 과태료에서 형사처벌로 전환한 것입니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments#source-2">[2]</a></sup></p>
-<p>개정 제16조제2항제1호는 제14조제5항을 위반한 해당 행위에 대해 <strong>1년 이하의 징역 또는 1천만원 이하의 벌금</strong>을 규정합니다. 종전 과태료 조항인 제18조는 삭제되었습니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments#source-2">[2]</a></sup></p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">구분</th><th scope="col">종전</th><th scope="col">2026년 8월 13일부터</th></tr></thead><tbody><tr><td>제재 방식</td><td>1천만원 이하 과태료</td><td>1년 이하 징역 또는 1천만원 이하 벌금</td></tr><tr><td>관련 조항</td><td>종전 제18조</td><td>제16조제2항제1호</td></tr><tr><td>핵심 확인사항</td><td>현장조사 방해 여부</td><td>방해행위, 정당한 사유, 해당 법정 요건을 형사절차에서 검토</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>금액의 상한만 보면 비슷해 보일 수 있지만, <strong>과태료와 형사상 벌금은 같은 제재가 아닙니다.</strong> 이번 개정을 단순히 ‘과태료 액수가 올라갔다’고 설명하는 것은 정확하지 않습니다.<sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments#source-3">[3]</a></sup></p>
-<h2 id="section-2">02. 스토킹 자체에 대한 처벌과 현장조사 방해를 구별해야 합니다</h2>
-<p>이 글이 다루는 개정은 「스토킹방지 및 피해자보호 등에 관한 법률」의 현장조사 방해 관련 조항입니다. 이를 스토킹 범죄 자체의 모든 처벌이나 보호조치가 8월 13일에 일괄 변경되었다는 의미로 확대해서는 안 됩니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments#source-1">[1]</a></sup></p>
-<p>실무적으로는 적어도 <strong>신고된 스토킹 관련 행위와 현장조사 과정에서의 별도 행위</strong>를 나누어 기록할 필요가 있습니다. 앞의 사건에 대해 어떤 입장을 가지고 있는지와, 뒤의 현장에서 누가 어떤 요청에 어떻게 대응했는지는 서로 다른 사실 문제입니다.</p>
-<p>예를 들어 본래 신고내용을 부인한다는 사정과 조사 현장에서 물리적으로 통행을 막았다는 주장은 각각 검토해야 합니다. 이는 특정 행동이 항상 범죄라는 결론이 아니라, 사건의 쟁점을 혼동하지 않기 위한 구분입니다.</p>
-<h2 id="section-3">03. 모든 이견이나 질문이 곧바로 방해죄가 되는 것은 아닙니다</h2>
-<p>처벌의 전제가 되는 제14조제5항은 <strong>누구든지 정당한 사유 없이 제2항에 따른 사법경찰관리의 현장조사를 거부하는 등 업무 수행을 방해해서는 안 된다는 금지 규정</strong>입니다. 이를 ‘조사받는 사람은 경찰의 모든 요구에 따라야 한다’는 포괄적인 협조의무로 확대하여 설명해서는 안 됩니다.<sup><a aria-label="Source 4" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments#source-4">[4]</a></sup></p>
-<p>제14조제2항은 현장에 출동한 사법경찰관리가 피해자 보호를 위하여 신고된 현장 또는 관련 장소에 출입하여 관계인에게 조사·질문하는 절차를 규정합니다. 제16조제2항제1호의 새 벌칙은 이 법정 현장조사를 정당한 사유 없이 거부하는 등 방해한 행위와 연결됩니다. 따라서 어떤 법적 근거와 범위에서 이루어진 현장조사인지부터 확인해야 합니다.<sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments#source-2">[2]</a></sup><sup><a aria-label="Source 4" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments#source-4">[4]</a></sup></p>
-<p>법이 <strong>‘정당한 사유 없이’</strong>라는 요건을 두고 있으므로, 단순히 경찰과 의견이 다르거나 설명을 요구했다는 사정만으로 처벌 대상이라고 단정할 수 없습니다. 반대로 본래 신고내용을 부인한다는 이유만으로 현장조사 방해가 모두 정당화되는 것도 아닙니다.<sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments#source-2">[2]</a></sup><sup><a aria-label="Source 4" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments#source-4">[4]</a></sup></p>
-<p>실무적으로는 구체적인 조사 범위와 절차, 요청 내용, 실제로 한 말과 행동, 거부·제한의 이유 및 당시 사정을 함께 정리하여 판단할 필요가 있습니다. 이는 개별 사안의 검토 방향이며, 특정 사유가 언제나 정당한 사유가 된다거나 이미 확립된 판례상 판단기준이라는 의미는 아닙니다.</p>
-<p>현장에서 설명이 필요하다면 담당자의 소속과 요청 취지를 확인하고, 어려운 사정을 구체적으로 전달하며, 필요한 법률조력을 구하는 방식으로 대응하는 편이 좋습니다. 이 과정과 물리적 방해·위협은 구분해야 하며, 이번 개정이 모든 자료의 무제한 제출이나 모든 질문에 대한 답변의무를 새로 만든 것으로 보아서는 안 됩니다.</p>
-<h2 id="section-4">04. 처벌 기준은 ‘신고일’만으로 정하지 않습니다</h2>
-<p>부칙은 시행 전 제14조제5항 위반행위에 과태료를 적용할 때에는 종전 규정을 따르도록 명시합니다. 따라서 과거의 방해행위를 시행 후에 조사하거나 처리한다고 해서 일률적으로 새 형사처벌 규정을 적용하는 것은 아닙니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments#source-1">[1]</a></sup></p>
-<aside class="ni-callout"><strong>현장조사 방해행위가 언제 있었는지 확인합니다</strong><p>스토킹 신고가 접수된 날과 문제 되는 방해행위가 발생한 날은 다를 수 있습니다. 이번 개정의 적용을 검토할 때에는 방해행위의 구체적인 일시를 따로 확인해야 합니다. 시행 전후에 여러 행위가 있었다면 각 행위를 구분하여 검토할 필요가 있습니다.</p></aside>
-<p>기록을 정리할 때에는 신고 시점, 현장 출동 시점, 담당자의 요청, 문제 된 대응, 후속 조치가 각각 언제 있었는지 나누어 적는 것이 좋습니다. 사건 전체에 날짜 하나만 붙이면 적용법 검토가 흐려질 수 있습니다.</p>
-<h2 id="section-5">05. 피해자와 신고자는 위험 상황과 현장 경과를 구분해 전달합니다</h2>
-<p>다음은 개정 조항을 전제로 한 실무적 기록·소통 방안입니다. 법령이 정한 필수 신고서식이나 피해자의 추가 의무를 뜻하지 않습니다.</p>
-<p>당장 위험이 있는 상황에서는 기록을 완벽하게 남기는 것보다 안전 확보와 경찰의 도움을 받는 일이 우선입니다. 위험을 감수하면서 상대방을 직접 제지하거나 촬영을 계속할 필요는 없습니다.</p>
-<p>가능한 범위에서는 신고된 행위와 현장조사 방해 정황을 나누어 설명하는 편이 좋습니다. 메시지·통화내역·기존 영상 등 이미 가지고 있는 자료는 원본을 보존하고, 직접 본 내용과 다른 사람에게 들은 내용을 구별하여 적을 수 있습니다.</p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">정리 영역</th><th scope="col">기록할 수 있는 내용</th></tr></thead><tbody><tr><td>본래 신고 내용</td><td>언제, 어디서, 누가 어떤 행동을 했는지</td></tr><tr><td>조사 현장</td><td>담당자의 요청과 당시 주변 상황</td></tr><tr><td>문제 된 대응</td><td>실제 말이나 행동, 행위자와 시간</td></tr><tr><td>확인 가능한 자료</td><td>기존 메시지·영상·목격자 등</td></tr><tr><td>현재의 위험</td><td>접촉·위협의 지속 여부와 필요한 도움</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>새 벌칙이 마련되었다고 해서 피해자 보호가 신고만으로 모두 완료된다고 생각해서는 안 됩니다. 현재 위험과 필요한 지원을 담당자에게 구체적으로 전달하는 과정은 별도로 필요합니다.</p>
-<h2 id="section-6">06. 사업장에서는 연락체계와 실제 현장 대응을 점검합니다</h2>
-<p>사업장이나 관리시설에서 신고 관련 현장 대응이 이루어지는 경우를 대비해, 경비·안내·인사 담당자가 누구에게 연락하고 어떤 절차로 협조 범위를 확인할지 정리해 두는 것이 좋습니다. 이는 이번 개정이 모든 기업에 동일한 매뉴얼 작성 의무를 신설했다는 뜻은 아닙니다.</p>
-<p>‘담당자가 올 때까지 무조건 거부한다’는 식의 일률적 대응보다, 현장 담당자가 소속·요청 취지를 확인하고 책임자와 신속하게 연결할 수 있는 구조가 실무적으로 적절합니다. 실제 제공하거나 보존한 자료의 종류, 요청자, 처리 시점도 기록할 수 있습니다.</p>
-<p>피해나 신고 사실을 조직 전체에 공유하는 방식은 피하고, 필요한 대응과 관련된 사람에게 필요한 정보가 전달되도록 범위를 검토하는 것이 좋습니다. 신고자나 피해자에 대한 불이익조치 문제 역시 조사 협조 문제와 구분하여 살펴야 합니다. <strong>불이익조치에 관한 기존 제16조제1항의 벌칙은 이번에 신설된 현장조사 방해 벌칙과 별개</strong>입니다.<sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments#source-2">[2]</a></sup></p>
-<h2 id="section-7">07. LAW NOAH Analysis — 형사처벌 전환에 맞추어 사실관계를 분리합니다</h2>
-<h3 id="section-7-1">1) 본래 사건과 현장 대응을 한 문장으로 설명하지 않습니다</h3>
-<p>“신고가 잘못되었으므로 협조하지 않았다” 또는 “신고가 있었으므로 모든 거부가 위법하다”는 식의 설명은 모두 필요한 검토를 생략합니다. 신고내용의 진위, 조사 범위, 실제 대응, 정당한 이유를 각각 확인해야 합니다.</p>
-<h3 id="section-7-2">2) 처벌 수위보다 구체적 요청과 행동이 먼저입니다</h3>
-<p>법정형을 확인하는 것만으로 사건 평가가 끝나지 않습니다. 누구의 어떤 요청에 누가 어떻게 대응했는지를 기록해야 어떤 법적 문제가 있는지 검토할 수 있습니다.</p>
-<h3 id="section-7-3">3) 현장 대응과 사후 기록을 연결합니다</h3>
-<p>안전 확보와 적절한 협조를 우선하면서, 가능한 범위에서 시간·요청·응답을 기록하는 방식이 필요합니다. 사업장에서는 담당자 개인에게 판단을 모두 떠넘기지 않도록 연락체계와 역할을 정리하는 것이 좋습니다.</p>
-<h2 id="section-8">08. 현장조사 대응 체크리스트</h2>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">점검 영역</th><th scope="col">주요 확인사항</th></tr></thead><tbody><tr><td>법률 구분</td><td>이번 글의 대상이 스토킹방지법상 현장조사 방해 조항임을 이해했는지</td></tr><tr><td>행위 시점</td><td>문제 되는 방해행위가 2026년 8월 13일 전인지 후인지</td></tr><tr><td>사실관계</td><td>담당자의 요청과 실제 대응을 구체적으로 확인했는지</td></tr><tr><td>이유·절차</td><td>조사 범위와 정당한 사유에 관한 자료가 있는지</td></tr><tr><td>안전</td><td>현재 위험과 필요한 도움을 별도로 전달했는지</td></tr><tr><td>자료</td><td>기존 자료를 보존하고 추측과 직접 경험을 구분했는지</td></tr><tr><td>사업장</td><td>현장 담당자와 책임자의 연락체계가 작동하는지</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>이번 개정은 <strong>현장조사 방해가 과태료 문제에 그치지 않고 형사책임으로 이어질 수 있음을 명확히 한 변화</strong>입니다. 다만 적용 여부는 법정형의 숫자만이 아니라, 구체적인 조사와 행위, 정당한 사유 및 시행 시점을 함께 검토하여 판단해야 합니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments#source-2">[2]</a></sup></p><section class="ni-sources" id="sources"><h2>근거자료</h2><ol><li id="source-1"><a href="https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=014392&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 스토킹방지 및 피해자보호 등에 관한 법률 일부개정법률 제21628호(2026. 5. 12.; 8. 13. 시행) 및 부칙 ↗</a></li><li id="source-2"><a href="https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1029565511" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 스토킹방지 및 피해자보호 등에 관한 법률 제16조(벌칙) ↗</a></li><li id="source-3"><a href="https://opinion.lawmaking.go.kr/gcom/ogLmPp/87058" rel="noopener noreferrer" target="_blank">국민참여입법센터 — 스토킹방지법 시행령 일부개정령안 입법예고(2026. 6. 9.) 중 모법 개정에 관한 설명 ↗</a></li><li id="source-4"><a href="https://law.go.kr/lsInfoP.do?lsiSeq=285901&amp;viewCls=lsRvsDocInfoR" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 스토킹방지 및 피해자보호 등에 관한 법률 제14조(현장조사), 특히 제2항·제5항 ↗</a></li></ol></section><div class="ni-editor-note"><p>이 글은 2026년 9월 17일 확인한 법령과 공식 안내를 기준으로 작성되었습니다. 이후 개정 또는 실무 변경 여부를 별도로 확인해야 합니다.</p><p>이 콘텐츠는 일반적인 법률정보이며 개별 사건에 대한 법률자문이 아닙니다. 적용 법령과 구체적인 사실관계에 따라 판단이 달라질 수 있습니다.</p></div><div class="ni-article-bottom"><a href="https://lawnoah.com/note">← 인사이트 목록으로</a><a href="https://lawnoah.com/contact">법률상담 문의 →</a></div>]]></content:encoded>
-<media:content url="https://lawnoah.com/assets/hero-profile.jpg" medium="image" type="image/jpeg"/>
-<media:thumbnail url="https://lawnoah.com/assets/hero-profile.jpg"/>
-<media:title>2026년 스토킹방지법 개정 — 현장조사 방해가 형사처벌 대상으로 바뀌었습니다</media:title>
 </item>
 </channel>
 </rss>
