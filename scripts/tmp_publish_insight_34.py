@@ -11,9 +11,9 @@ EN_HREF = f"/en/insights/{SLUG}"
 PAGE_SIZE = 4
 
 KO_CARD = f'''<a class="ni-card" href="{KO_HREF}"><div class="ni-card-meta"><span>기업·거래</span><span>2026-12-16</span></div><h3>대법원 전원합의체 판례 변경 — 채권 가압류 후 합의해제·합의해지의 대항력</h3><p>압류·가압류 후 합의해제로 채권 소멸을 주장할 수 없다는 판례 변경과 세 가지 예외, 제3채무자의 대응을 정리합니다.</p><div class="ni-card-footer"><span>리포트 읽기 →</span><span class="ni-card-number">01</span></div></a>'''
-EN_CARD = f'''<a class="ni-card" href="{EN_HREF}"><div class="ni-card-meta"><span>Corporate &amp; Transactions</span><span>2026-12-16</span></div><h3>Korean Supreme Court En Banc Change — Mutual Rescission or Termination After Attachment</h3><p>The Court reversed the rule on post-attachment mutual rescission and identified three exceptions and practical responses for third-party debtors.</p><div class="ni-card-footer"><span>Read report →</span><span class="ni-card-number">01</span></div></a>'''
+EN_CARD = f'''<a class="ni-card" href="{EN_HREF}"><div class="ni-card-meta"><span>Corporate &amp; Commercial</span><span>2026-12-16</span></div><h3>Korean Supreme Court En Banc Change — Mutual Rescission or Termination After Attachment</h3><p>The Court reversed the rule on post-attachment mutual rescission and identified three exceptions and practical responses for third-party debtors.</p><div class="ni-card-footer"><span>Read report →</span><span class="ni-card-number">01</span></div></a>'''
 KO_HOME = f'''<a class="home-insight-item" href="{KO_HREF}"><div class="home-insight-meta"><span>기업·거래</span><span>2026.12.16</span></div><div><h3>대법원 전원합의체 — 가압류 후 합의해제 판례 변경</h3><p>사후 합의의 대항력, 세 가지 예외와 제3채무자의 대응을 정리합니다.</p></div><span class="arrow">→</span></a>'''
-EN_HOME = f'''<a class="home-insight-item" href="{EN_HREF}"><div class="home-insight-meta"><span>Corporate &amp; Transactions</span><span>2026.12.16</span></div><div><h3>Supreme Court En Banc — Mutual Rescission After Attachment</h3><p>The new opposability rule, three exceptions and third-party debtor responses.</p></div><span class="arrow">→</span></a>'''
+EN_HOME = f'''<a class="home-insight-item" href="{EN_HREF}"><div class="home-insight-meta"><span>Corporate &amp; Commercial</span><span>2026.12.16</span></div><div><h3>Supreme Court En Banc — Mutual Rescission After Attachment</h3><p>The new opposability rule, three exceptions and third-party debtor responses.</p></div><span class="arrow">→</span></a>'''
 
 CARD_RE = re.compile(r'<a class="ni-card" href="[^"]+">.*?</a>', re.S)
 HOME_RE = re.compile(r'<a class="home-insight-item" href="[^"]+">.*?</a>', re.S)
@@ -82,7 +82,7 @@ def replace_page(text: str, cards: list[str], prefix: str, page: int, total_page
         raise RuntimeError(f"Could not replace page {page} for prefix {prefix}")
     if prefix:
         text, count = re.subn(
-            r'(<div class="ni-list-head"><h2>All Insights</h2><p>)\d+ reports(</p>)',
+            r'(<div class="ni-list-head"><h2>All insights</h2><p>)\d+ reports(</p>)',
             rf'\g<1>{total} reports\2', text, count=1,
         )
     else:
@@ -152,7 +152,7 @@ def update_topic(path: str, new_card: str, new_href: str, english: bool) -> None
     text = text[: match.start()] + match.group(1) + "".join(cards) + match.group(3) + text[match.end() :]
     if english:
         text, count = re.subn(
-            r'(<div class="ni-list-head"><h2>Corporate &amp; Transactions</h2><p>)\d+ reports(</p>)',
+            r'(<div class="ni-list-head"><h2>Corporate &amp; Commercial</h2><p>)\d+ reports(</p>)',
             rf'\g<1>{len(cards)} reports\2', text, count=1,
         )
     else:
