@@ -3,7 +3,7 @@ name: Generate Insight 34 indexes
 on:
   push:
     branches:
-      - publish-insight-34-attachment-mutual-rescission
+      - main
     paths:
       - .github/workflows/tmp-publish-insight-34.yml
       - scripts/tmp_publish_insight_34.py
@@ -17,10 +17,11 @@ jobs:
   generate:
     if: ${{ !contains(github.event.head_commit.message, '[publish-34-generated]') }}
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: publish-insight-34-attachment-mutual-rescission
+          ref: main
           fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
@@ -39,4 +40,6 @@ jobs:
           git config user.email '291188556+lawoffice-noah@users.noreply.github.com'
           git add -A
           git commit -m '[publish-34-generated] Update Insight indexes and remove temporary generator'
-          git push origin HEAD:publish-insight-34-attachment-mutual-rescission
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
