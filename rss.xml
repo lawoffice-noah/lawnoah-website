@@ -6,12 +6,199 @@
 <description>법률사무소 노아가 법률·제도 변화와 실무적 의미를 분석합니다.</description>
 <language>ko-KR</language>
 <atom:link href="https://lawnoah.com/rss.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 15 Dec 2026 09:00:00 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 09:00:00 +0900</lastBuildDate>
 <image>
 <url>https://lawnoah.com/assets/logo-burgundy-horizontal.png</url>
 <title>법률사무소 노아 인사이트</title>
 <link>https://lawnoah.com/note</link>
 </image>
+<item>
+<title>대법원 전원합의체 판례 변경 — 채권 가압류 후 합의해제·합의해지의 대항력</title>
+<link>https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission</link>
+<guid isPermaLink="true">https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission</guid>
+<pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
+<dc:date>2026-12-16T09:00:00+09:00</dc:date>
+<dc:creator>김보경</dc:creator>
+<dc:publisher>법률사무소 노아</dc:publisher>
+<category>기업·거래</category>
+<description><![CDATA[<p><img src="https://lawnoah.com/assets/lawnoah-insights-editorial.webp" alt="대법원 전원합의체 판례 변경 — 채권 가압류 후 합의해제·합의해지의 대항력"/></p><aside class="ni-keypoints"><h2>핵심 요약</h2><ul><li>압류·가압류 후의 합의해제·합의해지로는 원칙적으로 채권 소멸을 채권자에게 대항할 수 없습니다.</li><li>계약 당사자 사이에서 합의 자체는 유효할 수 있습니다.</li><li>별도 계약 소멸사유, 계속적 계약의 장래 지분적 권리, 현저히 부당한 특별사정은 예외가 될 수 있습니다.</li><li>예외사유는 합의로 대항하려는 사람이 증명해야 합니다.</li><li>가압류만으로 즉시 추심할 수는 없고 본압류·추심명령 등의 단계가 필요합니다.</li></ul></aside>
+<p>채권에 가압류나 압류가 들어온 뒤 계약 당사자들이 원래 계약을 합의해제하면, 제3채무자는 “계약이 없어졌으니 압류된 채권도 사라졌다”고 주장할 수 있을까요.</p>
+<p>대법원은 2001년부터 특별한 사정이 없는 한 그러한 주장을 허용해 왔습니다. 그러나 2026년 9월 29일 전원합의체는 약 25년간 유지된 원칙을 반대로 변경했습니다.<sup><a aria-label="출처 1" href="https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission#source-1">[1]</a></sup><sup><a aria-label="출처 2" href="https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission#source-2">[2]</a></sup></p>
+<blockquote><p><strong>압류나 가압류의 효력이 발생한 뒤 이루어진 합의해제·합의해지로는 원칙적으로 피압류채권의 소멸을 압류·가압류채권자에게 대항할 수 없습니다.</strong></p></blockquote>
+<p>합의 자체가 무효가 되는 것은 아닙니다. 계약 당사자 사이에서는 계약관계가 종료될 수 있지만, 그 사후 합의에 참여하지 않은 채권자의 집행상 지위까지 없앨 수 없다는 의미입니다. 이 판결은 관여 대법관의 일치된 의견으로 선고됐고, 주심은 권영준 대법관이었습니다.<sup><a aria-label="출처 1" href="https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission#source-1">[1]</a></sup></p>
+<h2 id="section-1">01. 채권 가압류는 어떤 구조입니까</h2>
+<p>채무자가 제3자에게 받을 매매대금·공사대금·용역대금·보증금반환채권·사업양도대금 등을 보유한다면, 채권자는 그 채권 자체를 가압류할 수 있습니다.</p>
+<blockquote><p>A 채권자 → B 채무자 → C 제3채무자<br/>A는 B가 C에게 받을 채권을 가압류할 수 있습니다.</p></blockquote>
+<p>금전채권을 압류할 때 법원은 제3채무자에게 채무자에 대한 지급을 금지하고, 채무자에게는 피압류채권의 처분과 영수를 금지합니다. 압류명령은 제3채무자에게 송달될 때 효력이 발생하며 가압류에도 강제집행 규정이 준용됩니다.<sup><a aria-label="출처 5" href="https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission#source-5">[5]</a></sup></p>
+<p>다만 채무자가 피압류채권을 양도하거나 면제한 행위가 모든 관계에서 절대적으로 무효가 되는 것은 아닙니다. 압류의 효력이 미치는 범위에서 그 처분으로 압류채권자에게 대항할 수 없다는 상대적 효력이 발생합니다.</p>
+<h2 id="section-2">02. 이번 사건에서는 무슨 일이 있었습니까</h2>
+<p>채무자 회사는 바이오가스 발전사업을 제3채무자 회사에 양도하고 총 양도대금을 8억 5천만원으로 정했습니다. 원고 채권자는 2020년 6월 사업양도대금채권 중 3억 5천만원을 가압류했고, 같은 해 10월 두 회사는 사업양도계약 등을 합의해제했습니다. 11월에는 가압류를 본압류로 이전하는 압류·추심명령이 내려졌습니다.<sup><a aria-label="출처 1" href="https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission#source-1">[1]</a></sup><sup><a aria-label="출처 3" href="https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission#source-3">[3]</a></sup></p>
+<p>제3채무자는 “사업양도계약이 합의해제돼 양도대금채권도 소멸했다”고 항변했고, 원심은 종전 판례에 따라 원고 청구를 기각했습니다.</p>
+<p>전원합의체는 종전 판례를 변경하고, 새 법리에서 인정되는 예외사유가 있는지를 원심이 심리하지 않았다는 이유로 원심판결을 파기해 울산지방법원에 환송했습니다. <strong>대법원이 예외가 없다고 확정하거나 제3채무자의 최종 지급책임을 확정한 것은 아닙니다.</strong></p>
+<h2 id="section-3">03. 종전 판례는 합의해제로 대항할 수 있다는 입장이었습니다</h2>
+<p>종전 판례는 압류·가압류의 효력이 피압류채권 자체에는 미치지만, 그 발생원인인 기본계약에까지 당연히 미치는 것은 아니라고 봤습니다.</p>
+<div aria-label="종전 판례" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="종전 판례"><thead><tr><th>구분</th><th>내용</th></tr></thead><tbody><tr><td>원칙</td><td>압류·가압류 후 합의해제로 대항 가능</td></tr><tr><td>예외</td><td>합리적 이유 없이 채권 소멸만을 목적으로 한 합의</td></tr><tr><td>주요 쟁점</td><td>합의해제에 합리적인 사업상 이유가 있었는지</td></tr><tr><td>대표 판례</td><td>대법원 2001. 6. 1. 선고 98다17930 판결</td></tr></tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<p>전원합의체는 98다17930 판결과 그 법리를 따른 2014다200619 판결 등을 새 법리에 배치되는 범위에서 변경했습니다.<sup><a aria-label="출처 4" href="https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission#source-4">[4]</a></sup></p>
+<h2 id="section-4">04. 전원합의체는 원칙과 예외를 뒤집었습니다</h2>
+<div aria-label="판례 변경 전후" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="판례 변경 전후"><thead><tr><th>구분</th><th>종전 판례</th><th>변경된 판례</th></tr></thead><tbody><tr><td>기본 원칙</td><td>합의해제로 대항 가능</td><td>합의해제로 대항 불가</td></tr><tr><td>예외 판단</td><td>합리적 이유가 있었는지</td><td>세 가지 예외사유가 있는지</td></tr><tr><td>판단 출발점</td><td>기본계약 변경의 자유</td><td>압류의 처분금지효</td></tr><tr><td>증명 부담</td><td>부당한 합의인지 문제</td><td>대항하려는 사람이 예외사유 증명</td></tr></tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<p>이제 “사업상 필요가 있었다”거나 “계약을 계속하는 것이 경제적으로 불리했다”는 사정만으로는 부족합니다. 별도 계약 소멸사유, 계속적 계약의 장래 지분적 권리 또는 대항력 부정이 현저히 부당한 특별사정 중 어느 예외가 문제되는지를 특정해야 합니다.</p>
+<h2 id="section-5">05. 대법원은 왜 판례를 변경했습니까</h2>
+<h3>합의해제는 압류 후 새로 체결하는 계약입니다</h3><p>법정해제·약정해제 등은 법률이나 원계약에 이미 존재하거나 유보된 종료권을 행사하는 것입니다. 반면 합의해제는 당사자들이 기존 계약을 없애기 위해 새로 체결하는 계약입니다.</p>
+<h3>사후 합의로 집행을 무력화할 위험이 있습니다</h3><p>압류 이후에도 당사자가 자유롭게 합의해제로 채권을 없앨 수 있다면, 채권자는 자신이 참여하지 않은 합의로 이미 확보한 집행상 지위를 잃게 됩니다.</p>
+<h3>다른 처분행위와 조화를 맞출 필요가 있습니다</h3><p>압류 후 채권면제·채권양도·계약인수 등은 압류채권자에게 대항하기 어렵습니다. 합의해제만 넓게 보호하는 종전 법리는 전체 판례체계와 조화되기 어려웠습니다.</p>
+<h3>위험은 합의를 선택한 제3채무자가 부담하는 것이 타당합니다</h3><p>압류채권자는 사후 합의에 참여하지 않지만 제3채무자는 압류 사실을 통지받고도 합의를 선택합니다. 대법원은 합의로 생긴 위험을 압류채권자보다 제3채무자가 부담하는 것이 타당하다고 봤습니다.<sup><a aria-label="출처 1" href="https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission#source-1">[1]</a></sup></p>
+<h2 id="section-6">06. 예외 1 — 별도의 계약관계 소멸사유가 이미 성립한 경우</h2>
+<p>첫 번째 예외는 계약관계를 소멸시킬 별도 사유의 요건을 갖췄지만, 당사자가 합의해제·합의해지 형식으로 정리한 경우입니다.</p>
+<ul><li>법률상 해제·해지사유</li><li>계약서상 약정해제·약정해지사유</li><li>해제조건의 성취</li><li>취소·철회 등 별도 소멸원인</li><li>그 밖에 계약관계를 소멸시킬 수 있는 실질적 사유</li></ul>
+<p>해제권을 실제로 행사했다고 주장한다면 필요한 최고·시정기간과 해제 의사표시를 확인해야 합니다. 반면 별도 종료사유의 요건은 갖췄으나 합의 형식만 취한 경우에는 별도의 일방적 해제통지를 일률적으로 요구할 수 없습니다. 핵심은 합의 당시 실질적인 별도 소멸사유가 성립했는지입니다.</p>
+<h2 id="section-7">07. 예외 2 — 계속적 계약에서 발생하는 장래의 지분적 권리</h2>
+<p>대표적인 예는 고용계약의 장래 급여채권, 임대차의 장래 차임채권, 계속적 용역·공급계약에서 향후 기간별로 발생할 대금입니다.</p>
+<div aria-label="장래 지분적 권리" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="장래 지분적 권리"><thead><tr><th>구분</th><th>판단</th></tr></thead><tbody><tr><td>압류 당시 이미 발생한 채권</td><td>처분금지효가 미침</td></tr><tr><td>이미 발생했으나 지급기만 남은 채권</td><td>장래 지분적 권리로 바뀌지 않음</td></tr><tr><td>합의해지 효력 발생 후 새로 생길 기간별 채권</td><td>예외 적용 가능성 검토</td></tr></tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<p>일회적 매매나 사업양도계약의 대금채권이 아직 확정되지 않았다는 이유만으로 이 예외에 해당하는 것은 아닙니다.</p>
+<h2 id="section-8">08. 예외 3 — 대항력 부정이 현저히 부당한 특별한 사정</h2>
+<p>계약의 성질, 피압류채권의 내용과 비중, 여러 계약이 하나의 복합거래를 이루는지, 계약 종료 경위, 계약 유지 부담과 채권자 보호 필요성을 종합합니다.</p>
+<p>압류된 채권의 비중이 작거나 사업상 손실이 생긴다는 사정 하나만으로는 부족합니다. 판결은 단순한 합리성이 아니라 대항력 부정이 <strong>현저히 부당한 특별한 사정</strong>을 요구합니다.</p>
+<h2 id="section-9">09. 예외사유는 대항하려는 사람이 증명해야 합니다</h2>
+<p>실무에서는 대부분 제3채무자가 증명책임을 부담합니다. 가압류 후 작성한 합의서만 있고, 합의 전의 계약 위반·조건성취·협의 경위를 뒷받침하는 자료가 없다면 예외를 증명하기 어렵습니다.</p>
+<div aria-label="예외별 증명자료" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="예외별 증명자료"><thead><tr><th>주장</th><th>주요 자료</th></tr></thead><tbody><tr><td>별도 계약 소멸사유</td><td>계약서, 채무불이행·조건성취 자료, 공문·이메일</td></tr><tr><td>장래 지분적 권리</td><td>계약기간, 급부·대금 발생구조, 종료 효력일</td></tr><tr><td>현저히 부당한 특별사정</td><td>거래 전체 구조, 채권 비중, 손익·위험자료</td></tr><tr><td>가압류 전 항변</td><td>변제·상계·하자·동시이행항변의 발생시점 자료</td></tr></tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<h2 id="section-10">10. 합의해제 자체가 무효가 되는 것은 아닙니다</h2>
+<p>계약 당사자는 압류·가압류 이후에도 합의해제하거나 합의해지할 수 있고, 그 합의는 당사자 사이에서 유효할 수 있습니다.</p>
+<div aria-label="합의의 효력" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="합의의 효력"><thead><tr><th>법률관계</th><th>효력</th></tr></thead><tbody><tr><td>채무자와 제3채무자 사이</td><td>유효할 수 있음</td></tr><tr><td>제3채무자와 압류채권자 사이</td><td>원칙적으로 채권 소멸을 주장할 수 없음</td></tr><tr><td>예외사유가 증명된 경우</td><td>압류채권자에게도 대항 가능</td></tr></tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<h2 id="section-11">11. 가압류 후 본압류 전의 합의해제에도 적용됩니다</h2>
+<p>이번 사건은 가압류 후 본압류·추심명령 전에 합의해제가 이루어진 사건입니다. 변경 법리는 이 경우에도 적용됩니다.</p>
+<blockquote><p><strong>다만 가압류만으로 제3채무자에게 돈을 청구하거나 추심할 수 있는 것은 아닙니다.</strong></p></blockquote>
+<p>가압류는 장래 강제집행을 위한 보전절차입니다. 실제 추심을 위해서는 집행권원을 얻고 가압류를 본압류로 이전하는 압류·추심명령 등을 받아야 합니다.<sup><a aria-label="출처 5" href="https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission#source-5">[5]</a></sup></p>
+<h2 id="section-12">12. 제3채무자는 지급·계약 종료·정산을 함께 검토해야 합니다</h2>
+<p>압류명령을 받으면 회계부서가 지급만 중단하고 계약부서가 별도로 계약해제·감액·정산을 진행하는 경우가 있습니다. 이번 판결 이후에는 법무·재무·계약·사업부서가 결정문 별지와 송달내역을 함께 검토해야 합니다.</p>
+<p>상계는 이번 판결의 세 가지 예외와 별도 법리에 따릅니다. 반대채권 취득시점과 양 채권의 변제기를 확인해야 하며, 압류 당시 상계적상 또는 변제기 선후가 핵심이 됩니다.<sup><a aria-label="출처 6" href="https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission#source-6">[6]</a></sup></p>
+<h2 id="section-13">13. 제3채무자의 반환청구권과 공탁</h2>
+<p>제3채무자가 압류채권자에게 기존 계약상 급부를 이행하면, 특별한 사정이 없는 한 채무자에게 그 급부 상당액의 반환을 구할 수 있습니다. 그러나 채무자가 무자력이라면 반환청구권이 있어도 현실적으로 회수하지 못할 수 있습니다.</p>
+<p>제3채무자는 압류에 관련된 금전채권을 집행공탁할 수 있고, 압류가 경합하거나 법정 요건을 충족하면 공탁의무가 발생할 수도 있습니다. 공탁 시에는 공탁사유를 법원에 신고해야 합니다. 제3채무자의 집행공탁과 채무자의 가압류해방금 공탁은 서로 다른 절차입니다.<sup><a aria-label="출처 5" href="https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission#source-5">[5]</a></sup></p>
+<h2 id="section-14">14. 법정해제는 왜 합의해제와 다르게 취급됩니까</h2>
+<p>법정해제·약정해제 등은 압류 후 당사자가 새로 만들어 낸 소멸원인이 아니라 원래 법률이나 계약관계에 내재된 종료권이 현실화되는 것입니다.</p>
+<p>대법원은 계약상 채권을 압류하거나 전부받은 채권자를 민법 제548조제1항 단서에서 해제로부터 보호되는 제3자로 보지 않는 입장을 유지해 왔습니다. 적법한 법정해제로 채권이 소멸하면 압류채권자도 그 소멸을 감수할 수 있습니다. 이번 판결은 사후의 새로운 합의인 합의해제를 달리 취급한 것입니다.<sup><a aria-label="출처 7" href="https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission#source-7">[7]</a></sup></p>
+<h2 id="section-15">15. 이해관계인별로 무엇이 달라집니까</h2>
+<h3>압류·가압류채권자</h3><p>제3채무자가 가압류 이후 합의해제했다는 사실만으로 추심청구를 배척하기 어려워졌습니다. 다만 피압류채권의 존재·금액·압류범위와 가압류 전 항변은 여전히 별도로 증명해야 합니다.</p>
+<h3>채무자</h3><p>합의해제로 집행대상에서 채권을 제거하려 하기보다 가압류 이의·취소, 제소명령, 해방공탁, 본안소송 또는 채권자와의 담보협의를 검토해야 합니다.</p>
+<h3>제3채무자</h3><p>합의는 채무자와의 관계에서는 유효해도 압류채권자에게 지급책임이 남을 수 있습니다. 지급 후 무자력인 채무자에게 반환을 청구해야 하는 위험이 있으므로 계약 종료 전에 예외사유·공탁·반환담보를 함께 검토해야 합니다.</p>
+<h2 id="section-16">16. 실제 사건에서는 네 가지 유형을 구별해야 합니다</h2>
+<h3>유형 1 — 사업상 필요만 있는 합의해제</h3><p>사업성이 낮아졌다는 이유만 있고 별도 종료사유가 없다면 원칙적으로 대항하기 어렵습니다.</p>
+<h3>유형 2 — 별도 계약 종료사유가 성립한 경우</h3><p>핵심 의무위반이나 계약상 해제사유가 실제로 성립하고 합의 형식만 취했다면 첫 번째 예외를 검토할 수 있습니다.</p>
+<h3>유형 3 — 계속적 계약의 장래 채권</h3><p>종료 전까지 이미 발생한 차임·급여·보수와 종료 이후에야 발생할 장래분을 나누어 판단해야 합니다.</p>
+<h3>유형 4 — 복합거래에서 피압류채권 비중이 극히 작은 경우</h3><p>일부 채권의 압류 때문에 전체 거래를 유지하도록 하는 것이 현저히 부당한지 세 번째 예외를 검토할 수 있습니다.</p>
+<h2 id="faq">자주 묻는 질문</h2>
+<h3>가압류채권자가 이제 무조건 이깁니까</h3><p>아닙니다. 피압류채권의 존재·범위·금액, 가압류 전 항변과 세 가지 예외사유를 모두 심리해야 합니다. 이번 사건도 최종 지급책임을 확정하지 않고 환송했습니다.</p>
+<h3>판례 변경 전에 이루어진 합의해제에는 종전 판례가 적용됩니까</h3><p>이번 사건 자체가 판례 변경 전에 이루어진 합의를 대상으로 변경된 법리를 적용했습니다. 계속 중인 재판에서는 합의일이 선고일 전이라는 이유만으로 종전 법리가 당연히 적용된다고 보기 어렵습니다. 다만 확정판결이나 종료된 집행절차가 판례 변경만으로 자동 재개되는 것은 아닙니다.</p>
+<h2 id="law-noah-analysis">LAW NOAH Analysis — 계약 종료의 자유와 집행상 대항력은 별개입니다</h2>
+<h3>1. 계약을 끝낼 자유와 압류채권자에게 그 결과를 주장하는 것은 다릅니다</h3><p>합의해제·합의해지는 당사자 사이에서 유효할 수 있지만 사후 합의만으로 압류채권자의 집행상 지위를 없앨 수는 없습니다. 계약자유 자체가 아니라 그 효력이 제3자에게 미치는 범위를 제한한 판결입니다.</p>
+<h3>2. 사업상 합리성보다 계약 종료의 법적 근거가 중요해졌습니다</h3><p>사업성이 낮아졌다는 사정은 합의 경위를 설명할 뿐입니다. 별도 종료사유, 장래 지분적 권리 또는 현저히 부당한 특별사정을 구체적으로 증명해야 합니다.</p>
+<h3>3. 추심금 분쟁은 합의서보다 송달내역과 압류할 채권의 표시부터 봐야 합니다</h3><p>검토 순서는 제3채무자 송달일 → 결정문 별지 → 채권 발생 여부 → 합의 성립일 → 별도 종료사유 → 예외사유입니다. 새 판례는 존재하지 않는 채권을 만들어 내거나 압류범위를 넓히지 않습니다.</p>
+<h3>4. 사업양도·자산양수도에서는 잔금과 원상회복 위험을 함께 봐야 합니다</h3><p>계약서에 합의해제 시 미지급 대금이 소멸한다고 적어도 압류채권자에게 자동으로 대항할 수 없습니다. 잔금채권 발생 여부, 해제권, 반환자산, 공탁과 반환담보를 함께 검토해야 합니다.</p>
+<h3>5. 제3채무자의 핵심 위험은 반환청구권의 존재가 아니라 회수가능성입니다</h3><p>채무자의 재무상태, 회생·파산과 다른 집행, 반환담보와 공탁 가능성을 확인해야 합니다. 반환청구권이 있어도 무자력인 채무자에게서는 실제 회수가 어려울 수 있습니다.</p>
+<h2 id="checklist">압류·가압류 후 계약변경·종료 전 체크리스트</h2>
+<div aria-label="가압류 후 계약종료 체크리스트" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="가압류 후 계약종료 체크리스트"><thead><tr><th>점검 영역</th><th>확인사항</th></tr></thead><tbody><tr><td>명령의 종류</td><td>가압류인지 본압류인지</td></tr><tr><td>효력 발생</td><td>결정일이 아니라 제3채무자 송달일이 언제인지</td></tr><tr><td>피압류채권</td><td>결정문 별지의 계약·채권·금액이 무엇인지</td></tr><tr><td>채권 존재</td><td>채권이 실제로 발생했는지와 잔액</td></tr><tr><td>발생 시점</td><td>이미 발생한 채권인지 장래 발생할 채권인지</td></tr><tr><td>계약 유형</td><td>일회적 계약인지 계속적 계약인지</td></tr><tr><td>종료 형식</td><td>법정·약정해제, 합의해제, 합의해지 중 무엇인지</td></tr><tr><td>별도 소멸사유</td><td>해제·해지·조건·취소 등 실질 사유가 성립했는지</td></tr><tr><td>절차</td><td>필요한 최고·시정기간·의사표시를 거쳤는지</td></tr><tr><td>예외사유</td><td>세 가지 예외 중 어떤 주장을 할 것인지</td></tr><tr><td>증명자료</td><td>계약서·공문·이메일·회의록·이행자료가 있는지</td></tr><tr><td>변제·항변</td><td>가압류 전 변제·감액·하자 항변이 있었는지</td></tr><tr><td>상계</td><td>반대채권 취득시점과 양 채권 변제기</td></tr><tr><td>추심 단계</td><td>본압류·추심명령이 송달됐는지</td></tr><tr><td>압류 경합</td><td>다른 압류·가압류·배당요구가 있는지</td></tr><tr><td>공탁</td><td>임의·의무 집행공탁인지 해방공탁인지</td></tr><tr><td>원상회복</td><td>반환할 자산·금전과 정산구조</td></tr><tr><td>회수 위험</td><td>압류채권자 지급 후 채무자에게 반환받을 수 있는지</td></tr></tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<h2 id="sources">근거자료</h2>
+<ol class="ni-sources">
+<li id="source-1"><a href="https://www.scourt.go.kr/supreme/news/NewsViewAction2.work?gubun=4&amp;searchOption=&amp;searchWord=&amp;seqnum=11324&amp;type=5" rel="noopener noreferrer" target="_blank">대법원 — 2026. 9. 29. 선고 2023다275578 전원합의체 판결, 추심금</a></li>
+<li id="source-2"><a href="https://www.scourt.go.kr/portal/news/NewsViewAction.work?gubun=6&amp;pageIndex=1&amp;searchOption=&amp;searchWord=&amp;seqnum=3059" rel="noopener noreferrer" target="_blank">대법원 — 2023다275578 추심금 사건 보도자료, 2026. 9. 29.</a></li>
+<li id="source-3"><a href="https://www.scourt.go.kr/supreme/media/MediaActivityViewAction.work?gubun=706&amp;pageIndex=1&amp;pageSize=12&amp;seqnum=196" rel="noopener noreferrer" target="_blank">대법원 — 2023다275578 전원합의체 판결선고 영상 및 사건 요지</a></li>
+<li id="source-4"><a href="https://www.law.go.kr/precInfoP.do?precSeq=191436" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 대법원 2001. 6. 1. 선고 98다17930 판결, 전부금</a></li>
+<li id="source-5"><a href="https://www.law.go.kr/법령/민사집행법" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 「민사집행법」 제227조·제229조·제248조·제291조·제297조</a></li>
+<li id="source-6"><a href="https://www.law.go.kr/precStmdInfoP.do?precSeq=160686" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 대법원 2012. 2. 16. 선고 2011다45521 전원합의체 판결, 추심금</a></li>
+<li id="source-7"><a href="https://www.law.go.kr/LSW/precInfoP.do?precSeq=229677" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 대법원 2000. 4. 11. 선고 99다51685 판결</a></li>
+</ol>
+<p class="ni-source-note">이 글은 2026년 12월 16일을 기준으로 대법원 2023다275578 전원합의체 판결과 관련 법령을 설명합니다.</p>]]></description>
+<content:encoded><![CDATA[<p><img src="https://lawnoah.com/assets/lawnoah-insights-editorial.webp" alt="대법원 전원합의체 판례 변경 — 채권 가압류 후 합의해제·합의해지의 대항력"/></p><aside class="ni-keypoints"><h2>핵심 요약</h2><ul><li>압류·가압류 후의 합의해제·합의해지로는 원칙적으로 채권 소멸을 채권자에게 대항할 수 없습니다.</li><li>계약 당사자 사이에서 합의 자체는 유효할 수 있습니다.</li><li>별도 계약 소멸사유, 계속적 계약의 장래 지분적 권리, 현저히 부당한 특별사정은 예외가 될 수 있습니다.</li><li>예외사유는 합의로 대항하려는 사람이 증명해야 합니다.</li><li>가압류만으로 즉시 추심할 수는 없고 본압류·추심명령 등의 단계가 필요합니다.</li></ul></aside>
+<p>채권에 가압류나 압류가 들어온 뒤 계약 당사자들이 원래 계약을 합의해제하면, 제3채무자는 “계약이 없어졌으니 압류된 채권도 사라졌다”고 주장할 수 있을까요.</p>
+<p>대법원은 2001년부터 특별한 사정이 없는 한 그러한 주장을 허용해 왔습니다. 그러나 2026년 9월 29일 전원합의체는 약 25년간 유지된 원칙을 반대로 변경했습니다.<sup><a aria-label="출처 1" href="https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission#source-1">[1]</a></sup><sup><a aria-label="출처 2" href="https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission#source-2">[2]</a></sup></p>
+<blockquote><p><strong>압류나 가압류의 효력이 발생한 뒤 이루어진 합의해제·합의해지로는 원칙적으로 피압류채권의 소멸을 압류·가압류채권자에게 대항할 수 없습니다.</strong></p></blockquote>
+<p>합의 자체가 무효가 되는 것은 아닙니다. 계약 당사자 사이에서는 계약관계가 종료될 수 있지만, 그 사후 합의에 참여하지 않은 채권자의 집행상 지위까지 없앨 수 없다는 의미입니다. 이 판결은 관여 대법관의 일치된 의견으로 선고됐고, 주심은 권영준 대법관이었습니다.<sup><a aria-label="출처 1" href="https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission#source-1">[1]</a></sup></p>
+<h2 id="section-1">01. 채권 가압류는 어떤 구조입니까</h2>
+<p>채무자가 제3자에게 받을 매매대금·공사대금·용역대금·보증금반환채권·사업양도대금 등을 보유한다면, 채권자는 그 채권 자체를 가압류할 수 있습니다.</p>
+<blockquote><p>A 채권자 → B 채무자 → C 제3채무자<br/>A는 B가 C에게 받을 채권을 가압류할 수 있습니다.</p></blockquote>
+<p>금전채권을 압류할 때 법원은 제3채무자에게 채무자에 대한 지급을 금지하고, 채무자에게는 피압류채권의 처분과 영수를 금지합니다. 압류명령은 제3채무자에게 송달될 때 효력이 발생하며 가압류에도 강제집행 규정이 준용됩니다.<sup><a aria-label="출처 5" href="https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission#source-5">[5]</a></sup></p>
+<p>다만 채무자가 피압류채권을 양도하거나 면제한 행위가 모든 관계에서 절대적으로 무효가 되는 것은 아닙니다. 압류의 효력이 미치는 범위에서 그 처분으로 압류채권자에게 대항할 수 없다는 상대적 효력이 발생합니다.</p>
+<h2 id="section-2">02. 이번 사건에서는 무슨 일이 있었습니까</h2>
+<p>채무자 회사는 바이오가스 발전사업을 제3채무자 회사에 양도하고 총 양도대금을 8억 5천만원으로 정했습니다. 원고 채권자는 2020년 6월 사업양도대금채권 중 3억 5천만원을 가압류했고, 같은 해 10월 두 회사는 사업양도계약 등을 합의해제했습니다. 11월에는 가압류를 본압류로 이전하는 압류·추심명령이 내려졌습니다.<sup><a aria-label="출처 1" href="https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission#source-1">[1]</a></sup><sup><a aria-label="출처 3" href="https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission#source-3">[3]</a></sup></p>
+<p>제3채무자는 “사업양도계약이 합의해제돼 양도대금채권도 소멸했다”고 항변했고, 원심은 종전 판례에 따라 원고 청구를 기각했습니다.</p>
+<p>전원합의체는 종전 판례를 변경하고, 새 법리에서 인정되는 예외사유가 있는지를 원심이 심리하지 않았다는 이유로 원심판결을 파기해 울산지방법원에 환송했습니다. <strong>대법원이 예외가 없다고 확정하거나 제3채무자의 최종 지급책임을 확정한 것은 아닙니다.</strong></p>
+<h2 id="section-3">03. 종전 판례는 합의해제로 대항할 수 있다는 입장이었습니다</h2>
+<p>종전 판례는 압류·가압류의 효력이 피압류채권 자체에는 미치지만, 그 발생원인인 기본계약에까지 당연히 미치는 것은 아니라고 봤습니다.</p>
+<div aria-label="종전 판례" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="종전 판례"><thead><tr><th>구분</th><th>내용</th></tr></thead><tbody><tr><td>원칙</td><td>압류·가압류 후 합의해제로 대항 가능</td></tr><tr><td>예외</td><td>합리적 이유 없이 채권 소멸만을 목적으로 한 합의</td></tr><tr><td>주요 쟁점</td><td>합의해제에 합리적인 사업상 이유가 있었는지</td></tr><tr><td>대표 판례</td><td>대법원 2001. 6. 1. 선고 98다17930 판결</td></tr></tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<p>전원합의체는 98다17930 판결과 그 법리를 따른 2014다200619 판결 등을 새 법리에 배치되는 범위에서 변경했습니다.<sup><a aria-label="출처 4" href="https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission#source-4">[4]</a></sup></p>
+<h2 id="section-4">04. 전원합의체는 원칙과 예외를 뒤집었습니다</h2>
+<div aria-label="판례 변경 전후" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="판례 변경 전후"><thead><tr><th>구분</th><th>종전 판례</th><th>변경된 판례</th></tr></thead><tbody><tr><td>기본 원칙</td><td>합의해제로 대항 가능</td><td>합의해제로 대항 불가</td></tr><tr><td>예외 판단</td><td>합리적 이유가 있었는지</td><td>세 가지 예외사유가 있는지</td></tr><tr><td>판단 출발점</td><td>기본계약 변경의 자유</td><td>압류의 처분금지효</td></tr><tr><td>증명 부담</td><td>부당한 합의인지 문제</td><td>대항하려는 사람이 예외사유 증명</td></tr></tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<p>이제 “사업상 필요가 있었다”거나 “계약을 계속하는 것이 경제적으로 불리했다”는 사정만으로는 부족합니다. 별도 계약 소멸사유, 계속적 계약의 장래 지분적 권리 또는 대항력 부정이 현저히 부당한 특별사정 중 어느 예외가 문제되는지를 특정해야 합니다.</p>
+<h2 id="section-5">05. 대법원은 왜 판례를 변경했습니까</h2>
+<h3>합의해제는 압류 후 새로 체결하는 계약입니다</h3><p>법정해제·약정해제 등은 법률이나 원계약에 이미 존재하거나 유보된 종료권을 행사하는 것입니다. 반면 합의해제는 당사자들이 기존 계약을 없애기 위해 새로 체결하는 계약입니다.</p>
+<h3>사후 합의로 집행을 무력화할 위험이 있습니다</h3><p>압류 이후에도 당사자가 자유롭게 합의해제로 채권을 없앨 수 있다면, 채권자는 자신이 참여하지 않은 합의로 이미 확보한 집행상 지위를 잃게 됩니다.</p>
+<h3>다른 처분행위와 조화를 맞출 필요가 있습니다</h3><p>압류 후 채권면제·채권양도·계약인수 등은 압류채권자에게 대항하기 어렵습니다. 합의해제만 넓게 보호하는 종전 법리는 전체 판례체계와 조화되기 어려웠습니다.</p>
+<h3>위험은 합의를 선택한 제3채무자가 부담하는 것이 타당합니다</h3><p>압류채권자는 사후 합의에 참여하지 않지만 제3채무자는 압류 사실을 통지받고도 합의를 선택합니다. 대법원은 합의로 생긴 위험을 압류채권자보다 제3채무자가 부담하는 것이 타당하다고 봤습니다.<sup><a aria-label="출처 1" href="https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission#source-1">[1]</a></sup></p>
+<h2 id="section-6">06. 예외 1 — 별도의 계약관계 소멸사유가 이미 성립한 경우</h2>
+<p>첫 번째 예외는 계약관계를 소멸시킬 별도 사유의 요건을 갖췄지만, 당사자가 합의해제·합의해지 형식으로 정리한 경우입니다.</p>
+<ul><li>법률상 해제·해지사유</li><li>계약서상 약정해제·약정해지사유</li><li>해제조건의 성취</li><li>취소·철회 등 별도 소멸원인</li><li>그 밖에 계약관계를 소멸시킬 수 있는 실질적 사유</li></ul>
+<p>해제권을 실제로 행사했다고 주장한다면 필요한 최고·시정기간과 해제 의사표시를 확인해야 합니다. 반면 별도 종료사유의 요건은 갖췄으나 합의 형식만 취한 경우에는 별도의 일방적 해제통지를 일률적으로 요구할 수 없습니다. 핵심은 합의 당시 실질적인 별도 소멸사유가 성립했는지입니다.</p>
+<h2 id="section-7">07. 예외 2 — 계속적 계약에서 발생하는 장래의 지분적 권리</h2>
+<p>대표적인 예는 고용계약의 장래 급여채권, 임대차의 장래 차임채권, 계속적 용역·공급계약에서 향후 기간별로 발생할 대금입니다.</p>
+<div aria-label="장래 지분적 권리" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="장래 지분적 권리"><thead><tr><th>구분</th><th>판단</th></tr></thead><tbody><tr><td>압류 당시 이미 발생한 채권</td><td>처분금지효가 미침</td></tr><tr><td>이미 발생했으나 지급기만 남은 채권</td><td>장래 지분적 권리로 바뀌지 않음</td></tr><tr><td>합의해지 효력 발생 후 새로 생길 기간별 채권</td><td>예외 적용 가능성 검토</td></tr></tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<p>일회적 매매나 사업양도계약의 대금채권이 아직 확정되지 않았다는 이유만으로 이 예외에 해당하는 것은 아닙니다.</p>
+<h2 id="section-8">08. 예외 3 — 대항력 부정이 현저히 부당한 특별한 사정</h2>
+<p>계약의 성질, 피압류채권의 내용과 비중, 여러 계약이 하나의 복합거래를 이루는지, 계약 종료 경위, 계약 유지 부담과 채권자 보호 필요성을 종합합니다.</p>
+<p>압류된 채권의 비중이 작거나 사업상 손실이 생긴다는 사정 하나만으로는 부족합니다. 판결은 단순한 합리성이 아니라 대항력 부정이 <strong>현저히 부당한 특별한 사정</strong>을 요구합니다.</p>
+<h2 id="section-9">09. 예외사유는 대항하려는 사람이 증명해야 합니다</h2>
+<p>실무에서는 대부분 제3채무자가 증명책임을 부담합니다. 가압류 후 작성한 합의서만 있고, 합의 전의 계약 위반·조건성취·협의 경위를 뒷받침하는 자료가 없다면 예외를 증명하기 어렵습니다.</p>
+<div aria-label="예외별 증명자료" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="예외별 증명자료"><thead><tr><th>주장</th><th>주요 자료</th></tr></thead><tbody><tr><td>별도 계약 소멸사유</td><td>계약서, 채무불이행·조건성취 자료, 공문·이메일</td></tr><tr><td>장래 지분적 권리</td><td>계약기간, 급부·대금 발생구조, 종료 효력일</td></tr><tr><td>현저히 부당한 특별사정</td><td>거래 전체 구조, 채권 비중, 손익·위험자료</td></tr><tr><td>가압류 전 항변</td><td>변제·상계·하자·동시이행항변의 발생시점 자료</td></tr></tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<h2 id="section-10">10. 합의해제 자체가 무효가 되는 것은 아닙니다</h2>
+<p>계약 당사자는 압류·가압류 이후에도 합의해제하거나 합의해지할 수 있고, 그 합의는 당사자 사이에서 유효할 수 있습니다.</p>
+<div aria-label="합의의 효력" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="합의의 효력"><thead><tr><th>법률관계</th><th>효력</th></tr></thead><tbody><tr><td>채무자와 제3채무자 사이</td><td>유효할 수 있음</td></tr><tr><td>제3채무자와 압류채권자 사이</td><td>원칙적으로 채권 소멸을 주장할 수 없음</td></tr><tr><td>예외사유가 증명된 경우</td><td>압류채권자에게도 대항 가능</td></tr></tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<h2 id="section-11">11. 가압류 후 본압류 전의 합의해제에도 적용됩니다</h2>
+<p>이번 사건은 가압류 후 본압류·추심명령 전에 합의해제가 이루어진 사건입니다. 변경 법리는 이 경우에도 적용됩니다.</p>
+<blockquote><p><strong>다만 가압류만으로 제3채무자에게 돈을 청구하거나 추심할 수 있는 것은 아닙니다.</strong></p></blockquote>
+<p>가압류는 장래 강제집행을 위한 보전절차입니다. 실제 추심을 위해서는 집행권원을 얻고 가압류를 본압류로 이전하는 압류·추심명령 등을 받아야 합니다.<sup><a aria-label="출처 5" href="https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission#source-5">[5]</a></sup></p>
+<h2 id="section-12">12. 제3채무자는 지급·계약 종료·정산을 함께 검토해야 합니다</h2>
+<p>압류명령을 받으면 회계부서가 지급만 중단하고 계약부서가 별도로 계약해제·감액·정산을 진행하는 경우가 있습니다. 이번 판결 이후에는 법무·재무·계약·사업부서가 결정문 별지와 송달내역을 함께 검토해야 합니다.</p>
+<p>상계는 이번 판결의 세 가지 예외와 별도 법리에 따릅니다. 반대채권 취득시점과 양 채권의 변제기를 확인해야 하며, 압류 당시 상계적상 또는 변제기 선후가 핵심이 됩니다.<sup><a aria-label="출처 6" href="https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission#source-6">[6]</a></sup></p>
+<h2 id="section-13">13. 제3채무자의 반환청구권과 공탁</h2>
+<p>제3채무자가 압류채권자에게 기존 계약상 급부를 이행하면, 특별한 사정이 없는 한 채무자에게 그 급부 상당액의 반환을 구할 수 있습니다. 그러나 채무자가 무자력이라면 반환청구권이 있어도 현실적으로 회수하지 못할 수 있습니다.</p>
+<p>제3채무자는 압류에 관련된 금전채권을 집행공탁할 수 있고, 압류가 경합하거나 법정 요건을 충족하면 공탁의무가 발생할 수도 있습니다. 공탁 시에는 공탁사유를 법원에 신고해야 합니다. 제3채무자의 집행공탁과 채무자의 가압류해방금 공탁은 서로 다른 절차입니다.<sup><a aria-label="출처 5" href="https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission#source-5">[5]</a></sup></p>
+<h2 id="section-14">14. 법정해제는 왜 합의해제와 다르게 취급됩니까</h2>
+<p>법정해제·약정해제 등은 압류 후 당사자가 새로 만들어 낸 소멸원인이 아니라 원래 법률이나 계약관계에 내재된 종료권이 현실화되는 것입니다.</p>
+<p>대법원은 계약상 채권을 압류하거나 전부받은 채권자를 민법 제548조제1항 단서에서 해제로부터 보호되는 제3자로 보지 않는 입장을 유지해 왔습니다. 적법한 법정해제로 채권이 소멸하면 압류채권자도 그 소멸을 감수할 수 있습니다. 이번 판결은 사후의 새로운 합의인 합의해제를 달리 취급한 것입니다.<sup><a aria-label="출처 7" href="https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission#source-7">[7]</a></sup></p>
+<h2 id="section-15">15. 이해관계인별로 무엇이 달라집니까</h2>
+<h3>압류·가압류채권자</h3><p>제3채무자가 가압류 이후 합의해제했다는 사실만으로 추심청구를 배척하기 어려워졌습니다. 다만 피압류채권의 존재·금액·압류범위와 가압류 전 항변은 여전히 별도로 증명해야 합니다.</p>
+<h3>채무자</h3><p>합의해제로 집행대상에서 채권을 제거하려 하기보다 가압류 이의·취소, 제소명령, 해방공탁, 본안소송 또는 채권자와의 담보협의를 검토해야 합니다.</p>
+<h3>제3채무자</h3><p>합의는 채무자와의 관계에서는 유효해도 압류채권자에게 지급책임이 남을 수 있습니다. 지급 후 무자력인 채무자에게 반환을 청구해야 하는 위험이 있으므로 계약 종료 전에 예외사유·공탁·반환담보를 함께 검토해야 합니다.</p>
+<h2 id="section-16">16. 실제 사건에서는 네 가지 유형을 구별해야 합니다</h2>
+<h3>유형 1 — 사업상 필요만 있는 합의해제</h3><p>사업성이 낮아졌다는 이유만 있고 별도 종료사유가 없다면 원칙적으로 대항하기 어렵습니다.</p>
+<h3>유형 2 — 별도 계약 종료사유가 성립한 경우</h3><p>핵심 의무위반이나 계약상 해제사유가 실제로 성립하고 합의 형식만 취했다면 첫 번째 예외를 검토할 수 있습니다.</p>
+<h3>유형 3 — 계속적 계약의 장래 채권</h3><p>종료 전까지 이미 발생한 차임·급여·보수와 종료 이후에야 발생할 장래분을 나누어 판단해야 합니다.</p>
+<h3>유형 4 — 복합거래에서 피압류채권 비중이 극히 작은 경우</h3><p>일부 채권의 압류 때문에 전체 거래를 유지하도록 하는 것이 현저히 부당한지 세 번째 예외를 검토할 수 있습니다.</p>
+<h2 id="faq">자주 묻는 질문</h2>
+<h3>가압류채권자가 이제 무조건 이깁니까</h3><p>아닙니다. 피압류채권의 존재·범위·금액, 가압류 전 항변과 세 가지 예외사유를 모두 심리해야 합니다. 이번 사건도 최종 지급책임을 확정하지 않고 환송했습니다.</p>
+<h3>판례 변경 전에 이루어진 합의해제에는 종전 판례가 적용됩니까</h3><p>이번 사건 자체가 판례 변경 전에 이루어진 합의를 대상으로 변경된 법리를 적용했습니다. 계속 중인 재판에서는 합의일이 선고일 전이라는 이유만으로 종전 법리가 당연히 적용된다고 보기 어렵습니다. 다만 확정판결이나 종료된 집행절차가 판례 변경만으로 자동 재개되는 것은 아닙니다.</p>
+<h2 id="law-noah-analysis">LAW NOAH Analysis — 계약 종료의 자유와 집행상 대항력은 별개입니다</h2>
+<h3>1. 계약을 끝낼 자유와 압류채권자에게 그 결과를 주장하는 것은 다릅니다</h3><p>합의해제·합의해지는 당사자 사이에서 유효할 수 있지만 사후 합의만으로 압류채권자의 집행상 지위를 없앨 수는 없습니다. 계약자유 자체가 아니라 그 효력이 제3자에게 미치는 범위를 제한한 판결입니다.</p>
+<h3>2. 사업상 합리성보다 계약 종료의 법적 근거가 중요해졌습니다</h3><p>사업성이 낮아졌다는 사정은 합의 경위를 설명할 뿐입니다. 별도 종료사유, 장래 지분적 권리 또는 현저히 부당한 특별사정을 구체적으로 증명해야 합니다.</p>
+<h3>3. 추심금 분쟁은 합의서보다 송달내역과 압류할 채권의 표시부터 봐야 합니다</h3><p>검토 순서는 제3채무자 송달일 → 결정문 별지 → 채권 발생 여부 → 합의 성립일 → 별도 종료사유 → 예외사유입니다. 새 판례는 존재하지 않는 채권을 만들어 내거나 압류범위를 넓히지 않습니다.</p>
+<h3>4. 사업양도·자산양수도에서는 잔금과 원상회복 위험을 함께 봐야 합니다</h3><p>계약서에 합의해제 시 미지급 대금이 소멸한다고 적어도 압류채권자에게 자동으로 대항할 수 없습니다. 잔금채권 발생 여부, 해제권, 반환자산, 공탁과 반환담보를 함께 검토해야 합니다.</p>
+<h3>5. 제3채무자의 핵심 위험은 반환청구권의 존재가 아니라 회수가능성입니다</h3><p>채무자의 재무상태, 회생·파산과 다른 집행, 반환담보와 공탁 가능성을 확인해야 합니다. 반환청구권이 있어도 무자력인 채무자에게서는 실제 회수가 어려울 수 있습니다.</p>
+<h2 id="checklist">압류·가압류 후 계약변경·종료 전 체크리스트</h2>
+<div aria-label="가압류 후 계약종료 체크리스트" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="가압류 후 계약종료 체크리스트"><thead><tr><th>점검 영역</th><th>확인사항</th></tr></thead><tbody><tr><td>명령의 종류</td><td>가압류인지 본압류인지</td></tr><tr><td>효력 발생</td><td>결정일이 아니라 제3채무자 송달일이 언제인지</td></tr><tr><td>피압류채권</td><td>결정문 별지의 계약·채권·금액이 무엇인지</td></tr><tr><td>채권 존재</td><td>채권이 실제로 발생했는지와 잔액</td></tr><tr><td>발생 시점</td><td>이미 발생한 채권인지 장래 발생할 채권인지</td></tr><tr><td>계약 유형</td><td>일회적 계약인지 계속적 계약인지</td></tr><tr><td>종료 형식</td><td>법정·약정해제, 합의해제, 합의해지 중 무엇인지</td></tr><tr><td>별도 소멸사유</td><td>해제·해지·조건·취소 등 실질 사유가 성립했는지</td></tr><tr><td>절차</td><td>필요한 최고·시정기간·의사표시를 거쳤는지</td></tr><tr><td>예외사유</td><td>세 가지 예외 중 어떤 주장을 할 것인지</td></tr><tr><td>증명자료</td><td>계약서·공문·이메일·회의록·이행자료가 있는지</td></tr><tr><td>변제·항변</td><td>가압류 전 변제·감액·하자 항변이 있었는지</td></tr><tr><td>상계</td><td>반대채권 취득시점과 양 채권 변제기</td></tr><tr><td>추심 단계</td><td>본압류·추심명령이 송달됐는지</td></tr><tr><td>압류 경합</td><td>다른 압류·가압류·배당요구가 있는지</td></tr><tr><td>공탁</td><td>임의·의무 집행공탁인지 해방공탁인지</td></tr><tr><td>원상회복</td><td>반환할 자산·금전과 정산구조</td></tr><tr><td>회수 위험</td><td>압류채권자 지급 후 채무자에게 반환받을 수 있는지</td></tr></tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<h2 id="sources">근거자료</h2>
+<ol class="ni-sources">
+<li id="source-1"><a href="https://www.scourt.go.kr/supreme/news/NewsViewAction2.work?gubun=4&amp;searchOption=&amp;searchWord=&amp;seqnum=11324&amp;type=5" rel="noopener noreferrer" target="_blank">대법원 — 2026. 9. 29. 선고 2023다275578 전원합의체 판결, 추심금</a></li>
+<li id="source-2"><a href="https://www.scourt.go.kr/portal/news/NewsViewAction.work?gubun=6&amp;pageIndex=1&amp;searchOption=&amp;searchWord=&amp;seqnum=3059" rel="noopener noreferrer" target="_blank">대법원 — 2023다275578 추심금 사건 보도자료, 2026. 9. 29.</a></li>
+<li id="source-3"><a href="https://www.scourt.go.kr/supreme/media/MediaActivityViewAction.work?gubun=706&amp;pageIndex=1&amp;pageSize=12&amp;seqnum=196" rel="noopener noreferrer" target="_blank">대법원 — 2023다275578 전원합의체 판결선고 영상 및 사건 요지</a></li>
+<li id="source-4"><a href="https://www.law.go.kr/precInfoP.do?precSeq=191436" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 대법원 2001. 6. 1. 선고 98다17930 판결, 전부금</a></li>
+<li id="source-5"><a href="https://www.law.go.kr/법령/민사집행법" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 「민사집행법」 제227조·제229조·제248조·제291조·제297조</a></li>
+<li id="source-6"><a href="https://www.law.go.kr/precStmdInfoP.do?precSeq=160686" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 대법원 2012. 2. 16. 선고 2011다45521 전원합의체 판결, 추심금</a></li>
+<li id="source-7"><a href="https://www.law.go.kr/LSW/precInfoP.do?precSeq=229677" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 대법원 2000. 4. 11. 선고 99다51685 판결</a></li>
+</ol>
+<p class="ni-source-note">이 글은 2026년 12월 16일을 기준으로 대법원 2023다275578 전원합의체 판결과 관련 법령을 설명합니다.</p>]]></content:encoded>
+<media:content url="https://lawnoah.com/assets/lawnoah-insights-editorial.webp" medium="image" type="image/webp"/>
+<media:thumbnail url="https://lawnoah.com/assets/lawnoah-insights-editorial.webp"/>
+<media:title>대법원 전원합의체 판례 변경 — 채권 가압류 후 합의해제·합의해지의 대항력</media:title>
+</item>
 <item>
 <title>2026년 전자금융거래법 개정 — PG 정산자금 외부관리 시행, 첫해 60%와 판매자 보호 범위</title>
 <link>https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection</link>
@@ -4768,127 +4955,6 @@
 <media:content url="https://lawnoah.com/assets/hero-profile.jpg" medium="image" type="image/jpeg"/>
 <media:thumbnail url="https://lawnoah.com/assets/hero-profile.jpg"/>
 <media:title>2026년 양육비 선지급제 개정 — 일부 지급 판단과 10월 소득요건 폐지</media:title>
-</item>
-<item>
-<title>2026년 민법 상속제도 개정 — 상속권 상실, 특별부양 보상과 유류분 가액 지급</title>
-<link>https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments</link>
-<guid isPermaLink="true">https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments</guid>
-<pubDate>Thu, 17 Sep 2026 09:00:00 +0900</pubDate>
-<dc:date>2026-09-17T09:00:00+09:00</dc:date>
-<dc:creator>김보경</dc:creator>
-<dc:publisher>법률사무소 노아</dc:publisher>
-<category>개인·가족·재산</category>
-<description><![CDATA[<p><img src="https://lawnoah.com/assets/hero-profile.jpg" alt="2026년 민법 상속제도 개정 — 상속권 상실, 특별부양 보상과 유류분 가액 지급"/></p><aside class="ni-keypoints"><h2>핵심 요약</h2><ul><li>상속권 상실은 법정 사유와 가정법원의 판단이 필요하며, 단순한 가족 간 불화만으로 결정되지 않습니다.</li><li>특별한 부양·기여에 대한 보상은 그 기여에 상응하는 범위에서 특별수익 계산에서 제외됩니다.</li><li>유류분 가액 지급 개정은 2026년 3월 17일 이후 개시된 상속에 적용됩니다.</li><li>2024년 4월 25일 이후의 과거 상속에는 별도의 적용례와 한시적 상속권 상실 청구기간이 있습니다.</li></ul></aside><h2 id="section-1">01. 2026년 상속법 개정은 세 가지 문제를 나누어 보아야 합니다</h2>
-<p>2026년 3월 17일 시행된 개정 「민법」은 상속권 상실 선고의 적용범위를 넓히고, 특별한 부양·기여에 대한 보상으로 이루어진 증여·유증의 취급을 정비하였으며, 유류분 부족분을 금전으로 청구하는 구조를 명시하였습니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-1">[1]</a></sup></p>
-<p>세 변화는 서로 관련되어 있지만 같은 제도는 아닙니다. <strong>상속권 상실은 ‘누가 상속하는가’, 특별부양·기여에 대한 보상은 ‘무엇을 계산에 넣는가’, 유류분 가액 지급은 ‘부족분을 어떤 방식으로 보전하는가’</strong>의 문제입니다. 한 가지 요건을 충족했다고 나머지 문제까지 자동으로 해결되지는 않습니다.</p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">구분</th><th scope="col">주요 변경사항</th><th scope="col">먼저 확인할 사항</th></tr></thead><tbody><tr><td>상속권 상실</td><td>특정 직계존속에 한정되던 제도의 적용범위 확대</td><td>법정 사유, 청구권자, 청구기간</td></tr><tr><td>특별부양·기여 보상</td><td>기여에 상응하는 증여·유증 부분의 특별수익 제외</td><td>보상 취지와 기여 정도를 보여주는 자료</td></tr><tr><td>유류분 보전</td><td>부족분의 가액 지급 청구 및 청구일부터의 이자</td><td>상속개시일, 재산평가, 청구 내용과 도달 시점</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<aside class="ni-callout"><strong>개정법이 모든 과거 상속에 똑같이 적용되지는 않습니다</strong><p>적용 여부는 ‘지금 소송을 제기하는가’만으로 정해지지 않습니다. 특히 유류분 가액 지급에 관한 제1115조제1항 개정은 2026년 3월 17일 이후 개시된 상속에 적용됩니다. 반면 특별부양·기여 보상과 상속권 상실에는 2024년 4월 25일 이후 개시된 상속에 관한 별도의 적용례가 있습니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-1">[1]</a></sup></p></aside>
-<h2 id="section-2">02. 가족관계가 나빴다는 이유만으로 상속권이 없어지지는 않습니다</h2>
-<p>개정 제1004조의2는 부양의무를 중대하게 위반한 경우, 중대한 범죄행위 또는 심히 부당한 대우가 있었던 경우의 상속권 상실 선고를 규정합니다. 종전의 직계존속·미성년자 부양 중심 제한이 개정되었지만, 법정 사유와 가정법원의 판단을 요구하는 구조는 유지됩니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-2">[2]</a></sup></p>
-<p>특히 제1004조의2제5항은 가정법원이 <strong>상실 사유의 경위와 정도, 상속인과 피상속인의 관계, 상속재산의 규모와 형성 과정 및 그 밖의 사정</strong>을 종합하여 청구를 인용하거나 기각할 수 있도록 규정합니다. 법정 사유가 주장되거나 그에 관한 자료가 있다는 이유만으로 상속권이 자동으로 상실되는 것은 아닙니다.<sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-2">[2]</a></sup></p>
-<p>제6항은 상속개시 후 상속권 상실 선고가 <strong>확정된 경우</strong> 그 효력이 상속개시 시점으로 소급한다고 규정합니다. 따라서 상실 사유의 주장, 가정법원에 대한 청구, 선고의 확정을 서로 구별해야 하며, 선고가 확정되기 전에 취득한 제3자의 권리 보호도 별도로 검토해야 합니다.<sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-2">[2]</a></sup></p>
-<p>따라서 연락이 끊겼다거나 장례식에 참석하지 않았다는 사정만으로 당연히 상속권이 상실된다고 단정할 수 없습니다. <strong>어떤 부양의무가 있었는지, 구체적으로 무엇을 하지 않았는지, 그 위반이 중대한지</strong>를 구분해 검토해야 합니다.</p>
-<p>실무적으로는 가족 간 평가를 길게 적는 것보다 사건의 시간표를 만드는 편이 도움이 됩니다. 부양이 필요해진 시점, 요청한 내용, 상대방의 반응, 실제 지급·간병 내역, 당시의 경제적·신체적 여건을 연결하는 방식입니다. 범죄나 부당한 대우를 주장한다면 관련 판결·수사자료·진료기록·메시지 등과 주장의 대응관계를 정리할 필요가 있습니다.</p>
-<p>상대방 역시 단순히 “부양했다”라고 주장하는 데 그치기보다 송금, 돌봄 제공, 면회·연락, 지원이 어려웠던 사정 등을 구체적으로 설명할 자료를 확보하는 것이 좋습니다. 이러한 자료 목록은 법정 필수서류를 뜻하는 것이 아니라, 쟁점별 사실확인을 위한 실무상 준비안입니다.</p>
-<h2 id="section-3">03. 공정증서 유언과 공동상속인의 청구는 구별됩니다</h2>
-<p>제1004조의2는 공정증서 유언에 따른 경로와 그러한 유언이 없었던 경우의 공동상속인 청구 경로를 구분합니다. 두 경로에서 부양의무 위반의 대상은 모두 피상속인이지만, <strong>중대한 범죄행위·심히 부당한 대우의 상대방 범위는 다릅니다.</strong><sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-2">[2]</a></sup></p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">구분</th><th scope="col">공정증서 유언 경로</th><th scope="col">공동상속인 청구 경로</th></tr></thead><tbody><tr><td>근거</td><td>제1004조의2제1항</td><td>제1004조의2제3항</td></tr><tr><td>전제</td><td>피상속인이 공정증서 유언으로 상실 의사를 표시</td><td>제1항에 따른 유언이 없었던 경우</td></tr><tr><td>부양의무 위반</td><td>피상속인에 대한 중대한 부양의무 위반</td><td>피상속인에 대한 중대한 부양의무 위반</td></tr><tr><td>범죄행위·부당한 대우의 상대방</td><td>피상속인 또는 그 배우자나 피상속인의 직계혈족</td><td>피상속인</td></tr><tr><td>청구 주체</td><td>유언집행자</td><td>공동상속인. 제4항 요건 충족 시 선고 확정으로 상속인이 될 사람</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>양쪽 경로 모두 중대한 범죄행위에 관한 법문은 제1004조의 상속결격에 해당하는 경우를 제외합니다. 기존 상속결격과 이번 상속권 상실 선고도 구별하여 검토해야 합니다.<sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-2">[2]</a></sup></p>
-<p>예를 들어 피상속인이 아닌 그 배우자에 대한 행위만 문제 되는 경우, 제1항제2호와 제3항제2호를 같은 범위로 해석해서는 안 됩니다. 어느 조항의 대상에 들어가는지, 적법한 공정증서 유언이 있는지 등 경로별 요건을 확인해야 합니다.</p>
-<p>공정증서 유언 경로에서도 유언집행자는 가정법원에 상속권 상실을 청구하여야 합니다. <strong>유언장에 상속 배제 의사를 적는 것만으로 법원의 선고와 확정이 대체되지는 않습니다.</strong><sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-2">[2]</a></sup></p>
-<h3 id="section-3-1">청구할 공동상속인이 없거나 모두에게 상실 사유가 있다면</h3>
-<p>제1004조의2제4항은 제3항의 청구를 할 수 있는 공동상속인이 없거나 모든 공동상속인에게 제3항 각 호의 사유가 있는 경우, <strong>상속권 상실 선고의 확정에 의하여 상속인이 될 사람</strong>이 청구할 수 있도록 규정합니다. 단순히 상속에 이해관계가 있다는 이유만으로 누구나 청구할 수 있는 것은 아니며, 선고가 확정될 때 실제 상속인 지위를 취득하는지를 확인해야 합니다.<sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-2">[2]</a></sup></p>
-<p>생전 준비에서는 유언의 형식과 상실 사유를 함께 점검하고, 사후 대응에서는 유언의 존재·내용, 유언집행자, 청구할 사람을 먼저 확인하는 것이 합리적입니다. 일반 자필 메모와 공정증서 유언을 같은 것으로 취급해서는 안 됩니다.</p>
-<h2 id="section-4">04. 청구기간은 별도의 쟁점입니다</h2>
-<p>공동상속인의 일반적인 청구기간은 상실 사유가 있는 사람이 상속인이 되었음을 안 날부터 6개월입니다. 한편 2024년 4월 25일부터 개정법 시행 전까지 개시된 상속 중 부칙의 요건을 충족하는 경우에는 <strong>시행일부터 6개월 이내</strong> 청구할 수 있도록 하는 한시적 특례가 마련되었습니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-2">[2]</a></sup></p>
-<aside class="ni-callout"><strong>‘시행일부터 6개월’은 언제든 다시 시작되는 기간이 아닙니다</strong><p>이 글의 기준일은 2026년 9월 17일입니다. 과거 상속에 관한 한시적 특례에 의존하려는 사건은 기간 만료 여부부터 즉시 확인해야 합니다. 이 글을 읽은 날이나 상담한 날부터 새로 6개월이 주어진다는 의미가 아닙니다. 구체적인 종기와 적용 여부는 상속개시일·인지일·부칙의 해당 요건 및 기간 계산을 함께 검토해야 합니다.</p></aside>
-<p>서류를 모두 모은 뒤 청구기간을 계산하는 순서는 위험할 수 있습니다. 먼저 상속개시일과 인지 경위를 확정하고, 일반 규정과 특례 중 무엇이 적용될 수 있는지 검토한 다음 증거를 보완하는 순서가 적절합니다.</p>
-<p>유류분 청구의 기간과도 다릅니다. 제1117조는 상속개시와 반환 대상 증여·유증을 안 때부터 1년, 상속개시부터 10년의 기간을 규정합니다. 상속권 상실 청구를 준비한다는 이유로 유류분 관련 기간까지 관리한 것으로 생각해서는 안 됩니다.<sup><a aria-label="Source 7" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-7">[7]</a></sup></p>
-<h2 id="section-5">05. 한 사람의 상속권 상실이 가족 전체의 배제를 뜻하지는 않습니다</h2>
-<p>개정 제1001조는 상속결격뿐 아니라 상속권 상실 선고의 경우도 대습상속과 연결합니다. 해당 요건을 충족하는 직계비속의 대습상속을 검토해야 하므로, 한 사람을 상속에서 제외하면 그 사람의 자녀까지 모두 제외된다고 볼 수 없습니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-1">[1]</a></sup></p>
-<p>반면 제1003조제2항의 배우자 대습상속은 개정 후 <strong>사망한 사람의 배우자</strong>를 대상으로 규정합니다. 사망, 상속결격, 상속권 상실을 같은 상황으로 취급하여 배우자의 지위를 계산해서는 안 됩니다.<sup><a aria-label="Source 6" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-6">[6]</a></sup></p>
-<p>따라서 청구의 경제적 효과를 검토할 때에는 현재 공동상속인 명단뿐 아니라, 선고 후 누가 어떤 순위로 상속할 수 있는지까지 가족관계도로 다시 계산할 필요가 있습니다. 상실 선고의 소급효와 확정 전 제3자 권리 보호 역시 별도로 검토해야 합니다.<sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-2">[2]</a></sup></p>
-<h2 id="section-6">06. 특별한 부양에 대한 보상은 증거로 설명해야 합니다</h2>
-<p>제1008조 단서는 상당한 기간의 동거·간호 등 특별한 부양, 또는 재산의 유지·증가에 대한 특별한 기여의 보상으로 받은 증여·유증을 그 기여에 상응하는 범위에서 특별수익으로 취급하지 않도록 규정합니다. 제1118조가 제1008조를 준용하므로 유류분 계산에서도 함께 검토할 사항입니다.<sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-3">[3]</a></sup><sup><a aria-label="Source 4" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-4">[4]</a></sup></p>
-<p>중요한 것은 <strong>‘부모를 돌보았다’와 ‘받은 재산 전부가 그 특별한 돌봄에 대한 보상이다’는 서로 다른 주장</strong>이라는 점입니다. 돌봄의 기간과 강도, 부담한 비용, 다른 가족의 분담, 증여 당시 설명과 문서, 받은 재산의 규모를 나누어 정리해야 합니다.</p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">확인할 자료</th><th scope="col">실무적으로 설명하려는 내용</th></tr></thead><tbody><tr><td>간병·동거·통원 기록</td><td>실제 돌봄의 기간과 구체적인 내용</td></tr><tr><td>병원비·생활비 지급자료</td><td>누가 어떤 비용을 부담했는지</td></tr><tr><td>증여계약·유언·당시 메시지</td><td>재산 이전과 부양·기여의 보상 사이의 관계</td></tr><tr><td>재산관리·사업 관련 자료</td><td>재산의 유지·증가에 기여한 구체적인 행위</td></tr><tr><td>평가자료</td><td>기여 정도와 이전된 재산의 규모 비교</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>이 규정은 기여분 제도와 아무 구별 없이 바꾸어 부를 수 있는 규정도, 과거 증여를 모두 보호하는 포괄적인 면책 규정도 아닙니다. 실제 재산 이전과 그 보상 취지에 초점을 맞춘 별도 검토가 필요합니다.</p>
-<h2 id="section-7">07. 유류분 가액 청구는 재산평가와 자금 마련의 문제를 남깁니다</h2>
-<p>개정 제1115조제1항은 유류분 부족이 발생하면 그 부족한 한도에서 재산의 가액 지급을 청구할 수 있도록 하고, 가액 지급을 청구한 날부터 이자를 가산하도록 규정합니다. 앞서 본 것처럼 이 개정은 시행 이후 개시된 상속에 적용됩니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 5" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-5">[5]</a></sup></p>
-<p>법문이 정한 이자 기산점은 <strong>‘가액의 지급을 청구한 날’</strong>입니다. 소장 송달일이나 판결 확정일로 일률적으로 바꾸어 설명해서는 안 됩니다. 소송 전에 가액 지급을 요구한 사실이 있다면, 그 요구가 해당 재산의 가액 지급 청구로 평가될 수 있는지와 그 내용·상대방에게 전달된 시점을 함께 확인해야 합니다. 반대로 내용증명을 발송했다는 사실만으로 발송일이 곧바로 기산점이라고 단정하지 않아야 합니다.<sup><a aria-label="Source 5" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-5">[5]</a></sup></p>
-<p>이는 부동산이 포함된 상속에서도 재산의 가치와 부족분을 금전으로 설명하는 작업이 중요해진다는 의미입니다. 다만 개정되었다는 이유만으로 평가 시점·평가 방법·증여의 성격 등에 관한 다툼까지 사라지는 것은 아닙니다.</p>
-<p>청구하는 쪽에서는 대상 재산과 계산 근거를 특정하고, 지급을 요구한 내용과 시점을 확인할 수 있도록 준비할 필요가 있습니다. 청구받는 쪽에서는 보유재산의 가치뿐 아니라 실제 현금 지급 가능성, 협의에 의한 분할 지급 가능성 등을 구분해 검토하는 것이 좋습니다. <strong>재산이 있다는 사실과 즉시 지급할 현금이 있다는 사실은 다릅니다.</strong> 분할 지급은 당연한 법정 권리로 전제하지 말고 협의 조건으로 검토해야 합니다.</p>
-<h2 id="section-8">08. 개정 전 사건은 ‘현재 조문’만 읽어서는 부족합니다</h2>
-<p>다음은 적용법 검토의 출발점을 정리한 표입니다. 각 행의 설명만으로 특정 사건의 결론이 정해지는 것은 아닙니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-1">[1]</a></sup></p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">상속개시 시점</th><th scope="col">확인 방향</th></tr></thead><tbody><tr><td>2024년 4월 25일 전</td><td>이번 부칙의 소급 적용 대상으로 단정하지 않고 당시 법과 관련 법적 경과를 별도 검토</td></tr><tr><td>2024년 4월 25일 이후, 2026년 3월 17일 전</td><td>특별부양·기여 보상, 상속권 상실의 적용례와 한시적 청구 특례 확인. 가액 지급 신설규정의 적용은 별개</td></tr><tr><td>2026년 3월 17일 이후</td><td>개정 조문을 출발점으로 하되 각 청구의 실체적·절차적 요건 확인</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>과거에 작성된 유언, 이미 이루어진 상속재산분할, 진행 중인 소송, 제3자에게 처분된 재산이 있다면 검토 항목은 더 늘어납니다. 개정법의 존재만으로 합의나 판결이 자동으로 뒤집힌다고 설명해서는 안 됩니다.</p>
-<h2 id="section-9">09. LAW NOAH Analysis — 상속분 계산보다 먼저 확인할 세 가지</h2>
-<h3 id="section-9-1">1) 날짜를 먼저 확정합니다</h3>
-<p>사망일, 상속인이 된 사실을 안 날, 증여·유증을 알게 된 날, 청구가 이루어진 날은 서로 다를 수 있습니다. 한 장의 연표에 이를 분리하여 적으면 적용법과 기간 쟁점을 먼저 드러낼 수 있습니다.</p>
-<h3 id="section-9-2">2) 가족관계와 재산 이전을 별도 표로 만듭니다</h3>
-<p>가족관계도는 ‘누가 권리자인가’를, 재산 이전표는 ‘누가 무엇을 언제 왜 받았는가’를 설명합니다. 두 표를 처음부터 섞으면 상속권 상실과 특별수익, 유류분 문제가 하나의 감정적 주장으로 뭉치기 쉽습니다.</p>
-<h3 id="section-9-3">3) 원하는 결과와 필요한 청구를 맞춥니다</h3>
-<p>특정 상속인을 제외하고 싶은지, 특별부양에 대한 보상을 인정받고 싶은지, 부족한 유류분을 지급받고 싶은지에 따라 필요한 사실과 청구가 달라집니다. 하나의 절차가 모든 결과를 가져다준다고 가정하지 않는 것이 출발점입니다.</p>
-<h2 id="section-10">10. 상속 사건 점검 체크리스트</h2>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">점검 영역</th><th scope="col">주요 확인사항</th></tr></thead><tbody><tr><td>적용법</td><td>사망일과 개정법 부칙을 대조했는지</td></tr><tr><td>상속권 상실</td><td>법정 사유, 제5항의 종합 판단 요소, 선고 확정 여부를 구분했는지</td></tr><tr><td>유언</td><td>공정증서 유언의 존재와 경로별 사유 범위, 제4항을 포함한 청구권자를 확인했는지</td></tr><tr><td>기간</td><td>일반 청구기간과 한시적 특례의 만료 여부를 따로 검토했는지</td></tr><tr><td>대습상속</td><td>선고 이후의 상속인 구성까지 다시 계산했는지</td></tr><tr><td>부양·기여</td><td>실제 기여와 재산 이전의 보상 취지를 연결할 자료가 있는지</td></tr><tr><td>유류분</td><td>보전 방식·평가자료와 가액 지급 청구의 내용·전달 시점을 확인했는지</td></tr><tr><td>기존 처리</td><td>이미 체결한 합의, 판결, 제3자 처분이 있는지</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>이번 개정의 대응은 ‘누가 더 잘못했는가’라는 평가만으로 완성되지 않습니다. <strong>적용 시점, 청구할 사람, 입증할 사실, 원하는 법적 효과를 나누어 설계하는 것</strong>이 중요합니다.</p><section class="ni-sources" id="sources"><h2>근거자료</h2><ol><li id="source-1"><a href="https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=001706&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 민법 일부개정법률 제21454호(2026. 3. 17.) 개정문 및 부칙 ↗</a></li><li id="source-2"><a href="https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1031732783" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 민법 제1004조의2(상속권 상실 선고) ↗</a></li><li id="source-3"><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=1008&amp;lsiSeq=284415&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 민법 제1008조(특별수익자의 상속분) ↗</a></li><li id="source-4"><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=1118&amp;lsiSeq=284415&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 민법 제1118조(준용규정) ↗</a></li><li id="source-5"><a href="https://law.go.kr/lsLawLinkInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1001060455" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 민법 제1115조(유류분의 보전; 2026. 3. 17. 시행) ↗</a></li><li id="source-6"><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=1003&amp;lsiSeq=284415&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 민법 제1003조(배우자의 상속순위) ↗</a></li><li id="source-7"><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=1117&amp;lsiSeq=284415&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 민법 제1117조(소멸시효) ↗</a></li></ol></section><div class="ni-editor-note"><p>이 글은 2026년 9월 17일 확인한 법령과 공식 안내를 기준으로 작성되었습니다. 이후 개정 또는 실무 변경 여부를 별도로 확인해야 합니다.</p><p>이 콘텐츠는 일반적인 법률정보이며 개별 사건에 대한 법률자문이 아닙니다. 적용 법령과 구체적인 사실관계에 따라 판단이 달라질 수 있습니다.</p></div><div class="ni-article-bottom"><a href="https://lawnoah.com/note">← 인사이트 목록으로</a><a href="https://lawnoah.com/contact">법률상담 문의 →</a></div>]]></description>
-<content:encoded><![CDATA[<p><img src="https://lawnoah.com/assets/hero-profile.jpg" alt="2026년 민법 상속제도 개정 — 상속권 상실, 특별부양 보상과 유류분 가액 지급"/></p><aside class="ni-keypoints"><h2>핵심 요약</h2><ul><li>상속권 상실은 법정 사유와 가정법원의 판단이 필요하며, 단순한 가족 간 불화만으로 결정되지 않습니다.</li><li>특별한 부양·기여에 대한 보상은 그 기여에 상응하는 범위에서 특별수익 계산에서 제외됩니다.</li><li>유류분 가액 지급 개정은 2026년 3월 17일 이후 개시된 상속에 적용됩니다.</li><li>2024년 4월 25일 이후의 과거 상속에는 별도의 적용례와 한시적 상속권 상실 청구기간이 있습니다.</li></ul></aside><h2 id="section-1">01. 2026년 상속법 개정은 세 가지 문제를 나누어 보아야 합니다</h2>
-<p>2026년 3월 17일 시행된 개정 「민법」은 상속권 상실 선고의 적용범위를 넓히고, 특별한 부양·기여에 대한 보상으로 이루어진 증여·유증의 취급을 정비하였으며, 유류분 부족분을 금전으로 청구하는 구조를 명시하였습니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-1">[1]</a></sup></p>
-<p>세 변화는 서로 관련되어 있지만 같은 제도는 아닙니다. <strong>상속권 상실은 ‘누가 상속하는가’, 특별부양·기여에 대한 보상은 ‘무엇을 계산에 넣는가’, 유류분 가액 지급은 ‘부족분을 어떤 방식으로 보전하는가’</strong>의 문제입니다. 한 가지 요건을 충족했다고 나머지 문제까지 자동으로 해결되지는 않습니다.</p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">구분</th><th scope="col">주요 변경사항</th><th scope="col">먼저 확인할 사항</th></tr></thead><tbody><tr><td>상속권 상실</td><td>특정 직계존속에 한정되던 제도의 적용범위 확대</td><td>법정 사유, 청구권자, 청구기간</td></tr><tr><td>특별부양·기여 보상</td><td>기여에 상응하는 증여·유증 부분의 특별수익 제외</td><td>보상 취지와 기여 정도를 보여주는 자료</td></tr><tr><td>유류분 보전</td><td>부족분의 가액 지급 청구 및 청구일부터의 이자</td><td>상속개시일, 재산평가, 청구 내용과 도달 시점</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<aside class="ni-callout"><strong>개정법이 모든 과거 상속에 똑같이 적용되지는 않습니다</strong><p>적용 여부는 ‘지금 소송을 제기하는가’만으로 정해지지 않습니다. 특히 유류분 가액 지급에 관한 제1115조제1항 개정은 2026년 3월 17일 이후 개시된 상속에 적용됩니다. 반면 특별부양·기여 보상과 상속권 상실에는 2024년 4월 25일 이후 개시된 상속에 관한 별도의 적용례가 있습니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-1">[1]</a></sup></p></aside>
-<h2 id="section-2">02. 가족관계가 나빴다는 이유만으로 상속권이 없어지지는 않습니다</h2>
-<p>개정 제1004조의2는 부양의무를 중대하게 위반한 경우, 중대한 범죄행위 또는 심히 부당한 대우가 있었던 경우의 상속권 상실 선고를 규정합니다. 종전의 직계존속·미성년자 부양 중심 제한이 개정되었지만, 법정 사유와 가정법원의 판단을 요구하는 구조는 유지됩니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-2">[2]</a></sup></p>
-<p>특히 제1004조의2제5항은 가정법원이 <strong>상실 사유의 경위와 정도, 상속인과 피상속인의 관계, 상속재산의 규모와 형성 과정 및 그 밖의 사정</strong>을 종합하여 청구를 인용하거나 기각할 수 있도록 규정합니다. 법정 사유가 주장되거나 그에 관한 자료가 있다는 이유만으로 상속권이 자동으로 상실되는 것은 아닙니다.<sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-2">[2]</a></sup></p>
-<p>제6항은 상속개시 후 상속권 상실 선고가 <strong>확정된 경우</strong> 그 효력이 상속개시 시점으로 소급한다고 규정합니다. 따라서 상실 사유의 주장, 가정법원에 대한 청구, 선고의 확정을 서로 구별해야 하며, 선고가 확정되기 전에 취득한 제3자의 권리 보호도 별도로 검토해야 합니다.<sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-2">[2]</a></sup></p>
-<p>따라서 연락이 끊겼다거나 장례식에 참석하지 않았다는 사정만으로 당연히 상속권이 상실된다고 단정할 수 없습니다. <strong>어떤 부양의무가 있었는지, 구체적으로 무엇을 하지 않았는지, 그 위반이 중대한지</strong>를 구분해 검토해야 합니다.</p>
-<p>실무적으로는 가족 간 평가를 길게 적는 것보다 사건의 시간표를 만드는 편이 도움이 됩니다. 부양이 필요해진 시점, 요청한 내용, 상대방의 반응, 실제 지급·간병 내역, 당시의 경제적·신체적 여건을 연결하는 방식입니다. 범죄나 부당한 대우를 주장한다면 관련 판결·수사자료·진료기록·메시지 등과 주장의 대응관계를 정리할 필요가 있습니다.</p>
-<p>상대방 역시 단순히 “부양했다”라고 주장하는 데 그치기보다 송금, 돌봄 제공, 면회·연락, 지원이 어려웠던 사정 등을 구체적으로 설명할 자료를 확보하는 것이 좋습니다. 이러한 자료 목록은 법정 필수서류를 뜻하는 것이 아니라, 쟁점별 사실확인을 위한 실무상 준비안입니다.</p>
-<h2 id="section-3">03. 공정증서 유언과 공동상속인의 청구는 구별됩니다</h2>
-<p>제1004조의2는 공정증서 유언에 따른 경로와 그러한 유언이 없었던 경우의 공동상속인 청구 경로를 구분합니다. 두 경로에서 부양의무 위반의 대상은 모두 피상속인이지만, <strong>중대한 범죄행위·심히 부당한 대우의 상대방 범위는 다릅니다.</strong><sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-2">[2]</a></sup></p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">구분</th><th scope="col">공정증서 유언 경로</th><th scope="col">공동상속인 청구 경로</th></tr></thead><tbody><tr><td>근거</td><td>제1004조의2제1항</td><td>제1004조의2제3항</td></tr><tr><td>전제</td><td>피상속인이 공정증서 유언으로 상실 의사를 표시</td><td>제1항에 따른 유언이 없었던 경우</td></tr><tr><td>부양의무 위반</td><td>피상속인에 대한 중대한 부양의무 위반</td><td>피상속인에 대한 중대한 부양의무 위반</td></tr><tr><td>범죄행위·부당한 대우의 상대방</td><td>피상속인 또는 그 배우자나 피상속인의 직계혈족</td><td>피상속인</td></tr><tr><td>청구 주체</td><td>유언집행자</td><td>공동상속인. 제4항 요건 충족 시 선고 확정으로 상속인이 될 사람</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>양쪽 경로 모두 중대한 범죄행위에 관한 법문은 제1004조의 상속결격에 해당하는 경우를 제외합니다. 기존 상속결격과 이번 상속권 상실 선고도 구별하여 검토해야 합니다.<sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-2">[2]</a></sup></p>
-<p>예를 들어 피상속인이 아닌 그 배우자에 대한 행위만 문제 되는 경우, 제1항제2호와 제3항제2호를 같은 범위로 해석해서는 안 됩니다. 어느 조항의 대상에 들어가는지, 적법한 공정증서 유언이 있는지 등 경로별 요건을 확인해야 합니다.</p>
-<p>공정증서 유언 경로에서도 유언집행자는 가정법원에 상속권 상실을 청구하여야 합니다. <strong>유언장에 상속 배제 의사를 적는 것만으로 법원의 선고와 확정이 대체되지는 않습니다.</strong><sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-2">[2]</a></sup></p>
-<h3 id="section-3-1">청구할 공동상속인이 없거나 모두에게 상실 사유가 있다면</h3>
-<p>제1004조의2제4항은 제3항의 청구를 할 수 있는 공동상속인이 없거나 모든 공동상속인에게 제3항 각 호의 사유가 있는 경우, <strong>상속권 상실 선고의 확정에 의하여 상속인이 될 사람</strong>이 청구할 수 있도록 규정합니다. 단순히 상속에 이해관계가 있다는 이유만으로 누구나 청구할 수 있는 것은 아니며, 선고가 확정될 때 실제 상속인 지위를 취득하는지를 확인해야 합니다.<sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-2">[2]</a></sup></p>
-<p>생전 준비에서는 유언의 형식과 상실 사유를 함께 점검하고, 사후 대응에서는 유언의 존재·내용, 유언집행자, 청구할 사람을 먼저 확인하는 것이 합리적입니다. 일반 자필 메모와 공정증서 유언을 같은 것으로 취급해서는 안 됩니다.</p>
-<h2 id="section-4">04. 청구기간은 별도의 쟁점입니다</h2>
-<p>공동상속인의 일반적인 청구기간은 상실 사유가 있는 사람이 상속인이 되었음을 안 날부터 6개월입니다. 한편 2024년 4월 25일부터 개정법 시행 전까지 개시된 상속 중 부칙의 요건을 충족하는 경우에는 <strong>시행일부터 6개월 이내</strong> 청구할 수 있도록 하는 한시적 특례가 마련되었습니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-2">[2]</a></sup></p>
-<aside class="ni-callout"><strong>‘시행일부터 6개월’은 언제든 다시 시작되는 기간이 아닙니다</strong><p>이 글의 기준일은 2026년 9월 17일입니다. 과거 상속에 관한 한시적 특례에 의존하려는 사건은 기간 만료 여부부터 즉시 확인해야 합니다. 이 글을 읽은 날이나 상담한 날부터 새로 6개월이 주어진다는 의미가 아닙니다. 구체적인 종기와 적용 여부는 상속개시일·인지일·부칙의 해당 요건 및 기간 계산을 함께 검토해야 합니다.</p></aside>
-<p>서류를 모두 모은 뒤 청구기간을 계산하는 순서는 위험할 수 있습니다. 먼저 상속개시일과 인지 경위를 확정하고, 일반 규정과 특례 중 무엇이 적용될 수 있는지 검토한 다음 증거를 보완하는 순서가 적절합니다.</p>
-<p>유류분 청구의 기간과도 다릅니다. 제1117조는 상속개시와 반환 대상 증여·유증을 안 때부터 1년, 상속개시부터 10년의 기간을 규정합니다. 상속권 상실 청구를 준비한다는 이유로 유류분 관련 기간까지 관리한 것으로 생각해서는 안 됩니다.<sup><a aria-label="Source 7" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-7">[7]</a></sup></p>
-<h2 id="section-5">05. 한 사람의 상속권 상실이 가족 전체의 배제를 뜻하지는 않습니다</h2>
-<p>개정 제1001조는 상속결격뿐 아니라 상속권 상실 선고의 경우도 대습상속과 연결합니다. 해당 요건을 충족하는 직계비속의 대습상속을 검토해야 하므로, 한 사람을 상속에서 제외하면 그 사람의 자녀까지 모두 제외된다고 볼 수 없습니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-1">[1]</a></sup></p>
-<p>반면 제1003조제2항의 배우자 대습상속은 개정 후 <strong>사망한 사람의 배우자</strong>를 대상으로 규정합니다. 사망, 상속결격, 상속권 상실을 같은 상황으로 취급하여 배우자의 지위를 계산해서는 안 됩니다.<sup><a aria-label="Source 6" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-6">[6]</a></sup></p>
-<p>따라서 청구의 경제적 효과를 검토할 때에는 현재 공동상속인 명단뿐 아니라, 선고 후 누가 어떤 순위로 상속할 수 있는지까지 가족관계도로 다시 계산할 필요가 있습니다. 상실 선고의 소급효와 확정 전 제3자 권리 보호 역시 별도로 검토해야 합니다.<sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-2">[2]</a></sup></p>
-<h2 id="section-6">06. 특별한 부양에 대한 보상은 증거로 설명해야 합니다</h2>
-<p>제1008조 단서는 상당한 기간의 동거·간호 등 특별한 부양, 또는 재산의 유지·증가에 대한 특별한 기여의 보상으로 받은 증여·유증을 그 기여에 상응하는 범위에서 특별수익으로 취급하지 않도록 규정합니다. 제1118조가 제1008조를 준용하므로 유류분 계산에서도 함께 검토할 사항입니다.<sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-3">[3]</a></sup><sup><a aria-label="Source 4" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-4">[4]</a></sup></p>
-<p>중요한 것은 <strong>‘부모를 돌보았다’와 ‘받은 재산 전부가 그 특별한 돌봄에 대한 보상이다’는 서로 다른 주장</strong>이라는 점입니다. 돌봄의 기간과 강도, 부담한 비용, 다른 가족의 분담, 증여 당시 설명과 문서, 받은 재산의 규모를 나누어 정리해야 합니다.</p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">확인할 자료</th><th scope="col">실무적으로 설명하려는 내용</th></tr></thead><tbody><tr><td>간병·동거·통원 기록</td><td>실제 돌봄의 기간과 구체적인 내용</td></tr><tr><td>병원비·생활비 지급자료</td><td>누가 어떤 비용을 부담했는지</td></tr><tr><td>증여계약·유언·당시 메시지</td><td>재산 이전과 부양·기여의 보상 사이의 관계</td></tr><tr><td>재산관리·사업 관련 자료</td><td>재산의 유지·증가에 기여한 구체적인 행위</td></tr><tr><td>평가자료</td><td>기여 정도와 이전된 재산의 규모 비교</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>이 규정은 기여분 제도와 아무 구별 없이 바꾸어 부를 수 있는 규정도, 과거 증여를 모두 보호하는 포괄적인 면책 규정도 아닙니다. 실제 재산 이전과 그 보상 취지에 초점을 맞춘 별도 검토가 필요합니다.</p>
-<h2 id="section-7">07. 유류분 가액 청구는 재산평가와 자금 마련의 문제를 남깁니다</h2>
-<p>개정 제1115조제1항은 유류분 부족이 발생하면 그 부족한 한도에서 재산의 가액 지급을 청구할 수 있도록 하고, 가액 지급을 청구한 날부터 이자를 가산하도록 규정합니다. 앞서 본 것처럼 이 개정은 시행 이후 개시된 상속에 적용됩니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 5" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-5">[5]</a></sup></p>
-<p>법문이 정한 이자 기산점은 <strong>‘가액의 지급을 청구한 날’</strong>입니다. 소장 송달일이나 판결 확정일로 일률적으로 바꾸어 설명해서는 안 됩니다. 소송 전에 가액 지급을 요구한 사실이 있다면, 그 요구가 해당 재산의 가액 지급 청구로 평가될 수 있는지와 그 내용·상대방에게 전달된 시점을 함께 확인해야 합니다. 반대로 내용증명을 발송했다는 사실만으로 발송일이 곧바로 기산점이라고 단정하지 않아야 합니다.<sup><a aria-label="Source 5" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-5">[5]</a></sup></p>
-<p>이는 부동산이 포함된 상속에서도 재산의 가치와 부족분을 금전으로 설명하는 작업이 중요해진다는 의미입니다. 다만 개정되었다는 이유만으로 평가 시점·평가 방법·증여의 성격 등에 관한 다툼까지 사라지는 것은 아닙니다.</p>
-<p>청구하는 쪽에서는 대상 재산과 계산 근거를 특정하고, 지급을 요구한 내용과 시점을 확인할 수 있도록 준비할 필요가 있습니다. 청구받는 쪽에서는 보유재산의 가치뿐 아니라 실제 현금 지급 가능성, 협의에 의한 분할 지급 가능성 등을 구분해 검토하는 것이 좋습니다. <strong>재산이 있다는 사실과 즉시 지급할 현금이 있다는 사실은 다릅니다.</strong> 분할 지급은 당연한 법정 권리로 전제하지 말고 협의 조건으로 검토해야 합니다.</p>
-<h2 id="section-8">08. 개정 전 사건은 ‘현재 조문’만 읽어서는 부족합니다</h2>
-<p>다음은 적용법 검토의 출발점을 정리한 표입니다. 각 행의 설명만으로 특정 사건의 결론이 정해지는 것은 아닙니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments#source-1">[1]</a></sup></p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">상속개시 시점</th><th scope="col">확인 방향</th></tr></thead><tbody><tr><td>2024년 4월 25일 전</td><td>이번 부칙의 소급 적용 대상으로 단정하지 않고 당시 법과 관련 법적 경과를 별도 검토</td></tr><tr><td>2024년 4월 25일 이후, 2026년 3월 17일 전</td><td>특별부양·기여 보상, 상속권 상실의 적용례와 한시적 청구 특례 확인. 가액 지급 신설규정의 적용은 별개</td></tr><tr><td>2026년 3월 17일 이후</td><td>개정 조문을 출발점으로 하되 각 청구의 실체적·절차적 요건 확인</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>과거에 작성된 유언, 이미 이루어진 상속재산분할, 진행 중인 소송, 제3자에게 처분된 재산이 있다면 검토 항목은 더 늘어납니다. 개정법의 존재만으로 합의나 판결이 자동으로 뒤집힌다고 설명해서는 안 됩니다.</p>
-<h2 id="section-9">09. LAW NOAH Analysis — 상속분 계산보다 먼저 확인할 세 가지</h2>
-<h3 id="section-9-1">1) 날짜를 먼저 확정합니다</h3>
-<p>사망일, 상속인이 된 사실을 안 날, 증여·유증을 알게 된 날, 청구가 이루어진 날은 서로 다를 수 있습니다. 한 장의 연표에 이를 분리하여 적으면 적용법과 기간 쟁점을 먼저 드러낼 수 있습니다.</p>
-<h3 id="section-9-2">2) 가족관계와 재산 이전을 별도 표로 만듭니다</h3>
-<p>가족관계도는 ‘누가 권리자인가’를, 재산 이전표는 ‘누가 무엇을 언제 왜 받았는가’를 설명합니다. 두 표를 처음부터 섞으면 상속권 상실과 특별수익, 유류분 문제가 하나의 감정적 주장으로 뭉치기 쉽습니다.</p>
-<h3 id="section-9-3">3) 원하는 결과와 필요한 청구를 맞춥니다</h3>
-<p>특정 상속인을 제외하고 싶은지, 특별부양에 대한 보상을 인정받고 싶은지, 부족한 유류분을 지급받고 싶은지에 따라 필요한 사실과 청구가 달라집니다. 하나의 절차가 모든 결과를 가져다준다고 가정하지 않는 것이 출발점입니다.</p>
-<h2 id="section-10">10. 상속 사건 점검 체크리스트</h2>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">점검 영역</th><th scope="col">주요 확인사항</th></tr></thead><tbody><tr><td>적용법</td><td>사망일과 개정법 부칙을 대조했는지</td></tr><tr><td>상속권 상실</td><td>법정 사유, 제5항의 종합 판단 요소, 선고 확정 여부를 구분했는지</td></tr><tr><td>유언</td><td>공정증서 유언의 존재와 경로별 사유 범위, 제4항을 포함한 청구권자를 확인했는지</td></tr><tr><td>기간</td><td>일반 청구기간과 한시적 특례의 만료 여부를 따로 검토했는지</td></tr><tr><td>대습상속</td><td>선고 이후의 상속인 구성까지 다시 계산했는지</td></tr><tr><td>부양·기여</td><td>실제 기여와 재산 이전의 보상 취지를 연결할 자료가 있는지</td></tr><tr><td>유류분</td><td>보전 방식·평가자료와 가액 지급 청구의 내용·전달 시점을 확인했는지</td></tr><tr><td>기존 처리</td><td>이미 체결한 합의, 판결, 제3자 처분이 있는지</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>이번 개정의 대응은 ‘누가 더 잘못했는가’라는 평가만으로 완성되지 않습니다. <strong>적용 시점, 청구할 사람, 입증할 사실, 원하는 법적 효과를 나누어 설계하는 것</strong>이 중요합니다.</p><section class="ni-sources" id="sources"><h2>근거자료</h2><ol><li id="source-1"><a href="https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=001706&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 민법 일부개정법률 제21454호(2026. 3. 17.) 개정문 및 부칙 ↗</a></li><li id="source-2"><a href="https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1031732783" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 민법 제1004조의2(상속권 상실 선고) ↗</a></li><li id="source-3"><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=1008&amp;lsiSeq=284415&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 민법 제1008조(특별수익자의 상속분) ↗</a></li><li id="source-4"><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=1118&amp;lsiSeq=284415&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 민법 제1118조(준용규정) ↗</a></li><li id="source-5"><a href="https://law.go.kr/lsLawLinkInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1001060455" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 민법 제1115조(유류분의 보전; 2026. 3. 17. 시행) ↗</a></li><li id="source-6"><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=1003&amp;lsiSeq=284415&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 민법 제1003조(배우자의 상속순위) ↗</a></li><li id="source-7"><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=1117&amp;lsiSeq=284415&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">국가법령정보센터 — 민법 제1117조(소멸시효) ↗</a></li></ol></section><div class="ni-editor-note"><p>이 글은 2026년 9월 17일 확인한 법령과 공식 안내를 기준으로 작성되었습니다. 이후 개정 또는 실무 변경 여부를 별도로 확인해야 합니다.</p><p>이 콘텐츠는 일반적인 법률정보이며 개별 사건에 대한 법률자문이 아닙니다. 적용 법령과 구체적인 사실관계에 따라 판단이 달라질 수 있습니다.</p></div><div class="ni-article-bottom"><a href="https://lawnoah.com/note">← 인사이트 목록으로</a><a href="https://lawnoah.com/contact">법률상담 문의 →</a></div>]]></content:encoded>
-<media:content url="https://lawnoah.com/assets/hero-profile.jpg" medium="image" type="image/jpeg"/>
-<media:thumbnail url="https://lawnoah.com/assets/hero-profile.jpg"/>
-<media:title>2026년 민법 상속제도 개정 — 상속권 상실, 특별부양 보상과 유류분 가액 지급</media:title>
 </item>
 </channel>
 </rss>
