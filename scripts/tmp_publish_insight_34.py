@@ -57,12 +57,13 @@ def renumber(cards: list[str]) -> list[str]:
 
 def build_pager(prefix: str, page: int, total_pages: int) -> str:
     parts: list[str] = []
+    web_prefix = "/en/" if prefix else "/"
     if page > 1:
-        prev = f"{prefix}note" if page == 2 else f"{prefix}note-page-{page - 1}"
+        prev = f"{web_prefix}note" if page == 2 else f"{web_prefix}note-page-{page - 1}"
         parts.append(f'<a href="{prev}">← 이전</a>' if not prefix else f'<a href="{prev}">← Previous</a>')
     parts.append(f'<span>{page} / {total_pages}</span>')
     if page < total_pages:
-        nxt = f"{prefix}note-page-{page + 1}"
+        nxt = f"{web_prefix}note-page-{page + 1}"
         parts.append(f'<a href="{nxt}">다음 →</a>' if not prefix else f'<a href="{nxt}">Next →</a>')
     return "".join(parts)
 
