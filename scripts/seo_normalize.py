@@ -23,12 +23,17 @@ EXCLUDED_HTML = {
     "naver1e5d8d3348763c6758fed7d9841740bc.html",
 }
 KO_HOME_DESCRIPTION = (
-    "법률사무소 노아는 민사·형사·가사·상속·기업법무 등 다양한 법률문제에 대한 "
-    "자문과 분쟁 대응을 제공합니다. 김보경 대표변호사가 직접 사건을 수행합니다."
+    "법률사무소 노아의 김보경 대표변호사가 민사·부동산, 이혼·가사, 형사, 상속 사건과 기업 법률자문을 직접 맡습니다. "
+    "업무분야와 변호사 소개, 상담 예약 방법을 확인하세요."
 )
 EN_HOME_DESCRIPTION = (
-    "LAW OFFICE NOAH provides Korean legal counsel and dispute representation in civil, criminal, "
-    "family, inheritance, corporate and commercial matters. Managing Attorney Bokyung Kim handles matters directly."
+    "At Law Office Noah, managing attorney Bo Gyeong Kim advises clients on Korean law and handles civil, "
+    "family, criminal, inheritance and commercial disputes."
+)
+OFFICE_MAP = (
+    "https://www.google.com/maps/search/?api=1&query="
+    "%EB%B2%95%EB%A5%A0%EC%82%AC%EB%AC%B4%EC%86%8C+%EB%85%B8%EC%95%84"
+    "&query_place_id=ChIJed5ofQFdYzURWTODJhjGvgE"
 )
 
 
@@ -185,7 +190,62 @@ def set_rss_discovery(text: str, english: bool) -> str:
     )
 
 
-def organization_graph() -> dict:
+def office_entities(english: bool) -> tuple[dict, dict]:
+    office = {
+        "@type": ["LegalService", "Organization"],
+        "@id": f"{BASE}/#organization",
+        "name": "법률사무소 노아",
+        "alternateName": ["LAW OFFICE NOAH", "LAW NOAH"],
+        "legalName": "법률사무소 노아",
+        "url": f"{BASE}/",
+        "telephone": "+82-31-885-4255",
+        "email": "info@lawnoah.com",
+        "hasMap": OFFICE_MAP,
+        "identifier": {
+            "@type": "PropertyValue",
+            "propertyID": "사업자등록번호",
+            "value": "558-24-02459",
+        },
+        "logo": {"@type": "ImageObject", "url": f"{BASE}/assets/logo-burgundy-horizontal.png"},
+        "image": [
+            f"{BASE}/assets/home-hero-stone.webp",
+            f"{BASE}/assets/lawnoah-practice-editorial.webp",
+            f"{BASE}/assets/lawnoah-insights-editorial.webp",
+        ],
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "현암로 21-9, 401호",
+            "addressLocality": "여주시",
+            "addressRegion": "경기도",
+            "postalCode": "12638",
+            "addressCountry": "KR",
+        },
+        "areaServed": {"@type": "Country", "name": "대한민국"},
+        "founder": {"@id": f"{BASE}/#attorney"},
+        "employee": {"@id": f"{BASE}/#attorney"},
+        "sameAs": [
+            "https://blog.naver.com/lawoffice_noah",
+            "https://www.youtube.com/@lawoffice_noah",
+            "https://www.instagram.com/lawoffice_noah/",
+        ],
+    }
+    person = {
+        "@type": "Person",
+        "@id": f"{BASE}/#attorney",
+        "name": "Bo Gyeong Kim" if english else "김보경",
+        "alternateName": ["김보경" if english else "Bo Gyeong Kim", "Bokyung Kim", "Bo-Gyeong Kim"],
+        "jobTitle": "Managing Attorney" if english else "대표변호사",
+        "url": f"{BASE}/en/attorney" if english else f"{BASE}/attorney",
+        "image": f"{BASE}/assets/attorney-profile.jpg",
+        "worksFor": {"@id": f"{BASE}/#organization"},
+        "knowsLanguage": ["ko", "en", "de", "ja"],
+    }
+    return office, person
+
+
+def organization_graph(english: bool, title: str) -> dict:
+    office, person = office_entities(english)
+    home = f"{BASE}/en/" if english else f"{BASE}/"
     return {
         "@context": "https://schema.org",
         "@graph": [
@@ -198,46 +258,16 @@ def organization_graph() -> dict:
                 "publisher": {"@id": f"{BASE}/#organization"},
                 "inLanguage": ["ko-KR", "en"],
             },
+            office,
+            person,
             {
-                "@type": ["LegalService", "Organization"],
-                "@id": f"{BASE}/#organization",
-                "name": "법률사무소 노아",
-                "alternateName": ["LAW OFFICE NOAH", "LAW NOAH"],
-                "legalName": "법률사무소 노아",
-                "url": f"{BASE}/",
-                "email": "info@lawnoah.com",
-                "logo": {"@type": "ImageObject", "url": f"{BASE}/assets/logo-burgundy-horizontal.png"},
-                "image": [
-                    f"{BASE}/assets/home-hero-stone.webp",
-                    f"{BASE}/assets/lawnoah-practice-editorial.webp",
-                    f"{BASE}/assets/lawnoah-insights-editorial.webp",
-                ],
-                "address": {
-                    "@type": "PostalAddress",
-                    "streetAddress": "현암로 21-9, 401호",
-                    "addressLocality": "여주시",
-                    "addressRegion": "경기도",
-                    "postalCode": "12638",
-                    "addressCountry": "KR",
-                },
-                "areaServed": {"@type": "Country", "name": "대한민국"},
-                "founder": {"@id": f"{BASE}/#attorney"},
-                "employee": {"@id": f"{BASE}/#attorney"},
-                "sameAs": [
-                    "https://blog.naver.com/lawoffice_noah",
-                    "https://www.youtube.com/@lawoffice_noah",
-                    "https://www.instagram.com/lawoffice_noah/",
-                ],
-            },
-            {
-                "@type": "Person",
-                "@id": f"{BASE}/#attorney",
-                "name": "김보경",
-                "alternateName": ["Bokyung Kim", "Bo-Gyeong Kim"],
-                "jobTitle": "변호사",
-                "url": f"{BASE}/attorney",
-                "worksFor": {"@id": f"{BASE}/#organization"},
-                "knowsLanguage": ["ko", "en", "de", "ja"],
+                "@type": "WebPage",
+                "@id": home + "#webpage",
+                "url": home,
+                "name": title,
+                "inLanguage": "en" if english else "ko-KR",
+                "isPartOf": {"@id": f"{BASE}/#website"},
+                "mainEntity": {"@id": f"{BASE}/#organization"},
             },
         ],
     }
@@ -313,16 +343,19 @@ def set_page_jsonld(text: str, path: Path, canonical: str, english: bool) -> str
             for index, (name, url) in enumerate(crumbs, 1)
         ],
     }]
-    if rel in {"attorney.html", "en/attorney.html"}:
-        graph.insert(0, {
-            "@type": "Person",
-            "@id": f"{BASE}/#attorney",
-            "name": "Bokyung Kim" if english else "김보경",
-            "alternateName": ["김보경", "Bokyung Kim", "Bo-Gyeong Kim"],
-            "jobTitle": "Attorney at Law" if english else "변호사",
+    if rel in {"attorney.html", "en/attorney.html", "contact.html", "en/contact.html"}:
+        office, person = office_entities(english)
+        profile = path.name == "attorney.html"
+        graph.extend([office, person, {
+            "@type": "ProfilePage" if profile else "ContactPage",
+            "@id": canonical + "#webpage",
             "url": canonical,
-            "worksFor": {"@id": f"{BASE}/#organization"},
-        })
+            "name": title,
+            "inLanguage": "en" if english else "ko-KR",
+            "isPartOf": {"@id": f"{BASE}/#website"},
+            "breadcrumb": {"@id": canonical + "#breadcrumb"},
+            "mainEntity": {"@id": person["@id"] if profile else office["@id"]},
+        }])
     data = {"@context": "https://schema.org", "@graph": graph}
     script = '<script id="lawnoah-page-jsonld" type="application/ld+json">\n' + json.dumps(data, ensure_ascii=False, indent=2) + '\n</script>\n'
     return text.replace("</head>", script + "</head>", 1)
@@ -373,14 +406,12 @@ def normalize_html() -> None:
         text = set_rss_discovery(text, english)
         text = rewrite_site_hrefs(text, canonical, html_to_clean, clean_paths)
         text = normalize_note_title(text, rel, english)
-        if rel == "index.html":
-            text = set_meta(text, "name", "description", KO_HOME_DESCRIPTION)
-            text = set_meta(text, "property", "og:description", KO_HOME_DESCRIPTION)
-            text = replace_first_jsonld(text, organization_graph())
-        elif rel == "en/index.html":
-            text = set_meta(text, "name", "description", EN_HOME_DESCRIPTION)
-            text = set_meta(text, "property", "og:description", EN_HOME_DESCRIPTION)
-            text = replace_first_jsonld(text, organization_graph())
+        if rel in {"index.html", "en/index.html"}:
+            description = EN_HOME_DESCRIPTION if english else KO_HOME_DESCRIPTION
+            text = set_meta(text, "name", "description", description)
+            text = set_meta(text, "property", "og:description", description)
+            title = BeautifulSoup(text, "lxml").title.get_text(strip=True)
+            text = replace_first_jsonld(text, organization_graph(english, title))
         else:
             if rel.startswith(("insights/", "en/insights/")) and "/topics/" not in rel:
                 text = update_article_jsonld(text, english)
@@ -632,6 +663,16 @@ def validate() -> None:
         if actual != expected:
             issues.append(f"canonical mismatch: {rel} -> {actual} expected {expected}")
         soup = BeautifulSoup(text, "lxml")
+        if rel in {"index.html", "en/index.html", "attorney.html", "en/attorney.html", "contact.html", "en/contact.html"}:
+            office, person = office_entities(is_english(path))
+            nodes = [node for data in jsonld_objects(text) for node in data.get("@graph", [])]
+            if office not in nodes or person not in nodes:
+                issues.append(f"missing or inconsistent office or attorney data: {rel}")
+            phone = "tel:" + office["telephone"].replace("-", "")
+            if not soup.find("a", href=phone):
+                issues.append(f"missing office telephone link: {rel}")
+            if path.name == "contact.html" and not soup.find("a", href=office["hasMap"]):
+                issues.append(f"missing office map link: {rel}")
         for tag in soup.find_all(href=True):
             href = tag.get("href", "").strip()
             if not href or href.startswith(("#", "mailto:", "tel:", "javascript:")):
