@@ -1,0 +1,42 @@
+name: Generate Insight 34 indexes
+
+on:
+  push:
+    branches:
+      - publish-insight-34-attachment-mutual-rescission
+    paths:
+      - .github/workflows/tmp-publish-insight-34.yml
+      - scripts/tmp_publish_insight_34.py
+      - insights/2026-supreme-court-attachment-mutual-rescission.html
+      - en/insights/2026-supreme-court-attachment-mutual-rescission.html
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    if: ${{ !contains(github.event.head_commit.message, '[publish-34-generated]') }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: publish-insight-34-attachment-mutual-rescission
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Generate and validate indexes
+        run: python scripts/tmp_publish_insight_34.py
+      - name: Remove temporary generator
+        run: |
+          rm scripts/tmp_publish_insight_34.py
+          rm .github/workflows/tmp-publish-insight-34.yml
+      - name: Commit generated pages
+        run: |
+          set -euo pipefail
+          git diff --check
+          git config user.name 'lawoffice-noah'
+          git config user.email '291188556+lawoffice-noah@users.noreply.github.com'
+          git add -A
+          git commit -m '[publish-34-generated] Update Insight indexes and remove temporary generator'
+          git push origin HEAD:publish-insight-34-attachment-mutual-rescission
