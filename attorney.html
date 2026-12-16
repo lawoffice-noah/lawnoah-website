@@ -26,21 +26,6 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Person",
-      "@id": "https://lawnoah.com/#attorney",
-      "name": "김보경",
-      "alternateName": [
-        "김보경",
-        "Bokyung Kim",
-        "Bo-Gyeong Kim"
-      ],
-      "jobTitle": "변호사",
-      "url": "https://lawnoah.com/attorney",
-      "worksFor": {
-        "@id": "https://lawnoah.com/#organization"
-      }
-    },
-    {
       "@type": "BreadcrumbList",
       "@id": "https://lawnoah.com/attorney#breadcrumb",
       "itemListElement": [
@@ -57,6 +42,98 @@
           "item": "https://lawnoah.com/attorney"
         }
       ]
+    },
+    {
+      "@type": [
+        "LegalService",
+        "Organization"
+      ],
+      "@id": "https://lawnoah.com/#organization",
+      "name": "법률사무소 노아",
+      "alternateName": [
+        "LAW OFFICE NOAH",
+        "LAW NOAH"
+      ],
+      "legalName": "법률사무소 노아",
+      "url": "https://lawnoah.com/",
+      "telephone": "+82-31-885-4255",
+      "email": "info@lawnoah.com",
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=%EB%B2%95%EB%A5%A0%EC%82%AC%EB%AC%B4%EC%86%8C+%EB%85%B8%EC%95%84&query_place_id=ChIJed5ofQFdYzURWTODJhjGvgE",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "사업자등록번호",
+        "value": "558-24-02459"
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://lawnoah.com/assets/logo-burgundy-horizontal.png"
+      },
+      "image": [
+        "https://lawnoah.com/assets/home-hero-stone.webp",
+        "https://lawnoah.com/assets/lawnoah-practice-editorial.webp",
+        "https://lawnoah.com/assets/lawnoah-insights-editorial.webp"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "현암로 21-9, 401호",
+        "addressLocality": "여주시",
+        "addressRegion": "경기도",
+        "postalCode": "12638",
+        "addressCountry": "KR"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "대한민국"
+      },
+      "founder": {
+        "@id": "https://lawnoah.com/#attorney"
+      },
+      "employee": {
+        "@id": "https://lawnoah.com/#attorney"
+      },
+      "sameAs": [
+        "https://blog.naver.com/lawoffice_noah",
+        "https://www.youtube.com/@lawoffice_noah",
+        "https://www.instagram.com/lawoffice_noah/"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://lawnoah.com/#attorney",
+      "name": "김보경",
+      "alternateName": [
+        "Bo Gyeong Kim",
+        "Bokyung Kim",
+        "Bo-Gyeong Kim"
+      ],
+      "jobTitle": "대표변호사",
+      "url": "https://lawnoah.com/attorney",
+      "image": "https://lawnoah.com/assets/attorney-profile.jpg",
+      "worksFor": {
+        "@id": "https://lawnoah.com/#organization"
+      },
+      "knowsLanguage": [
+        "ko",
+        "en",
+        "de",
+        "ja"
+      ]
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://lawnoah.com/attorney#webpage",
+      "url": "https://lawnoah.com/attorney",
+      "name": "대표변호사 김보경",
+      "inLanguage": "ko-KR",
+      "isPartOf": {
+        "@id": "https://lawnoah.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://lawnoah.com/attorney#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://lawnoah.com/#attorney"
+      }
     }
   ]
 }
@@ -65,7 +142,7 @@
 <body data-page="attorney.html">
 
 <aside class="sidebar" aria-label="주요 메뉴">
-  <a class="brand brand-kr" href="/"><span>법률사무소</span>노아<small>LAW OFFICE NOAH</small></a>
+  <a class="brand brand-kr" href="/" aria-label="법률사무소 노아"><span>법률사무소</span> 노아<small>LAW OFFICE NOAH</small></a>
   <nav>
     <a href="/">홈</a>
     <a href="/practice">업무분야</a>
@@ -76,7 +153,7 @@
   <div class="side-bottom"><div><a href="/attorney" aria-current="page">KR</a><span>/</span><a href="/en/attorney">EN</a></div><small>© LAW OFFICE NOAH</small></div>
 </aside>
 <header class="mobile-header">
-  <a class="brand brand-kr mobile-brand-kr" href="/"><span>법률사무소</span>노아<small>LAW OFFICE NOAH</small></a>
+  <a class="brand brand-kr mobile-brand-kr" href="/" aria-label="법률사무소 노아"><span>법률사무소</span> 노아<small>LAW OFFICE NOAH</small></a>
   <button class="mobile-menu-button" type="button" aria-expanded="false" aria-controls="mobileNav">MENU</button>
   <nav id="mobileNav" class="mobile-nav" aria-label="모바일 메뉴">
     <a href="/practice">업무분야</a><a href="/attorney">대표변호사</a><a href="/contact">상담문의</a><a href="/en/attorney">EN</a>
@@ -109,7 +186,7 @@
 <footer class="footer">
   <div class="footer-brand"><strong>LAW OFFICE NOAH</strong><p>법률사무소 노아</p><p class="footer-tagline">사건의 구조를 먼저 봅니다.</p></div>
   <div><p><b>대표변호사</b> 김보경</p><p><b>사업자등록번호</b> 558-24-02459</p><p><b>주소</b> 경기도 여주시 현암로 21-9, 401호</p></div>
-  <div><p><b>EMAIL</b> info@lawnoah.com</p><p><b>상담</b> 예약제</p><p><a href="/contact">상담 문의 →</a></p></div>
+  <div><p><b>대표전화</b> <a href="tel:+82318854255">031-885-4255</a></p><p><b>EMAIL</b> info@lawnoah.com</p><p><b>상담</b> 예약제</p><p><a href="/contact">상담 문의 →</a></p></div>
   <div class="footer-links"><a href="/privacy">개인정보처리방침</a><a href="/disclaimer">면책공고</a></div>
 </footer>
 </div>
