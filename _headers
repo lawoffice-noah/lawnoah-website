@@ -15,3 +15,15 @@
 /en/rss.xml
   Content-Type: application/rss+xml; charset=utf-8
   Cache-Control: public, max-age=300, must-revalidate
+
+/ja/rss.xml
+  Content-Type: application/rss+xml; charset=utf-8
+  Cache-Control: public, max-age=300, must-revalidate
+
+/de/rss.xml
+  Content-Type: application/rss+xml; charset=utf-8
+  Cache-Control: public, max-age=300, must-revalidate
+
+/zh-cn/rss.xml
+  Content-Type: application/rss+xml; charset=utf-8
+  Cache-Control: public, max-age=300, must-revalidate

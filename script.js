@@ -14,6 +14,26 @@
     });
   }
 
+  const languages = document.querySelectorAll('.ln-language');
+  document.addEventListener('click', event => {
+    languages.forEach(panel => { if (!panel.contains(event.target)) panel.open = false; });
+    if (event.target.closest('.ln-language') && mobileNav) {
+      mobileNav.classList.remove('open');
+      menuBtn?.setAttribute('aria-expanded','false');
+    }
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    languages.forEach(panel => {
+      if (panel.open) { panel.open = false; panel.querySelector('summary').focus(); }
+    });
+    if (mobileNav?.classList.contains('open')) {
+      mobileNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.focus();
+    }
+  });
+
   const revealEls = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window) {
     const io = new IntersectionObserver(entries => {
@@ -37,6 +57,13 @@
 
   const f = document.getElementById('contactForm');
   if (!f) return;
+  // A stale localized form must never initialize the challenge or send data.
+  const canSubmit = () => ['ko','en'].includes(f.elements.lang?.value)
+    && !/^\/+(ja|de|zh-cn)(\/|$)/i.test(location.pathname);
+  if (!canSubmit()) {
+    f.remove();
+    return;
+  }
 
   const s = document.getElementById('formStatus');
   const startedAt = document.getElementById('startedAt');
@@ -101,8 +128,14 @@
 
   f.addEventListener('submit', async (e) => {
     e.preventDefault();
-    const lang = f.elements.lang?.value === 'en' ? 'en' : 'ko';
-    const copy = messages[lang];
+    if (!canSubmit()) return;
+    const lang = f.elements.lang.value;
+    const m = f.dataset;
+    const copy = ['ja','de','zh-cn'].includes(lang) ? {
+      sending: m.sending, success: m.success, generic: m.error,
+      'Invalid form session': m.session, 'Invalid required fields': m.invalid,
+      'Consent required': m.consent, 'Bot verification failed': m.bot
+    } : messages[lang] || messages.ko;
 
     if (s) s.className = 'form-status';
     if (!f.reportValidity()) return;
@@ -115,6 +148,7 @@
     payload.consentPrivacy = fd.get('consentPrivacy') === 'on';
     payload.consentTransfer = fd.get('consentTransfer') === 'on';
     payload.turnstileToken = fd.get('cf-turnstile-response') || '';
+    delete payload['cf-turnstile-response'];
 
     try {
       const r = await fetch('/api/contact', {
@@ -149,7 +183,7 @@
         const key = err?.apiError || err?.message || '';
         s.textContent = copy[key] || copy.generic;
       }
-      console.error('Contact form submission failed:', err?.apiError || err?.message || err);
+      console.error('Contact form submission failed');
     } finally {
       if (submitButton) submitButton.disabled = false;
     }

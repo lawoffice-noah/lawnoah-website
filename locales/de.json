@@ -1,0 +1,428 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "about": "Kanzlei",
+    "attorney": "Anwältin",
+    "practice": "Rechtsgebiete",
+    "note": "Insights",
+    "contact": "Kontakt",
+    "privacy": "Datenschutz",
+    "disclaimer": "Rechtliche Hinweise",
+    "menu": "Menü",
+    "language": "Sprache",
+    "skip": "Zum Inhalt",
+    "previous": "Zurück",
+    "next": "Weiter",
+    "contents": "Inhalt",
+    "sources": "Quellen",
+    "all": "Alle Rechtsgebiete",
+    "more": "Mehr erfahren",
+    "updated": "Stand",
+    "by": "Autorin",
+    "topics": "Themen",
+    "read": "Beitrag lesen",
+    "page": "Seite",
+    "rss": "RSS-Feed für deutschsprachige Beiträge"
+  },
+  "meta": {
+    "home": [
+      "Anwaltskanzlei in Südkorea für koreanisches Recht",
+      "LAW NOAH berät Unternehmen und Privatpersonen zu Verträgen, Investitionen und Streitigkeiten in Südkorea sowie zu Erb- und Familienfragen mit Koreabezug."
+    ],
+    "about": [
+      "Die Kanzlei in Südkorea",
+      "Wie LAW NOAH grenzüberschreitende Mandate mit Bezug zu Südkorea bearbeitet und rechtliche Risiken, Beweislage und praktische Ziele zusammenführt."
+    ],
+    "attorney": [
+      "Bo Gyeong Kim – Rechtsanwältin in Südkorea",
+      "Kanzleiinhaberin Bo Gyeong Kim stellt ihre Tätigkeit in der Prozessführung, im Unternehmensrecht und im Bereich internationaler Streitigkeiten vor."
+    ],
+    "practice": [
+      "Koreanisches Recht für Unternehmen und Privatpersonen",
+      "Von der Unternehmensgründung und Vertragsprüfung bis zur Durchsetzung von Forderungen und zur Regelung eines Nachlasses in Südkorea."
+    ],
+    "note": [
+      "Aktuelles zum koreanischen Recht",
+      "Beiträge von LAW NOAH zu Gesetzesänderungen und Änderungen der höchstrichterlichen Rechtsprechung in Südkorea und ihren praktischen Folgen."
+    ],
+    "contact": [
+      "Beratung zu koreanischem Recht anfragen",
+      "So erreichen Sie LAW NOAH in Südkorea. Hier finden Sie die Telefonnummer, die E-Mail-Adresse und den Weg zu unserer Kanzlei in Yeoju."
+    ],
+    "privacy": [
+      "Datenschutzerklärung",
+      "Wie LAW NOAH personenbezogene Daten beim Besuch der Website und bei Anfragen verarbeitet, in andere Länder übermittelt und löscht."
+    ],
+    "disclaimer": [
+      "Rechtliche Hinweise zur Website",
+      "Informationen zur Nutzung der Website von LAW NOAH, zur Mandatsannahme, zur Übermittlung von Unterlagen und zum Urheberrecht."
+    ]
+  },
+  "labels": {
+    "representative": "Kanzleiinhaberin",
+    "registration": "Registrierungsnummer",
+    "address": "Anschrift",
+    "addressValue": "Büro 401, 21-9 Hyeonam-ro, Yeoju-si, Gyeonggi-do 12638, Republik Korea",
+    "appointment": "Beratung nach Terminvereinbarung",
+    "inquire": "Beratung anfragen",
+    "office": "Kanzlei",
+    "map": "Karte",
+    "tagline": "Zuerst klären wir den Sachverhalt.",
+    "approach": "Unsere Arbeitsweise",
+    "prepare": "So bereiten Sie sich vor",
+    "keyIssues": "Was wir prüfen",
+    "related": "Weitere Rechtsgebiete",
+    "experience": "Beruflicher Werdegang",
+    "education": "Qualifikation und Ausbildung",
+    "practice": "Tätigkeitsfelder",
+    "location": "Anfahrt zur Kanzlei",
+    "checklist": "Checkliste"
+  },
+  "home": {
+    "title": "Koreanisches Recht.|Klare Entscheidungen.",
+    "lead": "Eine Investition in Südkorea, ein offener Rechnungsbetrag oder eine Erbschaft über Grenzen hinweg hat oft Folgen in mehreren Ländern. Wir klären mit Ihnen, was Sie in Südkorea unternehmen können.",
+    "introTitle": "Was lässt sich belegen?",
+    "intro": "Eine Lieferbestätigung, eine Nachricht der Gegenseite oder der Zeitpunkt einer Zustellung kann die nächsten Schritte bestimmen. Bo Gyeong Kim, in Südkorea als Rechtsanwältin zugelassen, prüft mit Ihnen, welche Tatsachen feststehen, wo Belege fehlen und welche Lösung Ihrem Ziel am nächsten kommt.",
+    "serviceLead": "Wir begleiten Unternehmen bei Geschäften in Südkorea und vertreten Unternehmen und Privatpersonen in Streitigkeiten vor koreanischen Gerichten.",
+    "contactLead": "Was ist geschehen, welche Entscheidung steht an und gibt es bereits eine Frist? Für die erste Anfrage genügt ein kurzer Überblick."
+  },
+  "about": {
+    "title": "Die Kanzlei LAW NOAH",
+    "lead": "LAW NOAH ist eine südkoreanische Anwaltskanzlei mit Sitz in Yeoju. Wir unterstützen Unternehmen, Investoren und Privatpersonen bei Rechtsfragen und Verfahren in Südkorea.",
+    "sections": [
+      [
+        "Ihre Ansprechpartnerin",
+        "Kanzleiinhaberin Bo Gyeong Kim betreut Ihr Mandat von der ersten Beratung bis zur Vertretung im Verfahren selbst. Zu Beginn besprechen wir, welches Ergebnis Sie erreichen wollen und welche Entscheidungen zeitlich Vorrang haben."
+      ],
+      [
+        "Verträge und Konflikte im Zusammenhang",
+        "Bei einem Streit über eine Lieferung kann die Fortsetzung der Geschäftsbeziehung ebenso wichtig sein wie die Bezahlung der offenen Rechnung. Wir betrachten die Vereinbarungen, die tatsächliche Zusammenarbeit und die verfügbaren Beweise gemeinsam. Daraus ergeben sich die Optionen für Verhandlungen, vorläufige Sicherungsmaßnahmen und eine Klage."
+      ],
+      [
+        "Ein Verfahren in mehreren Ländern",
+        "Sind etwa ein Unternehmen im deutschsprachigen Raum und eine koreanische Tochtergesellschaft beteiligt, klären wir, wer Vertragspartner ist und wo Ansprüche durchgesetzt werden sollen. Wir grenzen den koreanischen Teil des Mandats ab und benennen die Fragen, die gesondert nach ausländischem Recht zu prüfen sind."
+      ]
+    ]
+  },
+  "attorney": {
+    "quote": "Entscheidend ist auch, was sich vor Gericht beweisen lässt.",
+    "title": "Bo Gyeong Kim, Rechtsanwältin in Südkorea",
+    "paragraphs": [
+      "Bo Gyeong Kim leitet LAW NOAH. Sie vertritt Mandantinnen und Mandanten in Zivil-, Immobilien-, Familien-, Straf- und Erbsachen. Bei der Vorbereitung eines Verfahrens bezieht sie auch mögliche Einwände der Gegenseite ein.",
+      "Im südkoreanischen Justizministerium unterstützte sie die für internationale Streitbeilegung zuständige Abteilung bei der juristischen Recherche und Fallbearbeitung in internationalen Schiedsverfahren und bei Streitigkeiten zwischen Investoren und Staaten (ISDS).",
+      "Anschließend befasste sie sich als Unternehmensjuristin mit inländischen und internationalen Wirtschaftsverträgen, Unternehmensberatung in Rechtsfragen, regulatorischen Anforderungen und Compliance. Ihre Aufgaben umfassten auch die rechtliche Prüfung von M&A-Vorhaben sowie die Bearbeitung von Streitigkeiten im In- und Ausland."
+    ],
+    "experience": [
+      "Kanzleiinhaberin bei LAW NOAH",
+      "Zuvor Unternehmensjuristin in der Rechtsabteilung von Interojo Inc.",
+      "Zuvor Tätigkeit in der Abteilung für internationale Streitbeilegung des südkoreanischen Justizministeriums"
+    ],
+    "education": [
+      "Zehnte südkoreanische Anwaltsprüfung bestanden",
+      "Zuyd University of Applied Sciences, Niederlande"
+    ],
+    "practice": [
+      "Prozessführung in Zivil-, Immobilien-, Familien-, Straf- und Erbsachen",
+      "Vorläufige Sicherung von Ansprüchen, insbesondere durch Arrest nach koreanischem Recht",
+      "Nationale und internationale Streitigkeiten einschließlich markenrechtlicher Auseinandersetzungen",
+      "Gestaltung und Prüfung von Wirtschaftsverträgen sowie rechtliche Beratung von Unternehmen",
+      "Juristische Recherche und Verfahrensunterstützung bei internationalen Schiedsverfahren und ISDS"
+    ]
+  },
+  "practice": {
+    "title": "Rechtsgebiete",
+    "lead": "Sie planen ein Geschäft in Südkorea oder müssen auf ein Schreiben aus Korea reagieren? Hier erfahren Sie, welche Fragen sich je nach Ausgangslage stellen und welche Unterlagen für die Prüfung hilfreich sind."
+  },
+  "services": {
+    "market-entry": {
+      "name": "Markteintritt und Gründung",
+      "title": "Unternehmensgründung und Investitionen in Südkorea",
+      "summary": "Wie soll der Vertrieb in Südkorea organisiert werden? Wir prüfen die rechtlichen Bedingungen für den Markteintritt, die Gründung und die Beteiligung an einem Unternehmen.",
+      "intro": "Wer zunächst über einen Vertriebspartner verkauft, möchte später vielleicht eigenes Personal in Korea beschäftigen oder einen lokalen Investor beteiligen. Schon der erste Vertriebsvertrag kann beeinflussen, ob und zu welchen Kosten dieser Wechsel möglich ist.",
+      "issues": [
+        [
+          "Vertriebspartner, Zweigniederlassung oder Tochtergesellschaft",
+          "Wir vergleichen die geplanten Tätigkeiten der koreanischen Einheit. Dabei kommt es etwa darauf an, wer gegenüber Kunden auftritt, Verträge schließt, Rechnungen stellt und für Reklamationen einsteht."
+        ],
+        [
+          "Investition und Geschäftsbeginn",
+          "Anhand der Beteiligungsstruktur, der Mittelherkunft und der Branche prüfen wir, welche Anzeigen, Eintragungen und Genehmigungen in Korea in Betracht kommen. Daraus leiten wir die Reihenfolge der Schritte bis zum Betriebsbeginn ab."
+        ],
+        [
+          "Entscheidungen vor Ort",
+          "Wir klären, wer die Gesellschaft vertreten soll, welche Geschäfte die Zustimmung der Gesellschafter erfordern und wie ein koreanischer Mitgesellschafter in Entscheidungen eingebunden wird."
+        ]
+      ],
+      "prepare": [
+        "Beschreiben Sie Produkte, Kunden und geplante Tätigkeiten in Südkorea.",
+        "Skizzieren Sie die Eigentumsverhältnisse und die geplante Finanzierung.",
+        "Notieren Sie bestehende Vertriebsbindungen und den angestrebten Verkaufsstart."
+      ]
+    },
+    "contracts": {
+      "name": "Handelsverträge",
+      "title": "Verträge mit koreanischen Geschäftspartnern",
+      "summary": "Für Liefer-, Vertriebs- und Kooperationsverträge prüfen wir die koreanischen Rechtsfragen. Besonderes Augenmerk gilt Leistungsumfang, Haftung und Vertragsende.",
+      "intro": "Der Rahmenvertrag nennt einen Liefertermin, die Bestellung verweist auf andere Bedingungen und die technische Freigabe erfolgt später per E-Mail. Bei einer Verzögerung hängt viel davon ab, welche Fassung die Parteien tatsächlich vereinbart haben.",
+      "issues": [
+        [
+          "Vertragspartner und Dokumente",
+          "Wir ordnen Angebot, Auftragsbestätigung, Einkaufsbedingungen und technische Anlagen ein. Bei mehreren Sprachfassungen prüfen wir die Vorrangklausel und Abweichungen in den entscheidenden Bestimmungen."
+        ],
+        [
+          "Abnahme und Zahlung",
+          "Wann ist eine Maschine abnahmebereit, wer führt den Test durch und was geschieht bei Abweichungen? Wir gleichen Prüfkriterien, Nachbesserung, Zahlungsplan und Haftung mit dem vorgesehenen Ablauf ab."
+        ],
+        [
+          "Ausstieg und Streitbeilegung",
+          "Bei einer Kündigung können Restbestände, Werkzeuge und Kundendaten strittig werden. Wir prüfen Rückgabe- und Übergaberegelungen sowie Rechtswahl, Gerichtsstand und Schiedsklauseln aus koreanischer Sicht."
+        ]
+      ],
+      "prepare": [
+        "Stellen Sie die aktuell verhandelte Vertragsfassung samt Anlagen zusammen.",
+        "Markieren Sie offene Punkte und Zusagen außerhalb des Vertragstexts.",
+        "Beschreiben Sie, wo geliefert, geprüft, abgerechnet und bezahlt wird."
+      ]
+    },
+    "corporate-disputes": {
+      "name": "Unternehmensstreitigkeiten",
+      "title": "Handels- und Gesellschaftsstreitigkeiten in Südkorea",
+      "summary": "Wenn eine Kooperation stockt oder ein Gesellschafterbeschluss umstritten ist, prüfen wir die nächsten Schritte. Dabei zählen auch Fristen und laufende Geschäfte.",
+      "intro": "Ein koreanischer Geschäftspartner kündigt eine langjährige Zusammenarbeit, während noch Aufträge ausstehen. Die zentrale Frage kann sein, wie sich eine bestimmte Lieferung sichern lässt, bevor über die finanziellen Folgen der Kündigung verhandelt wird.",
+      "issues": [
+        [
+          "Beendigung einer Geschäftsbeziehung",
+          "Wir prüfen die angeführten Kündigungsgründe, Abmahnungen und Abhilfefristen. Bereits erbrachte Leistungen, ausstehende Bestellungen und mögliche Gegenansprüche erfassen wir getrennt."
+        ],
+        [
+          "Konflikte im Gesellschafterkreis",
+          "Bei Streit über Stimmrechte oder die Besetzung der Unternehmensleitung gleichen wir Satzung und Gesellschaftervereinbarung mit Einladungen, Beschlüssen und Protokollen ab."
+        ],
+        [
+          "Dringlichkeit und Verfahrenswahl",
+          "Vor einer anstehenden Abstimmung oder Vermögensübertragung prüfen wir, ob vorläufiger Rechtsschutz in Korea in Betracht kommt. Für die weitere Auseinandersetzung bewerten wir Verhandlungen, Gerichtsverfahren und eine etwaige Schiedsvereinbarung."
+        ]
+      ],
+      "prepare": [
+        "Halten Sie den nächsten Beschluss-, Liefer- oder Kündigungstermin fest.",
+        "Trennen Sie Erklärungen der Gesellschaft von denen einzelner Gesellschafter.",
+        "Sichern Sie die ursprünglichen Fassungen der Korrespondenz und Protokolle."
+      ]
+    },
+    "recovery": {
+      "name": "Forderungseinzug",
+      "title": "Forderungseinzug in Südkorea",
+      "summary": "Ein Kunde in Korea zahlt eine fällige Rechnung nicht. Wir prüfen die Forderung, die Sicherung von Vermögen und die Möglichkeiten der Vollstreckung in Südkorea.",
+      "intro": "Die Bestellung stammt von einer Konzerngesellschaft, die Ware ging an eine andere und eine dritte hat die erste Rate gezahlt. Vor einer Zahlungsaufforderung gilt es zu klären, gegen welches Unternehmen der Anspruch besteht.",
+      "issues": [
+        [
+          "Offener Betrag und Fälligkeit",
+          "Bestellungen, Liefernachweise, Rechnungen und Zahlungen werden einander zugeordnet. Mängelrügen, Gutschriften und Absprachen über Raten können die Höhe und Fälligkeit der Forderung beeinflussen."
+        ],
+        [
+          "Verjährung und Sicherung",
+          "Wir prüfen für jede Teilforderung, welche Fristen laufen und welche Schritte rechtzeitig erforderlich sind. Bei Anzeichen für einen Vermögensabfluss kann eine vorläufige Pfändung nach koreanischem Recht (가압류) zu prüfen sein."
+        ],
+        [
+          "Vom Anspruch zur Zahlung",
+          "Wir vergleichen die Erfolgsaussichten und Kosten eines koreanischen Mahn- oder Klageverfahrens mit den tatsächlichen Vollstreckungsmöglichkeiten. Liegt bereits ein ausländisches Urteil vor, prüfen wir dessen Anerkennung und Vollstreckbarkeit in Korea."
+        ]
+      ],
+      "prepare": [
+        "Listen Sie offene Posten nach Rechnungsnummer, Fälligkeit, Währung und Teilzahlungen auf.",
+        "Ordnen Sie jeder Rechnung den Auftrag und den Liefer- oder Leistungsnachweis zu.",
+        "Notieren Sie bekannte Vermögenswerte des Schuldners und bereits eingeleitete Verfahren."
+      ]
+    },
+    "ma": {
+      "name": "M&A und Due Diligence",
+      "title": "Unternehmenskauf und Legal Due Diligence in Südkorea",
+      "summary": "Beim Erwerb einer Beteiligung oder eines Betriebs in Südkorea prüfen wir rechtliche Risiken. Die Ergebnisse fließen in die Verhandlung des Kaufvertrags ein.",
+      "intro": "Ein Vertriebsvertrag macht einen erheblichen Teil des Umsatzes der Zielgesellschaft aus. Kann der Vertragspartner bei einem Kontrollwechsel kündigen, muss der Käufer vor der Unterzeichnung wissen, ob eine Zustimmung erforderlich ist und wann sie vorliegen sollte.",
+      "issues": [
+        [
+          "Was wird übernommen?",
+          "Beim Anteilskauf prüfen wir unter anderem die Verfügungsbefugnis des Verkäufers und Übertragungsbeschränkungen. Beim Erwerb einzelner Vermögenswerte klären wir, welche Rechte, Verträge und Genehmigungen gesondert zu behandeln sind."
+        ],
+        [
+          "Prüfung der Zielgesellschaft",
+          "Ausgangspunkt sind die für den Geschäftsbetrieb wesentlichen Verträge, Rechte und Genehmigungen. Je nach Geschäftsmodell beziehen wir Gesellschafterbeschlüsse, Schutzrechte, regulatorische Fragen und laufende Streitigkeiten ein."
+        ],
+        [
+          "Konsequenzen für den Kaufvertrag",
+          "Für wesentliche Befunde besprechen wir konkrete Optionen. Dazu gehören etwa eine Zustimmung als Voraussetzung für den Vollzug, eine vertragliche Garantie oder eine Freistellung für ein bestimmtes Risiko."
+        ]
+      ],
+      "prepare": [
+        "Skizzieren Sie die gewünschte Beteiligung und die geplante Erwerbsstruktur.",
+        "Benennen Sie die Verträge oder Rechte, von denen der wirtschaftliche Wert abhängt.",
+        "Halten Sie den Stand der Verhandlungen und geplante Termine für Unterzeichnung und Vollzug fest."
+      ]
+    },
+    "inheritance": {
+      "name": "Internationales Erbrecht",
+      "title": "Erbschaft mit Bezug zu Südkorea",
+      "summary": "Gehören koreanische Konten oder Immobilien zum Nachlass? Wir prüfen das anwendbare Recht, die Stellung der Erben und den Umgang mit möglichen Nachlassschulden.",
+      "intro": "Eine Familie lebt in Europa und erfährt erst nach dem Todesfall von einem Grundstück in Südkorea. Neben dem Eigentumsnachweis stellt sich die Frage, welche Dokumente die Erbenstellung gegenüber einer koreanischen Bank oder einem Register belegen.",
+      "issues": [
+        [
+          "Anwendbares Recht und Erbenstellung",
+          "Wir klären aus koreanischer Sicht, welche Bedeutung Staatsangehörigkeit, gewöhnlicher Aufenthalt und eine etwaige Rechtswahl haben. Ein Testament und die familiären Verhältnisse bilden die Grundlage für die weitere Prüfung."
+        ],
+        [
+          "Unbekannte Schulden",
+          "Wir prüfen die Fristen und die nach dem jeweils anwendbaren Recht verfügbaren Möglichkeiten. Bei Anwendung koreanischen Rechts kommen unter anderem die Ausschlagung und die Annahme der Erbschaft mit auf den Nachlass beschränkter Haftung (한정승인) in Betracht."
+        ],
+        [
+          "Aufteilung des Nachlasses",
+          "Wir erfassen Vermögenswerte und Verbindlichkeiten und prüfen bei mehreren Miterben, welche Punkte einer Einigung bedürfen. Für die Umsetzung in Korea klären wir, welche Nachweise, Übersetzungen und Beglaubigungen verlangt werden."
+        ]
+      ],
+      "prepare": [
+        "Notieren Sie das Todesdatum und wann Sie von Ihrer möglichen Erbenstellung erfahren haben.",
+        "Skizzieren Sie die Familienverhältnisse und den letzten gewöhnlichen Aufenthalt der verstorbenen Person.",
+        "Erfassen Sie bekannte Werte und Schulden nach Ländern sowie bereits erfolgte Verfügungen."
+      ]
+    },
+    "family": {
+      "name": "Scheidung und Familie",
+      "title": "Internationale Scheidung und Familienrecht in Südkorea",
+      "summary": "Bei einer Trennung mit Koreabezug prüfen wir Zuständigkeit und Vermögensaufteilung. Für Kinder geht es um elterliche Sorge, Betreuung, Umgang und Unterhalt.",
+      "intro": "Ein Elternteil lebt in Südkorea, der andere plant einen Umzug nach Europa. Wo das Kind zur Schule geht, wie es den Kontakt zu beiden Eltern hält und wie Reisekosten getragen werden, sollte möglichst früh geklärt werden.",
+      "issues": [
+        [
+          "Zuständigkeit und laufende Verfahren",
+          "Wir prüfen, welche Fragen vor koreanischen Gerichten geklärt werden können, welches Recht jeweils anzuwenden ist und ob bereits Anträge oder Entscheidungen in einem anderen Land vorliegen."
+        ],
+        [
+          "Elterliche Sorge und tägliche Betreuung",
+          "Im koreanischen Familienrecht sind die elterliche Sorge (친권) und die tatsächliche Betreuung und Erziehung (양육) getrennt zu betrachten. Wir besprechen auch die Ausgestaltung des Umgangs, den Kindesunterhalt und die praktische Umsetzung über Landesgrenzen hinweg."
+        ],
+        [
+          "Aufteilung des Vermögens",
+          "Für Immobilien, Mietkautionen, Konten und Verbindlichkeiten klären wir, wann und wie sie entstanden sind und welche Beiträge beide Ehegatten geleistet haben. Bei Auslandsvermögen ist auch zu prüfen, wie eine Regelung umgesetzt werden kann."
+        ]
+      ],
+      "prepare": [
+        "Erstellen Sie eine Zeitleiste der gemeinsamen und getrennten Wohnorte.",
+        "Halten Sie die bisherige Betreuung und wichtige anstehende Termine der Kinder fest.",
+        "Erstellen Sie eine Übersicht über Vermögenswerte und Verbindlichkeiten je Land sowie bestehende Vereinbarungen."
+      ]
+    },
+    "civil": {
+      "name": "Zivilrecht und Schadensersatz",
+      "title": "Zivilverfahren und Schadensersatz in Südkorea",
+      "summary": "Wer für einen Schaden haftet und in welcher Höhe, hängt vom Einzelfall ab. Wir prüfen Ansprüche und vertreten Kläger und Beklagte vor koreanischen Zivilgerichten.",
+      "intro": "Nach einer mangelhaften Leistung entstehen neben den Reparaturkosten weitere Ausgaben. Für jede Position ist zu klären, worauf sie zurückgeht und welche Unterlagen den Zusammenhang mit dem beanstandeten Verhalten belegen.",
+      "issues": [
+        [
+          "Anspruch und Einwendungen",
+          "Wir prüfen vertragliche Pflichten und eine mögliche außervertragliche Haftung. Dazu gehört, welche Tatsachen die jeweilige Seite vortragen und beweisen muss."
+        ],
+        [
+          "Schadenshöhe",
+          "Wir unterscheiden zwischen bereits gezahlten Beträgen, Kostenvoranschlägen und künftig erwarteten Verlusten. Für jede Position prüfen wir vorhandene Belege, mögliche Gegenargumente und die Notwendigkeit eines Gutachtens."
+        ],
+        [
+          "Reaktion auf eine Klage",
+          "Bei gerichtlichen Schreiben sind Zustellungsdatum, Verfahrensart und Fristen besonders wichtig. Wir bereiten mit Ihnen die Erwiderung vor und prüfen, ob sich einzelne Streitpunkte durch eine Vereinbarung erledigen lassen."
+        ]
+      ],
+      "prepare": [
+        "Notieren Sie, wann Sie welches gerichtliche Schreiben erhalten haben.",
+        "Ordnen Sie die Ereignisse zeitlich und kennzeichnen Sie strittige Punkte.",
+        "Stellen Sie die Schadenspositionen mit Betrag, Datum und Belegen zusammen."
+      ]
+    },
+    "criminal": {
+      "name": "Strafrecht",
+      "title": "Strafverteidigung und Vertretung von Geschädigten in Südkorea",
+      "summary": "Eine koreanische Ermittlungsbehörde hat Sie kontaktiert oder Sie möchten eine Straftat anzeigen. Wir klären Ihre Rolle und bereiten die nächsten Verfahrensschritte vor.",
+      "intro": "Bei einer polizeilichen Kontaktaufnahme ist zuerst zu klären, in welcher Eigenschaft Sie angesprochen werden. Für Beschuldigte stellen sich vor einer Vernehmung andere Fragen als für Zeugen oder Geschädigte.",
+      "issues": [
+        [
+          "Vor einer Vernehmung",
+          "Wir prüfen den Gegenstand des Verfahrens und die bisherige Kommunikation mit den Behörden. Mit Beschuldigten besprechen wir ihre Verfahrensrechte, den Umgang mit dem Vorwurf und die anwaltliche Teilnahme an der Vernehmung."
+        ],
+        [
+          "Verteidigung im Strafverfahren",
+          "Wir gleichen Aussagen mit Nachrichten, Verträgen und anderen verfügbaren Beweismitteln ab. Je nach Verfahrensstand bereiten wir eine Stellungnahme für die Ermittlungsbehörde oder die Verteidigung vor Gericht vor."
+        ],
+        [
+          "Anliegen von Geschädigten",
+          "Wer eine Anzeige erwägt, sollte den Ablauf und die vorhandenen Belege möglichst genau erfassen. Wir prüfen die rechtliche Einordnung, mögliche Schutzmaßnahmen und die Bedeutung einer etwaigen Entschädigungsvereinbarung."
+        ]
+      ],
+      "prepare": [
+        "Notieren Sie Behörde, Aktenzeichen und gegebenenfalls den Termin einer Vernehmung.",
+        "Halten Sie fest, welche Aussagen bereits gemacht wurden.",
+        "Bewahren Sie vorhandene Nachrichten und Dokumente unverändert auf. Übermitteln Sie vertrauliches Material erst nach Absprache."
+      ]
+    },
+    "real-estate": {
+      "name": "Immobilien und Miete",
+      "title": "Immobilien- und Mietstreitigkeiten in Südkorea",
+      "summary": "Die Rückzahlung einer Mietkaution steht aus oder das Eigentum an einem Grundstück ist umstritten. Wir prüfen Vertragslage, Registereinträge und Ansprüche in Korea.",
+      "intro": "Gerade bei einer hohen koreanischen Mietkaution, etwa im Rahmen eines Jeonse-Vertrags (전세), können sich Auszug, Schlüsselübergabe und Rückzahlung zeitlich überschneiden. Vor dem Auszug sollte geklärt werden, wie die Rückzahlung gesichert werden kann.",
+      "issues": [
+        [
+          "Mietende und Rückgabe",
+          "Wir prüfen Kündigung, Verlängerung und die Vereinbarungen zur Rückgabe. Für streitige Abzüge von der Kaution vergleichen wir den Zustand bei Einzug und Auszug mit den vertraglichen Pflichten."
+        ],
+        [
+          "Eigentum und Belastungen",
+          "Bei einem Streit um ein Grundstück oder eine Wohnung prüfen wir den koreanischen Registerauszug, die Erwerbsunterlagen und bestehende Sicherungsrechte. Dabei berücksichtigen wir auch Veränderungen seit Vertragsabschluss."
+        ],
+        [
+          "Durchsetzung in Korea",
+          "Je nach Lage besprechen wir die Rückforderung der Kaution, die Räumung oder Maßnahmen zur vorläufigen Sicherung. Bei einer bereits eingeleiteten Versteigerung prüfen wir zunächst die anstehenden Fristen."
+        ]
+      ],
+      "prepare": [
+        "Stellen Sie Miet- oder Kaufvertrag und Nachträge zusammen.",
+        "Notieren Sie Zahlungs-, Kündigungs-, Auszugs- und Übergabetermine.",
+        "Halten Sie vorhandene Registerauszüge, Übergabeprotokolle und Fotos bereit."
+      ]
+    }
+  },
+  "note": {
+    "title": "Einblicke ins koreanische Recht",
+    "lead": "Was ändert sich durch ein neues Gesetz oder einen Kurswechsel der höchsten koreanischen Gerichte? Hier geht es um die praktischen Folgen für Unternehmen und Privatpersonen.",
+    "empty": "Es liegen noch keine deutschsprachigen Beiträge vor.",
+    "readOther": "Beiträge in anderen Sprachen lesen"
+  },
+  "contact": {
+    "title": "Kontakt und Beratung",
+    "lead": "Beratungstermine vereinbaren wir im Voraus. Bitte nennen Sie kurz Ihr Anliegen und weisen Sie uns auf laufende Fristen hin.",
+    "name": "Vor- und Nachname",
+    "email": "E-Mail-Adresse",
+    "matter": "Rechtsgebiet",
+    "other": "Sonstiges",
+    "choose": "Bitte auswählen",
+    "message": "Ihre Nachricht",
+    "placeholder": "Rechtsgebiet, Anliegen und Fristen in 10 bis 3.000 Zeichen.",
+    "warningTitle": "Zum Schutz Ihrer Daten",
+    "warning": "Bitte beschränken Sie sich auf das Anliegen und etwaige Fristen. Übermitteln Sie keine Ausweis- oder Kontodaten, Passwörter, Gesundheitsdaten, Angaben zu Straftaten oder Verurteilungen, Daten Minderjähriger oder Dritter und keine Originalunterlagen.",
+    "privacy": "Ich willige in die Erhebung und Verwendung meiner Angaben zu den oben genannten Zwecken ein.",
+    "transfer": "Ich willige in die unter Ziffer 5 beschriebene Übermittlung meiner Formulardaten in Länder außerhalb Südkoreas ein.",
+    "submit": "Anfrage senden",
+    "status": "Ihre Anfrage geht an die zentrale E-Mail-Adresse der Kanzlei.",
+    "required": "Pflichtangabe",
+    "captcha": "Spamschutz",
+    "sending": "Ihre Anfrage wird gesendet.",
+    "success": "Ihre Anfrage wurde übermittelt. Wir melden uns nach der Prüfung bei Ihnen.",
+    "error": "Die Übermittlung ist fehlgeschlagen. Bitte versuchen Sie es erneut oder schreiben Sie an info@lawnoah.com.",
+    "invalid": "Bitte prüfen Sie Name, E-Mail-Adresse und Rechtsgebiet. Die Nachricht muss 10 bis 3.000 Zeichen enthalten.",
+    "consent": "Für den Versand über das Formular sind beide Einwilligungen erforderlich.",
+    "session": "Die Sitzung ist abgelaufen oder die Anfrage wurde zu schnell gesendet. Bitte laden Sie die Seite neu und versuchen Sie es erneut.",
+    "bot": "Die Sicherheitsprüfung ist fehlgeschlagen. Bitte versuchen Sie es erneut oder schreiben Sie an info@lawnoah.com.",
+    "notice": "LAW NOAH in Südkorea verwendet Ihren Namen, Ihre E-Mail-Adresse, das Rechtsgebiet, Ihre Nachricht und die Formularsprache, um Ihre Anfrage zu prüfen, zu beantworten und die Beratung vorzubereiten. Beantwortete Anfragen speichern wir ein Jahr ab unserer letzten Antwort, unbeantwortete Anfragen 30 Tage ab Eingang. Wenn wir personenbezogene Daten schon vorher nicht mehr benötigen, löschen wir sie unverzüglich.",
+    "refuse": "Sie können beide Einwilligungen verweigern, indem Sie das jeweilige Feld frei lassen. Der Versand über das Formular erfordert beide Einwilligungen. Sie können die Kanzlei auch telefonisch erreichen.",
+    "details": "Bearbeitung in Südkorea, Empfänger im Ausland und Speicherdauer",
+    "routing": "Resend sendet Ihre Anfrage an unseren E-Mail-Verteiler info@lawnoah.com bei NAVER WORKS. Die Nachricht geht in den Postfächern der eingetragenen Kanzleimitglieder ein.",
+    "byPhone": "Termin telefonisch vereinbaren",
+    "byPhoneNote": "Auf der deutschsprachigen Website steht derzeit kein Kontaktformular zur Verfügung. Für die Terminvereinbarung erreichen Sie uns telefonisch."
+  },
+  "privacy": "<p>LAW NOAH verarbeitet personenbezogene Daten nur im erforderlichen Umfang und beachtet das südkoreanische Gesetz zum Schutz personenbezogener Daten sowie die weiteren einschlägigen Vorschriften.</p>\n<p>Koreanische Fassung gültig seit 14. September 2026. Deutsche Fassung vom 18. Dezember 2026.</p>\n<p class=\"ln-form-scope\">Die folgenden Angaben zum Kontaktformular beziehen sich auf die koreanische und die englische Website. In der deutschen Fassung ist kein Onlineversand über ein Formular möglich.</p>\n<section id=\"p1\"><h2>1. Zwecke der Verarbeitung</h2>\n<p>LAW NOAH verarbeitet personenbezogene Daten, soweit dies für folgende Zwecke erforderlich ist.</p>\n<ul><li>Entgegennahme von Anfragen über die Website, Identifizierung der anfragenden Person, Prüfung und Beantwortung der Anfrage</li><li>Terminabstimmung und erste Sichtung des Sachverhalts vor der Beratung</li><li>Vorprüfung einer möglichen Mandatsannahme und möglicher Interessenkonflikte im erforderlichen Mindestumfang</li><li>Zuverlässiger und sicherer Betrieb der Website sowie Schutz vor Missbrauch</li></ul>\n<p>Wenn wir ein Mandat übernehmen, können wir im Rahmen der gesonderten Mandatsbearbeitung auf Grundlage des Mandatsvertrags und der gesetzlichen Bestimmungen weitere personenbezogene Daten verarbeiten.</p></section>\n<section id=\"p2\"><h2>2. Verarbeitete Daten und Speicherdauer</h2>\n<div class=\"policy-table-wrap\"><table><thead><tr><th>Bereich</th><th>Daten</th><th>Zweck</th><th>Speicherdauer</th></tr></thead><tbody>\n<tr><td>Beratungsanfrage</td><td>Name, E-Mail-Adresse, Rechtsgebiet, Nachricht und Formularsprache</td><td>Prüfung und Beantwortung der Anfrage sowie Vorbereitung der Beratung</td><td class=\"ln-replied-period\">Beantwortete Anfragen speichern wir ein Jahr ab unserer letzten Antwort, unbeantwortete Anfragen 30 Tage ab Eingang. Wenn wir personenbezogene Daten schon vorher nicht mehr benötigen, löschen wir sie unverzüglich.</td></tr>\n<tr><td>Automatisch erzeugte Daten</td><td>Unter anderem IP-Adresse, Zugriffszeit, Browser- und Geräteinformationen sowie Daten zur Sicherheitsprüfung</td><td>Betrieb und Sicherheit des Dienstes, Abwehr von Spam und Missbrauch</td><td>Nach Maßgabe der Einstellungen und Richtlinien der Hosting- und Sicherheitsdienste</td></tr>\n</tbody></table></div>\n<p>Bitte beschränken Sie sich auf das Anliegen und etwaige Fristen. Übermitteln Sie keine Ausweis- oder Kontodaten, Passwörter, Gesundheitsdaten, Angaben zu Straftaten oder Verurteilungen, Daten Minderjähriger oder Dritter und keine Originalunterlagen.</p><p>Die Angaben zur Anfrage erheben und verwenden wir mit Ihrer Einwilligung nach Art. 15 Abs. 1 Nr. 1 des südkoreanischen Datenschutzgesetzes.</p><p>Im englischen Formular können Sie freiwillig Angaben zu Ihrer Organisation, Ihrer Position und Ihrem Land machen. Diese Angaben werden dann mit der Anfrage verschickt.</p></section>\n<section id=\"p3\"><h2>3. Weitergabe an Dritte</h2>\n<p>Grundsätzlich gibt LAW NOAH personenbezogene Daten nicht an Dritte weiter. Ausnahmen sind im Rahmen des südkoreanischen Datenschutzrechts möglich, etwa wenn die betroffene Person gesondert eingewilligt hat oder eine besondere gesetzliche Regelung dies vorsieht.</p></section>\n<section id=\"p4\"><h2>4. Verarbeitung durch Dienstleister</h2>\n<p>Für den Betrieb dieser Website beauftragen wir externe Dienstleister mit einzelnen Verarbeitungsvorgängen.</p>\n<div class=\"policy-table-wrap\"><table><thead><tr><th>Dienstleister</th><th>Aufgaben</th></tr></thead><tbody>\n<tr><td>Cloudflare, Inc.</td><td>Hosting und Auslieferung der Website, Sicherheit, serverlose Funktionen und Spamschutz</td></tr>\n<tr><td>Plus Five Five, Inc. (Resend)</td><td>Versand von Beratungsanfragen per E-Mail und damit verbundene Verarbeitung</td></tr>\n<tr><td>NAVER Cloud (NAVER WORKS)</td><td>Empfang von Anfragen per E-Mail, Zustellung über den kanzleiinternen Verteiler und Speicherung in den jeweiligen Postfächern</td></tr></tbody></table></div><p class=\"ln-routing\">Resend sendet Ihre Anfrage an unseren E-Mail-Verteiler info@lawnoah.com bei NAVER WORKS. Die Nachricht geht in den Postfächern der eingetragenen Kanzleimitglieder ein.</p><p class=\"ln-mail-settings\">Im Verteiler sind ausschließlich kanzleiinterne Adressen eingetragen. Für die empfangenden Postfächer ist keine automatische Weiterleitung eingerichtet.</p>\n<p>Unterauftragsverarbeiter von Cloudflare und Resend　<a href=\"https://www.cloudflare.com/gdpr/subprocessors/\">Cloudflare ↗</a> · <a href=\"https://resend.com/legal/subprocessors\">Resend ↗</a></p></section>\n<section id=\"p5\"><h2>5. Datenübermittlung in Länder außerhalb Südkoreas</h2>\n<p>Ihre Anfrage richtet sich an LAW NOAH in Südkorea. Für die Verarbeitung der übermittelten Formulardaten außerhalb Südkoreas holen wir nach Art. 28-8 Abs. 1 Nr. 1 des südkoreanischen Datenschutzgesetzes eine gesonderte Einwilligung ein. Bereits vor dem Absenden werden Verbindungsdaten verarbeitet, um die Website bereitzustellen und zu schützen.</p>\n<div class=\"policy-table-wrap\"><table><thead><tr><th>Empfänger</th><th>Land oder Region</th><th>Übermittelte Daten</th><th>Zeitpunkt und Verfahren</th><th>Zweck</th><th>Speicher- und Nutzungsdauer</th></tr></thead><tbody>\n<tr><td>Plus Five Five, Inc. (Resend)<br/><small>privacy@resend.com</small></td><td>USA</td><td>Name, E-Mail-Adresse, Rechtsgebiet, Nachricht und Formularsprache</td><td>Beim Absenden des Formulars über eine verschlüsselte Schnittstelle (API)</td><td>Versand der Anfrage per E-Mail und Verarbeitung der Versandprotokolle</td><td>In den Tarifen Free, Pro und Scale werden E-Mails und Protokolle 30 Tage gespeichert. Individuelle Vereinbarungen können davon abweichen.</td></tr>\n<tr><td>Cloudflare, Inc.<br/><small>dpo@cloudflare.com</small></td><td>Die Verarbeitungsorte bei Cloudflare hängen vom Dienst und von den Netzwerkeinstellungen ab.</td><td>Verbindungsdaten und Daten der Formularübermittlung</td><td>Bei Aufruf der Website und beim Absenden des Formulars über das Netzwerk</td><td>Webhosting, Sicherheit, serverlose Verarbeitung und Spamschutz</td><td>Entsprechend den Diensteinstellungen und Richtlinien von Cloudflare</td></tr>\n</tbody></table></div>\n<p>Sie können beide Einwilligungen verweigern, indem Sie das jeweilige Feld frei lassen. Der Versand über das Formular erfordert beide Einwilligungen. Sie können die Kanzlei auch telefonisch erreichen.</p>\n<p class=\"policy-note\">Cloudflare verarbeitet beim Aufruf Verbindungsdaten und beim Absenden die Formularangaben einschließlich Sprache, Auswahl der Einwilligungsfelder, Startzeit und Daten zur Spamabwehr. Bei aktivierter Sicherheitsprüfung wird auch ein Prüftoken verarbeitet. Die an Resend übergebene E-Mail enthält weder das Token noch die Werte der Einwilligungsfelder.</p><p>Resend speichert den Inhalt der E-Mails und die Zustellprotokolle in den USA. Der Versand kann über Server in einer anderen Region erfolgen. Nach Angaben von Resend werden Sicherungskopien sieben Tage lang aufbewahrt. TypeSafe AI in den USA überprüft stichprobenartig Nachrichten auf Spam und Phishing und speichert die Inhalte dabei nicht.</p></section>\n<section id=\"p6\"><h2>6. Verfahren zur Löschung personenbezogener Daten</h2><p>Wir löschen personenbezogene Daten unverzüglich, sobald wir sie nicht mehr benötigen, etwa nach Ablauf der Speicherfrist oder wenn der Verarbeitungszweck erfüllt ist. Bei Übernahme eines Mandats führen wir die dafür benötigten Unterlagen gesondert in der Mandatsakte. Daten, für die andere gesetzliche Aufbewahrungspflichten gelten, bewahren wir für die vorgeschriebene Dauer getrennt auf.</p><p>Alle Kanzleimitglieder, die Anfragen erhalten, prüfen in ihrem jeweiligen Postfach die Kopien der eingegangenen Nachrichten, die gesendeten Antworten und den Papierkorb. Die verantwortliche Rechtsanwältin der Kanzlei überwacht, dass die betreffenden E-Mails gelöscht werden. Elektronische Dateien löschen wir grundsätzlich so, dass sie sich nicht wiederherstellen lassen. Ausdrucke schreddern oder verbrennen wir.</p></section>\n<section id=\"p7\"><h2>7. Rechte und Pflichten der betroffenen Personen</h2>\n<p>Nach Maßgabe des südkoreanischen Datenschutzrechts können Sie unter anderem Auskunft über Ihre personenbezogenen Daten, deren Berichtigung oder Löschung sowie die Aussetzung der Verarbeitung verlangen. Sie können Ihre Einwilligung auch widerrufen. Wenden Sie sich dazu selbst oder über eine rechtmäßig bevollmächtigte Vertretung an die unten genannte Kontaktstelle. LAW NOAH bearbeitet Ihr Anliegen im gesetzlichen Rahmen unverzüglich.</p><p>Soweit die DSGVO anwendbar ist, können Sie nach Maßgabe der gesetzlichen Voraussetzungen auch die Einschränkung der Verarbeitung und Datenübertragbarkeit verlangen sowie sich bei einer Datenschutzaufsichtsbehörde beschweren. Eine Einwilligung können Sie jederzeit mit Wirkung für die Zukunft widerrufen. Soweit die Verarbeitung auf berechtigten Interessen beruht, können Sie aus Gründen Ihrer besonderen Situation widersprechen. Anfragen richten Sie bitte an die Stelle unter Ziffer 10.</p></section>\n<section id=\"p8\"><h2>8. Maßnahmen zur Datensicherheit</h2>\n<p>Zum Schutz Ihrer personenbezogenen Daten setzt LAW NOAH im erforderlichen Umfang folgende Maßnahmen ein.</p>\n<ul><li>Verschlüsselte Datenübertragung, etwa über HTTPS</li><li>Getrennte Aufbewahrung des geheimen Schlüssels für den E-Mail-Versand außerhalb des Quellcodes als geschützte Variable in der Betriebsumgebung</li><li>Prüfung der Formulareingaben, Begrenzung der Eingabelänge und Schutz vor Spam und automatisierten Anfragen</li></ul></section>\n<section id=\"p9\"><h2>9. Automatisch erhobene Informationen und Cookies</h2>\n<p>Beim Besuch dieser Website können insbesondere IP-Adresse, Zugriffszeit sowie Browser- und Geräteinformationen für die Bereitstellung und Sicherheit der Website verarbeitet werden. Wenn Sie einen externen Kartenlink öffnen, verarbeitet der jeweilige Anbieter Ihre Verbindungsdaten.</p></section>\n<section id=\"p10\"><h2>10. Ansprechperson für Datenschutzfragen</h2>\n<div class=\"policy-contact\"><p><b>Für den Datenschutz zuständig</b> Bo Gyeong Kim</p><p><b>Kanzlei</b> LAW NOAH (법률사무소 노아)</p><p><b>E-Mail</b> <a href=\"mailto:info@lawnoah.com\">info@lawnoah.com</a></p></div>\n<p>An diese Adresse richten Sie bitte auch Fragen zur Datenverarbeitung, Anträge auf Auskunft, Berichtigung, Löschung oder Aussetzung der Verarbeitung sowie Beschwerden.</p><p>Anschrift und Telefon · Büro 401, 21-9 Hyeonam-ro, Yeoju-si, Gyeonggi-do 12638, Republik Korea · +82 31 885 4255</p></section>\n<section id=\"p11\"><h2>11. Hilfe bei Datenschutzverletzungen</h2>\n<p>In Südkorea können Sie sich für eine Beratung oder zur Wahrung Ihrer Rechte an folgende Stellen wenden.</p>\n<ul><li>Meldestelle für Datenschutzverletzungen, 118 ohne Vorwahl innerhalb Südkoreas, privacy.kisa.or.kr</li><li>Schlichtungskommission für Datenschutzstreitigkeiten, 1833-6972, www.kopico.go.kr</li><li>Meldesystem der koreanischen Polizei für Cyberkriminalität, 182 ohne Vorwahl innerhalb Südkoreas, ecrm.police.go.kr</li></ul></section>\n<section id=\"p12\"><h2>12. Änderungen dieser Datenschutzerklärung</h2><p>Diese Datenschutzerklärung gilt ab dem 18. Dezember 2026.</p>\n<p>Änderungen dieser Erklärung veröffentlichen wir auf dieser Seite.</p></section>",
+  "disclaimer": "<p>Bitte lesen Sie diese Hinweise, bevor Sie die Website nutzen. Sie gelten seit dem 14. September 2026.</p>\n<section id=\"d1\"><h2>1. Allgemeine Rechtsinformationen</h2>\n<p>Die Website von LAW NOAH und die verlinkten Inhalte dienen der allgemeinen Information über rechtliche Fragen. Sie enthalten weder eine rechtliche Stellungnahme oder Beratung zu einem konkreten Sachverhalt noch eine Einschätzung des Ausgangs eines bestimmten Verfahrens.</p></section>\n<section id=\"d2\"><h2>2. Aktualität und Richtigkeit</h2>\n<p>Gesetze, Rechtsprechung, Verwaltungspraxis und die Auslegung durch zuständige Stellen können sich jederzeit ändern. Die veröffentlichten Informationen lassen sich nicht auf jede Situation unverändert übertragen. LAW NOAH bemüht sich um richtige und nützliche Informationen, kann aber nicht gewährleisten, dass jede spätere Änderung der Rechtslage oder der Rechtsprechung sofort in den Beiträgen berücksichtigt wird.</p></section>\n<section id=\"d3\"><h2>3. Zustandekommen eines Mandats</h2>\n<p>Allein durch den Besuch der Website, das Absenden des Formulars, den Austausch von E-Mails oder eine sonstige Kontaktaufnahme entsteht kein Mandatsvertrag oder anwaltliches Mandatsverhältnis. Die Übernahme eines Mandats setzt insbesondere die Prüfung des Sachverhalts und möglicher Interessenkonflikte, die Abstimmung über Leistungsumfang und Vergütung sowie den Abschluss eines Mandatsvertrags voraus.</p></section>\n<section id=\"d4\"><h2>4. Übermittlung von Unterlagen bei der ersten Anfrage</h2>\n<p>Das Kontaktformular ist kein gesichertes Dokumentenportal für Originalakten oder umfangreiche Beweismittel. Bitte senden Sie uns vor der Mandatsannahme keine unnötigen sensiblen Angaben wie koreanische Einwohnerregistrierungsnummern, Konto- oder Gesundheitsdaten, Passwörter oder personenbezogene Daten Dritter. Falls wir Unterlagen benötigen, stimmen Sie bitte vorab mit der zuständigen Anwältin einen sicheren Übermittlungsweg ab.</p></section>\n<section id=\"d5\"><h2>5. Keine Erfolgsgarantie</h2>\n<p>Der Ausgang eines Verfahrens hängt unter anderem vom Sachverhalt, den Beweisen, dem Vorbringen der Gegenseite, der Gesetzeslage, der Rechtsprechung und den Entscheidungen der Ermittlungsbehörden, Verwaltungsbehörden und Gerichte ab. Die Inhalte dieser Website, berufliche Erfahrung oder frühere Fälle bieten keine Gewähr für ein gleiches oder ähnliches Ergebnis in einem konkreten Fall.</p></section>\n<section id=\"d6\"><h2>6. Externe Websites</h2>\n<p>Diese Website kann Links zu externen Angeboten wie Naver Map, Blogs, Instagram und YouTube enthalten. Für Inhalt, Verfügbarkeit, Datenverarbeitung und Betrieb dieser Angebote sind die jeweiligen Betreiber verantwortlich. Es gelten deren Bestimmungen.</p></section>\n<section id=\"d7\"><h2>7. Urheberrecht</h2>\n<p>Soweit nicht anders angegeben, stehen die Urheberrechte an den Texten, Beiträgen, der Gestaltung und den selbst erstellten Inhalten der Website LAW NOAH oder den jeweiligen Rechteinhabern zu. Eine Vervielfältigung, Verbreitung, Bearbeitung oder kommerzielle Nutzung über das gesetzlich zulässige Maß hinaus bedarf der Erlaubnis des jeweiligen Rechteinhabers.</p></section>\n<section id=\"d8\"><h2>8. Kontakt</h2>\n<p>Fragen zu diesen rechtlichen Hinweisen richten Sie bitte an <a href=\"mailto:info@lawnoah.com\">info@lawnoah.com</a>.</p></section>"
+}

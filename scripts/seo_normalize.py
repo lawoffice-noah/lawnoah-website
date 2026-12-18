@@ -13,6 +13,8 @@ from urllib.parse import urljoin, urlparse, urlunparse
 
 from bs4 import BeautifulSoup
 
+import intl_site as intl
+
 BASE = "https://lawnoah.com"
 ROOT = Path(__file__).resolve().parents[1]
 KST = timezone(timedelta(hours=9))
@@ -54,8 +56,8 @@ def canonical_path(path: Path) -> str | None:
         return None
     if rel == "index.html":
         return "/"
-    if rel == "en/index.html":
-        return "/en/"
+    if rel in {code + "/index.html" for code in intl.CODES if code != "ko"}:
+        return "/" + rel.split("/")[0] + "/"
     if not rel.endswith(".html"):
         return None
     return "/" + rel[:-5]
@@ -68,15 +70,6 @@ def canonical_url(path: Path) -> str | None:
 
 def is_english(path: Path) -> bool:
     return relpath(path).startswith("en/")
-
-
-def paired_urls(path: Path, available: set[str]) -> tuple[str, str] | None:
-    rel = relpath(path)
-    ko_rel, en_rel = (rel[3:], rel) if rel.startswith("en/") else (rel, "en/" + rel)
-    if ko_rel not in available or en_rel not in available:
-        return None
-    ko, en = canonical_url(ROOT / ko_rel), canonical_url(ROOT / en_rel)
-    return (ko, en) if ko and en else None
 
 
 def replace_attr(tag: str, attr: str, value: str) -> str:
@@ -112,8 +105,8 @@ def clean_absolute_site_url(url: str) -> str:
     path = parsed.path or "/"
     if path == "/index.html":
         path = "/"
-    elif path == "/en/index.html":
-        path = "/en/"
+    elif path in {"/" + code + "/index.html" for code in intl.CODES if code != "ko"}:
+        path = path.removesuffix("index.html")
     elif path.endswith(".html"):
         path = path[:-5]
     return urlunparse(("https", "lawnoah.com", path, "", parsed.query, parsed.fragment))
@@ -153,21 +146,14 @@ def rewrite_site_hrefs(text: str, page_url: str, html_to_clean: dict[str, str], 
     return pattern.sub(repl, text)
 
 
-def set_hreflang(text: str, pair: tuple[str, str] | None) -> str:
+def set_hreflang(text: str, cluster: dict) -> str:
     text = re.sub(
         r"<link\b(?=[^>]*\bhreflang\s*=)[^>]*>\s*",
         "",
         text,
         flags=re.I,
     )
-    if pair is None:
-        return text
-    ko, en = pair
-    block = (
-        f'<link rel="alternate" hreflang="ko-KR" href="{ko}"/>\n'
-        f'<link rel="alternate" hreflang="en" href="{en}"/>\n'
-        f'<link rel="alternate" hreflang="x-default" href="{ko}"/>\n'
-    )
+    block = intl.tags(cluster) + "\n"
     canonical = re.search(
         r"<link\b(?=[^>]*\brel\s*=\s*[\"'][^\"']*canonical)[^>]*>",
         text,
@@ -233,7 +219,7 @@ def office_entities(english: bool) -> tuple[dict, dict]:
         "@type": "Person",
         "@id": f"{BASE}/#attorney",
         "name": "Bo Gyeong Kim" if english else "김보경",
-        "alternateName": ["김보경" if english else "Bo Gyeong Kim", "Bokyung Kim", "Bo-Gyeong Kim"],
+        "alternateName": [a for a in intl.ALIASES if a != intl.PERSON["en" if english else "ko"]],
         "jobTitle": "Managing Attorney" if english else "대표변호사",
         "url": f"{BASE}/en/attorney" if english else f"{BASE}/attorney",
         "image": f"{BASE}/assets/attorney-profile.jpg",
@@ -255,7 +241,7 @@ def organization_graph(english: bool, title: str) -> dict:
                 "alternateName": ["LAW OFFICE NOAH", "LAW NOAH"],
                 "url": f"{BASE}/",
                 "publisher": {"@id": f"{BASE}/#organization"},
-                "inLanguage": ["ko-KR", "en"],
+                "inLanguage": list(intl.CODES.values()),
             },
             office,
             person,
@@ -288,11 +274,7 @@ def update_article_jsonld(text: str, english: bool) -> str:
         except Exception:
             continue
         if isinstance(data, dict) and data.get("@type") == "Article":
-            # Keep existing English bylines while defaulting new articles to the office profile.
-            author = data.get("author")
-            name = author.get("name") if isinstance(author, dict) else None
-            if not english or name not in ("Bo Gyeong Kim", "Bokyung Kim"):
-                name = office_entities(english)[1]["name"]
+            name = intl.PERSON["en" if english else "ko"]
             data["author"] = {
                 "@type": "Person",
                 "@id": f"{BASE}/#attorney",
@@ -375,9 +357,8 @@ def normalize_note_title(text: str, rel: str, english: bool) -> str:
     return set_meta(text, "property", "og:title", title)
 
 
-def normalize_html() -> None:
+def normalize_html(clusters) -> None:
     files = all_html_files()
-    available = {relpath(path) for path in files}
     html_to_clean: dict[str, str] = {}
     clean_paths: set[str] = set()
     for path in files:
@@ -389,7 +370,11 @@ def normalize_html() -> None:
     for path in files:
         rel = relpath(path)
         text = path.read_text(encoding="utf-8")
-        if rel == "404.html":
+        if intl.split_rel(rel)[0] in intl.LANGS:
+            continue
+        if rel in {"404.html", "en/404.html"}:
+            text = intl.enhance_legacy(text, rel, {})
+            text = rewrite_site_hrefs(text, BASE + "/" + rel, html_to_clean, clean_paths)
             if not re.search(r'<meta\b[^>]*name=["\']robots["\']', text, re.I):
                 text = text.replace("</head>", '<meta name="robots" content="noindex,follow"/>\n</head>', 1)
             path.write_text(text, encoding="utf-8")
@@ -406,7 +391,8 @@ def normalize_html() -> None:
         text = set_link(text, "canonical", canonical)
         text = set_meta(text, "property", "og:url", canonical)
         text = set_meta(text, "property", "og:site_name", "LAW OFFICE NOAH" if english else "법률사무소 노아")
-        text = set_hreflang(text, paired_urls(path, available))
+        text = intl.enhance_legacy(text, rel, clusters[rel])
+        text = set_hreflang(text, clusters[rel])
         text = set_rss_discovery(text, english)
         text = rewrite_site_hrefs(text, canonical, html_to_clean, clean_paths)
         text = normalize_note_title(text, rel, english)
@@ -470,6 +456,11 @@ def og_image(text: str) -> str:
     return tag.get("content", "") if tag else ""
 
 
+def is_insight(rel: str) -> bool:
+    _, route = intl.split_rel(rel)
+    return route.startswith("insights/") or bool(re.fullmatch(r"note(?:-page-\d+)?",route))
+
+
 def build_manifest() -> None:
     path = ROOT / ".insights-manifest.json"
     data = {"version": 1, "preview": False, "paths": []}
@@ -484,7 +475,7 @@ def build_manifest() -> None:
     entries = []
     for item in all_html_files():
         rel = relpath(item)
-        if rel.startswith(("insights/", "en/insights/")) or re.fullmatch(r"(?:en/)?note(?:-page-\d+)?\.html", rel):
+        if is_insight(rel):
             entries.append(rel)
     data["paths"] = sorted(set(entries))
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -657,6 +648,8 @@ def validate() -> None:
     issues = []
     files = [path for path in all_html_files() if canonical_url(path)]
     available = {relpath(path) for path in all_html_files()}
+    releases = intl.load_insights(ROOT)
+    clusters = intl.groups(available, releases)
     canonicals = []
     for path in files:
         rel = relpath(path)
@@ -684,13 +677,18 @@ def validate() -> None:
             parsed = urlparse(urljoin(actual, href))
             if parsed.netloc in {"lawnoah.com", "www.lawnoah.com"} and parsed.path.endswith(".html"):
                 issues.append(f"internal .html link: {rel} -> {href}")
-        pair = paired_urls(path, available)
-        if pair:
-            langs = dict(hreflangs_from_html(text))
-            if langs.get("ko-KR") != pair[0] or langs.get("en") != pair[1] or langs.get("x-default") != pair[0]:
-                issues.append(f"hreflang mismatch: {rel}")
-        if "application/rss+xml" not in text:
-            issues.append(f"RSS autodiscovery missing: {rel}")
+        lang, route = intl.split_rel(rel)
+        expected_links = intl.alternates(clusters[rel])
+        links = hreflangs_from_html(text)
+        if len(links) != len(expected_links) or dict(links) != expected_links:
+            issues.append(f"hreflang mismatch: {rel}")
+        feed = intl.local_url(lang, "rss.xml")
+        should_feed = lang not in intl.LANGS or bool(releases[lang])
+        discovery = [node["href"] for node in soup.select('link[type="application/rss+xml"]')]
+        if discovery != ([BASE + feed] if should_feed else []) or (ROOT / feed[1:]).exists() != should_feed:
+            issues.append(f"Invalid RSS availability: {rel}")
+        if soup.html.get("lang") != intl.CODES[lang] or len(soup.select(".ln-language a")) != 2*len(intl.CODES):
+            issues.append(f"Invalid language or controls: {rel}")
     if len(canonicals) != len(set(canonicals)):
         issues.append("duplicate canonical URLs")
 
@@ -703,14 +701,13 @@ def validate() -> None:
     manifest = json.loads((ROOT / ".insights-manifest.json").read_text(encoding="utf-8"))
     expected_manifest = sorted(
         relpath(path) for path in all_html_files()
-        if relpath(path).startswith(("insights/", "en/insights/"))
-        or re.fullmatch(r"(?:en/)?note(?:-page-\d+)?\.html", relpath(path))
+        if is_insight(relpath(path))
     )
     if manifest.get("paths") != expected_manifest:
         issues.append("Insight manifest is not synchronized")
 
     media_ns = {"media": "http://search.yahoo.com/mrss/"}
-    for feed in (ROOT / "rss.xml", ROOT / "en/rss.xml"):
+    for feed in (ROOT / "rss.xml", ROOT / "en/rss.xml", *(ROOT / lang / "rss.xml" for lang in intl.LANGS if releases[lang])):
         if feed.stat().st_size >= 10 * 1024 * 1024:
             issues.append(f"RSS exceeds 10MB: {feed}")
         root = ET.parse(feed).getroot()
@@ -727,7 +724,7 @@ def validate() -> None:
                 issues.append(f"RSS noncanonical URL: {feed} {link}")
             if guid != link:
                 issues.append(f"RSS GUID mismatch: {feed} {link}")
-            if len(description) < 500:
+            if len(description) < 500 and feed.parent.name not in intl.LANGS:
                 issues.append(f"RSS lacks full body: {feed} {link}")
             if item.find("media:content", media_ns) is None:
                 issues.append(f"RSS image missing: {feed} {link}")
@@ -759,7 +756,8 @@ def main() -> None:
     parser.add_argument("--normalize", action="store_true")
     args = parser.parse_args()
     if args.normalize:
-        normalize_html()
+        legacy = [relpath(f) for f in all_html_files() if canonical_url(f) and intl.split_rel(relpath(f))[0] not in intl.LANGS]
+        normalize_html(intl.build(ROOT, office_entities, legacy))
     build_manifest()
     build_sitemap()
     build_rss(False)

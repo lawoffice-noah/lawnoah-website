@@ -61,8 +61,8 @@ def canonical_url_for_path(path: str) -> str | None:
         return None
     if rel == "index.html":
         return BASE + "/"
-    if rel == "en/index.html":
-        return BASE + "/en/"
+    if rel in {"en/index.html", "ja/index.html", "de/index.html", "zh-cn/index.html"}:
+        return BASE + "/" + rel.split("/")[0] + "/"
     return BASE + "/" + rel[:-5]
 
 
