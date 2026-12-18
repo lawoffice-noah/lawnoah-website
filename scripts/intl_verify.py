@@ -133,13 +133,27 @@ def check_document(soup, rel, url, expected):
     ensure('\ufffd' not in soup.get_text() and not re.search('Bokyung Kim|Bo-Gyeong Kim',soup.get_text()),rel)
 
 
-def crawl_check(body, pages):
+def crawl_check(body, pages, *, deployed=False):
     parser = RobotFileParser()
     parser.parse(body.splitlines())
     ensure(BASE + '/sitemap.xml' in (parser.site_maps() or []), 'robots sitemap')
-    for bot in ['Googlebot','Bingbot','Yeti','Baiduspider']:
-        for url, _ in pages.values():
-            ensure(parser.can_fetch(bot,url),f'Disallowed {bot}: {url}')
+    allowed = ['Googlebot', 'Bingbot', 'Yeti']
+    if deployed:
+        # The account's Managed Content policy explicitly excludes Baiduspider.
+        # Check the actual policy, do not create an override for Chinese pages.
+        managed = body.partition('# END Cloudflare Managed Content')
+        ensure(managed[1] and 'ai-train=no' in managed[0], 'Expected Cloudflare AI training policy')
+        ensure(re.search(r'(?im)^User-agent:[ \t]*Baiduspider[ \t]*\r?\nDisallow:[ \t]*/[ \t]*\r?$', managed[0]),
+               'Expected Cloudflare Baiduspider exclusion')
+    else:
+        allowed.append('Baiduspider')
+    for url, _ in pages.values():
+        for bot in allowed:
+            ensure(parser.can_fetch(bot, url), f'Disallowed {bot}: {url}')
+        if deployed:
+            ensure(not parser.can_fetch('Baiduspider', url), f'Unexpected change in Baiduspider policy: {url}')
+    if deployed:
+        print('::warning::Robots permits Googlebot, Bingbot and Yeti. Cloudflare blocks Baiduspider on every page.')
 
 
 def _verify_public_payload(payload, error):
@@ -305,7 +319,7 @@ def live(root):
                     ensure(parse_table(ET.fromstring(response.read()))==pages,'Live alternate links differ from checkout')
                 resource = 'robots.txt'
                 with urlopen(production_request(BASE+'/robots.txt'),timeout=15) as response:
-                    crawl_check(response.read().decode('utf-8-sig'),pages)
+                    crawl_check(response.read().decode('utf-8-sig'),pages,deployed=True)
                 checked_map=True
             except Exception as exc:
                 issues.append(f'{resource}: {exc}')
@@ -324,7 +338,7 @@ def live(root):
             except Exception as e:
                 issues.append(f'{lang} {e}')
         if not issues:
-            print(json.dumps({'international_gate':'PASS','live_pages':initial,'x_robots':'indexable'}))
+            print(json.dumps({'international_gate':'PASS','live_pages':initial,'x_robots':'no noindex directive', 'Baiduspider':'blocked by Cloudflare robots.txt'}))
             return
         print('Waiting for publication',len(issues),issues[:4],flush=True)
         if attempt<9:

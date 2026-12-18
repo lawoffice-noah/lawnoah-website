@@ -27,6 +27,28 @@ def fixtures(rel, replacement=None):
     return live, approved
 
 
+class CrawlPolicyTests(unittest.TestCase):
+    pages = {'zh-cn/index.html': (gate.BASE + '/zh-cn/', {})}
+    source = 'User-agent: *\nAllow: /\nSitemap: ' + gate.BASE + '/sitemap.xml\n'
+    managed = ('User-agent: *\nContent-Signal: search=yes,ai-train=no,use=reference\nAllow: /\n\n'
+               'User-agent: Baiduspider\nDisallow: /\n\n# END Cloudflare Managed Content\n')
+
+    def test_distinct_repository_and_edge_policy(self):
+        gate.crawl_check(self.source, self.pages)
+        gate.crawl_check(self.managed + self.source, self.pages, deployed=True)
+        with self.assertRaises(ValueError):
+            gate.crawl_check(self.managed + self.source, self.pages)
+
+    def test_policy_drift_and_unexpected_blocks_fail(self):
+        for marker in ('Baiduspider', 'ai-train=no', 'Disallow: /', '# END Cloudflare Managed Content'):
+            with self.assertRaises(ValueError):
+                gate.crawl_check(self.managed.replace(marker, '') + self.source, self.pages, deployed=True)
+        for bot in ('Googlebot', 'Bingbot', 'Yeti'):
+            rule = f'User-agent: {bot}\nDisallow: /zh-cn/\n\n'
+            with self.assertRaisesRegex(ValueError, bot):
+                gate.crawl_check(rule + self.managed + self.source, self.pages, deployed=True)
+
+
 class LiveDisclosureTests(unittest.TestCase):
     def test_verifier_identifies_itself_for_discovery_files(self):
         for path in ('/robots.txt', '/sitemap.xml', '/ja/rss.xml', '/en/contact'):
