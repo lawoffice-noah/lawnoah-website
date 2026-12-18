@@ -102,6 +102,25 @@ class IndexNowNotifyTests(unittest.TestCase):
             status,
         )
 
+    def test_media_submits_only_public_changes_and_no_source_or_evidence(self):
+        paths = ("", "en/", "ja/", "de/", "zh-cn/")
+        changes = [(prefix + "media.html", "A") for prefix in paths]
+        changes += [(prefix + "index.html", "M") for prefix in paths]
+        changes += [
+            (".github/media.json", "M"),
+            ("assets/media.css", "M"),
+            ("./.github/internal-review.html", "A"),
+            ("seo-audit/snapshot.html", "A"),
+            ("../private/media.html", "A"),
+            ("zh-cn/media.html", "A"),
+        ]
+        with patch.object(indexnow_notify, "git_changed_paths", return_value=changes):
+            entries = indexnow_notify.changed_urls("before", "after")
+        expected = {f"https://lawnoah.com/{prefix}media": "A" for prefix in paths}
+        expected.update({f"https://lawnoah.com/{prefix}": "M" for prefix in paths})
+        self.assertEqual(len(entries), len(expected))
+        self.assertEqual({entry.url: entry.status for entry in entries}, expected)
+
     def test_deleted_url_remains_in_submission_candidates(self):
         changes = [
             ("insights/deleted.html", "D"),

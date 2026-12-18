@@ -10,6 +10,7 @@ on:
       - '.insights-manifest.json'
       - 'locales/**'
       - '.github/insights/**'
+      - '.github/media.json'
       - '.github/workflows/*.yml'
       - 'scripts/*.py'
       - 'tests/**'
@@ -58,7 +59,7 @@ jobs:
           python scripts/intl_verify.py
       - name: Check that the PR includes generated locale pages for IndexNow
         run: |
-          changes="$(git status --porcelain --untracked-files=all -- '*.html' '**/*.html' '*.xml' '**/*.xml' .insights-manifest.json .github/insights)"
+          changes="$(git status --porcelain --untracked-files=all -- '*.html' '**/*.html' '*.xml' '**/*.xml' .insights-manifest.json .github/insights .github/media.json)"
           if [[ -n "$changes" ]]; then
             echo "$changes"
             echo "::error::Run python scripts/seo_normalize.py --normalize and include generated locale changes in the publication commit."

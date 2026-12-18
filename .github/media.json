@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "greened-20261118-354974",
+      "type": "citation",
+      "outlet": "녹색경제신문",
+      "author": "한순구",
+      "originalLanguage": "ko",
+      "originalTitle": "노란우산 36만명 개인정보 유출…개정법상 '대표자 책임' 적용되나",
+      "url": "https://www.greened.kr/news/articleView.html?idxno=354974",
+      "published": "2026-11-18",
+      "registered": "2026-12-18",
+      "modified": "2026-12-18",
+      "checked": "2026-12-18",
+      "insight": "2026-pipa-amendments",
+      "participation": "cited",
+      "placement": "independent",
+      "translations": {
+        "ko": {
+          "title": "노란우산 36만명 개인정보 유출…개정법상 '대표자 책임' 적용되나",
+          "summary": "녹색경제신문은 노란우산 가입자 개인정보 유출과 관련해 운영기관 대표자의 관리책임을 다루면서, 개인정보 보호체계가 실제로 작동해야 한다는 김보경 변호사의 해설을 인용했습니다."
+        },
+        "en": {
+          "title": "Data breach affects 360,000 Yellow Umbrella members. Do the amended law’s oversight duties apply to the head of the organization?",
+          "summary": "The report examined the oversight duties of the head of the organization that runs Yellow Umbrella. It cited Bo Gyeong Kim’s analysis of why naming a person in charge is no substitute for an effective data protection system under Korean law."
+        },
+        "ja": {
+          "title": "「ノランウサン」加入者36万人の個人情報が流出　改正法上の「代表者の責任」は問われるか",
+          "summary": "韓国の共済制度「ノランウサン」の個人情報流出をめぐり、運営機関の代表者の管理責任を取り上げた記事です。個人情報保護の仕組みを実際に機能させることが重要だとする金宝京（キム・ボギョン）弁護士の解説が引用されました。"
+        },
+        "de": {
+          "title": "Datenleck bei Yellow Umbrella betrifft 360.000 Mitglieder – greift die neue Regelung zur Verantwortung der Leitungsperson?",
+          "summary": "Der Bericht befasst sich mit den Aufsichtspflichten der Person, die den Träger von Yellow Umbrella leitet. Er zitiert Bo Gyeong Kims Erläuterung, warum der Datenschutz nach koreanischem Recht auch in der Praxis funktionieren muss."
+        },
+        "zh-cn": {
+          "title": "“黄色雨伞”项目36万名参与者个人信息泄露，能否适用修订后法律中关于负责人责任的规定？",
+          "summary": "报道围绕韩国“黄色雨伞”互助项目个人信息泄露事件，探讨了运营机构负责人的管理责任。报道引用了金宝京律师对韩国《个人信息保护法》修订内容的解读，指出个人信息保护机制应当切实发挥作用。"
+        }
+      },
+      "approval": {
+        "by": "김보경",
+        "date": "2026-12-18",
+        "sha256": "6cedc55ab3b35466c199abc392a04c5440b58607e62144f541211f553eef05e4",
+        "verified": true
+      }
+    }
+  ]
+}

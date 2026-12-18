@@ -673,6 +673,19 @@
     </image:image>
   </url>
   <url>
+    <loc>https://lawnoah.com/de/media</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/media" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/media" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/media" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/media" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/media" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/media" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/logo-burgundy-horizontal.png</image:loc>
+      <image:caption>Medienberichte</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://lawnoah.com/de/note</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/note" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/note" />
@@ -1571,6 +1584,19 @@
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
       <image:caption>South Korea’s 2027 Unfair Competition Prevention Act Amendments — Trade-Secret Brokerage, Hacking and Post-Acquisition Use or Disclosure</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/en/media</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/media" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/media" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/media" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/media" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/media" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/media" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/logo-burgundy-horizontal.png</image:loc>
+      <image:caption>Media Coverage</image:caption>
     </image:image>
   </url>
   <url>
@@ -2933,6 +2959,19 @@
     </image:image>
   </url>
   <url>
+    <loc>https://lawnoah.com/ja/media</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/media" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/media" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/media" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/media" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/media" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/media" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/logo-burgundy-horizontal.png</image:loc>
+      <image:caption>メディア掲載</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://lawnoah.com/ja/note</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/note" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/note" />
@@ -3196,6 +3235,19 @@
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
       <image:caption>プライバシーポリシー</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/media</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/media" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/media" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/media" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/media" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/media" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/media" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/logo-burgundy-horizontal.png</image:loc>
+      <image:caption>언론보도</image:caption>
     </image:image>
   </url>
   <url>
@@ -3985,6 +4037,19 @@
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
       <image:caption>韩国2027年《反不正当竞争法》修订——加强对技术泄露中介、黑客入侵及不正当获取后使用和泄露行为的规制</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/zh-cn/media</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/media" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/media" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/media" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/media" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/media" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/media" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/logo-burgundy-horizontal.png</image:loc>
+      <image:caption>媒体报道</image:caption>
     </image:image>
   </url>
   <url>

@@ -1,0 +1,27 @@
+{
+  "ko": {
+    "title": "언론보도", "home": "홈", "description": "법률사무소 노아와 김보경 변호사가 참여하거나 법률 해설이 인용된 언론보도를 원문과 관련 인사이트로 확인하세요.",
+    "types": {"interview":"인터뷰", "column":"외부 기고·칼럼", "citation":"인사이트 인용·참조", "mention":"기타 언론보도", "appearance":"방송·미디어 출연"},
+    "paid":"유료 게재", "release":"보도자료", "translation":"번역 제목", "original":"원제", "by":"글", "source":"보도 원문", "related":"관련 인사이트", "all":"언론보도 전체 보기", "credit":"담당 변호사"
+  },
+  "en": {
+    "title":"Media Coverage", "home":"Home", "description":"Read media coverage of Law Office Noah and Bo Gyeong Kim, with links to the original reports and the Korean law insights they cite.",
+    "types":{"interview":"Interview", "column":"Guest article or column", "citation":"Citation of a LAW NOAH Insight", "mention":"Other coverage", "appearance":"Media appearance"},
+    "paid":"Paid placement", "release":"Press release", "translation":"Translated headline", "original":"Original headline", "by":"By", "source":"Original report", "related":"Related Insight", "all":"All media coverage", "credit":"Responsible attorney"
+  },
+  "ja": {
+    "title":"メディア掲載", "home":"ホーム", "description":"LAW NOAHと金宝京（キム・ボギョン）弁護士に関する報道や、当事務所の解説が引用された記事を、原文と関連する法務情報へのリンクとともにご紹介します。",
+    "types":{"interview":"インタビュー", "column":"寄稿・コラム", "citation":"法務情報の引用・参照", "mention":"その他の報道", "appearance":"放送・メディア出演"},
+    "paid":"有料掲載", "release":"プレスリリース", "translation":"見出しの日本語訳", "original":"原題", "by":"執筆", "source":"掲載元を見る", "related":"関連する法務情報", "all":"掲載一覧を見る", "credit":"担当弁護士"
+  },
+  "de": {
+    "title":"Medienberichte", "home":"Startseite", "description":"Medienberichte über LAW NOAH und Bo Gyeong Kim mit Links zu den Originalquellen und den zitierten Beiträgen zum koreanischen Recht.",
+    "types":{"interview":"Interview", "column":"Gastbeitrag oder Kolumne", "citation":"Verweis auf LAW NOAH Insights", "mention":"Weitere Berichterstattung", "appearance":"Medienauftritt"},
+    "paid":"Bezahlte Veröffentlichung", "release":"Pressemitteilung", "translation":"Übersetzte Überschrift", "original":"Originaltitel", "by":"Von", "source":"Zur Originalquelle", "related":"Zum Fachbeitrag", "all":"Alle Medienberichte", "credit":"Verantwortliche Anwältin"
+  },
+  "zh-cn": {
+    "title":"媒体报道", "home":"首页", "description":"查阅有关 LAW NOAH 和金宝京律师的媒体报道，以及引用本所韩国法律解读的文章，查看报道原文及相关法律观察。",
+    "types":{"interview":"媒体采访", "column":"对外撰稿与专栏", "citation":"引用或参考本所法律观察", "mention":"其他媒体报道", "appearance":"广播及其他媒体节目"},
+    "paid":"付费刊登", "release":"新闻稿", "translation":"标题译文", "original":"原题", "by":"作者", "source":"查看报道原文", "related":"相关法律观察", "all":"查看全部媒体报道", "credit":"负责律师"
+  }
+}
