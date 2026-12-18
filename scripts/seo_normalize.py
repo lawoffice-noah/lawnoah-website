@@ -14,6 +14,7 @@ from urllib.parse import urljoin, urlparse, urlunparse
 from bs4 import BeautifulSoup
 
 import intl_site as intl
+import media_site
 
 BASE = "https://lawnoah.com"
 ROOT = Path(__file__).resolve().parents[1]
@@ -372,7 +373,7 @@ def normalize_html(clusters) -> None:
     for path in files:
         rel = relpath(path)
         text = path.read_text(encoding="utf-8")
-        if intl.split_rel(rel)[0] in intl.LANGS:
+        if intl.split_rel(rel)[0] in intl.LANGS or intl.split_rel(rel)[1] == "media":
             continue
         if rel in {"404.html", "en/404.html"}:
             text = intl.enhance_legacy(text, rel, {})
@@ -756,6 +757,11 @@ def validate(releases=None) -> None:
     }, ensure_ascii=False, indent=2))
 
 
+def render_media(items) -> None:
+    pages = [p for p in all_html_files() if canonical_url(p) or p.name == '404.html']
+    media_site.build(ROOT, pages, items)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--normalize", action="store_true")
@@ -763,9 +769,11 @@ def main() -> None:
     if args.normalize:
         from insight_archive import legacy as refresh_archive
         releases = intl.load_insights(ROOT)
+        items = media_site.load(ROOT)
         refresh_archive(ROOT,releases)
         legacy = [relpath(f) for f in all_html_files() if canonical_url(f) and intl.split_rel(relpath(f))[0] not in intl.LANGS]
         normalize_html(intl.render_editions(ROOT, office_entities, legacy, releases))
+        render_media(items)
     build_manifest()
     build_sitemap()
     build_rss(False)

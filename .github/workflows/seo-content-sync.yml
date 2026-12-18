@@ -17,6 +17,10 @@ on:
       - 'zh-cn/rss.xml'
       - 'locales/*.json'
       - '.github/insights/**'
+      - '.github/media.json'
+      - 'scripts/media_*.py'
+      - 'tests/test_media*.py'
+      - 'assets/media.css'
       - '.insights-manifest.json'
       - 'scripts/seo_normalize.py'
       - 'scripts/intl_site.py'
@@ -59,7 +63,9 @@ jobs:
           set -euo pipefail
           git config user.name 'lawoffice-noah'
           git config user.email '291188556+lawoffice-noah@users.noreply.github.com'
-          git add -A
+          # This workflow only publishes generated site outputs. Never stage
+          # source approvals, work files or evidence with the sync credential.
+          git add -A -- '*.html' '*.xml' .insights-manifest.json ':(exclude).github/**' ':(exclude)seo-audit/**'
           if git diff --cached --quiet; then
             echo 'SEO feeds and metadata already synchronized.'
           else

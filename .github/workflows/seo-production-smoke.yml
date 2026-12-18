@@ -19,6 +19,10 @@ on:
       - 'zh-cn/**/*.html'
       - 'locales/*.json'
       - '.github/insights/**'
+      - '.github/media.json'
+      - 'scripts/media_*.py'
+      - 'tests/test_media*.py'
+      - 'assets/media.css'
       - '.insights-manifest.json'
       - 'sitemap.xml'
       - 'robots.txt'
@@ -60,12 +64,14 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install --quiet beautifulsoup4 lxml
+      - name: Check media publication safeguards
+        run: python -m unittest discover -s tests -p 'test_media*.py' -v
       - name: Require approved and reproducible output for this exact revision
         shell: bash
         run: |
           set -euo pipefail
           python scripts/seo_normalize.py --normalize
-          changes="$(git status --porcelain --untracked-files=all -- '*.html' '**/*.html' '*.xml' '**/*.xml' .insights-manifest.json .github/insights)"
+          changes="$(git status --porcelain --untracked-files=all -- '*.html' '**/*.html' '*.xml' '**/*.xml' .insights-manifest.json .github/insights .github/media.json)"
           if [[ -n "$changes" ]]; then
             echo "$changes"
             echo "::error::The submitted publication differs from its approved generated output."

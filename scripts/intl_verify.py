@@ -17,6 +17,7 @@ from bs4 import BeautifulSoup
 from intl_site import BASE, CODES, LANGS, NAMES, PERSON, groups, alternates, split_rel, local_url, matter_labels
 from intl_insights import load_insights
 from indexnow_notify import canonical_url_for_path
+import media_site
 
 ROOT = Path(__file__).resolve().parents[1]
 NS = {'sm':'http://www.sitemaps.org/schemas/sitemap/0.9','x':'http://www.w3.org/1999/xhtml'}
@@ -97,6 +98,28 @@ def check_document(soup, rel, url, expected):
         data=json.loads(tag.string)
         graph.extend(data.get('@graph',[data]))
     ensure("knowsLanguage" not in json.dumps(graph), rel)
+    if route == 'media':
+        ensure(expected == alternates({c: local_url(c, 'media') for c in CODES}),
+               f'{rel}: missing media translations')
+        for switch in switches:
+            ensure([(a.get('lang'), a.get('aria-current')) for a in switch.select('a')] ==
+                   [(code, 'page' if key == lang else None) for key, code in CODES.items()],
+                   f'{rel}: invalid media language switch')
+        ensure(not any(node.get('@type') in ('Article', 'NewsArticle') for node in graph),
+               f'{rel}: external reports cannot be published as LAW NOAH articles')
+        listings = [node for node in graph if node.get('@type') == 'CollectionPage']
+        ensure(len(listings) == 1 and listings[0].get('url') == url and
+               listings[0].get('inLanguage') == CODES[lang] and
+               any(node.get('@type') == 'BreadcrumbList' for node in graph),
+               f'{rel}: media schema')
+        entries = soup.select('.press-list article.press-entry')
+        listing = listings[0].get('mainEntity', {})
+        ensure(entries and listing.get('@type') == 'ItemList' and
+               listing.get('numberOfItems') == len(entries) and
+               listing.get('itemListElement') == [
+                   {'@type': 'ListItem', 'position': i, 'name': entry.h2.get_text(strip=True),
+                    'url': entry.select_one('a.press-source')['href']}
+                   for i, entry in enumerate(entries, 1)], f'{rel}: external source list mismatch')
     if re.fullmatch(r'insights/[^/]+', route):
         from insight_corpus import CODES as editions
         ensure(set(expected)=={*[CODES[c] for c in editions], 'x-default'}, f'{rel}: missing translation')
@@ -248,8 +271,71 @@ def verify_live_disclosures(soup, wanted, rel):
                f'{rel}: deployed disclosure differs at {selector}')
 
 
-def local(root, releases=None):
+MEDIA_CSS = BeautifulSoup(media_site.CSS, 'lxml').link['href']
+
+
+def _media_inventory(root, pages, media_items):
+    if media_items is None:
+        items = media_site.load(root)
+    else:
+        # Unsigned review data is valid only in the isolated static preview tree.
+        path = root.resolve()
+        ensure(not path.is_relative_to(ROOT.resolve()) and
+               not any((p / '.git').exists() for p in (path, *path.parents)) and
+               not (root / media_site.CATALOG).exists(), 'Media preview requires an isolated directory')
+        items = media_items
+        for item in items:
+            media_site.validate_item(item, root, approved='approval' in item)
+    strings = media_site.labels(root)
+    for lang in CODES:
+        rel = local_url(lang, 'media.html').lstrip('/')
+        ensure((rel in pages) == (root / rel).exists() == bool(items), f'{rel}: stale or missing coverage')
+        if items:
+            home = (root / rel).with_name('index.html').read_text(encoding='utf-8')
+            expected = media_site.collection(home, lang, strings[lang], items)
+            ensure((root / rel).read_text(encoding='utf-8') == expected,
+                   f'{rel}: media page differs from catalog')
+    return items, strings
+
+
+def check_media_links(soup, rel, items, strings):
+    lang, route = split_rel(rel)
+    active = bool(items)
+    styles = soup.select('link[rel=stylesheet][href^="/assets/media.css"]')
+    ensure([t['href'] for t in styles] == ([MEDIA_CSS] if active else []), f'{rel}: media CSS')
+    for selector in ('aside.sidebar nav', 'header.mobile-header nav'):
+        links = soup.select(selector + ' a.press-nav')
+        ensure(len(links) == int(active), f'{rel}: missing or extra {selector} media link')
+        if active:
+            anchor = links[0]
+            ensure(anchor.get('href') == local_url(lang, 'media') and
+                   anchor.get_text(strip=True) == strings[lang]['title'] and
+                   (anchor.get('aria-current') == 'page') == (route == 'media'),
+                   f'{rel}: wrong media navigation')
+    ensure(len(soup.select('.press-list')) == int(route == 'media'), f'{rel}: media list')
+    shown = soup.select('.press-home')
+    ensure(len(shown) == int(active and route == 'index'), f'{rel}: media teaser visibility')
+    if shown:
+        block = media_site.home_block(items, lang, strings[lang])
+        ensure(shown[0] == BeautifulSoup(block, 'lxml').section, f'{rel}: stale media teaser')
+
+
+def verify_live_media(soup, wanted, rel):
+    # Check omissions and additions, including stale cards left after withdrawal.
+    for selector in ('aside.sidebar nav a', 'header.mobile-header nav a', '.press-home',
+                     '.press-list', 'link[rel=stylesheet][href^="/assets/media.css"]'):
+        ensure(soup.select(selector) == wanted.select(selector), f'{rel}: deployed mismatch {selector}')
+    if split_rel(rel)[1] == 'media':
+        for selector in ('meta[name=description]', 'meta[property^="og:"]', '.ln-language a'):
+            ensure(soup.select(selector) == wanted.select(selector), f'{rel}: deployed mismatch {selector}')
+        def schemas(doc):
+            return [json.loads(tag.string) for tag in doc.select('script[type="application/ld+json"]')]
+        ensure(schemas(soup) == schemas(wanted), f'{rel}: deployed media schema')
+
+
+def local(root, releases=None, *, media_items=None):
     pages=table(root)
+    coverage, strings = _media_inventory(root, pages, media_items)
     crawl_check((root/'robots.txt').read_text(encoding='utf-8'),pages)
     keys=set()
     if releases is None:
@@ -268,6 +354,7 @@ def local(root, releases=None):
         raw=(root/rel).read_text(encoding='utf-8')
         soup=BeautifulSoup(raw,"lxml")
         check_document(soup,rel,url,expected)
+        check_media_links(soup, rel, coverage, strings)
         lang, route = split_rel(rel)
         if route == "note" or route.startswith(("note-page-","insights/topics/")):
             ensure(len(variants)==6, f'{rel}: incomplete navigation')
@@ -327,7 +414,7 @@ def local(root, releases=None):
             ensure(item.findtext('{http://purl.org/dc/elements/1.1/}creator')==PERSON[lang],link)
         if lang in LANGS:
             ensure([x.findtext("link") for x in items]==[BASE+local_url(lang,'insights/'+a['slug']) for a in releases[lang][:30]], lang)
-    print(json.dumps(dict(pages=len(pages),fragment_links=len(anchors),locales=list(CODES),validation="PASS")))
+    print(json.dumps(dict(pages=len(pages),media_items=len(coverage),fragment_links=len(anchors),locales=list(CODES),validation="PASS")))
 
 
 def production_request(url):
@@ -360,6 +447,7 @@ def live(root):
             soup=BeautifulSoup(response.read().decode("utf-8"),"lxml")
         wanted=BeautifulSoup((root/rel).read_text(encoding='utf-8'),"lxml")
         verify_live_disclosures(soup, wanted, rel)
+        verify_live_media(soup, wanted, rel)
         for selector in ('.ni-article-head', 'article.ni-body', '.ni-related', '.ni-list'):
             if wanted.select_one(selector):
                 def value(s):
@@ -391,6 +479,13 @@ def live(root):
                 resource = 'robots.txt'
                 with urlopen(production_request(BASE+'/robots.txt'),timeout=15) as response:
                     crawl_check(response.read().decode('utf-8-sig'),pages,deployed=True)
+                if 'media.html' in pages:
+                    resource = 'assets/media.css'
+                    with urlopen(production_request(BASE + MEDIA_CSS), timeout=15) as response:
+                        ensure(response.status == 200 and response.url == BASE + MEDIA_CSS and
+                               'text/css' in response.headers.get('Content-Type', '').lower() and
+                               response.read() == (root / resource).read_bytes(),
+                               'Deployed media stylesheet differs from release')
                 checked_map=True
             except Exception as exc:
                 issues.append(f'{resource}: {exc}')

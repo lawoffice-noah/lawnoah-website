@@ -56,7 +56,12 @@ NO_REDIRECT_OPENER = build_opener(NoRedirectHandler())
 
 
 def canonical_url_for_path(path: str) -> str | None:
-    rel = path.replace("\\", "/").lstrip("./")
+    rel = path.replace("\\", "/").lstrip("/")
+    while rel.startswith("./"):
+        rel = rel[2:]
+    # Match the public HTML inventory, excluding internal review artifacts.
+    if any(part.startswith(".") or part == "seo-audit" for part in rel.split("/")):
+        return None
     if rel in EXCLUDED_HTML or not rel.endswith(".html"):
         return None
     if rel == "index.html":

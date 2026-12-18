@@ -518,6 +518,10 @@ def render_editions(root, entities, legacy_paths, releases):
         Edition(root,lang,language_copy(root,lang),releases[lang],entities(True)).generate(outputs)
     files={p for p in outputs if p.suffix=='.html'}
     extra={p for lang in LANGS for p in (root/lang).rglob("*.html")} - files
+    # Media collections are rendered separately after the five homepages.
+    from media_site import MARK
+    extra -= {root/lang/'media.html' for lang in LANGS if root/lang/'media.html' in extra
+              and MARK in (root/lang/'media.html').read_text(encoding='utf-8')}
     if extra:
         raise ValueError(f"Unmanaged pages {extra}")
     clusters = groups(set(legacy_paths) | {p.relative_to(root).as_posix() for p in files}, releases)

@@ -2,6 +2,7 @@
 
 Install Playwright and Chromium once. From the project root, run:
   python tests/intl_browser.py --screens /tmp/noah-screens
+  python tests/intl_browser.py --media-only --widths 320 390 820 821 1024 1440
 A preinstalled binary can be selected with --chromium /path/to/chrome.
 """
 from argparse import ArgumentParser
@@ -17,6 +18,9 @@ ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = "https://noah.test"
 LANGS = {"ko": "한국어", "en": "English", "ja": "日本語", "de": "Deutsch", "zh-cn": "简体中文"}
 COMMON = ("", "practice", "attorney", "contact", "privacy", "disclaimer", "note")
+HAS_MEDIA = (ROOT / "media.html").is_file()
+if HAS_MEDIA:
+    COMMON += ("media",)
 CSP = next(h.strip().split(": ", 1)[1] for h in (ROOT / "_headers").read_text().splitlines()
            if h.strip().startswith("Content-Security-Policy: "))
 LAYOUT = """
@@ -31,7 +35,7 @@ LAYOUT = """
   if (nav.some((el,i) => el.right > w + 1 || el.left < -1 ||
        (i && nav[i-1].right > el.left + 1 && nav[i-1].bottom > el.top && nav[i-1].top < el.bottom)))
     issues.push('navigation overlaps');
-  for (const el of document.querySelectorAll('main h1,main h2,main p,main a,main label,.footer p')) {
+  for (const el of document.querySelectorAll('main h1,main h2,main p,main a,main label,.footer p,.press-data,.press-title,.press-actions,.press-nav')) {
     if (el.clientWidth && !el.closest('table') &&
         (el.scrollWidth - el.clientWidth > 2 || el.getBoundingClientRect().right > w+2))
       issues.push('clipped ' + el.tagName + ': ' + el.innerText.slice(0, 38));
@@ -98,7 +102,82 @@ def check_form(page, lang, calls):
         assert page.locator("#formStatus").inner_text() == copy["success"]
 
 
-def run(browser, width, screens, counts, failures):
+def check_media(page, lang, mobile, counts, screen):
+    """Click both home entry points. Keep third-party links offline."""
+    labels = json.loads((ROOT / "locales/media.json").read_text(encoding="utf-8"))[lang]
+    home, media = path_for(lang, ""), path_for(lang, "media")
+    assert page.locator("#press-heading").inner_text().strip() == labels["title"]
+    assert page.locator(".press-bar a").get_attribute("href") == media
+    teasers = page.locator(".press-home .press-teaser")
+    latest = teasers.evaluate_all("""els => els.map(a=>[a.getAttribute('href'),
+      a.querySelector('.press-title').textContent, a.querySelector('time').dateTime])""")
+    assert 0 < len(latest) <= 3, latest
+    if screen:
+        page.locator(".press-home").screenshot(path=screen, animations="disabled")
+    if mobile:
+        page.locator(".mobile-menu-button").click()
+    nav = page.locator(".mobile-nav .press-nav" if mobile else ".sidebar .press-nav")
+    assert nav.is_visible() and nav.get_attribute("href") == media
+    assert nav.text_content().strip() == labels["title"]
+    nav.click()
+    page.wait_for_url(ORIGIN + media)
+    assert page.locator(".press-list h1").inner_text().strip() == labels["title"]
+    assert page.locator('.press-nav[aria-current="page"]').count() == 2
+    assert page.locator(".press-crumb a").get_attribute("href") == home
+    assert page.locator(".press-credit a").get_attribute("href") == path_for(lang, "attorney")
+    counts["media menu clicks"] += 1
+
+    graph = json.loads(page.locator('script[type="application/ld+json"]').text_content())["@graph"]
+    entries = next(x for x in graph if x["@type"] == "CollectionPage")["mainEntity"]["itemListElement"]
+    cards = page.locator(".press-entry")
+    assert cards.count() == len(entries) and len(latest) == min(3, len(entries))
+    seen, related = set(), None
+    for idx, entry in enumerate(entries):
+        card = cards.nth(idx)
+        key = card.get_attribute("id")
+        assert key and key not in seen, key
+        seen.add(key)
+        headline = card.locator("h2").text_content()
+        assert headline == entry["name"] and card.locator(".press-summary").inner_text().strip()
+        if idx < len(latest):
+            assert latest[idx] == [media + "#" + key, headline, card.locator("time").get_attribute("datetime")]
+        kind = card.locator(".press-kind").inner_text()
+        assert labels["types"][card.get_attribute("data-type")] in kind
+        source = card.locator(".press-source")
+        assert source.is_visible() and source.get_attribute("href") == entry["url"]
+        url = urlsplit(entry["url"])
+        assert url.scheme == "https" and url.hostname and url.hostname != "lawnoah.com"
+        assert not url.hostname.endswith(".lawnoah.com")
+        assert {"noopener", "noreferrer"} <= set((source.get_attribute("rel") or "").split())
+        foreign = source.get_attribute("hreflang").lower() != lang
+        assert foreign == (labels["translation"] in kind)
+        assert card.locator(".press-original bdi").count() == int(foreign)
+        counts["media source links"] += 1
+        link = card.locator(".press-actions a:not(.press-source)")
+        if card.get_attribute("data-type") == "citation" or link.count():
+            path = link.get_attribute("href")
+            assert link.is_visible() and path.startswith(path_for(lang, "insights/")), path
+            assert (ROOT / (path[1:] + ".html")).is_file(), path
+            if related is None:
+                related = (idx, path)
+            counts["media related links"] += 1
+
+    page.locator(".press-crumb a").click()
+    page.wait_for_url(ORIGIN + home)
+    teasers.first.click()
+    page.wait_for_url(ORIGIN + latest[0][0])
+    assert page.locator(".press-entry:target").is_visible()
+    counts["media teaser clicks"] += 1
+    if related:
+        idx, path = related
+        cards.nth(idx).locator(".press-actions a:not(.press-source)").click()
+        page.wait_for_url(ORIGIN + path)
+        assert page.locator("h1").is_visible()
+        assert page.locator("html").get_attribute("lang").lower() == lang
+        counts["media related clicks"] += 1
+
+
+def run(browser, width, screens, counts, failures, media_only=False):
     mobile = width <= 820
     context = browser.new_context(viewport={"width": width, "height": 850}, is_mobile=mobile,
                                   has_touch=mobile, service_workers="block", locale="en-US")
@@ -142,6 +221,8 @@ def run(browser, width, screens, counts, failures):
         routes += [f"practice/{f.stem}" for f in sorted((prefix / "practice").glob("*.html"))]
         if articles:
             routes.append("insights/" + articles[-1].stem)
+        if media_only:
+            routes = ["", "media"]
         for route in routes:
             calls.clear()
             errors.clear()
@@ -158,8 +239,12 @@ def run(browser, width, screens, counts, failures):
                 if issues:
                     failures.append((width, url, issues))
                 counts["layouts"] += 1
-                if screens and screen("home") and route in ("", "contact", "practice", "attorney", "note", "practice/family"):
-                    page.screenshot(path=screen(route or "home"), animations="disabled")
+                if screens and screen("home") and route in ("", "contact", "practice", "attorney", "note", "practice/family", "media"):
+                    page.screenshot(path=screen(route or "home"), animations="disabled", full_page=route == "media")
+                if HAS_MEDIA:
+                    assert page.locator(f'a.press-nav[href="{path_for(lang, "media")}"]').count() == 2
+                else:
+                    assert not page.locator(".press-nav,.press-home").count()
                 if mobile and not route:
                     button = page.locator(".mobile-menu-button")
                     button.click()
@@ -170,12 +255,18 @@ def run(browser, width, screens, counts, failures):
                 if width in (390, 1440) and route == "contact":
                     check_form(page, lang, calls)
                     counts["mock forms"] += 1
-                if route == "" or (width in (390, 1440) and (
+                if route in ("", "media") or (width in (390, 1440) and (
                     route in COMMON or route in ("about", "practice/family") or route.startswith("insights/")
                 )):
                     target = list(LANGS)[(idx + 1) % len(LANGS)]
                     check_language(page, lang, route, target, screen("menu") if not route else None)
                     counts["language switch"] += 1
+                    if route == "media":
+                        assert page.locator(".press-entry").count()
+                        counts["media language switches"] += 1
+                if HAS_MEDIA and not route:
+                    page.goto(ORIGIN + url)
+                    check_media(page, lang, mobile, counts, screen("press-home"))
                 if errors:
                     failures.append((width, url, errors[:3]))
             except Exception as exc:
@@ -187,15 +278,18 @@ if __name__ == "__main__":
     parser = ArgumentParser()
     parser.add_argument("--chromium")
     parser.add_argument("--screens", type=Path)
+    parser.add_argument("--media-only", action="store_true", help="Exercise home and media routes only")
     parser.add_argument("--widths", type=int, nargs="+", default=[320, 390, 820, 821, 1024, 1440])
     opts = parser.parse_args()
+    if opts.media_only and not HAS_MEDIA:
+        parser.error("Render media.html before running --media-only")
     if opts.screens:
         opts.screens.mkdir(exist_ok=True, parents=True)
     counts, failures = Counter(), []
     with sync_playwright() as pw:
         chrome = pw.chromium.launch(executable_path=opts.chromium, args=["--disable-gpu"])
         for width in opts.widths:
-            run(chrome, width, opts.screens, counts, failures)
+            run(chrome, width, opts.screens, counts, failures, opts.media_only)
             print(width, dict(counts), "issues", len(failures), flush=True)
         print(json.dumps({"chromium": chrome.version, "widths": opts.widths, "checked": counts,
                           "failures": failures}, ensure_ascii=False, indent=2))
