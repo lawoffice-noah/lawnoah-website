@@ -162,23 +162,13 @@ def crawl_check(body, pages, *, deployed=False):
     parser = RobotFileParser()
     parser.parse(body.splitlines())
     ensure(BASE + '/sitemap.xml' in (parser.site_maps() or []), 'robots sitemap')
-    allowed = ['Googlebot', 'Bingbot', 'Yeti']
-    if deployed:
-        # The account's Managed Content policy explicitly excludes Baiduspider.
-        # Check the actual policy, do not create an override for Chinese pages.
-        managed = body.partition('# END Cloudflare Managed Content')
-        ensure(managed[1] and 'ai-train=no' in managed[0], 'Expected Cloudflare AI training policy')
-        ensure(re.search(r'(?im)^User-agent:[ \t]*Baiduspider[ \t]*\r?\nDisallow:[ \t]*/[ \t]*\r?$', managed[0]),
-               'Expected Cloudflare Baiduspider exclusion')
-    else:
-        allowed.append('Baiduspider')
+    protected = """Amazonbot Applebot-Extended Bytespider CCBot ClaudeBot Diffbot Google-Extended GPTBot omgili anthropic-ai Claude-Web cohere-ai MistralAI-Training meta-externalagent GoogleOther PetalBot AwarioSmartBot AwarioRssBot Google-CloudVertexBot QualifiedBot Cotoyogi ICC-Crawler atlassian-bot FishBot BorderxBot NavuBot SemrushBot-SWA WARDBot magpie-crawler KimiBot CitibotSiteCrawler""".split()
+    ensure('Content-Signal: search=yes,ai-train=no,use=reference' in body.splitlines(), 'Content signal missing')
     for url, _ in pages.values():
-        for bot in allowed:
+        for bot in ('Googlebot', 'Bingbot', 'Yeti', 'Baiduspider'):
             ensure(parser.can_fetch(bot, url), f'Disallowed {bot}: {url}')
-        if deployed:
-            ensure(not parser.can_fetch('Baiduspider', url), f'Unexpected change in Baiduspider policy: {url}')
-    if deployed:
-        print('::warning::Robots permits Googlebot, Bingbot and Yeti. Cloudflare blocks Baiduspider on every page.')
+        for bot in protected:
+            ensure(not parser.can_fetch(bot, url), f'Unexpected access {bot}: {url}')
 
 
 def _verify_public_payload(payload, error):
@@ -409,7 +399,7 @@ def live(root):
             except Exception as e:
                 issues.append(f'{lang} {e}')
         if not issues:
-            print(json.dumps({'international_gate':'PASS','live_pages':initial,'x_robots':'no noindex directive', 'Baiduspider':'blocked by Cloudflare robots.txt'}))
+            print(json.dumps({'international_gate':'PASS','live_pages':initial,'x_robots':'no noindex directive', 'Baiduspider':'allowed by robots.txt'}))
             return
         print('Waiting for publication',len(issues),issues[:4],flush=True)
         if attempt<9:
