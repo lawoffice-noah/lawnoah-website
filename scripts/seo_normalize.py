@@ -238,7 +238,6 @@ def office_entities(english: bool) -> tuple[dict, dict]:
         "url": f"{BASE}/en/attorney" if english else f"{BASE}/attorney",
         "image": f"{BASE}/assets/attorney-profile.jpg",
         "worksFor": {"@id": f"{BASE}/#organization"},
-        "knowsLanguage": ["ko", "en", "de", "ja"],
     }
     return office, person
 
