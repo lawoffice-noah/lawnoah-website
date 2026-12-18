@@ -11,11 +11,6 @@ const json = (body, status = 200) => new Response(JSON.stringify(body), {
 const clean = (v, max) => String(v || '').trim().slice(0, max);
 const validEmail = (v) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) && v.length <= 254;
 
-// Only the Korean and English forms are open. Do not accept a new locale
-// through a stale page or let it fall through to the legacy Korean default.
-const acceptsInquiries = lang => ['ko', 'en'].includes(lang);
-const unavailable = () => json({ error: 'Online inquiries unavailable' }, 403);
-
 const isAllowedOrigin = (origin) => {
   if (!origin) return true;
   if (origin === 'https://lawnoah.com' || origin === 'https://www.lawnoah.com') return true;
@@ -43,15 +38,6 @@ export async function onRequestPost(context) {
     const { request, env } = context;
     const origin = request.headers.get('Origin') || '';
     if (!isAllowedOrigin(origin)) return json({ error: 'Invalid origin' }, 403);
-    const referer = request.headers.get('Referer');
-    if (referer) {
-      try {
-        const path = decodeURIComponent(new URL(referer).pathname);
-        if (/^\/+(ja|de|zh-cn)(\/|$)/i.test(path)) return unavailable();
-      } catch {
-        return json({ error: 'Invalid referer' }, 403);
-      }
-    }
 
     const type = request.headers.get('content-type') || '';
     if (!type.includes('application/json')) return json({ error: 'Unsupported content type' }, 415);
@@ -60,8 +46,10 @@ export async function onRequestPost(context) {
     if (!data || typeof data !== 'object' || Array.isArray(data)) {
       return json({ error: 'Invalid required fields' }, 400);
     }
-    const lang = data.lang;
-    if (typeof lang !== 'string' || !acceptsInquiries(lang)) return unavailable();
+    const lang = data.lang === 'zh-CN' ? 'zh-cn' : data.lang;
+    if (!['ko','en','ja','de','zh-cn'].includes(lang)) {
+      return json({ error: 'Invalid required fields' }, 400);
+    }
     if (clean(data.website, 200)) return json({ ok: true }); // honeypot
 
     const startedAt = Number(data.startedAt || 0);

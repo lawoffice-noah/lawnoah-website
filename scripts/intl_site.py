@@ -157,7 +157,7 @@ def enhance_legacy(text, rel, cluster):
     text = re.sub(r'<script src="/assets/noah-metrics.js[^"]*"[^>]*></script>',MEASURE,text)
     if '/assets/noah-metrics.js' not in text and route != '404':
         text = text.replace("</body>", MEASURE + "\n</body>", 1)
-    return re.sub(r'(<script src="(?:\.\./|/)?script\.js)\?v=[0-9.]+', r'\1?v=16.0', text)
+    return re.sub(r'(<script src="(?:\.\./|/)?script\.js)\?v=[0-9.]+', r'\1?v=16.1', text)
 
 
 def language_copy(root, lang):
@@ -300,7 +300,7 @@ class Edition:
 <div><p><a href="tel:+82318854255">+82 31 885 4255</a></p><p><a href="mailto:info@lawnoah.com">info@lawnoah.com</a></p><p>{l["appointment"]}</p><p><a href="{url("contact")}">{l["inquire"]} →</a></p></div>
 <div class="footer-links"><a href="{url("privacy")}">{n["privacy"]}</a><a href="{url("disclaimer")}">{n["disclaimer"]}</a></div>
 </footer></div>
-<script src="/script.js?v=16.0"></script>
+<script src="/script.js?v=16.1"></script>
 {extra}
 {MEASURE}
 </body></html>
@@ -395,16 +395,46 @@ class Edition:
     def contact(self):
         c = {k:esc(v) for k,v in self.copy["contact"].items()}
         n, l, url = self.nav, self.labels, self.url
-        # The three localized contact pages are read-only until intake is approved.
+        options = ''.join(f'<option>{esc(a["name"])}</option>' for a in self.copy["services"].values())
+        policy = BeautifulSoup(self.copy["privacy"], "html.parser")
+        providers = []
+        rows = policy.select("#p5 tr")
+        titles = [t.get_text(strip=True) for t in rows[0].select("th")]
+        if len(titles) != 6 or len(rows) != 3:
+            raise ValueError("Expected two transfer disclosures")
+        for row in rows[1:]:
+            parts = ''.join('<dt>'+esc(t)+'</dt><dd>'+esc(td.get_text(' ',strip=True))+'</dd>'
+                            for t,td in zip(titles,row.select('td'),strict=True))
+            providers.append('<dl>'+parts+'</dl>')
+        summary = esc(policy.select_one("#p5 p").get_text(strip=True))
+        public_key = BeautifulSoup((self.root/'contact.html').read_text(encoding='utf-8'),
+                                   'html.parser').select_one('#turnstileMount')['data-sitekey']
+        attrs = " ".join(f'data-{key}="{c[key]}"' for key in ("session","invalid","error","consent","sending","success","bot"))
         return f'''<section class="subhero contact-subhero"><span class="eyebrow">LAW NOAH</span><h1>{c["title"]}</h1><p>{c["lead"]}</p></section>
 <section class="contact-wrap">
-<section class="ln-phone-only">
-<h2>{c["byPhone"]}</h2>
-<a href="tel:+82318854255" class="button button-dark" dir="ltr">+82 31 885 4255</a>
-<p>{c["byPhoneNote"]}</p>
+<form class="contact-form" id="contactForm" method="post" action="/api/contact" {attrs} novalidate>
+<input aria-hidden="true" autocomplete="off" class="honeypot" name="website" tabindex="-1" type="text">
+<input id="startedAt" name="startedAt" type="hidden"><input name="lang" type="hidden" value="{self.lang}">
+<div class="form-row">
+<label>{c["name"]} <em>*</em><input autocomplete="name" maxlength="100" name="name" required type="text"></label>
+<label>{c["email"]} <em>*</em><input autocomplete="email" maxlength="254" name="email" required type="email"></label></div>
+<label>{c["matter"]} <em>*</em><select name="matter" required><option value="">{c["choose"]}</option>{options}<option>{c["other"]}</option></select></label>
+<label>{c["message"]} <em>*</em><textarea name="message" minlength="10" maxlength="3000" required rows="8" placeholder="{c["placeholder"]}"></textarea>
+<small class="field-help"><span id="messageCount">0</span>/3000</small></label>
 <div class="privacy-alert"><strong>{c["warningTitle"]}</strong><p>{c["warning"]}</p></div>
-<p class="policy-inline-links"><a href="{url("privacy")}">{n["privacy"]} →</a><br><a href="{url("disclaimer")}">{n["disclaimer"]} →</a></p>
-</section><aside class="contact-side" id="location"><span class="eyebrow">LAW NOAH</span><h2>{l["location"]}</h2>
+<p class="policy-inline-links"><a href="{url("privacy")}" target="_blank" rel="noopener">{n["privacy"]} ↗</a> · <a href="{url("disclaimer")}" target="_blank" rel="noopener">{n["disclaimer"]} ↗</a></p>
+<div class="ln-disclosure">
+<p><strong>{c["notice"]}</strong> <a href="{url("privacy")}#p2" target="_blank" rel="noopener">§ 2 ↗</a></p>
+<p class="ln-routing">{c["routing"]}</p>
+<p class="ln-mail-transfer">{c["mailTransfer"]}</p>
+<p>{c["refuse"]}</p>
+<details><summary>{c["details"]}</summary><p>{summary}</p>{"".join(providers)}
+<a href="{url("privacy")}#p5" target="_blank" rel="noopener">{n["privacy"]} § 5 ↗</a></details></div>
+<div class="consent-box"><label class="check-label"><input name="consentPrivacy" required type="checkbox"><span><b>{c["required"]}</b> {c["privacy"]}</span></label>
+<label class="check-label"><input name="consentTransfer" required type="checkbox"><span><b>{c["required"]}</b> {c["transfer"]}</span></label></div>
+<div aria-label="{c["captcha"]}" class="turnstile-mount" data-sitekey="{esc(public_key)}" id="turnstileMount"></div>
+<button class="button button-dark form-submit" type="submit">{c["submit"]}</button><p aria-live="polite" class="form-status" id="formStatus" role="status">{c["status"]}</p>
+</form><aside class="contact-side" id="location"><span class="eyebrow">LAW NOAH</span><h2>{l["location"]}</h2>
 <p>{l["addressValue"]}</p><p lang="ko">경기도 여주시 현암로 21-9, 401호</p>
 <a class="text-link" href="{MAP_SEARCH}" rel="noopener noreferrer" target="_blank">Naver Map ↗</a><br>
 <a class="text-link" href="{esc(self.office["hasMap"])}" rel="noopener noreferrer" target="_blank">Google Maps ↗</a>

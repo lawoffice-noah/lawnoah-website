@@ -57,9 +57,9 @@
 
   const f = document.getElementById('contactForm');
   if (!f) return;
-  // A stale localized form must never initialize the challenge or send data.
-  const canSubmit = () => ['ko','en'].includes(f.elements.lang?.value)
-    && !/^\/+(ja|de|zh-cn)(\/|$)/i.test(location.pathname);
+  // A stale or incomplete form must never submit under the wrong edition.
+  const canSubmit = () => ['ko','en','ja','de','zh-cn'].includes(f.elements.lang?.value)
+    && f.elements.lang.value === document.documentElement.lang.toLowerCase();
   if (!canSubmit()) {
     f.remove();
     return;
