@@ -289,10 +289,15 @@ def update_article_jsonld(text: str, english: bool) -> str:
         except Exception:
             continue
         if isinstance(data, dict) and data.get("@type") == "Article":
+            # Keep existing English bylines while defaulting new articles to the office profile.
+            author = data.get("author")
+            name = author.get("name") if isinstance(author, dict) else None
+            if not english or name not in ("Bo Gyeong Kim", "Bokyung Kim"):
+                name = office_entities(english)[1]["name"]
             data["author"] = {
                 "@type": "Person",
                 "@id": f"{BASE}/#attorney",
-                "name": "Bokyung Kim" if english else "김보경",
+                "name": name,
                 "url": f"{BASE}/en/attorney" if english else f"{BASE}/attorney",
             }
             data["publisher"] = {
@@ -548,7 +553,7 @@ def rss_items(english: bool) -> list[dict]:
         soup = BeautifulSoup(text, "lxml")
         author_data = data.get("author") if isinstance(data.get("author"), dict) else {}
         publisher_data = data.get("publisher") if isinstance(data.get("publisher"), dict) else {}
-        author = str(author_data.get("name") or ("Bokyung Kim" if english else "김보경"))
+        author = str(author_data.get("name") or office_entities(english)[1]["name"])
         publisher = str(publisher_data.get("name") or ("LAW OFFICE NOAH" if english else "법률사무소 노아"))
         meta_spans = soup.select(".ni-article-meta span")
         category = str(
