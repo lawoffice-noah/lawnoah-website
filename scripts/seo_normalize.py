@@ -288,6 +288,7 @@ def update_article_jsonld(text: str, english: bool) -> str:
                 "url": f"{BASE}/",
                 "logo": {"@type": "ImageObject", "url": f"{BASE}/assets/logo-burgundy-horizontal.png"},
             }
+            data["author"]["alternateName"] = [a for a in intl.ALIASES if a != name]
             data["isPartOf"] = {"@id": f"{BASE}/#website"}
             payload = '<script type="application/ld+json">\n' + json.dumps(data, ensure_ascii=False, indent=2) + '\n</script>'
             return text[:match.start()] + payload + text[match.end():]
@@ -358,6 +359,7 @@ def normalize_note_title(text: str, rel: str, english: bool) -> str:
 
 
 def normalize_html(clusters) -> None:
+    from insight_release import write
     files = all_html_files()
     html_to_clean: dict[str, str] = {}
     clean_paths: set[str] = set()
@@ -377,7 +379,7 @@ def normalize_html(clusters) -> None:
             text = rewrite_site_hrefs(text, BASE + "/" + rel, html_to_clean, clean_paths)
             if not re.search(r'<meta\b[^>]*name=["\']robots["\']', text, re.I):
                 text = text.replace("</head>", '<meta name="robots" content="noindex,follow"/>\n</head>', 1)
-            path.write_text(text, encoding="utf-8")
+            write(path,text)
             continue
         canonical = canonical_url(path)
         if canonical is None:
@@ -393,6 +395,8 @@ def normalize_html(clusters) -> None:
         text = set_meta(text, "property", "og:site_name", "LAW OFFICE NOAH" if english else "법률사무소 노아")
         text = intl.enhance_legacy(text, rel, clusters[rel])
         text = set_hreflang(text, clusters[rel])
+        if rel.startswith(("insights/", "en/insights/")) and "/topics/" not in rel:
+            text = set_meta(text, "name", "author", intl.PERSON["en" if english else "ko"])
         text = set_rss_discovery(text, english)
         text = rewrite_site_hrefs(text, canonical, html_to_clean, clean_paths)
         text = normalize_note_title(text, rel, english)
@@ -406,7 +410,7 @@ def normalize_html(clusters) -> None:
             if rel.startswith(("insights/", "en/insights/")) and "/topics/" not in rel:
                 text = update_article_jsonld(text, english)
             text = set_page_jsonld(text, path, canonical, english)
-        path.write_text(text, encoding="utf-8")
+        write(path,text)
 
 
 def jsonld_objects(text: str) -> list[dict]:
@@ -644,11 +648,12 @@ def build_rss(english: bool) -> None:
     target.write_text("\n".join(parts), encoding="utf-8")
 
 
-def validate() -> None:
+def validate(releases=None) -> None:
     issues = []
     files = [path for path in all_html_files() if canonical_url(path)]
     available = {relpath(path) for path in all_html_files()}
-    releases = intl.load_insights(ROOT)
+    if releases is None:
+        releases = intl.load_insights(ROOT)
     clusters = intl.groups(available, releases)
     canonicals = []
     for path in files:
@@ -756,13 +761,16 @@ def main() -> None:
     parser.add_argument("--normalize", action="store_true")
     args = parser.parse_args()
     if args.normalize:
+        from insight_archive import legacy as refresh_archive
+        releases = intl.load_insights(ROOT)
+        refresh_archive(ROOT,releases)
         legacy = [relpath(f) for f in all_html_files() if canonical_url(f) and intl.split_rel(relpath(f))[0] not in intl.LANGS]
-        normalize_html(intl.build(ROOT, office_entities, legacy))
+        normalize_html(intl.render_editions(ROOT, office_entities, legacy, releases))
     build_manifest()
     build_sitemap()
     build_rss(False)
     build_rss(True)
-    validate()
+    validate(releases if args.normalize else None)
 
 
 if __name__ == "__main__":

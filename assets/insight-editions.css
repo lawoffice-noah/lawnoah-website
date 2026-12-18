@@ -1,0 +1,19 @@
+/* Additional language editions follow the existing editorial grid and palette. */
+.ni-related{padding:32px clamp(30px,6vw,88px) 48px;border-top:1px solid var(--line);background:var(--beige-2)}
+.ni-related h2{font-size:1.15rem;margin:0 0 16px;color:var(--burgundy)}
+.ni-related ul{list-style:none;display:grid;gap:12px;margin:0;padding:0}
+.ni-related a{display:block;max-width:88ch;line-height:1.65;overflow-wrap:anywhere}
+.ni-related a:hover,.ni-related a:focus-visible{text-decoration:underline;text-underline-offset:4px}
+.ni-article-head,.ni-toc,.ni-article-meta,.ni-author-line,.ni-body,.ni-card{min-width:0;overflow-wrap:anywhere}
+.ni-body pre{max-width:100%;white-space:pre-wrap;overflow-wrap:anywhere}
+html[lang=de] :is(.ni-card,.ni-article-head,.ni-toc,.ni-body,.ni-related){hyphens:auto}
+.ln-local .ni-toc{top:100px}
+.ln-local .ni-card h3,.ln-local .ni-body :is(h2,h3){letter-spacing:normal}
+.ln-local .ni-filters{flex-wrap:wrap}
+.ln-local .ni-filters a{white-space:normal}
+.ln-local .ni-body table{word-break:normal}
+.ln-local .ni-breadcrumb a{white-space:normal}
+.ln-local .ni-article-meta,.ln-local .ni-author-line{display:flex;flex-wrap:wrap;row-gap:6px}
+@media(max-width:820px){.ni-related{padding:28px 24px}.ln-local .ni-toc{top:auto}}
+@media(max-width:480px){.ni-related{padding-inline:20px}.ln-local .ni-article-head h1{font-size:clamp(23px,6.5vw,30px)}}
+@media print{.ni-related{display:none}}

@@ -21,6 +21,8 @@ on:
       - 'scripts/seo_normalize.py'
       - 'scripts/intl_site.py'
       - 'scripts/intl_insights.py'
+      - 'scripts/insight_*.py'
+      - 'assets/insight-editions.css'
       - 'scripts/intl_verify.py'
       - '.github/workflows/seo-content-sync.yml'
   workflow_dispatch:

@@ -1,4 +1,4 @@
-"""Independent, opt-in editions of LAW NOAH Insights. No automatic translation."""
+"""LAW NOAH translation renderer. Production requires a signed, complete five-edition release."""
 from __future__ import annotations
 
 import argparse
@@ -35,10 +35,10 @@ def _unique(pairs):
     return data
 
 
-def _read(path):
+def _read(path, *, limit=512_000):
     _check(path.is_file() and not path.is_symlink(), path)
     data = path.read_bytes()
-    _check(0 < len(data) <= 512_000, path)
+    _check(0 < len(data) <= limit, path)
     return json.loads(data.decode("utf-8"), object_pairs_hook=_unique)
 
 
@@ -100,7 +100,12 @@ def digest(article: dict) -> str:
 
 
 def load_insights(root: Path) -> dict[str, list[dict]]:
+    from insight_release import MANIFEST, published
+    if (root/MANIFEST).is_file():
+        return published(root)
     folder = root / ".github" / "insights"
+    if (root/'scripts'/'insight_release.py').exists() and (root/'insights').is_dir():
+        raise ValueError("A production repository requires the five-edition publication registry")
     editions = {code: [] for code in LANGS}
     _check(not folder.is_symlink() and not folder.parent.is_symlink(), folder)
     if not folder.exists():
@@ -130,6 +135,8 @@ def load_insights(root: Path) -> dict[str, list[dict]]:
 
 
 def _body(a, labels):
+    if "rich" in a:
+        return a["rich"]
     chunks = []
     for i, section in enumerate(a["sections"], 1):
         chunks.append(f'<h2 id="section-{i}">{escape(section["heading"])}</h2>')
@@ -143,16 +150,26 @@ def _body(a, labels):
 def _article(a, labels):
     lang = a["language"]
     sections = "".join(f'<li><a href="#section-{i}">{escape(s["heading"])}</a></li>'
-                       for i, s in enumerate(a["sections"], 1))
+                       for i, s in enumerate(a.get("sections", []), 1))
     t = {k: escape(v) for k, v in labels.items()}
+    category, origin, published = escape(a["category"]), "", ""
+    if "rich" in a:
+        from insight_archive import controls
+        from insight_corpus import label
+        category, origin, published = controls(lang,a,labels)
+        sections = "".join(f'<li><a href="#{escape(anchor)}">{escape(name)}</a></li>'
+                           for anchor,name in a["toc"])
+        published = f'<span>{label(lang,"scope")}</span>' + published
+    else:
+        sections += f'<li><a href="#sources">{t["sources"]}</a></li>'
     return f'''<header class="ni-article-head">
-<ol class="ni-breadcrumb"><li><a href="/{lang}/">{t["home"]}</a></li><li><a href="/{lang}/note">{t["note"]}</a></li><li>{escape(a["category"])}</li></ol>
-<div class="ni-article-meta"><span>LAW NOAH INSIGHTS</span><time datetime="{a["date"]}">{a["date"]}</time></div>
-<h1>{escape(a["title"])}</h1><p class="ni-article-summary">{escape(a["summary"])}</p>
+<ol class="ni-breadcrumb"><li><a href="/{lang}/">{t["home"]}</a></li><li><a href="/{lang}/note">{t["note"]}</a></li><li>{category}</li></ol>
+<div class="ni-article-meta"><span>LAW NOAH INSIGHTS</span>{published}<time datetime="{a["date"]}">{a["date"]}</time></div>
+<h1>{escape(a["title"])}</h1><p class="ni-article-summary">{a.get("summaryHtml",escape(a["summary"]))}</p>
 <div class="ni-author-line"><span>{t["by"]} <a href="/{lang}/attorney">{AUTHORS[lang]}</a></span>
-<span>{t["updated"]} <time datetime="{a["modified"]}">{a["modified"]}</time></span></div></header>
+{origin}<span>{t["updated"]} <time datetime="{a["modified"]}">{a["modified"]}</time></span></div></header>
 <div class="ni-layout"><details class="ni-toc" open><summary>{t["contents"]}</summary>
-<nav aria-label="{t["contents"]}"><ol>{sections}<li><a href="#sources">{t["sources"]}</a></li></ol></nav></details>
+<nav aria-label="{t["contents"]}"><ol>{sections}</ol></nav></details>
 <article class="ni-body">{_body(a, labels)}
 <div class="ni-article-bottom"><a href="/{lang}/note">← {t["note"]}</a><a href="/{lang}/disclaimer">{t["disclaimer"]}</a></div></article></div>'''
 
@@ -161,7 +178,7 @@ def _page(n):
     return "note" if n == 1 else f"note-page-{n}"
 
 
-def _listing(lang, copy, articles, page, pages):
+def _listing(lang, copy, articles, page, pages, topic=None):
     n = {k: escape(v) for k, v in copy["note"].items()}
     t = {k: escape(v) for k, v in copy["nav"].items()}
     lead = f'<section class="ni-hero"><span class="ni-eyebrow">LAW NOAH INSIGHTS</span><h1>{n["title"]}</h1><p class="ni-deck">{n["lead"]}</p></section>'
@@ -169,9 +186,16 @@ def _listing(lang, copy, articles, page, pages):
         return lead + f'''<section class="ni-list"><div class="ni-empty"><span class="ni-empty-mark" aria-hidden="true">§</span>
 <div><h2>{n["empty"]}</h2><p>{n["readOther"]}</p><div class="ni-filters">
 <a lang="ko" href="/note">한국어 →</a><a lang="en" href="/en/note">English →</a></div></div></div></section>'''
+    tools = ""
+    if "rich" in articles[0]:
+        from insight_archive import filters, TOPIC
+        tools = filters(lang, topic, articles, t["topics"])
+        if topic:
+            t["note"] = escape(TOPIC[topic][lang])
+            articles = [a for a in articles if a["topic"]==topic]
     start = (page - 1) * PER_PAGE
     cards = []
-    for i, a in enumerate(articles[start:start + PER_PAGE], start + 1):
+    for i, a in enumerate(articles if topic else articles[start:start + PER_PAGE], start + 1):
         cards.append(f'''<a class="ni-card" href="/{lang}/insights/{a["slug"]}">
 <div class="ni-card-meta"><span>{escape(a["category"])}</span><time datetime="{a["date"]}">{a["date"]}</time></div>
 <h3>{escape(a["title"])}</h3><p>{escape(a["summary"])}</p>
@@ -182,7 +206,7 @@ def _listing(lang, copy, articles, page, pages):
         nxt = f'<a rel="next" href="/{lang}/{_page(page+1)}">{t["next"]} →</a>' if page < pages else ""
         pager = f'<nav class="ni-pager" aria-label="{t["page"]}">{prev}<span>{page} / {pages}</span>{nxt}</nav>'
     return lead + f'''<section class="ni-list"><div class="ni-list-head"><h2>{t["note"]}</h2>
-<a href="/{lang}/rss.xml">{t["rss"]}</a></div><div class="ni-cards">{"".join(cards)}</div>{pager}</section>'''
+<a href="/{lang}/rss.xml">{t["rss"]}</a></div>{tools}<div class="ni-cards">{"".join(cards)}</div>{pager}</section>'''
 
 
 def _feed(lang, copy, articles):
@@ -204,7 +228,10 @@ def _feed(lang, copy, articles):
         address = f'{BASE}/{lang}/insights/{a["slug"]}'
         item = ET.SubElement(channel, "item")
         body = (f'<p><img src="{BASE}/assets/hero-profile.jpg" alt="{escape(a["title"])}"/></p>'
-                f'<p>{escape(a["summary"])}</p>' + _body(a, copy["nav"]))
+                f'<p>{a.get("summaryHtml",escape(a["summary"]))}</p>' + _body(a, copy["nav"]))
+        if 'rich' in a:
+            from insight_corpus import abs_content
+            body = abs_content(body, address)
         for tag, value in (("title", a["title"]), ("link", address), ("category", a["category"]),
                            ("pubDate", format_datetime(iso(a["date"]))), ("dc:date", iso(a["modified"]).isoformat()),
                            ("dc:creator", AUTHORS[lang]), ("dc:publisher", "LAW NOAH"),
@@ -221,10 +248,16 @@ def _feed(lang, copy, articles):
 def build_insights(root: Path, language: str, copy: dict, articles: list, render) -> None:
     """Only consume the release set returned by load_insights, never raw drafts."""
     _check(language in LANGS and articles == load_insights(root)[language], "changed or unapproved release set")
+    _render_insights(root,language,copy,articles,render)
+
+
+def _render_insights(root, language, copy, articles, render, buffer=None):
+    """Render the loaded release set, also used by the isolated offline preview."""
     base = root / language
     _check(not base.is_symlink() and not (base / "insights").is_symlink(), base)
     paths = {base / "note.html", base / "rss.xml", *base.glob("note-page-*.html"),
-             *base.glob("insights/*.html")}
+             *base.glob("insights/*.html"), *base.glob("insights/topics/*.html")}
+    _check(not (base/"insights"/"topics").is_symlink(),base)
     for path in paths:
         _check(not path.is_symlink() and (not path.exists() or MARK in path.read_text(encoding="utf-8")), path)
     outputs = {}
@@ -234,17 +267,30 @@ def build_insights(root: Path, language: str, copy: dict, articles: list, render
         title, description = copy["meta"]["note"]
         if page > 1:
             title += f' · {copy["nav"]["page"]} {page}'
+            description = title + " — " + description
         body = _listing(language, copy, articles, page, pages)
         outputs[base / (route + ".html")] = render(route, title, description, MARK + body)
+    if articles and "rich" in articles[0]:
+        from insight_archive import TOPIC, related
+        for key in TOPIC:
+            if any(a['topic']==key for a in articles):
+                route="insights/topics/"+key
+                title=TOPIC[key][language]+" · "+copy["note"]["title"]
+                content=_listing(language,copy,articles,1,1,key)
+                outputs[base/(route+".html")]=render(route,title,title+" — "+copy["note"]["lead"],MARK+content)
     for a in articles:
         route = "insights/" + a["slug"]
+        links=related(language,articles,a) if 'rich' in a else ''
         outputs[base / (route + ".html")] = render(route, a["title"], a["summary"],
-                                                  MARK + _article(a, copy["nav"]), article=a)
+                                                  MARK + _article(a, copy["nav"]) + links, article=a)
     if articles:
         outputs[base / "rss.xml"] = _feed(language, copy, articles)
     for target, text in outputs.items():
-        target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_text(text, encoding="utf-8")
+        if buffer is not None:
+            buffer[target]=text
+        else:
+            from insight_release import write
+            write(target,text)
     for stale in paths - outputs.keys():
         stale.unlink(missing_ok=True)
 
