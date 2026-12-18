@@ -29,24 +29,18 @@ def fixtures(rel, replacement=None):
 
 class CrawlPolicyTests(unittest.TestCase):
     pages = {'zh-cn/index.html': (gate.BASE + '/zh-cn/', {})}
-    source = 'User-agent: *\nAllow: /\nSitemap: ' + gate.BASE + '/sitemap.xml\n'
-    managed = ('User-agent: *\nContent-Signal: search=yes,ai-train=no,use=reference\nAllow: /\n\n'
-               'User-agent: Baiduspider\nDisallow: /\n\n# END Cloudflare Managed Content\n')
+    source = (gate.ROOT / 'robots.txt').read_text()
 
-    def test_distinct_repository_and_edge_policy(self):
-        gate.crawl_check(self.source, self.pages)
-        gate.crawl_check(self.managed + self.source, self.pages, deployed=True)
-        with self.assertRaises(ValueError):
-            gate.crawl_check(self.managed + self.source, self.pages)
-
-    def test_policy_drift_and_unexpected_blocks_fail(self):
-        for marker in ('Baiduspider', 'ai-train=no', 'Disallow: /', '# END Cloudflare Managed Content'):
-            with self.assertRaises(ValueError):
-                gate.crawl_check(self.managed.replace(marker, '') + self.source, self.pages, deployed=True)
-        for bot in ('Googlebot', 'Bingbot', 'Yeti'):
-            rule = f'User-agent: {bot}\nDisallow: /zh-cn/\n\n'
-            with self.assertRaisesRegex(ValueError, bot):
-                gate.crawl_check(rule + self.managed + self.source, self.pages, deployed=True)
+    def test_search_and_training(self):
+        for deployed in (False, True):
+            gate.crawl_check(self.source, self.pages, deployed=deployed)
+            for marker in ('GPTBot', 'ai-train=no', 'ClaudeBot', 'Bytespider'):
+                with self.assertRaises(ValueError):
+                    gate.crawl_check(self.source.replace(marker, ''), self.pages, deployed=deployed)
+            for bot in ('Googlebot', 'Bingbot', 'Yeti', 'Baiduspider'):
+                rule = f'User-agent: {bot}\nDisallow: /zh-cn/\n\n'
+                with self.assertRaisesRegex(ValueError, bot):
+                    gate.crawl_check(rule + self.source, self.pages, deployed=deployed)
 
 
 class IntakeAndIdentityTests(unittest.TestCase):
