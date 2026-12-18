@@ -9,7 +9,7 @@ const target='info@lawnoah.com';
 const synth='synthetic@example.invalid';
 const config = { RESEND_API_KEY:'synthetic-test-key', NOAH_METRICS:{writeDataPoint(){ throw new Error('no measurement'); }} };
 const challenge = {TURNSTILE_ENABLED:'true', TURNSTILE_SECRET_KEY:'fake-secret'};
-let total=0, sent=0, checks=0, held=0;
+let total=0, sent=0, checks=0;
 for (const [lang,category] of Object.entries({ko:"민사",en:"Civil",ja:"相続",de:"Verträge", "zh-CN":"商事纠纷"})) {
   const valid = {lang, name:'Test 人物', email:synth, matter:category,
     message:'QA ONLY – テスト 합성 테스트 测试', startedAt:Date.now()-10000,
@@ -33,7 +33,6 @@ for (const [lang,category] of Object.entries({ko:"민사",en:"Civil",ja:"相続"
     const ctx=lang+' '+label;
     const request = new Request(domain+'/api/contact',{method:'POST', headers:{
       'content-type':options.type||'application/json;charset=utf-8', Origin:options.origin||domain,
-      ...(options.referer ? {Referer:domain+options.referer} : {}),
       'CF-Connecting-IP':'192.0.2.10'},
       body:options.raw||JSON.stringify({...valid,...change})});
     const result = await onRequestPost({request,env});
@@ -71,26 +70,10 @@ for (const [lang,category] of Object.entries({ko:"민사",en:"Civil",ja:"相続"
     }
     total++;
   }
-  if (!['ko','en'].includes(lang)) {
-    // Even with valid consent and a challenge token, no external fetch is allowed.
-    const path = '/'+lang.toLowerCase()+'/contact';
-    const blocked = async (label, change, options={}) => {
-      await run(label,change,403,0,{env:{NOAH_MEASURE_ENABLED:'true'},...options});
-      held++;
-    };
-    await blocked('phone-only',{});
-    await blocked('lowercase',{lang:lang.toLowerCase()});
-    await blocked('uppercase',{lang:lang.toUpperCase()});
-    await blocked('challenge',{turnstileToken:'fake-pass'},{env:challenge});
-    await blocked('stale form',{lang:'ko'},{referer:path});
-    await blocked('stale form en',{lang:'en'},{referer:path+'.html'});
-    await blocked('missing language',{lang:undefined});
-    await blocked('spoofed language',{lang:['ko']});
-    await blocked('hidden field',{website:'bot.invalid'});
-    continue;
-  }
-  await run('original path',{},200,1,{referer:lang==='ko'?'/contact':'/en/contact'});
   await run('normal',{},200,1);
+  for (const bad of ['',undefined,null,'zh','fr','xx',0,['ko']]) {
+    await run('invalid language',{lang:bad},400);
+  }
   for(const field of ['consentPrivacy','consentTransfer']) {
     for(const bad of [false,'true',undefined]) await run(field,{[field]:bad},400);
   }
@@ -113,4 +96,4 @@ for (const [lang,category] of Object.entries({ko:"민사",en:"Civil",ja:"相続"
   await run('upstream unavailable',{},500,1,{throw:true});
 }
 assert.doesNotMatch(JSON.stringify(errorLog),/synthetic|QA ONLY|Test 人物/);
-console.log(JSON.stringify({tests:total,languages:5,heldBeforeNetwork:held,mockAccepted:sent,mockTurnstile:checks,externalRequests:0,metrics:0}));
+console.log(JSON.stringify({tests:total,languages:5,mockAccepted:sent,mockTurnstile:checks,externalRequests:0,metrics:0}));

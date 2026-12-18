@@ -75,7 +75,7 @@ class LiveDisclosureTests(unittest.TestCase):
         pages = gate.table(gate.ROOT)
         for rel, (url, alternates) in pages.items():
             lang, route = gate.split_rel(rel)
-            if route not in ('privacy', 'contact') or (route == 'contact' and lang in gate.PHONE_ONLY):
+            if route not in ('privacy', 'contact'):
                 continue
             for replacement in (None, protected(), protected(key=255, tag='span')):
                 with self.subTest(rel=rel, replacement=replacement):
@@ -135,10 +135,9 @@ class LiveDisclosureTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, 'retention period'):
                     gate.check_document(live, rel, *gate.table(gate.ROOT)[rel])
 
-    def test_phone_only_and_protected_location_links(self):
-        self.assertEqual(gate.PHONE_ONLY, {'ja', 'de', 'zh-cn'})
+    def test_protected_location_links(self):
         pages = gate.table(gate.ROOT)
-        for lang in gate.PHONE_ONLY:
+        for lang in gate.LANGS:
             rel = f'{lang}/contact.html'
             with self.subTest(rel=rel):
                 live, approved = fixtures(rel)
@@ -152,34 +151,36 @@ class LiveDisclosureTests(unittest.TestCase):
                 gate.verify_live_disclosures(live, approved, rel)
                 gate.check_document(live, rel, *pages[rel])
 
-    def test_phone_only_rejects_stale_content_and_wrong_telephone(self):
+    def test_rejects_stale_content_and_wrong_telephone(self):
         rel = 'ja/contact.html'
-        for selector in ('.ln-phone-only p', '#location p'):
+        for selector in ('.ln-disclosure strong', '#location p'):
             with self.subTest(selector=selector):
                 live, approved = fixtures(rel)
                 live.select_one(selector).string = 'Previous release'
                 with self.assertRaisesRegex(ValueError, 'deployed disclosure differs'):
                     gate.verify_live_disclosures(live, approved, rel)
         live, _ = fixtures(rel)
-        live.select_one('.ln-phone-only a[href^="tel:"]')['href'] = 'tel:000'
+        live.select_one('#location a[href^="tel:"]')['href'] = 'tel:000'
         with self.assertRaisesRegex(ValueError, 'office telephone'):
             gate.check_document(live, rel, *gate.table(gate.ROOT)[rel])
 
-    def test_intake_outside_phone_panel_is_rejected(self):
-        rel = 'zh-cn/contact.html'
-        for html in ('<form hidden method="post" action="/api/contact"></form>',
-                     '<input type="hidden">', '<textarea></textarea>', '<button formaction="/api/contact"></button>'):
-            with self.subTest(html=html):
-                live, _ = fixtures(rel)
-                live.body.append(BeautifulSoup(html, 'lxml').body.extract())
-                with self.assertRaisesRegex(ValueError, 'unexpected online intake'):
-                    gate.check_document(live, rel, *gate.table(gate.ROOT)[rel])
-
-    def test_phone_notice_cannot_replace_legacy_form(self):
-        for rel in ('contact.html', 'en/contact.html'):
+    def test_unapproved_intake_or_wrong_locale_is_rejected(self):
+        for rel in ('contact.html', 'en/contact.html', 'ja/contact.html', 'de/contact.html', 'zh-cn/contact.html'):
             with self.subTest(rel=rel):
                 live, _ = fixtures(rel)
-                live.select_one('form#contactForm').replace_with(fixtures('ja/contact.html')[0].select_one('.ln-phone-only'))
+                live.body.append(BeautifulSoup('<form hidden method="post" action="/api/contact"></form>', 'lxml').form)
+                with self.assertRaisesRegex(ValueError, 'intake form'):
+                    gate.check_document(live, rel, *gate.table(gate.ROOT)[rel])
+                live, _ = fixtures(rel)
+                live.select_one('input[name=lang]')['value'] = 'fr'
+                with self.assertRaisesRegex(ValueError, 'form language'):
+                    gate.check_document(live, rel, *gate.table(gate.ROOT)[rel])
+
+    def test_phone_notice_cannot_replace_any_form(self):
+        for rel in ('contact.html', 'en/contact.html', 'ja/contact.html', 'de/contact.html', 'zh-cn/contact.html'):
+            with self.subTest(rel=rel):
+                live, _ = fixtures(rel)
+                live.select_one('form#contactForm').replace_with(BeautifulSoup('<div class="ln-phone-only"></div>', 'lxml').div)
                 with self.assertRaisesRegex(ValueError, 'delivery notice'):
                     gate.check_document(live, rel, *gate.table(gate.ROOT)[rel])
 

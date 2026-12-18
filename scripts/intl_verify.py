@@ -20,8 +20,6 @@ from indexnow_notify import canonical_url_for_path
 
 ROOT = Path(__file__).resolve().parents[1]
 NS = {'sm':'http://www.sitemaps.org/schemas/sitemap/0.9','x':'http://www.w3.org/1999/xhtml'}
-# Release policy is independent of the markup: a missing form must never select this mode.
-PHONE_ONLY = frozenset({'ja', 'de', 'zh-cn'})
 RETENTION = {
     'ko': ('최종 회신일부터 1년', '접수일부터 30일'),
     'en': ('one year from our last reply', '30 days from receipt'),
@@ -52,20 +50,6 @@ def parse_table(tree):
         ensure(len(variants)==len(links), path)
         result[path] = (url, variants)
     return result
-
-
-def check_phone_contact(soup, rel):
-    forbidden = ('form, input, textarea, select, [contenteditable], [formaction], button[form], '
-                 'button[type=submit], #turnstileMount, #contactForm, .ln-disclosure, '
-                 '.ln-phone-only a[href^="mailto:" i], [href*="/api/contact"], [src*="/api/contact"]')
-    ensure(not soup.select_one(forbidden), f'{rel}: unexpected online intake')
-    ensure(len(soup.select('.ln-phone-only')) == 1 and len(soup.select('#location')) == 1,
-           f'{rel}: missing telephone notice or location')
-    phones = soup.select('.ln-phone-only a[href="tel:+82318854255"]')
-    ensure(len(phones) == 1 and ''.join(phones[0].get_text().split()) == '+82318854255'
-           and not phones[0].has_attr('hidden') and not phones[0].find_parent(hidden=True),
-           f'{rel}: invalid office telephone')
-    ensure('현암로 21-9' in soup.select_one('#location').get_text(), f'{rel}: missing office address')
 
 
 def check_delivery_region(block, lang, rel):
@@ -105,10 +89,8 @@ def check_document(soup, rel, url, expected):
     ensure("knowsLanguage" not in json.dumps(graph), rel)
     if route == "attorney":
         ensure(not any(h.get_text(strip=True) in ("언어","Languages","Sprachen","対応言語","语言能力") for h in soup.select(".profile-facts h3")),rel)
-    phone_only = route == 'contact' and lang in PHONE_ONLY
-    if phone_only:
-        check_phone_contact(soup, rel)
-    elif route in {"contact", "privacy"}:
+    if route in {"contact", "privacy"}:
+        ensure(not soup.select_one('.ln-form-scope'), f'{rel}: stale form scope')
         anchor = 'form#contactForm .ln-disclosure' if route == 'contact' else 'section#p4'
         check_delivery_region(soup.select_one('#p5' if route=='privacy' else '.ln-disclosure'), lang, rel)
         notices = soup.select(anchor + " .ln-routing")
@@ -122,9 +104,15 @@ def check_document(soup, rel, url, expected):
             ensure(len(periods) == 1 and all(t in periods[0].get_text() for t in RETENTION[lang]),
                    f'{rel}: retention period')
             ensure(len(soup.select("#p6 p")) >= 2, f'{rel}: disposal procedure')
-    if route == "contact" and not phone_only:
+    if route == "contact":
         ensure(not soup.select_one('.ln-phone-only'), f'{rel}: unexpected telephone-only mode')
-        ensure(soup.select_one('form#contactForm[method=post][action="/api/contact"]'), rel)
+        ensure(len(soup.select('form'))==1 and soup.select_one('form#contactForm[method=post][action="/api/contact"]'), f'{rel}: intake form')
+        locale = soup.select('form#contactForm input[type=hidden][name=lang]')
+        ensure(len(locale)==1 and locale[0].get('value') == lang, f'{rel}: form language')
+        ensure(len(soup.select('form#contactForm input[type=checkbox][required]'))==2, rel)
+        if lang in LANGS:
+            ensure(soup.select_one('#location a[href="tel:+82318854255"]'), f'{rel}: office telephone')
+            ensure('현암로 21-9' in soup.select_one('#location').get_text(), f'{rel}: missing office address')
         for name in ("consentPrivacy","consentTransfer"):
             boxes=soup.select(f'form input[type=checkbox][name="{name}"][required]')
             ensure(len(boxes)==1 and not boxes[0].has_attr("checked"),rel)
@@ -137,9 +125,6 @@ def check_document(soup, rel, url, expected):
         ensure(any(x.get('@id')==BASE+'/#attorney' for x in graph),rel)
         ensure(all(x.get('knowsLanguage') is None for x in graph),rel)
         ensure(soup.select_one('meta[property="og:locale"]'),rel)
-        if route=='contact' and not phone_only:
-            ensure(soup.select_one('input[name=lang]')['value']==lang,rel)
-            ensure(len(soup.select('input[type=checkbox][required]'))==2,rel)
     ensure('\ufffd' not in soup.get_text() and not re.search('Bokyung Kim|Bo-Gyeong Kim',soup.get_text()),rel)
 
 
@@ -205,8 +190,10 @@ def verify_live_disclosures(soup, wanted, rel):
                      '#p5 tbody tr:last-child td:nth-child(2)', '#p5 tbody tr:last-child td:last-child', '#p6')
         if lang in ('ja', 'de', 'zh-cn'):
             selectors += ('.ln-policy-effective',)
-    elif lang in PHONE_ONLY:
-        selectors = ('.ln-phone-only', '#location')
+    else:
+        selectors = ('form#contactForm .ln-disclosure .ln-routing', 'form#contactForm .ln-disclosure > p:first-child', '.ln-disclosure .ln-mail-transfer')
+    if route == 'contact' and lang in LANGS:
+        selectors += ('#location',)
         # The office address in the location block can also have a protected mailto link.
         for block in soup.select('#location'):
             for link in block.select('a[href^="/cdn-cgi/l/email-protection#"]'):
@@ -214,8 +201,6 @@ def verify_live_disclosures(soup, wanted, rel):
                                                  f'{rel}: invalid protected office email')
                 link['href'] = 'mailto:' + address
             _verify_delivery_address(block, rel)
-    else:
-        selectors = ('form#contactForm .ln-disclosure .ln-routing', 'form#contactForm .ln-disclosure > p:first-child', '.ln-disclosure .ln-mail-transfer')
     for notice in soup.select('.ln-routing'):
         _verify_delivery_address(notice, rel)
 
@@ -249,7 +234,7 @@ def local(root):
         soup=BeautifulSoup(raw,"lxml")
         check_document(soup,rel,url,expected)
         lang, route = split_rel(rel)
-        if route == 'contact' and lang not in PHONE_ONLY:
+        if route == 'contact':
             policy = BeautifulSoup((root/rel).with_name('privacy.html').read_text(encoding="utf-8"), "lxml")
             ensure(policy.select_one('#p5 .ln-mail-transfer').get_text() == soup.select_one('.ln-disclosure .ln-mail-transfer').get_text(),
                    f'{rel}: mail transfer mismatch')

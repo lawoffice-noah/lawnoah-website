@@ -64,26 +64,6 @@ def exercise(page, server, lang, counts):
     page.set_extra_http_headers({'X-Test-Scenario': server.scenario})
     page.goto(server.origin + path_for(lang, 'contact'))
     form = page.locator('#contactForm')
-    if lang not in ('ko', 'en'):
-        assert not page.locator('form, input, textarea, #turnstileMount').count()
-        assert page.locator('.ln-phone-only').is_visible()
-        assert page.locator('a[href="tel:+82318854255"]:visible').count()
-        assert not server.events
-        counts['phone only'] += 1
-        # A synthetic direct POST must be denied before provider or metrics calls.
-        status = page.evaluate("""async lang => {
-            const r = await fetch('/api/contact', {
-              method:'POST', headers:{'Content-Type':'application/json'},
-              body:JSON.stringify({lang, name:'Test', email:'test@example.invalid',
-                matter:'Sample', message:'Test inquiry only', startedAt:Date.now()-3000,
-                consentPrivacy:true, consentTransfer:true})
-            });
-            return r.status;
-        }""", lang)
-        assert status == 403 and len(server.events) == 1
-        assert not any(server.events[0][k] for k in ('unexpected','mail','challenge','metrics'))
-        counts['direct POST blocked'] += 1
-        return
     button = form.locator('button[type=submit]')
     for panel in form.locator('details').all():
         summary = panel.locator('summary')

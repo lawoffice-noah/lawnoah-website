@@ -16,7 +16,6 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = "https://noah.test"
 LANGS = {"ko": "한국어", "en": "English", "ja": "日本語", "de": "Deutsch", "zh-cn": "简体中文"}
-PHONE_ONLY = {"ja", "de", "zh-cn"}
 COMMON = ("", "practice", "attorney", "contact", "privacy", "disclaimer", "note")
 CSP = next(h.strip().split(": ", 1)[1] for h in (ROOT / "_headers").read_text().splitlines()
            if h.strip().startswith("Content-Security-Policy: "))
@@ -99,19 +98,6 @@ def check_form(page, lang, calls):
         assert page.locator("#formStatus").inner_text() == copy["success"]
 
 
-def check_phone_contact(page, calls):
-    assert not calls, "unexpected contact submission"
-    assert page.locator(".ln-phone-only").is_visible()
-    assert page.locator("#location").is_visible()
-    phone = page.locator('.ln-phone-only a[href="tel:+82318854255"]')
-    assert phone.is_visible() and "".join(phone.inner_text().split()) == "+82318854255"
-    assert not page.locator(
-        'form, input, textarea, select, [contenteditable], [formaction], button[form], '
-        'button[type=submit], #contactForm, #turnstileMount, .ln-disclosure, '
-        '.ln-phone-only a[href^="mailto:" i], [href*="/api/contact"], [src*="/api/contact"]'
-    ).count(), "unexpected online intake"
-
-
 def run(browser, width, screens, counts, failures):
     mobile = width <= 820
     context = browser.new_context(viewport={"width": width, "height": 850}, is_mobile=mobile,
@@ -181,10 +167,7 @@ def run(browser, width, screens, counts, failures):
                     button.click()
                     assert not page.locator(".mobile-nav").is_visible()
                     counts["mobile menu"] += 1
-                if route == "contact" and lang in PHONE_ONLY:
-                    check_phone_contact(page, calls)
-                    counts["phone contacts"] += 1
-                elif width in (390, 1440) and route == "contact":
+                if width in (390, 1440) and route == "contact":
                     check_form(page, lang, calls)
                     counts["mock forms"] += 1
                 if route == "" or (width in (390, 1440) and (
