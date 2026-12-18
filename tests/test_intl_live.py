@@ -50,6 +50,20 @@ class CrawlPolicyTests(unittest.TestCase):
 
 
 class LiveDisclosureTests(unittest.TestCase):
+    def test_effective_date_and_edge_disclosures(self):
+        for rel in ('privacy.html', 'en/privacy.html', 'ja/privacy.html',
+                    'de/privacy.html', 'zh-cn/privacy.html'):
+            fields = ['.ln-edge-routing', '#p5 tbody tr:last-child td:nth-child(2)',
+                      '#p5 tbody tr:last-child td:last-child']
+            if rel.startswith(('ja/', 'de/', 'zh-cn/')):
+                fields.append('.ln-policy-effective')
+            for selector in fields:
+                with self.subTest(rel=rel, selector=selector):
+                    live, approved = fixtures(rel)
+                    live.select_one(selector).string = 'stale'
+                    with self.assertRaisesRegex(ValueError, 'deployed disclosure differs'):
+                        gate.verify_live_disclosures(live, approved, rel)
+
     def test_verifier_identifies_itself_for_discovery_files(self):
         for path in ('/robots.txt', '/sitemap.xml', '/ja/rss.xml', '/en/contact'):
             req = gate.production_request(gate.BASE + path)

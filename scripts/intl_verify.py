@@ -201,7 +201,10 @@ def verify_live_disclosures(soup, wanted, rel):
     if route not in ('privacy', 'contact'):
         return
     if route == 'privacy':
-        selectors = ('#p2', '#p4', '#p5 .ln-mail-transfer', '#p6')
+        selectors = ('#p2', '#p4', '#p5 .ln-mail-transfer', '#p5 .ln-edge-routing',
+                     '#p5 tbody tr:last-child td:nth-child(2)', '#p5 tbody tr:last-child td:last-child', '#p6')
+        if lang in ('ja', 'de', 'zh-cn'):
+            selectors += ('.ln-policy-effective',)
     elif lang in PHONE_ONLY:
         selectors = ('.ln-phone-only', '#location')
         # The office address in the location block can also have a protected mailto link.
