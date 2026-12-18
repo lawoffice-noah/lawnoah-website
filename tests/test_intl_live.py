@@ -49,6 +49,40 @@ class CrawlPolicyTests(unittest.TestCase):
                 gate.crawl_check(rule + self.managed + self.source, self.pages, deployed=True)
 
 
+class IntakeAndIdentityTests(unittest.TestCase):
+    def test_localized_names_keep_official_alias(self):
+        pages = gate.table(gate.ROOT)
+        for lang, display in (('ja', '金宝京（キム・ボギョン）'), ('zh-cn', '金宝京')):
+            rel = lang + '/attorney.html'
+            page, _ = fixtures(rel)
+            self.assertEqual(page.h1.get_text(strip=True), display)
+            self.assertEqual(gate.PERSON[lang], display)
+            self.assertNotIn('金寶京', page.get_text())
+            schema = page.select_one('script[type="application/ld+json"]')
+            schema.string = schema.string.replace('金寶京', '金宝京')
+            with self.assertRaisesRegex(ValueError, 'official name'):
+                gate.check_document(page, rel, *pages[rel])
+
+    def test_matter_drift_is_rejected(self):
+        for lang in gate.CODES:
+            rel = gate.local_url(lang, 'contact').lstrip('/') + '.html'
+            for error in ('label', 'value', 'order', 'extra'):
+                with self.subTest(lang=lang, error=error):
+                    page, _ = fixtures(rel)
+                    gate.check_matters(page, lang, rel)
+                    choices = page.select('select[name=matter] option')
+                    if error == 'label':
+                        choices[1].string = 'wrong label'
+                    elif error == 'value':
+                        choices[1]['value'] = 'wrong value'
+                    elif error == 'order':
+                        choices[1].insert_before(choices[2].extract())
+                    else:
+                        choices[-1].insert_after(page.new_tag('option'))
+                    with self.assertRaisesRegex(ValueError, 'matter values'):
+                        gate.check_matters(page, lang, rel)
+
+
 class LiveDisclosureTests(unittest.TestCase):
     def test_effective_date_and_edge_disclosures(self):
         for rel in ('privacy.html', 'en/privacy.html', 'ja/privacy.html',
