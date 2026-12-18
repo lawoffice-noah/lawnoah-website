@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026年个人信息安全措施指南修订——API、加密密钥、通行密钥、渗透测试，企业须检查什么 | LAW NOAH</title>
+<meta name="description" content="韩国个人信息保护委员会修订安全措施指南，更新公共系统渗透测试、通行密钥、API、加密密钥、安全补丁及AI红队测试等内容。本文梳理指南与法定义务的区别、企业检查事项及制裁风险。">
+<link rel="canonical" href="https://lawnoah.com/zh-cn/insights/2026-personal-data-safeguards-guide">
+<link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-personal-data-safeguards-guide"/>
+<link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-personal-data-safeguards-guide"/>
+<link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/insights/2026-personal-data-safeguards-guide"/>
+<link rel="alternate" hreflang="de" href="https://lawnoah.com/de/insights/2026-personal-data-safeguards-guide"/>
+<link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/insights/2026-personal-data-safeguards-guide"/>
+<link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-personal-data-safeguards-guide"/>
+<meta name="author" content="金宝京">
+<meta property="article:published_time" content="2026-12-18">
+<meta property="article:modified_time" content="2026-12-18">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="2026年个人信息安全措施指南修订——API、加密密钥、通行密钥、渗透测试，企业须检查什么 | LAW NOAH">
+<meta property="og:description" content="韩国个人信息保护委员会修订安全措施指南，更新公共系统渗透测试、通行密钥、API、加密密钥、安全补丁及AI红队测试等内容。本文梳理指南与法定义务的区别、企业检查事项及制裁风险。">
+<meta property="og:site_name" content="LAW NOAH">
+<meta property="og:url" content="https://lawnoah.com/zh-cn/insights/2026-personal-data-safeguards-guide">
+<meta property="og:image" content="https://lawnoah.com/assets/hero-profile.jpg">
+<meta property="og:image:alt" content="LAW NOAH">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ece8e2">
+<link rel="icon" href="/assets/logo-burgundy-stacked.png">
+<link rel="alternate" type="application/rss+xml" title="订阅法律观察 RSS" href="https://lawnoah.com/zh-cn/rss.xml">
+<link rel="stylesheet" href="/styles.css?v=14.9">
+<link rel="stylesheet" href="/assets/top-navigation.css?v=1.2">
+<link rel="stylesheet" href="/assets/insights.css?v=15.0">
+<link rel="stylesheet" href="/assets/insight-editions.css?v=1">
+<link rel="stylesheet" href="/assets/languages.css?v=1"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://lawnoah.com/zh-cn/insights/2026-personal-data-safeguards-guide#webpage",
+      "url": "https://lawnoah.com/zh-cn/insights/2026-personal-data-safeguards-guide",
+      "name": "2026年个人信息安全措施指南修订——API、加密密钥、通行密钥、渗透测试，企业须检查什么",
+      "inLanguage": "zh-CN",
+      "description": "韩国个人信息保护委员会修订安全措施指南，更新公共系统渗透测试、通行密钥、API、加密密钥、安全补丁及AI红队测试等内容。本文梳理指南与法定义务的区别、企业检查事项及制裁风险。",
+      "isPartOf": {
+        "@id": "https://lawnoah.com/#website"
+      },
+      "publisher": {
+        "@id": "https://lawnoah.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "LegalService",
+        "Organization"
+      ],
+      "@id": "https://lawnoah.com/#organization",
+      "name": "LAW NOAH",
+      "alternateName": [
+        "법률사무소 노아",
+        "LAW OFFICE NOAH"
+      ],
+      "legalName": "법률사무소 노아",
+      "url": "https://lawnoah.com/",
+      "telephone": "+82-31-885-4255",
+      "email": "info@lawnoah.com",
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=%EB%B2%95%EB%A5%A0%EC%82%AC%EB%AC%B4%EC%86%8C+%EB%85%B8%EC%95%84&query_place_id=ChIJed5ofQFdYzURWTODJhjGvgE",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "사업자등록번호",
+        "value": "558-24-02459"
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://lawnoah.com/assets/logo-burgundy-horizontal.png"
+      },
+      "image": [
+        "https://lawnoah.com/assets/home-hero-stone.webp",
+        "https://lawnoah.com/assets/lawnoah-practice-editorial.webp",
+        "https://lawnoah.com/assets/lawnoah-insights-editorial.webp"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "현암로 21-9, 401호",
+        "addressLocality": "여주시",
+        "addressRegion": "경기도",
+        "postalCode": "12638",
+        "addressCountry": "KR"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "KR"
+      },
+      "founder": {
+        "@id": "https://lawnoah.com/#attorney"
+      },
+      "employee": {
+        "@id": "https://lawnoah.com/#attorney"
+      },
+      "sameAs": [
+        "https://blog.naver.com/lawoffice_noah",
+        "https://www.youtube.com/@lawoffice_noah",
+        "https://www.instagram.com/lawoffice_noah/"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://lawnoah.com/#attorney",
+      "name": "金宝京",
+      "alternateName": [
+        "김보경",
+        "金寶京",
+        "Bo Gyeong Kim",
+        "キム・ボギョン"
+      ],
+      "jobTitle": "代表律师",
+      "url": "https://lawnoah.com/zh-cn/attorney",
+      "image": "https://lawnoah.com/assets/attorney-profile.jpg",
+      "worksFor": {
+        "@id": "https://lawnoah.com/#organization"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://lawnoah.com/zh-cn/insights/2026-personal-data-safeguards-guide#article",
+      "headline": "2026年个人信息安全措施指南修订——API、加密密钥、通行密钥、渗透测试，企业须检查什么",
+      "url": "https://lawnoah.com/zh-cn/insights/2026-personal-data-safeguards-guide",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "image": "https://lawnoah.com/assets/hero-profile.jpg",
+      "description": "韩国个人信息保护委员会修订安全措施指南，更新公共系统渗透测试、通行密钥、API、加密密钥、安全补丁及AI红队测试等内容。本文梳理指南与法定义务的区别、企业检查事项及制裁风险。",
+      "mainEntityOfPage": {
+        "@id": "https://lawnoah.com/zh-cn/insights/2026-personal-data-safeguards-guide#webpage"
+      },
+      "articleSection": "技术与个人信息",
+      "inLanguage": "zh-CN",
+      "publisher": {
+        "@id": "https://lawnoah.com/#organization"
+      },
+      "author": {
+        "@id": "https://lawnoah.com/#attorney",
+        "@type": "Person",
+        "name": "金宝京",
+        "alternateName": [
+          "김보경",
+          "金寶京",
+          "Bo Gyeong Kim",
+          "キム・ボギョン"
+        ],
+        "url": "https://lawnoah.com/zh-cn/attorney"
+      },
+      "citation": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=12611",
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12609",
+        "https://www.law.go.kr/admRulLsInfoP.do?admRulId=73493&efYd=0",
+        "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1034516269",
+        "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1034513709",
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=&nttId=12241",
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=10756",
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?_sp=bb945836-ac3e-47e3-99b3-8c68c3c02b1c&bbsId=BS074&mCode=C020010000&nttId=11453",
+        "https://law.go.kr/LSW/precInfoP.do?precSeq=193332",
+        "https://law.go.kr/LSW/precInfoP.do?evtNo=2013%EB%8B%A443994%2C44003",
+        "https://www.law.go.kr/LSW/precInfoP.do?precSeq=614495"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://lawnoah.com/zh-cn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "法律观察",
+          "item": "https://lawnoah.com/zh-cn/note"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "2026年个人信息安全措施指南修订——API、加密密钥、通行密钥、渗透测试，企业须检查什么",
+          "item": "https://lawnoah.com/zh-cn/insights/2026-personal-data-safeguards-guide"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="ln-local insights-page" data-page="note.html">
+<a class="ln-skip" href="#main-content">跳至正文</a>
+<aside class="sidebar" aria-label="LAW NOAH">
+<a class="brand" aria-label="LAW NOAH" href="/zh-cn/"><img src="/assets/logo-burgundy-horizontal.png" width="218" height="42" alt="LAW NOAH"></a><nav><a href="/zh-cn/">首页</a><a href="/zh-cn/about">本所简介</a><a href="/zh-cn/practice">业务领域</a><a href="/zh-cn/attorney">律师介绍</a><a href="/zh-cn/note" aria-current="page" class="active">法律观察</a><a href="/zh-cn/contact">联系我们</a></nav><div class="side-bottom"><details class="ln-language"><summary aria-label="选择语言 · 简体中文"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 12h20"/></svg><span>简体中文</span></summary><div><a href="/insights/2026-personal-data-safeguards-guide" lang="ko">한국어</a><a href="/en/insights/2026-personal-data-safeguards-guide" lang="en">English</a><a href="/ja/insights/2026-personal-data-safeguards-guide" lang="ja">日本語</a><a href="/de/insights/2026-personal-data-safeguards-guide" lang="de">Deutsch</a><a href="/zh-cn/insights/2026-personal-data-safeguards-guide" lang="zh-CN" aria-current="page">简体中文</a></div></details></div>
+</aside>
+<header class="mobile-header"><a class="brand" aria-label="LAW NOAH" href="/zh-cn/"><img src="/assets/logo-burgundy-horizontal.png" width="218" height="42" alt="LAW NOAH"></a><details class="ln-language"><summary aria-label="选择语言 · 简体中文"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 12h20"/></svg><span>简体中文</span></summary><div><a href="/insights/2026-personal-data-safeguards-guide" lang="ko">한국어</a><a href="/en/insights/2026-personal-data-safeguards-guide" lang="en">English</a><a href="/ja/insights/2026-personal-data-safeguards-guide" lang="ja">日本語</a><a href="/de/insights/2026-personal-data-safeguards-guide" lang="de">Deutsch</a><a href="/zh-cn/insights/2026-personal-data-safeguards-guide" lang="zh-CN" aria-current="page">简体中文</a></div></details><button class="mobile-menu-button" type="button" aria-expanded="false" aria-controls="mobileNav">菜单</button>
+<nav id="mobileNav" class="mobile-nav" aria-label="LAW NOAH"><a href="/zh-cn/">首页</a><a href="/zh-cn/about">本所简介</a><a href="/zh-cn/practice">业务领域</a><a href="/zh-cn/attorney">律师介绍</a><a href="/zh-cn/note" aria-current="page" class="active">法律观察</a><a href="/zh-cn/contact">联系我们</a></nav></header>
+<div class="page"><main id="main-content">
+<!-- LAW NOAH intl-insights --><header class="ni-article-head">
+<ol class="ni-breadcrumb"><li><a href="/zh-cn/">首页</a></li><li><a href="/zh-cn/note">法律观察</a></li><li><a href="/zh-cn/insights/topics/technology">技术与个人信息</a></li></ol>
+<div class="ni-article-meta"><span>LAW NOAH INSIGHTS</span><span>韩国法律</span><span>中文版发布</span><time datetime="2026-12-18">2026-12-18</time></div>
+<h1>2026年个人信息安全措施指南修订——API、加密密钥、通行密钥、渗透测试，企业须检查什么</h1><p class="ni-article-summary">韩国个人信息保护委员会修订安全措施指南，更新公共系统渗透测试、通行密钥、API、加密密钥、安全补丁及AI红队测试等内容。本文梳理指南与法定义务的区别、企业检查事项及制裁风险。</p>
+<div class="ni-author-line"><span>作者 <a href="/zh-cn/attorney">金宝京</a></span>
+<span>韩文原文首发 <time datetime="2026-12-04">2026-12-04</time></span><span>最近更新 <time datetime="2026-12-18">2026-12-18</time></span></div></header>
+<div class="ni-layout"><details class="ni-toc" open><summary>目录</summary>
+<nav aria-label="目录"><ol><li><a href="#section-1">01. 此次更新的是《安全措施指南》，法律本身未作此次修改</a></li><li><a href="#section-2">02. 指南具有建议性质，其依据的安全措施义务涉及行政罚款、课征金和损害赔偿风险</a></li><li><a href="#section-3">03. 公共系统自2027年起须每年检查一次漏洞并另行开展外部渗透测试</a></li><li><a href="#section-4">04. 公共系统渗透测试检查的攻击路径比单纯自动扫描更广</a></li><li><a href="#section-5">05. 通行密钥、二维码、移动应用是安全认证手段的示例，未成为新增义务</a></li><li><a href="#section-6">06. API是个人信息在页面背后流动的通道，须单独管理</a></li><li><a href="#section-7">07. 加密个人信息后还须单独管理密钥</a></li><li><a href="#section-8">08. 不得长期搁置已知安全漏洞和更新</a></li><li><a href="#section-9">09. 指南还涉及AI安全红队测试和软件供应链安全</a></li><li><a href="#section-10">10. 频繁改密码和引入后量子密码技术并不自动带来安全</a></li><li><a href="#section-11">11. 企业应先检查什么</a></li><li><a href="#law-noah-analysis">LAW NOAH 分析——个人信息安全的关键是如何管理风险，采购清单只能说明一部分</a></li><li><a href="#sources">参考资料</a></li></ol></nav></details>
+<article class="ni-body"><aside class="ni-keypoints"><h2>要点</h2><ul><li>2026年11月指南结合最新技术环境解读既有安全措施义务。</li><li>自2027年1月1日起，指定公共系统每年须开展一次漏洞检查及另行开展外部渗透测试。</li><li>通行密钥、API、加密密钥、AI红队测试及后量子密码技术并未统一成为所有企业的新增义务。</li><li>未落实安全措施除行政罚款外，发生泄露时还可能面临行政课征金及损害赔偿。</li><li>比购买特定产品更重要的是建立持续管理资产、权限、漏洞、补丁、日志和外部连接的机制。</li></ul></aside><p>公司已加密存储个人信息并设置密码，是否就充分履行了《个人信息保护法》规定的安全义务？</p><p>近期个人信息泄露事件的原因不限于数据库本身未加密。</p><p>旧版API仍对外开放、未妥善逐个用户核验权限、将密钥以明文存入源代码或配置文件、长期推迟修复已公开安全漏洞的更新，也可能引发大规模个人信息泄露。</p><p>韩国个人信息保护委员会为反映这些技术环境变化，于2026年11月5日发布修订版《个人信息安全保障措施标准指南》。</p><p>修订版新增或完善了公共系统漏洞检查及渗透测试，通行密钥、二维码、移动应用等身份认证手段，API管理、密钥保管、系统安全更新、AI安全红队测试、软件供应链安全、后量子密码等方面的说明和常见问题解答。<sup><a aria-label="来源 1" href="#source-1">[1]</a></sup><sup><a aria-label="来源 2" href="#source-2">[2]</a></sup></p><p>但并未要求所有企业新采用指南所列的全部技术。</p><p>法定义务以《个人信息保护法》第29条、施行令及个人信息保护委员会公告《个人信息安全保障措施标准》为基础。指南说明如何在实际技术环境中履行这些义务。</p><div class="ni-editor-note"><p>本文依据截至2026年12月4日施行的《个人信息保护法》及施行令、个人信息保护委员会公告第2026-9号和2026年11月指南撰写。规定公共系统漏洞检查及渗透测试义务的公告第15条第5项和第18条自2027年1月1日起施行。<sup><a aria-label="来源 3" href="#source-3">[3]</a></sup></p></div><h2 id="section-1">01. 此次更新的是《安全措施指南》，法律本身未作此次修改</h2>
+<p>《个人信息保护法》第29条要求个人信息处理者采取技术、管理及物理安全措施，防止个人信息遗失、被盗、泄露、伪造、篡改或毁损。</p>
+<p>施行令第30条细化内部管理计划、访问权限、访问控制、加密、访问记录、防范恶意程序和物理措施等，规定由个人信息保护委员会公告具体标准。<sup><a aria-label="来源 4" href="#source-4">[4]</a></sup><sup><a aria-label="来源 5" href="#source-5">[5]</a></sup></p>
+<p>目前适用的《个人信息安全保障措施标准》为个人信息保护委员会公告第2026-9号。公告规定个人信息处理者须遵守的最低安全措施标准。<sup><a aria-label="来源 3" href="#source-3">[3]</a></sup></p>
+<p>2026年11月指南则提供解读、示例和常见问题解答，便于将法律及公告应用于实际业务环境。</p>
+<div aria-label="表格 1" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="表格 1"><thead><tr><th>类别</th><th>法律作用</th></tr></thead><tbody>
+<tr><td>《个人信息保护法》第29条</td><td>安全措施义务的法律依据</td></tr>
+<tr><td>《个人信息保护法施行令》第30条、第30条之二</td><td>细化安全措施及公共系统附加措施</td></tr>
+<tr><td>《个人信息安全保障措施标准》</td><td>个人信息保护委员会规定的最低合规标准</td></tr>
+<tr><td>2026年11月指南</td><td>解读公告适用方法、案例及常见问题</td></tr>
+</tbody></table></div><p class="ni-table-hint">可左右滑动查看表格。</p>
+<p>因此，指南介绍某项技术本身并不会新增独立的行政罚款条款。</p>
+<p>但也不能因此将指南仅视为可有可无的参考资料。</p>
+<p>韩国大法院就原个人信息保护制度认定，已落实相关公告所定全部保护措施的，除特殊情况外，难以认定违反安全措施义务。同时还须考虑当时技术水平、经营者行业及规模、整体安全措施、经济成本与效益、个人信息敏感程度及预期损害等，判断是否已尽到按社会一般观念可合理期待的保护措施。<sup><a aria-label="来源 9" href="#source-9">[9]</a></sup><sup><a aria-label="来源 10" href="#source-10">[10]</a></sup></p>
+<p>该判例虽涉及原《信息通信网法》，但有助于理解公告属于重要最低标准，未涵盖所有可免责情形。</p>
+<h2 id="section-2">02. 指南具有建议性质，其依据的安全措施义务涉及行政罚款、课征金和损害赔偿风险</h2>
+<p>指南本身未设单独的制裁条款。</p>
+<p>但违反其依据的《个人信息保护法》第29条安全措施义务，可能引发法律制裁。</p>
+<h3>1. 无论是否泄露，未采取安全措施均可能受到行政罚款</h3>
+<p>《个人信息保护法》第75条规定，违反第29条、未采取保障安全所需措施的，处3,000万韩元以下行政罚款。</p>
+<p>自2026年9月11日起适用的施行令具体标准将违反安全措施义务的罚款提高至首次900万韩元、第二次1,800万韩元、第三次及以上3,000万韩元。<sup><a aria-label="来源 4" href="#source-4">[4]</a></sup><sup><a aria-label="来源 5" href="#source-5">[5]</a></sup></p>
+<h3>2. 未落实安全措施时发生个人信息泄露，还涉及行政课征金</h3>
+<p>即使发生个人信息泄露，个人信息处理者已尽第29条所定安全措施义务的，可排除在第64条之二第1款第9项的课征金征收对象之外。</p>
+<p>反之，未尽安全措施义务时发生泄露，依法可征收销售总额3%以下的课征金。具体核算以扣除与违法行为无关的销售额后的金额为准。</p>
+<p>因故意或重大过失在3年内重复发生同类违法行为、因故意或重大过失造成1,000万人以上受损，或未履行改正命令导致再次泄露等，课征金上限可提高至销售总额的10%。<sup><a aria-label="来源 4" href="#source-4">[4]</a></sup></p>
+<p>首尔行政法院在违反安全措施义务导致泄露的案件中，将核算课征金的违法期间认定为违反安全措施义务的期间，并未局限于发生泄露的时间。这意味着长期放任脆弱状态也可能不利于课征金核算。<sup><a aria-label="来源 11" href="#source-11">[11]</a></sup></p>
+<h3>3. 民事损害赔偿也须另行考虑</h3>
+<p>因个人信息处理者故意或重大过失造成个人信息泄露等，致信息主体遭受损害的，法院可在损害额的5倍以内确定赔偿额。</p>
+<p>即使实际损害金额难以具体证明，信息主体在满足一定条件时仍可请求300万韩元以下的法定损害赔偿。<sup><a aria-label="来源 4" href="#source-4">[4]</a></sup></p>
+<p>因此，企业须意识到风险远超数百万韩元行政罚款。若同时发生大规模泄露，可能一并面临课征金、改正命令、民事诉讼及声誉损失。</p>
+<h2 id="section-3">03. 公共系统自2027年起须每年检查一次漏洞并另行开展外部渗透测试</h2>
+<p>2026年7月1日修订的公告新增了有关公共系统运营机构的第18条。</p>
+<p>公共系统运营机构须对每个公共系统每年至少开展一次内部管理计划所定漏洞检查，此外须每年至少另行委托外部专业机构或专家开展一次渗透测试，并及时修补发现的漏洞。<sup><a aria-label="来源 3" href="#source-3">[3]</a></sup></p>
+<p>此项义务及要求将其纳入内部管理计划的第15条第5项自2027年1月1日起施行。</p>
+<h3>并非所有公共机构的系统都自动适用</h3>
+<p>公告第14条将下列三种系统中由个人信息保护委员会指定的系统作为公共系统规制。</p>
+<div aria-label="表格 2" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="表格 2"><thead><tr><th>类型</th><th>可能获指定的标准</th></tr></thead><tbody>
+<tr><td>统一接入系统</td><td>由2个以上机构共用，处理100万人以上的个人信息、有200名以上个人信息经办人员，或处理严重威胁隐私的敏感信息</td></tr>
+<tr><td>标准化分发系统</td><td>为2个以上机构共同业务而分发，用于面向公众的行政及民众申请事务</td></tr>
+<tr><td>机构独立系统</td><td>处理100万人以上的个人信息、有200名以上个人信息经办人员、与居民登记信息系统相连，或项目总费用达100亿韩元以上</td></tr>
+</tbody></table></div><p class="ni-table-hint">可左右滑动查看表格。</p>
+<p>即使符合公告标准，若难以系统检索、仅供内部业务使用，或经认定泄露可能性相对较低，个人信息保护委员会也可不指定为公共系统。<sup><a aria-label="来源 3" href="#source-3">[3]</a></sup></p>
+<h3>并未要求所有民营企业每年进行一次渗透测试</h3>
+<p>第18条直接适用于公共系统运营机构。</p>
+<p>对一般民营企业而言，称“自2027年起所有公司每年均须聘请外部机构开展渗透测试”并不准确。</p>
+<p>但民营企业仍负有第29条、施行令及公告规定的访问控制、漏洞管理、安全软件及更新等一般安全措施义务。</p>
+<p>在未以输入验证等通行方法阻止广为人知的跨站脚本（XSS）攻击的案件中，法院认为有关措施按当时技术水平完全可行却未落实，认定违反安全措施义务。<sup><a aria-label="来源 11" href="#source-11">[11]</a></sup></p>
+<h2 id="section-4">04. 公共系统渗透测试检查的攻击路径比单纯自动扫描更广</h2>
+<p>指南区分漏洞检查与渗透测试的目标和方法。</p>
+<ul>
+<li>漏洞检查是以自动化工具或核查清单确认已知漏洞</li>
+<li>渗透测试是从外部攻击者视角，基于情景验证实际入侵可能性及防御机制</li>
+</ul>
+<p>指南所举公共系统渗透测试情景包括通过外部受托方或维护商账号盗取管理员账号及提升权限、经商用解决方案或受托方互联系统发生供应链攻击、由外部攻击面入侵内网，以及虚拟专用网（VPN）账号失窃与认证绕过等。<sup><a aria-label="来源 1" href="#source-1">[1]</a></sup></p>
+<p>指南要求记录检查主体、时间、对象、方法、结果、发现事项、措施计划及落实结果，并将反复出现漏洞的根本原因及防止再发对策纳入下期检查计划。</p>
+<p>因此，适用机构除每年取得一次外部机构报告外，还须将问题修复及落实检查纳入同一程序管理。</p>
+<h2 id="section-5">05. 通行密钥、二维码、移动应用是安全认证手段的示例，未成为新增义务</h2>
+<p>2026年指南将认证手段示例由原7种扩展至12种，包括通行密钥、二维码和移动应用等。<sup><a aria-label="来源 2" href="#source-2">[2]</a></sup></p>
+<p>该说明的主要依据为公告第5条第5款。</p>
+<p>第5条第5款要求个人信息处理者安全应用和管理个人信息经办人员或信息主体的认证手段。指南举例包括密码、一次性密码（OTP）、生物识别认证、短信、电子邮件、电话认证、社交账号登录、电子签名证书、二维码、移动应用、设备认证及通行密钥等。<sup><a aria-label="来源 3" href="#source-3">[3]</a></sup></p>
+<p>另一方面，公告第6条第2款规定，有合法访问权限者拟从外部通过信息通信网接入个人信息处理系统时，须采用安全认证手段。信息主体不属于该外部接入条款的直接适用对象。</p>
+<p>因此，认证问题宜分为员工、管理员及客户等信息主体的一般认证手段管理，以及管理员和外部访问者所需的单独强化外部接入认证。</p>
+<p>指南增列通行密钥并不意味着所有服务均须立即采用。</p>
+<ul>
+<li>客户登录方式是否适合所处理个人信息的风险水平</li>
+<li>管理员及外部接入是否须采用多因素认证等更强措施</li>
+<li>是否防止账号共用</li>
+<li>岗位变动、离职时是否立即收回权限</li>
+<li>是否限制反复认证失败及异常访问</li>
+</ul>
+<h2 id="section-6">06. API是个人信息在页面背后流动的通道，须单独管理</h2>
+<p>个人信息保护委员会于2026年7月8日介绍因应用程序接口（API）权限管理不善引发的大规模泄露案例，建议检查通过API处理个人信息的情况。</p>
+<p>2026年11月指南也新增了API安全管理相关常见问题解答。<sup><a aria-label="来源 1" href="#source-1">[1]</a></sup><sup><a aria-label="来源 6" href="#source-6">[6]</a></sup></p>
+<h3>仅返回必要的个人信息</h3>
+<p>若页面只显示姓名和订单状态，API响应却包含电话号码、地址、出生日期等不必要的信息，便存在风险。</p>
+<p>指南提出减少API返回的个人信息项目及提供规模，限制反复调用或批量查询。</p>
+<h3>登录状态与数据访问权限有别</h3>
+<p>不能仅因用户已登录就允许所有API请求。</p>
+<p>服务器应对每个请求核实有关用户、管理员、合作方是否有权访问相应数据和功能。仅在用户页面隐藏特定数据不能实现访问控制。</p>
+<h3>旧版API及凭证也应作为资产管理</h3>
+<p>服务改版后若旧版API仍可从外部调用，或离职人员、长期未使用者的API密钥和令牌仍有效，可能形成攻击路径。</p>
+<ul>
+<li>运行中的API清单</li>
+<li>各API返回的个人信息</li>
+<li>可调用的账号和系统</li>
+<li>API密钥及令牌的签发、收回</li>
+<li>批量查询、非工作时段访问等异常迹象</li>
+</ul>
+<p>上述事项须持续检查。</p>
+<p>仅安装防火墙或入侵检测解决方案并不意味着安全措施已经完成。须持续开展策略更新、异常行为应对和日志分析等运维工作。</p>
+<h2 id="section-7">07. 加密个人信息后还须单独管理密钥</h2>
+<p>公告第7条规定，存储或传输认证信息、唯一识别信息等法令规定的信息时，须按具体情形采用安全密码算法加密。</p>
+<p>加密对象和条件因信息种类、存储及传输环境而异，须逐一核实公告第7条规定的对象和处理情形，避免将所有项目归入同一条件。<sup><a aria-label="来源 3" href="#source-3">[3]</a></sup></p>
+<p>即使数据加密强度很高，若解密所需密钥以明文存于同一程序源代码或配置文件中，攻击者也可能在获取程序文件的同时获得密钥。</p>
+<p>2026年指南说明密钥生成、分发、使用、保管、更换及销毁的全生命周期管理程序，明确提醒不得将密钥以明文存入应用程序源代码或配置文件。<sup><a aria-label="来源 1" href="#source-1">[1]</a></sup></p>
+<ul>
+<li>源代码仓库和部署文件中有无密钥</li>
+<li>开发、测试、生产环境的密钥是否分离</li>
+<li>能访问密钥的人员和系统是否已减至最少</li>
+<li>有无密钥备份、恢复、更换和销毁程序</li>
+<li>怀疑密钥暴露时能否立即更换</li>
+</ul>
+<p>SK电讯案涉及的用户身份识别卡认证密钥，与数据加密所用的解密密钥并非同一概念。但以明文存储高风险认证信息、对多台服务器账号信息的管理未设专门限制，扩大了大规模泄露的损害及攻击路径，足以说明认证信息管理的重要性。<sup><a aria-label="来源 8" href="#source-8">[8]</a></sup></p>
+<h2 id="section-8">08. 不得长期搁置已知安全漏洞和更新</h2>
+<p>运行中的系统可能难以在补丁发布后立即安装。补丁可能引发服务故障，旧设备或旧解决方案也可能与最新版本不兼容。</p>
+<p>指南说明，即使有正当理由难以立即开展安全更新，也须制定降低相关风险的补充措施。还将漏洞检查及改进程序列为内部管理计划应涵盖的事项。<sup><a aria-label="来源 1" href="#source-1">[1]</a></sup></p>
+<p>这并不意味着可以无限期推迟更新。</p>
+<h3>顺天乡大学及庆星大学案</h3>
+<p>2024年11月，个人信息保护委员会针对顺天乡大学和庆星大学至少6年未安装甲骨文公司2017年10月发布的WebLogic安全补丁，遭利用同一漏洞攻击的事件，决议征收行政课征金、处以行政罚款并采取改正措施等。</p>
+<p>经查，顺天乡大学也未配置防火墙所含的网络应用防火墙及入侵防御功能，且未对部分居民登记号码资料采取加密措施。<sup><a aria-label="来源 7" href="#source-7">[7]</a></sup></p>
+<h3>SK电讯案</h3>
+<p>SK电讯案中查明，相关操作系统漏洞早在2016年就已发布安全警报及补丁，企业明知仍安装存在漏洞的操作系统，直至2025年发生泄露时仍未更新。</p>
+<p>尽管防病毒软件可检测到利用该漏洞的活动，仍未充分采用防病毒软件或相应替代措施。账号信息、访问控制、日志检查及加密方面也发现多项问题。<sup><a aria-label="来源 8" href="#source-8">[8]</a></sup></p>
+<p>无法立即安装补丁时，须记载更新延迟原因、漏洞严重程度、临时阻断、隔离、缩减访问权限、强化监测、替代安全控制措施、计划安装日期和负责人，并落实管理。</p>
+<p>过去已有类似事件或警报却再次放任同类风险的，“难以预见”的说明将更缺乏说服力。</p>
+<h2 id="section-9">09. 指南还涉及AI安全红队测试和软件供应链安全</h2>
+<p>指南说明，使用AI技术处理个人信息时，可能遭遇提示注入等AI特有攻击，可通过AI安全红队测试等开展针对AI的漏洞检查。</p>
+<p>指南还列举软件供应链安全指南和AI安全红队测试指南作为漏洞检查的参考资料。<sup><a aria-label="来源 1" href="#source-1">[1]</a></sup></p>
+<p>这并不意味着对所有个人信息处理者统一强制实施AI红队测试。</p>
+<ul>
+<li>提示注入导致的个人信息暴露</li>
+<li>模型或智能体拥有过大的系统权限</li>
+<li>外部工具、插件及数据源连接</li>
+<li>训练数据及对话记录的对外传输</li>
+<li>开源模型、程序库和部署工具的供应链风险</li>
+<li>使用AI检查工具过程中源代码、配置信息及个人信息传输至外部服务的问题</li>
+</ul>
+<p>上述事项须结合AI系统的处理结构考察。</p>
+<p>使用AI作为安全工具不会消除该AI服务自身的数据传输和安全风险。</p>
+<h2 id="section-10">10. 频繁改密码和引入后量子密码技术并不自动带来安全</h2>
+<h3>密码更换周期应按风险设计</h3>
+<p>指南说明，公告未统一规定密码构成和更换周期，可考虑处理环境及系统特性制定管理标准。</p>
+<p>指南还指出，强制过于频繁地更改密码，可能导致重复使用简单密码或记录在不安全的位置，反而降低安全性。<sup><a aria-label="来源 1" href="#source-1">[1]</a></sup></p>
+<p>除形式上的更换周期外，更重要的是同时禁止使用已对外泄露的密码、保障足够密码强度、实施多因素认证、禁止共用账号、检测异常登录、怀疑遭受侵害时立即更换密码，以及收回离职人员和闲置账号。</p>
+<h3>后量子密码技术的主要意义在于长期迁移准备</h3>
+<p>考虑到量子计算发展可能带来的未来密码体系变化，指南新增后量子密码相关内容。<sup><a aria-label="来源 2" href="#source-2">[2]</a></sup></p>
+<p>但并未新增所有企业须立即以此替换现有密码体系的义务。</p>
+<ul>
+<li>哪些敏感数据须长期保护</li>
+<li>是否了解当前使用的算法及密钥寿命</li>
+<li>系统架构是否支持更换密码技术</li>
+<li>如何管理与外部解决方案及云服务的兼容性</li>
+</ul>
+<p>重点在于从密码体系长期管理的角度审查上述问题。</p>
+<h2 id="section-11">11. 企业应先检查什么</h2>
+<h3>一般个人信息处理者</h3>
+<div aria-label="表格 3" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="表格 3"><thead><tr><th>检查领域</th><th>核查事项</th></tr></thead><tbody>
+<tr><td>系统资产</td><td>是否掌握个人信息处理系统、API、管理页面及外部连接现状</td></tr>
+<tr><td>认证</td><td>客户、员工和管理员的认证强度是否分别适合处理风险</td></tr>
+<tr><td>账号及权限</td><td>是否仍有共用账号、离职人员账号、长期闲置的API密钥或令牌</td></tr>
+<tr><td>API</td><td>是否只返回必要的个人信息，并由服务器对每个请求核验权限</td></tr>
+<tr><td>加密</td><td>是否按公告第7条所定对象和情形实施加密</td></tr>
+<tr><td>密钥</td><td>是否避免明文存入源代码及配置文件，并管理密钥生命周期</td></tr>
+<tr><td>漏洞</td><td>是否定期核查已知漏洞和补丁情况</td></tr>
+<tr><td>补丁延迟</td><td>无法立即安装时是否确定补充措施、负责人和期限</td></tr>
+<tr><td>AI系统</td><td>是否检查提示注入、外部工具、对外传输数据及供应链风险</td></tr>
+<tr><td>日志</td><td>能否检测批量查询、夜间访问、重复失败等异常行为</td></tr>
+<tr><td>内部管理计划</td><td>风险分析、漏洞检查、更新、事件应对程序是否与实际运行一致</td></tr>
+<tr><td>报告机制</td><td>CPO和管理层是否收到主要风险及未处理事项的报告</td></tr>
+</tbody></table></div><p class="ni-table-hint">可左右滑动查看表格。</p>
+<h3>公共系统运营机构</h3>
+<p>除上述事项外，须为自2027年1月1日起实施以下程序做好准备。</p>
+<ul>
+<li>每个公共系统每年至少检查一次漏洞</li>
+<li>另行委托外部专业机构或专家每年至少开展一次渗透测试</li>
+<li>审查受托方、维护账号、供应链、外部攻击面和VPN等相关情景</li>
+<li>及时修补发现的问题</li>
+<li>检查修补措施是否落实完成</li>
+<li>记录检查、发现、采取措施、防止再发的全过程</li>
+<li>纳入内部管理计划</li>
+</ul>
+<h2 id="law-noah-analysis">LAW NOAH 分析——个人信息安全的关键是如何管理风险，采购清单只能说明一部分</h2>
+<p>此次指南中的醒目关键词有通行密钥、API、AI、后量子密码技术及渗透测试。</p>
+<p>但从法律角度看，重点并非要求引进特定安全产品。</p>
+<p>关键是个人信息处理者是否掌握个人信息规模 → 系统结构 → 访问权限 → 外部连接 → 已知漏洞 → 受侵害可能性 → 预期损害，并实际落实与风险相称的安全措施。</p>
+<p>新增API须管理向谁输出哪些个人信息。采用加密须同时管理解密密钥。无法立即安装安全补丁的，须确定在此期间降低风险的替代措施及完成期限。引入AI系统后，除一般服务器安全外，还须核查提示注入、外部工具、权限过大、数据对外传输及供应链风险。</p>
+<p>实际发生事件时，以下问题尤为重要。</p>
+<blockquote><p>是否知悉风险？有无发现风险的机制？发现后是否采取合理措施？有无记录未处理的原因和替代措施？管理层及个人信息保护负责人是否收到报告？</p></blockquote>
+<p>安全措施义务是一项在事件发生前发现并降低风险的预防性义务，其范围超出事后处置。长期放任已知漏洞，可能被认定为长期持续违反义务，难以仅视为一次失误。<sup><a aria-label="来源 11" href="#source-11">[11]</a></sup></p>
+<p>因此，个人信息合规工作不能止于编写个人信息处理方针或同意书。</p>
+<p>须建立由法务、个人信息保护负责人（CPO）、信息安全、开发、基础设施及外部受托方管理人员共同管理API、账号、密钥、补丁、日志和系统变更的机制。</p>
+<p>此次指南结合最新技术环境重新梳理了这些基本原则。</p>
+<section class="ni-sources" id="sources"><h2>参考资料</h2><ol><li id="source-1"><a href="https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&amp;mCode=D010030000&amp;nttId=12611" rel="noopener noreferrer" target="_blank">韩国个人信息保护委员会《个人信息安全保障措施标准指南（2026年11月）》↗</a></li><li id="source-2"><a href="https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&amp;mCode=C020010000&amp;nttId=12609" rel="noopener noreferrer" target="_blank">韩国个人信息保护委员会《修订安全措施指南，以易懂方式反映技术环境变化等》，2026年11月5日 ↗</a></li><li id="source-3"><a href="https://www.law.go.kr/admRulLsInfoP.do?admRulId=73493&amp;efYd=0" rel="noopener noreferrer" target="_blank">韩国个人信息保护委员会公告第2026-9号《个人信息安全保障措施标准》↗</a></li><li id="source-4"><a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1034516269" rel="noopener noreferrer" target="_blank">《个人信息保护法》第29条、第39条、第39条之二、第64条之二、第75条 ↗</a></li><li id="source-5"><a href="https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1034513709" rel="noopener noreferrer" target="_blank">《个人信息保护法施行令》第30条、第30条之二及附表2 ↗</a></li><li id="source-6"><a href="https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&amp;mCode=&amp;nttId=12241" rel="noopener noreferrer" target="_blank">韩国个人信息保护委员会《提醒防范API使用扩大导致的个人信息泄露》，2026年7月8日 ↗</a></li><li id="source-7"><a href="https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&amp;mCode=C020010000&amp;nttId=10756" rel="noopener noreferrer" target="_blank">韩国个人信息保护委员会《制裁违反安全措施义务的两所大学》，2024年11月14日 ↗</a></li><li id="source-8"><a href="https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?_sp=bb945836-ac3e-47e3-99b3-8c68c3c02b1c&amp;bbsId=BS074&amp;mCode=C020010000&amp;nttId=11453" rel="noopener noreferrer" target="_blank">韩国个人信息保护委员会《就SK电讯个人信息泄露事件作出制裁处分决议》，2025年8月28日 ↗</a></li><li id="source-9"><a href="https://law.go.kr/LSW/precInfoP.do?precSeq=193332" rel="noopener noreferrer" target="_blank">韩国大法院2018年1月25日宣判的2015다24904、24911、24928、24935号判决 ↗</a></li><li id="source-10"><a href="https://law.go.kr/LSW/precInfoP.do?evtNo=2013%EB%8B%A443994%2C44003" rel="noopener noreferrer" target="_blank">韩国大法院2015年2月12日宣判的2013다43994、44003号判决 ↗</a></li><li id="source-11"><a href="https://www.law.go.kr/LSW/precInfoP.do?precSeq=614495" rel="noopener noreferrer" target="_blank">首尔行政法院2025年8月14日宣判的2024구합70753号判决 ↗</a></li></ol></section><div class="ni-editor-note"><p>本文仅提供一般法律信息。指南介绍的技术和示例并非对所有个人信息处理者统一适用的独立法定义务。具体适用范围及必要措施水平，可能因《个人信息保护法》、施行令、公告、所处理个人信息的内容和规模、系统结构、技术水平及风险环境而异。</p></div>
+<div class="ni-article-bottom"><a href="/zh-cn/note">← 法律观察</a><a href="/zh-cn/disclaimer">免责声明</a></div></article></div><nav class="ni-related" aria-labelledby="ni-related-title"><h2 id="ni-related-title">相关文章</h2><ul><li><a href="/zh-cn/insights/2027-ai-personal-data-special-case">开发人工智能能否使用现有客户数据？——韩国2027年《个人信息保护法》人工智能特例与施行令草案</a></li><li><a href="/zh-cn/insights/2026-ai-basic-act">2026年《人工智能基本法》施行——生成式AI标识、高影响AI责任与经营者应对</a></li><li><a href="/zh-cn/insights/2026-pipa-amendments">2026年9月修订《个人信息保护法》施行——管理层责任、72小时通知与行政课征金制度的变化</a></li></ul></nav>
+</main>
+<footer class="footer">
+<div class="footer-brand"><strong>LAW NOAH</strong><p lang="ko">법률사무소 노아</p><p class="footer-tagline">厘清事实，再决定下一步。</p></div>
+<div><p><b>代表律师</b> 金宝京</p><p><b>韩国营业登记号</b> 558-24-02459</p><p><b>地址</b> 韩国京畿道骊州市 Hyeonam-ro 21-9，401室（邮编 12638）</p></div>
+<div><p><a href="tel:+82318854255">+82 31 885 4255</a></p><p><a href="mailto:info@lawnoah.com">info@lawnoah.com</a></p><p>咨询须提前预约</p><p><a href="/zh-cn/contact">申请咨询 →</a></p></div>
+<div class="footer-links"><a href="/zh-cn/privacy">个人信息处理方针</a><a href="/zh-cn/disclaimer">免责声明</a></div>
+</footer></div>
+<script src="/script.js?v=16.1"></script>
+<script src="/assets/insights.js?v=15.0"></script>
+<script src="/assets/noah-metrics.js?v=1" defer></script>
+</body></html>

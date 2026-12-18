@@ -9,16 +9,43 @@ on:
       - 'en/*.html'
       - 'insights/**/*.html'
       - 'en/insights/**/*.html'
+      - 'rss.xml'
+      - 'en/rss.xml'
+      - 'ja/rss.xml'
+      - 'de/rss.xml'
+      - 'zh-cn/rss.xml'
       - 'ja/**/*.html'
       - 'de/**/*.html'
       - 'zh-cn/**/*.html'
+      - 'locales/*.json'
+      - '.github/insights/**'
+      - '.insights-manifest.json'
+      - 'sitemap.xml'
+      - 'robots.txt'
+      - '502e7907102e43ec8490f27ad785d849.txt'
+      - '_headers'
+      - '_redirects'
+      - 'functions/_middleware.js'
+      - 'scripts/seo_normalize.py'
+      - 'scripts/intl_site.py'
+      - 'scripts/intl_insights.py'
+      - 'scripts/insight_*.py'
+      - 'assets/insight-editions.css'
+      - 'scripts/intl_verify.py'
       - 'scripts/indexnow_notify.py'
       - 'tests/test_indexnow_notify.py'
       - '.github/workflows/indexnow-notify.yml'
+      - '.github/workflows/seo-production-smoke.yml'
   workflow_dispatch:
+    inputs:
+      before_sha:
+        description: "Full 40-character SHA immediately before the range to notify again"
+        required: true
+        type: string
 
 permissions:
   contents: read
+  actions: read
 
 concurrency:
   group: indexnow-main
@@ -26,8 +53,9 @@ concurrency:
 
 jobs:
   notify:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 40
     env:
       PYTHONDONTWRITEBYTECODE: '1'
     steps:
@@ -40,6 +68,59 @@ jobs:
           python-version: '3.12'
       - name: Verify IndexNow URL-state handling
         run: python -m unittest discover -s tests -p 'test_indexnow_notify.py' -v
+      - name: Require a successful production SEO gate for this publication revision
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if [[ "$(git log -1 --pretty=%B)" == *"[seo-sync]"* ]]; then exit 0; fi
+          endpoint="repos/$GITHUB_REPOSITORY/actions/workflows/seo-production-smoke.yml/runs?branch=main&head_sha=$GITHUB_SHA"
+          if [[ "$GITHUB_EVENT_NAME" == push ]]; then endpoint+="&event=push"; fi
+          for attempt in {1..105}; do
+            state="$(gh api "$endpoint" --jq '.workflow_runs[0] | .conclusion // .status // "pending"' || echo retry)"
+            case "$state" in
+              success) echo "Production SEO verified for $GITHUB_SHA"; exit 0 ;;
+              failure|cancelled|timed_out|action_required|skipped|neutral|stale) echo "::error::Gate $state"; exit 1 ;;
+            esac
+            sleep 15
+          done
+          echo "::error::No successful production SEO gate for this revision"; exit 1
+      - name: Resolve the range since the last successful main notification
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MANUAL_BEFORE: ${{ inputs.before_sha }}
+          PUSH_BEFORE: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          if [[ "$(git log -1 --pretty=%B)" == *"[seo-sync]"* ]]; then exit 0; fi
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+            before="$MANUAL_BEFORE"
+          else
+            # Jobs for superseded pushes may be cancelled before they run. Their URLs
+            # must remain in the next diff. Never advance the checkpoint on a failed run,
+            # generated sync, manual replay of a shorter range, or an unrelated branch.
+            before="$PUSH_BEFORE"
+            endpoint="repos/$GITHUB_REPOSITORY/actions/workflows/indexnow-notify.yml/runs?branch=main&event=push&status=success&per_page=100"
+            checkpoints="$(gh api "$endpoint" --jq '.workflow_runs[] | select(((.head_commit.message // "") | contains("[seo-sync]")) == false) | .head_sha')"
+            while read -r sha; do
+              if [[ "$sha" =~ ^[0-9a-f]{40}$ && "$sha" != "$GITHUB_SHA" ]] &&
+                 git merge-base --is-ancestor "$sha" "$GITHUB_SHA"; then
+                before="$sha"
+                break
+              fi
+            done <<< "$checkpoints"
+          fi
+          [[ "$before" =~ ^[0-9a-f]{40}$ && "$before" != "$GITHUB_SHA" ]] || {
+            echo "::error::Expected the full commit SHA before this publication."; exit 1;
+          }
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch || "$before" != '0000000000000000000000000000000000000000' ]]; then
+            git merge-base --is-ancestor "$before" "$GITHUB_SHA" || {
+              echo "::error::The notification base must be an ancestor of this main revision."; exit 1;
+            }
+          fi
+          echo "BEFORE_SHA=$before" >> "$GITHUB_ENV"
       - name: Notify Naver IndexNow after production is live
         env:
           INDEXNOW_KEY: '502e7907102e43ec8490f27ad785d849'
@@ -51,14 +132,6 @@ jobs:
             echo 'Skip duplicate notification for generated SEO sync commit.'
             exit 0
           fi
-          BEFORE_SHA="$(python - <<'PY'
-          import json
-          import os
-          with open(os.environ['GITHUB_EVENT_PATH'], encoding='utf-8') as handle:
-              event = json.load(handle)
-          print(event.get('before') or os.environ['GITHUB_SHA'])
-          PY
-          )"
           python scripts/indexnow_notify.py \
             --before "$BEFORE_SHA" \
             --after "$GITHUB_SHA" \

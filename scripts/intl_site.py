@@ -10,7 +10,7 @@ from urllib.parse import urlparse
 
 from bs4 import BeautifulSoup
 
-from intl_insights import AUTHORS, BASE, LANGS, build_insights, load_insights
+from intl_insights import AUTHORS, BASE, LANGS, _render_insights, load_insights
 
 CODES = {"ko": "ko", "en": "en", **LANGS}
 NAMES = {"ko": "한국어", "en": "English", "ja": "日本語", "de": "Deutsch", "zh-cn": "简体中文"}
@@ -84,13 +84,14 @@ def groups(available, releases):
             key = a.get("translation")
             mapping[(lang, 'insights/' + a['slug'])] = "insights/" + key if key else lang + "/" + a["slug"]
     clusters = {}
+    synced = {code for code,items in releases.items() if items and "rich" in items[0]}
     routes = {}
     for rel in sorted(available):
         lang, route = split_rel(rel)
         if route == "404" or not rel.endswith(".html"):
             continue
-        # Paginated archives for the new editions are curated independently.
-        if lang in LANGS and route.startswith(("insights/", "note-page-")):
+        # Only synchronized archives have identical page boundaries and topic membership.
+        if lang in LANGS and lang not in synced and route.startswith(("insights/", "note-page-")):
             key = mapping.get((lang, route), lang + "/" + route)
         else:
             key = route
@@ -174,6 +175,8 @@ def enhance_legacy(text, rel, cluster):
             notice = {'ko': 'Resend는 상담 메일을 일본 도쿄에서 발송하고, 미국에 메일 본문과 전송 로그를 30일간 보관합니다. 백업 보관기간은 7일입니다.', 'en': 'Resend sends your inquiry from Tokyo, Japan, and stores the email content and delivery logs in the United States for 30 days. It retains backups for 7 days.'}[lang]
             pos = text.index('</p>', text.index('class="ln-routing"')) + 4
             text = text[:pos] + f'<p class="ln-mail-transfer">{notice}</p>' + text[pos:]
+    if route.startswith(("insights/", "note")) and "/assets/insight-editions.css?" not in text:
+        text=text.replace("</head>", '<link rel="stylesheet" href="/assets/insight-editions.css?v=1"/>\n</head>', 1)
     control = picker(lang, route, cluster)
     text = text.replace("Bokyung Kim", "Bo Gyeong Kim").replace("Bo-Gyeong Kim", "Bo Gyeong Kim")
     text = re.sub(r'<details class="ln-language">.*?</details>', '', text, flags=re.S)
@@ -259,17 +262,20 @@ class Edition:
             graph.append({"@type":"Service","@id":here+"#service","name":title,"description":desc,
                           "areaServed":{"@type":"Country","name":"KR"},"provider":firm,"url":here})
             page["mainEntity"] = {"@id":here+"#service"}
+        elif route.startswith(("note-page-", "insights/topics/")):
+            page["@type"]="CollectionPage"
         elif article:
             graph.append({"@type":"Article","@id":here+"#article","headline":title,"url":here,
                           "datePublished":article["date"],"dateModified":article["modified"],"image":image,
                           "description":desc, "mainEntityOfPage":{"@id":here+"#webpage"},
                           "articleSection":article["category"], "inLanguage":CODES[self.lang],
-                          "publisher":firm,"author":{**profile,"@type":"Person","name":self.name},
+                          "publisher":firm,"author":{**profile,"@type":"Person","name":self.name,
+                           "alternateName":self.person["alternateName"],"url":self.person["url"]},
                           "citation":[a["url"] for a in article["sources"]]})
         if route != 'home':
             crumbs = [(self.copy["nav"]["home"], home)]
-            if article or route.startswith("practice/"):
-                parent = "note" if article else "practice"
+            if article or route.startswith(("practice/", "insights/topics/")):
+                parent = "practice" if route.startswith("practice/") else "note"
                 crumbs.append((self.copy["nav"][parent], BASE + self.url(parent)))
             crumbs.append((title, here))
             graph.append({"@type":"BreadcrumbList","itemListElement":[
@@ -278,7 +284,7 @@ class Edition:
 
     def render(self, route, title, description, body, article=None):
         n, l, url, lang = self.nav, self.labels, self.url, self.lang
-        current = "practice" if route.startswith("practice/") else "note" if article or route.startswith("note-page") else route
+        current = "practice" if route.startswith("practice/") else "note" if article or route.startswith(("note-page","insights/topics/")) else route
         nav = ""
         for key in PRIMARY:
             here = ' aria-current="page" class="active"' if key == current else ""
@@ -286,11 +292,16 @@ class Edition:
         logo = f'<a class="brand" aria-label="LAW NOAH" href="{url()}"><img src="/assets/logo-burgundy-horizontal.png" width="218" height="42" alt="LAW NOAH"></a>'
         image = BASE + "/assets/" + ("home-hero-stone.webp" if route == "home" else "hero-profile.jpg")
         title_tag = esc(title) + " | LAW NOAH"
+        article_meta = ""
+        if article:
+            article_meta = (f'<meta name="author" content="{esc(self.name)}">\n'
+                            f'<meta property="article:published_time" content="{article["date"]}">\n'
+                            f'<meta property="article:modified_time" content="{article["modified"]}">\n')
         styles = ["styles.css?v=14.9", "assets/top-navigation.css?v=1.2"]
         if current == "home":
             styles.extend(["assets/home-hero.css?v=1.0","assets/home-editorial.css?v=1.0","assets/home-classic-polish.css?v=1.1"])
         if current == "note":
-            styles += ["assets/insights.css?v=15.0"]
+            styles += ["assets/insights.css?v=15.0","assets/insight-editions.css?v=1"]
         css = "\n".join(f'<link rel="stylesheet" href="/{p}">' for p in styles)
         feed = f'<link rel="alternate" type="application/rss+xml" title="{n["rss"]}" href="{BASE}{url("rss.xml")}">' if self.items else ""
         extra = '<script src="/assets/insights.js?v=15.0"></script>' if current == "note" else ""
@@ -304,7 +315,7 @@ class Edition:
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{BASE}{url(route)}">
 <!--alternates-->
-<meta property="og:type" content="{'article' if article else 'website'}">
+{article_meta}<meta property="og:type" content="{'article' if article else 'website'}">
 <meta property="og:locale" content="{OG[lang]}">
 <meta property="og:title" content="{title_tag}">
 <meta property="og:description" content="{esc(description)}">
@@ -478,7 +489,7 @@ class Edition:
 <a class="text-link" href="{esc(self.office["hasMap"])}" rel="noopener noreferrer" target="_blank">Google Maps ↗</a>
 <div class="contact-direct"><a href="tel:+82318854255">+82 31 885 4255</a><br><a href="mailto:info@lawnoah.com">info@lawnoah.com</a><p>{l["appointment"]}</p></div></aside></section>'''
 
-    def generate(self):
+    def generate(self, outputs):
         dest = self.root / self.lang
         (dest / "practice").mkdir(parents=True, exist_ok=True)
         about = self.copy["about"]
@@ -487,27 +498,37 @@ class Edition:
                  "privacy":self.policy("privacy"),"disclaimer":self.policy("disclaimer"), "contact":self.contact()}
         for route, body in pages.items():
             target = dest / ("index.html" if route == "home" else route + ".html")
-            target.write_text(self.render(route,*self.copy["meta"][route],body),encoding="utf-8")
+            outputs[target]=self.render(route,*self.copy["meta"][route],body)
         for key, row in self.copy["services"].items():
             route = "practice/" + key
             body = self.prose(row["title"],row["intro"],row["issues"],key)
-            (dest/(route+".html")).write_text(self.render(route,row["title"],row["summary"],body),encoding="utf-8")
-        build_insights(self.root,self.lang,self.copy,self.items,self.render)
+            outputs[dest/(route+".html")]=self.render(route,row["title"],row["summary"],body)
+        _render_insights(self.root,self.lang,self.copy,self.items,self.render,outputs)
 
 
 def build(root, entities, legacy_paths):
     releases = load_insights(root)
+    return render_editions(root, entities, legacy_paths, releases)
+
+
+def render_editions(root, entities, legacy_paths, releases):
+    from insight_release import write
+    outputs={}
     for lang in LANGS:
-        Edition(root,lang,language_copy(root,lang),releases[lang],entities(True)).generate()
-    files = [p for lang in LANGS for p in (root/lang).rglob("*.html")]
+        Edition(root,lang,language_copy(root,lang),releases[lang],entities(True)).generate(outputs)
+    files={p for p in outputs if p.suffix=='.html'}
+    extra={p for lang in LANGS for p in (root/lang).rglob("*.html")} - files
+    if extra:
+        raise ValueError(f"Unmanaged pages {extra}")
     clusters = groups(set(legacy_paths) | {p.relative_to(root).as_posix() for p in files}, releases)
     for p in files:
         rel = p.relative_to(root).as_posix()
         lang, route = split_rel(rel)
-        text = p.read_text(encoding="utf-8")
+        text = outputs[p]
         if text.count("<!--picker-->") != 2 or text.count("<!--alternates-->") != 1:
             raise ValueError(f"Unmanaged page {rel}")
         text = text.replace('<!--alternates-->', tags(clusters[rel]))
-        text = text.replace('<!--picker-->',picker(lang,route,clusters[rel]))
-        p.write_text(text,encoding="utf-8")
+        outputs[p] = text.replace('<!--picker-->',picker(lang,route,clusters[rel]))
+    for p,body in outputs.items():
+        write(p,body)
     return clusters

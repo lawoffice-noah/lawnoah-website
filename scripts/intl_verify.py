@@ -97,6 +97,22 @@ def check_document(soup, rel, url, expected):
         data=json.loads(tag.string)
         graph.extend(data.get('@graph',[data]))
     ensure("knowsLanguage" not in json.dumps(graph), rel)
+    if re.fullmatch(r'insights/[^/]+', route):
+        from insight_corpus import CODES as editions
+        ensure(set(expected)=={*[CODES[c] for c in editions], 'x-default'}, f'{rel}: missing translation')
+        ensure(expected['x-default']==BASE+'/'+route and expected['ko']==expected['x-default'],rel)
+        ensure(all(expected[CODES[c]]==BASE+local_url(c,route) for c in editions),f'{rel}: mismatched language switch')
+        articles=[x for x in graph if x.get('@type')=='Article']
+        ensure(len(articles)==1 and articles[0].get('inLanguage','').lower().split('-')[0]==lang.split('-')[0],rel)
+        ensure(articles[0]['datePublished']<=articles[0]['dateModified'],rel)
+        ensure(soup.select_one('meta[property="og:type"][content=article]') and
+               soup.select_one('meta[property="og:description"][content]') and
+               soup.select_one('meta[name=author]')['content']==PERSON[lang],f'{rel}: article metadata')
+        ensure(any(x.get('@type')=='BreadcrumbList' for x in graph), f'{rel}: breadcrumbs')
+        ensure(soup.select_one('article.ni-body') and soup.select_one('.ni-toc a'),rel)
+        ensure('金寶京' in articles[0]['author']['alternateName'],rel)
+        ensure(all(a['href'].startswith(local_url(lang,'insights/')) and a['href']!=local_url(lang,route)
+                   for a in soup.select('.ni-related a[href]')), f'{rel}: incorrect related links')
     if route == "attorney":
         if lang in ("ja", "zh-cn"):
             ensure(soup.h1.get_text(strip=True) == PERSON[lang], f'{rel}: attorney heading')
@@ -232,15 +248,20 @@ def verify_live_disclosures(soup, wanted, rel):
                f'{rel}: deployed disclosure differs at {selector}')
 
 
-def local(root):
+def local(root, releases=None):
     pages=table(root)
     crawl_check((root/'robots.txt').read_text(encoding='utf-8'),pages)
     keys=set()
-    releases=load_insights(root)
+    if releases is None:
+        releases=load_insights(root)
     grouped=groups(pages.keys(), releases)
     known={urlsplit(u).path:rel for rel,(u,_) in pages.items()}
     anchors={}
     ids={}
+    archives={lang:[] for lang in CODES}
+    categories={lang:[] for lang in CODES}
+    titles=set()
+    descriptions=set()
     for rel,(url,variants) in pages.items():
         expected=alternates(grouped[rel])
         ensure(variants==expected, f'Sitemap alternates mismatch {rel}')
@@ -248,6 +269,19 @@ def local(root):
         soup=BeautifulSoup(raw,"lxml")
         check_document(soup,rel,url,expected)
         lang, route = split_rel(rel)
+        if route == "note" or route.startswith(("note-page-","insights/topics/")):
+            ensure(len(variants)==6, f'{rel}: incomplete navigation')
+            links=[a['href'] for a in soup.select('.ni-list a.ni-card')]
+            ensure(all(path.startswith(local_url(lang,'insights/')) for path in links),rel)
+            (categories if route.startswith('insights/') else archives)[lang].extend(links)
+            ensure(links and len(soup.select('.ni-filters a'))==5,f'{rel}: category list')
+        if re.fullmatch(r'insights/[^/]+',route):
+            title=soup.title.get_text(strip=True)
+            desc=soup.select_one('meta[name=description]')['content']
+            ensure(title not in titles and desc not in descriptions,f'{rel}: duplicate article metadata')
+            titles.add(title)
+            descriptions.add(desc)
+            ensure(soup.select_one('.ni-related a'),f'{rel}: related articles')
         if route == 'contact':
             policy = BeautifulSoup((root/rel).with_name('privacy.html').read_text(encoding="utf-8"), "lxml")
             ensure(policy.select_one('#p5 .ln-mail-transfer').get_text() == soup.select_one('.ln-disclosure .ln-mail-transfer').get_text(),
@@ -277,6 +311,10 @@ def local(root):
         ensure(anchor in ids[target],f'Broken id {source} → {target}#{anchor}')
     for lang in CODES:
         directory=root if lang=='ko' else root/lang
+        slugs=[a['slug'] for a in releases['ja']]
+        expect=sorted(local_url(lang,'insights/'+s) for s in slugs)
+        ensure(sorted(archives[lang])==sorted(categories[lang])==expect,lang+' incomplete index')
+        ensure(sorted(p.stem for p in (directory/'insights').glob('*.html'))==sorted(slugs),lang+' orphan article')
         feed=directory/'rss.xml'
         if lang in LANGS and not releases[lang]:
             ensure(not feed.exists(),f'Empty or old feed {lang}')
@@ -299,7 +337,20 @@ def production_request(url):
                                  "Accept": "text/html,application/xml,application/rss+xml,text/plain,*/*;q=0.8"})
 
 
+def verify_feed(remote, expected, rel):
+    """An unchanged URL does not mean the legal text or its effective date is current."""
+    def fields(node):
+        # Ignore XML indentation and attribute order, retaining all article text and metadata.
+        text = node.text or ''
+        return (node.tag, sorted(node.attrib.items()), text if text.strip() else '',
+                tuple(fields(child) for child in node))
+    ensure(remote.findall('channel/item') and fields(remote) == fields(expected),
+           f'{rel}: deployed RSS contents differ from the approved feed')
+
+
 def live(root):
+    # A deployed checkout must also pass the local publication and approval checks.
+    local(root)
     pages=table(root)
     def page_read(item):
         rel, (url,expected)=item
@@ -309,20 +360,26 @@ def live(root):
             soup=BeautifulSoup(response.read().decode("utf-8"),"lxml")
         wanted=BeautifulSoup((root/rel).read_text(encoding='utf-8'),"lxml")
         verify_live_disclosures(soup, wanted, rel)
+        for selector in ('.ni-article-head', 'article.ni-body', '.ni-related', '.ni-list'):
+            if wanted.select_one(selector):
+                def value(s):
+                    el=s.select_one(selector)
+                    return (' '.join(el.stripped_strings), [a['href'] for a in el.select('a[href]')])
+                ensure(value(soup)==value(wanted),f'{rel}: deployed content mismatch {selector}')
         check_document(soup,rel,url,expected)
         ensure(wanted.title.get_text()==soup.title.get_text(),rel)
         ensure([e.get("href") for e in soup.select('link[type="application/rss+xml"]')]==
                [e.get("href") for e in wanted.select('link[type="application/rss+xml"]')],rel)
     def feed_read(lang):
-        rel=lang+"/rss.xml"
+        rel=local_url(lang,'rss.xml').lstrip('/')
         with urlopen(production_request(BASE+'/'+rel),timeout=15) as response:
-            ensure(response.status==200 and 'application/rss+xml' in response.headers.get('Content-Type',''),rel)
+            ensure(response.status==200 and response.url==BASE+'/'+rel and
+                   'application/rss+xml' in response.headers.get('Content-Type','').lower(),rel)
             remote=ET.fromstring(response.read())
-        item_links=lambda t:[x.findtext("link") for x in t.findall('channel/item')]
-        ensure(item_links(remote)==item_links(ET.parse(root/rel)) and item_links(remote),rel)
+        verify_feed(remote,ET.parse(root/rel).getroot(),rel)
     pending = dict(pages)
     initial=len(pending)
-    feeds={lang for lang in LANGS if (root/lang/'rss.xml').exists()}
+    feeds=set(CODES)
     checked_map=False
     for attempt in range(10):
         issues=[]

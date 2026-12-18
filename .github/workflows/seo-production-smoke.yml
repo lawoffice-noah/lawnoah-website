@@ -5,6 +5,10 @@ on:
     branches:
       - main
     paths:
+      - '*.html'
+      - 'en/*.html'
+      - 'insights/**/*.html'
+      - 'en/insights/**/*.html'
       - 'rss.xml'
       - 'en/rss.xml'
       - 'ja/rss.xml'
@@ -25,7 +29,12 @@ on:
       - 'scripts/seo_normalize.py'
       - 'scripts/intl_site.py'
       - 'scripts/intl_insights.py'
+      - 'scripts/insight_*.py'
+      - 'assets/insight-editions.css'
       - 'scripts/intl_verify.py'
+      - 'scripts/indexnow_notify.py'
+      - 'tests/test_indexnow_notify.py'
+      - '.github/workflows/indexnow-notify.yml'
       - '.github/workflows/seo-production-smoke.yml'
   workflow_dispatch:
 
@@ -38,8 +47,11 @@ concurrency:
 
 jobs:
   verify:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
     steps:
       - uses: actions/checkout@v4
         with:
@@ -47,6 +59,18 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: python -m pip install --quiet beautifulsoup4 lxml
+      - name: Require approved and reproducible output for this exact revision
+        shell: bash
+        run: |
+          set -euo pipefail
+          python scripts/seo_normalize.py --normalize
+          changes="$(git status --porcelain --untracked-files=all -- '*.html' '**/*.html' '*.xml' '**/*.xml' .insights-manifest.json .github/insights)"
+          if [[ -n "$changes" ]]; then
+            echo "$changes"
+            echo "::error::The submitted publication differs from its approved generated output."
+            exit 1
+          fi
       - name: Wait for Cloudflare deployment and verify production
         shell: python
         run: |
@@ -155,6 +179,4 @@ jobs:
       # Check live pages only against a production revision, never a PR or a preview branch.
       - name: Verify published international pages and nonempty localized feeds
         if: github.ref == 'refs/heads/main'
-        run: |
-          python -m pip install --quiet beautifulsoup4 lxml
-          python scripts/intl_verify.py --live
+        run: python scripts/intl_verify.py --live

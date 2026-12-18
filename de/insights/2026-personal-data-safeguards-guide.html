@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Überarbeiteter Leitfaden zur Datensicherheit 2026 – Was Unternehmen bei APIs, Schlüsseln, Passkeys und Penetrationstests prüfen sollten | LAW NOAH</title>
+<meta name="description" content="Die Datenschutzkommission hat ihren Leitfaden zu Penetrationstests öffentlicher Systeme, Passkeys, APIs, kryptografischen Schlüsseln, Sicherheitsupdates und KI-Red-Teaming aktualisiert. Wir erläutern die Abgrenzung zu Rechtspflichten, Prüfpunkte für Unternehmen und Sanktionsrisiken.">
+<link rel="canonical" href="https://lawnoah.com/de/insights/2026-personal-data-safeguards-guide">
+<link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-personal-data-safeguards-guide"/>
+<link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-personal-data-safeguards-guide"/>
+<link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/insights/2026-personal-data-safeguards-guide"/>
+<link rel="alternate" hreflang="de" href="https://lawnoah.com/de/insights/2026-personal-data-safeguards-guide"/>
+<link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/insights/2026-personal-data-safeguards-guide"/>
+<link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-personal-data-safeguards-guide"/>
+<meta name="author" content="Bo Gyeong Kim">
+<meta property="article:published_time" content="2026-12-18">
+<meta property="article:modified_time" content="2026-12-18">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Überarbeiteter Leitfaden zur Datensicherheit 2026 – Was Unternehmen bei APIs, Schlüsseln, Passkeys und Penetrationstests prüfen sollten | LAW NOAH">
+<meta property="og:description" content="Die Datenschutzkommission hat ihren Leitfaden zu Penetrationstests öffentlicher Systeme, Passkeys, APIs, kryptografischen Schlüsseln, Sicherheitsupdates und KI-Red-Teaming aktualisiert. Wir erläutern die Abgrenzung zu Rechtspflichten, Prüfpunkte für Unternehmen und Sanktionsrisiken.">
+<meta property="og:site_name" content="LAW NOAH">
+<meta property="og:url" content="https://lawnoah.com/de/insights/2026-personal-data-safeguards-guide">
+<meta property="og:image" content="https://lawnoah.com/assets/hero-profile.jpg">
+<meta property="og:image:alt" content="LAW NOAH">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ece8e2">
+<link rel="icon" href="/assets/logo-burgundy-stacked.png">
+<link rel="alternate" type="application/rss+xml" title="RSS-Feed für deutschsprachige Beiträge" href="https://lawnoah.com/de/rss.xml">
+<link rel="stylesheet" href="/styles.css?v=14.9">
+<link rel="stylesheet" href="/assets/top-navigation.css?v=1.2">
+<link rel="stylesheet" href="/assets/insights.css?v=15.0">
+<link rel="stylesheet" href="/assets/insight-editions.css?v=1">
+<link rel="stylesheet" href="/assets/languages.css?v=1"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://lawnoah.com/de/insights/2026-personal-data-safeguards-guide#webpage",
+      "url": "https://lawnoah.com/de/insights/2026-personal-data-safeguards-guide",
+      "name": "Überarbeiteter Leitfaden zur Datensicherheit 2026 – Was Unternehmen bei APIs, Schlüsseln, Passkeys und Penetrationstests prüfen sollten",
+      "inLanguage": "de",
+      "description": "Die Datenschutzkommission hat ihren Leitfaden zu Penetrationstests öffentlicher Systeme, Passkeys, APIs, kryptografischen Schlüsseln, Sicherheitsupdates und KI-Red-Teaming aktualisiert. Wir erläutern die Abgrenzung zu Rechtspflichten, Prüfpunkte für Unternehmen und Sanktionsrisiken.",
+      "isPartOf": {
+        "@id": "https://lawnoah.com/#website"
+      },
+      "publisher": {
+        "@id": "https://lawnoah.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "LegalService",
+        "Organization"
+      ],
+      "@id": "https://lawnoah.com/#organization",
+      "name": "LAW NOAH",
+      "alternateName": [
+        "법률사무소 노아",
+        "LAW OFFICE NOAH"
+      ],
+      "legalName": "법률사무소 노아",
+      "url": "https://lawnoah.com/",
+      "telephone": "+82-31-885-4255",
+      "email": "info@lawnoah.com",
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=%EB%B2%95%EB%A5%A0%EC%82%AC%EB%AC%B4%EC%86%8C+%EB%85%B8%EC%95%84&query_place_id=ChIJed5ofQFdYzURWTODJhjGvgE",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "사업자등록번호",
+        "value": "558-24-02459"
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://lawnoah.com/assets/logo-burgundy-horizontal.png"
+      },
+      "image": [
+        "https://lawnoah.com/assets/home-hero-stone.webp",
+        "https://lawnoah.com/assets/lawnoah-practice-editorial.webp",
+        "https://lawnoah.com/assets/lawnoah-insights-editorial.webp"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "현암로 21-9, 401호",
+        "addressLocality": "여주시",
+        "addressRegion": "경기도",
+        "postalCode": "12638",
+        "addressCountry": "KR"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "KR"
+      },
+      "founder": {
+        "@id": "https://lawnoah.com/#attorney"
+      },
+      "employee": {
+        "@id": "https://lawnoah.com/#attorney"
+      },
+      "sameAs": [
+        "https://blog.naver.com/lawoffice_noah",
+        "https://www.youtube.com/@lawoffice_noah",
+        "https://www.instagram.com/lawoffice_noah/"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://lawnoah.com/#attorney",
+      "name": "Bo Gyeong Kim",
+      "alternateName": [
+        "김보경",
+        "金寶京",
+        "キム・ボギョン",
+        "金宝京"
+      ],
+      "jobTitle": "Kanzleiinhaberin",
+      "url": "https://lawnoah.com/de/attorney",
+      "image": "https://lawnoah.com/assets/attorney-profile.jpg",
+      "worksFor": {
+        "@id": "https://lawnoah.com/#organization"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://lawnoah.com/de/insights/2026-personal-data-safeguards-guide#article",
+      "headline": "Überarbeiteter Leitfaden zur Datensicherheit 2026 – Was Unternehmen bei APIs, Schlüsseln, Passkeys und Penetrationstests prüfen sollten",
+      "url": "https://lawnoah.com/de/insights/2026-personal-data-safeguards-guide",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "image": "https://lawnoah.com/assets/hero-profile.jpg",
+      "description": "Die Datenschutzkommission hat ihren Leitfaden zu Penetrationstests öffentlicher Systeme, Passkeys, APIs, kryptografischen Schlüsseln, Sicherheitsupdates und KI-Red-Teaming aktualisiert. Wir erläutern die Abgrenzung zu Rechtspflichten, Prüfpunkte für Unternehmen und Sanktionsrisiken.",
+      "mainEntityOfPage": {
+        "@id": "https://lawnoah.com/de/insights/2026-personal-data-safeguards-guide#webpage"
+      },
+      "articleSection": "Technologie und Datenschutz",
+      "inLanguage": "de",
+      "publisher": {
+        "@id": "https://lawnoah.com/#organization"
+      },
+      "author": {
+        "@id": "https://lawnoah.com/#attorney",
+        "@type": "Person",
+        "name": "Bo Gyeong Kim",
+        "alternateName": [
+          "김보경",
+          "金寶京",
+          "キム・ボギョン",
+          "金宝京"
+        ],
+        "url": "https://lawnoah.com/de/attorney"
+      },
+      "citation": [
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&mCode=D010030000&nttId=12611",
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12609",
+        "https://www.law.go.kr/admRulLsInfoP.do?admRulId=73493&efYd=0",
+        "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1034516269",
+        "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1034513709",
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=&nttId=12241",
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=10756",
+        "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?_sp=bb945836-ac3e-47e3-99b3-8c68c3c02b1c&bbsId=BS074&mCode=C020010000&nttId=11453",
+        "https://law.go.kr/LSW/precInfoP.do?precSeq=193332",
+        "https://law.go.kr/LSW/precInfoP.do?evtNo=2013%EB%8B%A443994%2C44003",
+        "https://www.law.go.kr/LSW/precInfoP.do?precSeq=614495"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Startseite",
+          "item": "https://lawnoah.com/de/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Insights",
+          "item": "https://lawnoah.com/de/note"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Überarbeiteter Leitfaden zur Datensicherheit 2026 – Was Unternehmen bei APIs, Schlüsseln, Passkeys und Penetrationstests prüfen sollten",
+          "item": "https://lawnoah.com/de/insights/2026-personal-data-safeguards-guide"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="ln-local insights-page" data-page="note.html">
+<a class="ln-skip" href="#main-content">Zum Inhalt</a>
+<aside class="sidebar" aria-label="LAW NOAH">
+<a class="brand" aria-label="LAW NOAH" href="/de/"><img src="/assets/logo-burgundy-horizontal.png" width="218" height="42" alt="LAW NOAH"></a><nav><a href="/de/">Startseite</a><a href="/de/about">Kanzlei</a><a href="/de/practice">Rechtsgebiete</a><a href="/de/attorney">Anwältin</a><a href="/de/note" aria-current="page" class="active">Insights</a><a href="/de/contact">Kontakt</a></nav><div class="side-bottom"><details class="ln-language"><summary aria-label="Sprache · Deutsch"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 12h20"/></svg><span>Deutsch</span></summary><div><a href="/insights/2026-personal-data-safeguards-guide" lang="ko">한국어</a><a href="/en/insights/2026-personal-data-safeguards-guide" lang="en">English</a><a href="/ja/insights/2026-personal-data-safeguards-guide" lang="ja">日本語</a><a href="/de/insights/2026-personal-data-safeguards-guide" lang="de" aria-current="page">Deutsch</a><a href="/zh-cn/insights/2026-personal-data-safeguards-guide" lang="zh-CN">简体中文</a></div></details></div>
+</aside>
+<header class="mobile-header"><a class="brand" aria-label="LAW NOAH" href="/de/"><img src="/assets/logo-burgundy-horizontal.png" width="218" height="42" alt="LAW NOAH"></a><details class="ln-language"><summary aria-label="Sprache · Deutsch"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 12h20"/></svg><span>Deutsch</span></summary><div><a href="/insights/2026-personal-data-safeguards-guide" lang="ko">한국어</a><a href="/en/insights/2026-personal-data-safeguards-guide" lang="en">English</a><a href="/ja/insights/2026-personal-data-safeguards-guide" lang="ja">日本語</a><a href="/de/insights/2026-personal-data-safeguards-guide" lang="de" aria-current="page">Deutsch</a><a href="/zh-cn/insights/2026-personal-data-safeguards-guide" lang="zh-CN">简体中文</a></div></details><button class="mobile-menu-button" type="button" aria-expanded="false" aria-controls="mobileNav">Menü</button>
+<nav id="mobileNav" class="mobile-nav" aria-label="LAW NOAH"><a href="/de/">Startseite</a><a href="/de/about">Kanzlei</a><a href="/de/practice">Rechtsgebiete</a><a href="/de/attorney">Anwältin</a><a href="/de/note" aria-current="page" class="active">Insights</a><a href="/de/contact">Kontakt</a></nav></header>
+<div class="page"><main id="main-content">
+<!-- LAW NOAH intl-insights --><header class="ni-article-head">
+<ol class="ni-breadcrumb"><li><a href="/de/">Startseite</a></li><li><a href="/de/note">Insights</a></li><li><a href="/de/insights/topics/technology">Technologie und Datenschutz</a></li></ol>
+<div class="ni-article-meta"><span>LAW NOAH INSIGHTS</span><span>Südkoreanisches Recht</span><span>Deutsche Fassung veröffentlicht</span><time datetime="2026-12-18">2026-12-18</time></div>
+<h1>Überarbeiteter Leitfaden zur Datensicherheit 2026 – Was Unternehmen bei APIs, Schlüsseln, Passkeys und Penetrationstests prüfen sollten</h1><p class="ni-article-summary">Die Datenschutzkommission hat ihren Leitfaden zu Penetrationstests öffentlicher Systeme, Passkeys, APIs, kryptografischen Schlüsseln, Sicherheitsupdates und KI-Red-Teaming aktualisiert. Wir erläutern die Abgrenzung zu Rechtspflichten, Prüfpunkte für Unternehmen und Sanktionsrisiken.</p>
+<div class="ni-author-line"><span>Autorin <a href="/de/attorney">Bo Gyeong Kim</a></span>
+<span>Koreanische Erstveröffentlichung <time datetime="2026-12-04">2026-12-04</time></span><span>Stand <time datetime="2026-12-18">2026-12-18</time></span></div></header>
+<div class="ni-layout"><details class="ni-toc" open><summary>Inhalt</summary>
+<nav aria-label="Inhalt"><ol><li><a href="#section-1">01. Gegenstand der aktuellen Überarbeitung ist der Sicherheitsleitfaden</a></li><li><a href="#section-2">02. Empfehlungen im Leitfaden und Risiken von Bußgeldern, Geldsanktionen und Schadensersatz</a></li><li><a href="#section-3">03. Ab 2027 jährliche Schwachstellenprüfung und gesonderter externer Penetrationstest für öffentliche Systeme</a></li><li><a href="#section-4">04. Penetrationstests öffentlicher Systeme erfassen mehr Angriffswege als automatische Scans</a></li><li><a href="#section-5">05. Passkeys, QR-Codes und Apps als Beispiele sicherer Authentifizierung</a></li><li><a href="#section-6">06. APIs übertragen im Hintergrund personenbezogene Daten und benötigen eigene Kontrollen</a></li><li><a href="#section-7">07. Verschlüsselte Daten erfordern eine eigene Schlüsselverwaltung</a></li><li><a href="#section-8">08. Bekannte Schwachstellen und Updates nicht langfristig vernachlässigen</a></li><li><a href="#section-9">09. KI-Red-Teaming und Schutz der Softwarelieferkette</a></li><li><a href="#section-10">10. Häufige Passwortwechsel und Post-Quanten-Kryptografie garantieren allein keine Sicherheit</a></li><li><a href="#section-11">11. Was sollten Unternehmen zuerst prüfen?</a></li><li><a href="#law-noah-analysis">Analyse der Kanzlei LAW NOAH – Für die Datensicherheit zählt der tatsächliche Umgang mit Risiken</a></li><li><a href="#sources">Quellen</a></li></ol></nav></details>
+<article class="ni-body"><aside class="ni-keypoints"><h2>Das Wichtigste in Kürze</h2><ul><li>Der Leitfaden vom November 2026 erläutert bestehende Sicherheitsverpflichtungen für heutige technische Umgebungen.</li><li>Ab 1. Januar 2027 unterliegen bestimmte öffentliche Systeme einer jährlichen Schwachstellenprüfung und einem eigenen externen Penetrationstest.</li><li>Die Hinweise zu Passkeys, APIs, kryptografischen Schlüsseln, KI-Red-Teaming und Post-Quanten-Kryptografie begründen keine einheitlichen neuen Pflichten aller Unternehmen.</li><li>Unterlassene Sicherheitsmaßnahmen können neben Bußgeldern bei Datenabfluss zu weiteren Geldsanktionen und Schadensersatz führen.</li><li>Entscheidend ist die laufende Verwaltung von IT-Bestand, Berechtigungen, Schwachstellen, Patches, Protokollen und externen Anbindungen über den Kauf einzelner Produkte hinaus.</li></ul></aside><p>Erfüllt ein Unternehmen seine Sicherheitspflichten nach dem Gesetz zum Schutz personenbezogener Daten bereits vollständig, wenn es personenbezogene Daten verschlüsselt speichert und Passwörter einrichtet?</p><p>Fehlende Datenbankverschlüsselung ist nur eine von mehreren Ursachen neuerer Datenabflüsse.</p><p>Auch weiterhin extern erreichbare veraltete APIs, unzureichende nutzerbezogene Rechteprüfungen, im Quellcode oder in Konfigurationsdateien im Klartext gespeicherte Schlüssel oder lange aufgeschobene Updates gegen bekannte Schwachstellen können massive Datenabflüsse verursachen.</p><p>Die Datenschutzkommission veröffentlichte am 5. November 2026 vor dem Hintergrund dieser technischen Entwicklungen eine Neufassung des Leitfadens zu den Standards für Sicherheitsmaßnahmen zum Schutz personenbezogener Daten.</p><p>Ergänzt wurden Erläuterungen und Antworten auf häufige Fragen zu Schwachstellenprüfungen und Penetrationstests öffentlicher Systeme, Authentifizierung etwa per Passkey, QR-Code oder App, API-Verwaltung, Schlüsselaufbewahrung, Sicherheitsupdates, KI-Red-Teaming, Sicherheit der Softwarelieferkette und Post-Quanten-Kryptografie.<sup><a aria-label="Quelle 1" href="#source-1">[1]</a></sup><sup><a aria-label="Quelle 2" href="#source-2">[2]</a></sup></p><p>Damit wird nicht jede erwähnte Technik für jedes Unternehmen neu verpflichtend.</p><p>Rechtsgrundlagen sind Art. 29 des Gesetzes zum Schutz personenbezogener Daten, die Durchführungsverordnung und die von der Datenschutzkommission bekannt gemachten Standards für Sicherheitsmaßnahmen zum Schutz personenbezogener Daten. Der Leitfaden erläutert die technische Umsetzung dieser Pflichten.</p><div class="ni-editor-note"><p>Dieser Beitrag beruht auf Gesetz und Durchführungsverordnung in der am 4. Dezember 2026 geltenden Fassung, der Bekanntmachung Nr. 2026-9 der Datenschutzkommission und dem Leitfaden vom November 2026. Art. 15 Nr. 5 und Art. 18 der Bekanntmachung zu Schwachstellenprüfungen und Penetrationstests öffentlicher Systeme treten am 1. Januar 2027 in Kraft.<sup><a aria-label="Quelle 3" href="#source-3">[3]</a></sup></p></div><h2 id="section-1">01. Gegenstand der aktuellen Überarbeitung ist der Sicherheitsleitfaden</h2>
+<p>Art. 29 des Gesetzes zum Schutz personenbezogener Daten verpflichtet Verantwortliche zu technischen, organisatorischen und physischen Maßnahmen gegen Verlust, Diebstahl, Abfluss, Fälschung, Verfälschung oder Beschädigung personenbezogener Daten.</p>
+<p>Art. 30 der Durchführungsverordnung konkretisiert interne Verwaltungspläne, Berechtigungen, Zugriffskontrolle, Verschlüsselung, Zugriffsprotokolle, Schadsoftwareschutz und physische Maßnahmen. Detaillierte Standards gibt die Datenschutzkommission bekannt.<sup><a aria-label="Quelle 4" href="#source-4">[4]</a></sup><sup><a aria-label="Quelle 5" href="#source-5">[5]</a></sup></p>
+<p>Die derzeitigen Standards für Sicherheitsmaßnahmen zum Schutz personenbezogener Daten stehen in der Bekanntmachung Nr. 2026-9 der Datenschutzkommission. Diese bestimmt die Mindestanforderungen für Verantwortliche.<sup><a aria-label="Quelle 3" href="#source-3">[3]</a></sup></p>
+<p>Der Leitfaden vom November 2026 bietet Erläuterungen, Beispiele und Antworten zur praktischen Anwendung von Gesetz und Bekanntmachung.</p>
+<div aria-label="Tabelle 1" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="Tabelle 1"><thead><tr><th>Regelwerk</th><th>Rechtliche Funktion</th></tr></thead><tbody>
+<tr><td>Art. 29 des Gesetzes zum Schutz personenbezogener Daten</td><td>Gesetzliche Grundlage der Sicherheitspflichten</td></tr>
+<tr><td>Art. 30 und 30-2 der Durchführungsverordnung zum Gesetz zum Schutz personenbezogener Daten</td><td>Konkretisierung der Schutzmaßnahmen und zusätzlicher Vorkehrungen für öffentliche Systeme</td></tr>
+<tr><td>Standards für Sicherheitsmaßnahmen zum Schutz personenbezogener Daten</td><td>Verbindliche Mindeststandards der Datenschutzkommission</td></tr>
+<tr><td>Leitfaden vom November 2026</td><td>Anwendung der Bekanntmachung, Beispiele und Antworten auf häufige Fragen</td></tr>
+</tbody></table></div><p class="ni-table-hint">Die Tabelle lässt sich seitlich scrollen.</p>
+<p>Die bloße Erwähnung einer Technik im Leitfaden schafft daher keinen eigenen Bußgeldtatbestand.</p>
+<p>Gleichwohl verdient der Leitfaden mehr als beiläufige Beachtung.</p>
+<p>Nach dem Obersten Gerichtshof Koreas lag im früheren Datenschutzsystem außer bei besonderen Umständen kaum eine Pflichtverletzung vor, wenn alle Schutzmaßnahmen der einschlägigen Bekanntmachung umgesetzt waren. Zugleich war anhand des damaligen technischen Stands, der Branche und Größe des Unternehmens, des gesamten Sicherheitskonzepts, von Kosten und Nutzen, Datensensibilität und erwartbaren Schäden zu beurteilen, ob alle nach allgemeiner Verkehrsauffassung vernünftigerweise erwartbaren Schutzmaßnahmen getroffen waren.<sup><a aria-label="Quelle 9" href="#source-9">[9]</a></sup><sup><a aria-label="Quelle 10" href="#source-10">[10]</a></sup></p>
+<p>Das Urteil betraf das frühere Gesetz über Informations- und Kommunikationsnetze. Es verdeutlicht die Bedeutung der Bekanntmachung als Mindeststandard und die Grenzen einer pauschalen Haftungsbefreiung.</p>
+<h2 id="section-2">02. Empfehlungen im Leitfaden und Risiken von Bußgeldern, Geldsanktionen und Schadensersatz</h2>
+<p>Der Leitfaden selbst enthält keine eigenen Sanktionsvorschriften.</p>
+<p>Verstöße gegen die zugrunde liegende Sicherheitspflicht nach Art. 29 können jedoch rechtliche Sanktionen auslösen.</p>
+<h3>1. Fehlende Maßnahmen können auch ohne Datenabfluss ein Bußgeld auslösen</h3>
+<p>Art. 75 des Gesetzes zum Schutz personenbezogener Daten sieht für unterlassene erforderliche Sicherheitsmaßnahmen entgegen Art. 29 bis zu 30 Mio. Won Bußgeld vor.</p>
+<p>Die seit 11. September 2026 geltenden Regelsätze der Durchführungsverordnung wurden auf 9 Mio. Won beim ersten, 18 Mio. beim zweiten und 30 Mio. ab dem dritten Verstoß erhöht.<sup><a aria-label="Quelle 4" href="#source-4">[4]</a></sup><sup><a aria-label="Quelle 5" href="#source-5">[5]</a></sup></p>
+<h3>2. Bei Datenabfluss infolge unzureichender Schutzmaßnahmen drohen weitere Geldsanktionen</h3>
+<p>Hat der Verantwortliche sämtliche Maßnahmen nach Art. 29 getroffen, kann eine Geldsanktion nach Art. 64-2 Abs. 1 Nr. 9 trotz Datenabflusses ausscheiden.</p>
+<p>Bei einem Abfluss unter unzureichenden Sicherheitsvorkehrungen sind dagegen Verwaltungsgeldsanktionen bis zu 3 % des Gesamtumsatzes möglich. Für die konkrete Berechnung werden Umsätze ohne Zusammenhang mit dem Verstoß abgezogen.</p>
+<p>Die Obergrenze kann auf 10 % des Gesamtumsatzes steigen, etwa bei Wiederholung gleichartiger vorsätzlicher oder grob fahrlässiger Verstöße innerhalb von drei Jahren, vorsätzlicher oder grob fahrlässiger Schädigung von mindestens 10 Mio. Personen oder erneutem Datenabfluss wegen Nichtbefolgung einer Abhilfeanordnung.<sup><a aria-label="Quelle 4" href="#source-4">[4]</a></sup></p>
+<p>In einem Fall von Datenabfluss durch verletzte Sicherheitspflichten legte das Verwaltungsgericht Seoul für die Dauer des Verstoßes bei der Berechnung den gesamten Zeitraum der Pflichtverletzung zugrunde. Wer einen unsicheren Zustand lange fortbestehen lässt, kann daher auch bei der Sanktionsberechnung schlechter stehen.<sup><a aria-label="Quelle 11" href="#source-11">[11]</a></sup></p>
+<h3>3. Zivilrechtlicher Schadensersatz ist gesondert zu prüfen</h3>
+<p>Entsteht Betroffenen durch einen vorsätzlich oder grob fahrlässig verursachten Datenabfluss oder eine vergleichbare Verletzung ein Schaden, kann das Gericht bis zum Fünffachen des Schadens als Ersatz festsetzen.</p>
+<p>Auch wenn der tatsächliche Schaden schwer zu beziffern ist, können Betroffene unter bestimmten Voraussetzungen gesetzlich bemessenen Schadensersatz bis zu 3 Mio. Won verlangen.<sup><a aria-label="Quelle 4" href="#source-4">[4]</a></sup></p>
+<p>Das Unternehmensrisiko geht daher über einige Millionen Won Bußgeld hinaus. Bei umfangreichen Abflüssen drohen gleichzeitig Geldsanktionen, Abhilfeanordnungen, Zivilprozesse und Reputationsschäden.</p>
+<h2 id="section-3">03. Ab 2027 jährliche Schwachstellenprüfung und gesonderter externer Penetrationstest für öffentliche Systeme</h2>
+<p>Die am 1. Juli 2026 geänderte Bekanntmachung enthält einen neuen Art. 18 für Betreiber öffentlicher Systeme.</p>
+<p>Betreiber müssen für jedes öffentliche System mindestens einmal jährlich die im internen Verwaltungsplan vorgesehene Schwachstellenprüfung und davon getrennt mindestens einmal jährlich einen Penetrationstest durch eine externe Fachstelle oder Fachperson durchführen lassen. Festgestellte Schwachstellen sind unverzüglich zu beheben.<sup><a aria-label="Quelle 3" href="#source-3">[3]</a></sup></p>
+<p>Diese Pflicht und die Pflicht zur Aufnahme in den internen Verwaltungsplan nach Art. 15 Nr. 5 gelten ab 1. Januar 2027.</p>
+<h3>Welche Systeme öffentlicher Stellen sind erfasst?</h3>
+<p>Art. 14 der Bekanntmachung erfasst Systeme der folgenden drei Kategorien, die die Datenschutzkommission als öffentliche Systeme bestimmt.</p>
+<div aria-label="Tabelle 2" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="Tabelle 2"><thead><tr><th>Kategorie</th><th>Mögliche Auswahlkriterien</th></tr></thead><tbody>
+<tr><td>System mit einheitlichem Zugang</td><td>Ein von mindestens zwei Stellen gemeinsam genutztes System, das mindestens eines der folgenden Kriterien erfüllt: Verarbeitung von Daten von mindestens 1 Mio. Personen, mindestens 200 mit der Verarbeitung personenbezogener Daten betraute Personen oder Verarbeitung sensibler Daten mit erheblichem Risiko für die Privatsphäre</td></tr>
+<tr><td>Standardisiert bereitgestelltes System</td><td>Für gemeinsame Aufgaben von mindestens zwei Stellen bereitgestellt und für Verwaltungsleistungen oder Bürgeranliegen eingesetzt</td></tr>
+<tr><td>Eigenes System einer einzelnen Stelle</td><td>Daten von mindestens 1 Mio. Personen, mindestens 200 mit Datenverarbeitung betraute Personen, Anbindung an das Einwohnermeldesystem oder Gesamtprojektkosten von mindestens 10 Mrd. Won</td></tr>
+</tbody></table></div><p class="ni-table-hint">Die Tabelle lässt sich seitlich scrollen.</p>
+<p>Auch bei Erfüllung der Kriterien kann die Kommission auf die Einstufung verzichten, wenn eine systematische Suche schwierig ist, das System ausschließlich internen Aufgaben dient oder ein vergleichsweise geringes Abflussrisiko angenommen wird.<sup><a aria-label="Quelle 3" href="#source-3">[3]</a></sup></p>
+<h3>Keine allgemeine jährliche Testpflicht für Privatunternehmen</h3>
+<p>Unmittelbare Adressaten des Art. 18 sind Betreiber öffentlicher Systeme.</p>
+<p>Eine jährliche Pflicht aller Privatunternehmen, ab 2027 externe Penetrationstests zu beauftragen, lässt sich daraus nicht ableiten.</p>
+<p>Für Privatunternehmen gelten weiterhin die allgemeinen Pflichten nach Art. 29, Durchführungsverordnung und Bekanntmachung zu Zugriffskontrolle, Schwachstellenmanagement, Sicherheitssoftware und Updates.</p>
+<p>In einem Fall unterblieb der Schutz vor einem bekannten XSS-Angriff durch gängige Verfahren wie Eingabevalidierung. Das Gericht bejahte eine Pflichtverletzung, weil die Maßnahmen beim damaligen Stand der Technik ohne Weiteres umsetzbar waren.<sup><a aria-label="Quelle 11" href="#source-11">[11]</a></sup></p>
+<h2 id="section-4">04. Penetrationstests öffentlicher Systeme erfassen mehr Angriffswege als automatische Scans</h2>
+<p>Der Leitfaden unterscheidet Ziele und Methoden der Schwachstellenprüfung und des Penetrationstests.</p>
+<ul>
+<li>Eine Schwachstellenprüfung ermittelt bekannte Schwachstellen mit automatisierten Werkzeugen oder Prüflisten</li>
+<li>Ein Penetrationstest beurteilt anhand von Szenarien aus externer Angreiferperspektive tatsächliche Eindringmöglichkeiten und Abwehrmechanismen</li>
+</ul>
+<p>Als Beispielszenarien nennt der Leitfaden die Übernahme von Administratorkonten und Rechteausweitung über externe Dienstleister- oder Wartungskonten, Lieferkettenangriffe über kommerzielle Software oder angebundene Dienstleisterschnittstellen, Eindringen in interne Netze über externe Angriffsflächen sowie Übernahme von VPN-Konten und Umgehung der Authentifizierung.<sup><a aria-label="Quelle 1" href="#source-1">[1]</a></sup></p>
+<p>Dokumentiert werden sollen Prüfer, Zeitpunkt, Gegenstand, Methode, Ergebnisse, Feststellungen, Maßnahmenplan und Umsetzung. Bei wiederkehrenden Schwachstellen sollen Ursachen und Maßnahmen gegen Wiederholung in die nächste Prüfplanung einfließen.</p>
+<p>Erfasste Stellen sollten daher neben dem jährlichen externen Bericht auch die Behebung der Feststellungen und die Umsetzungskontrolle in einem einheitlichen Verfahren verwalten.</p>
+<h2 id="section-5">05. Passkeys, QR-Codes und Apps als Beispiele sicherer Authentifizierung</h2>
+<p>Der Leitfaden 2026 erweitert die Beispiele von bisher sieben auf zwölf Arten, darunter Passkeys, QR-Codes und mobile Apps.<sup><a aria-label="Quelle 2" href="#source-2">[2]</a></sup></p>
+<p>Die Erläuterung stützt sich vor allem auf Art. 5 Abs. 5 der Bekanntmachung.</p>
+<p>Art. 5 Abs. 5 verlangt von Verantwortlichen, Authentifizierungsmittel der mit der Verarbeitung betrauten und der betroffenen Personen sicher einzusetzen und zu verwalten. Beispiele sind Passwörter, Einmalpasswörter, Biometrie, SMS-, E-Mail- und Telefonbestätigung, Anmeldung über soziale Netzwerke, elektronische Signaturzertifikate, QR-Codes, Apps, Geräteauthentifizierung und Passkeys.<sup><a aria-label="Quelle 3" href="#source-3">[3]</a></sup></p>
+<p>Art. 6 Abs. 2 verlangt eine sichere Authentifizierung für berechtigte Personen, die über Kommunikationsnetze von außen auf Verarbeitungssysteme zugreifen möchten. Die Betroffenen selbst sind vom unmittelbaren Anwendungsbereich dieser Vorschrift über externe Zugriffe ausgenommen.</p>
+<p>Unterscheiden Sie daher die allgemeine Verwaltung der Authentifizierung für Beschäftigte, Administratoren und Betroffene einschließlich Kunden von der besonders starken Authentifizierung für externe Zugriffe von Administratoren und anderen Zugriffsberechtigten.</p>
+<p>Die Aufnahme von Passkeys in den Leitfaden verpflichtet nicht jeden Dienst zur sofortigen Einführung.</p>
+<ul>
+<li>Entspricht das Kundenanmeldeverfahren dem Risiko der verarbeiteten Daten?</li>
+<li>Sind bei Administration und externem Zugriff stärkere Verfahren wie Mehrfaktorauthentifizierung nötig?</li>
+<li>Wird die gemeinsame Nutzung von Konten verhindert?</li>
+<li>Werden Rechte bei Aufgabenwechsel und Ausscheiden unverzüglich entzogen?</li>
+<li>Sind wiederholte Fehlversuche und ungewöhnliche Zugriffe begrenzt?</li>
+</ul>
+<h2 id="section-6">06. APIs übertragen im Hintergrund personenbezogene Daten und benötigen eigene Kontrollen</h2>
+<p>Am 8. Juli 2026 stellte die Datenschutzkommission umfangreiche Datenabflüsse aufgrund mangelhafter API-Berechtigungsverwaltung vor und empfahl die Prüfung der Datenverarbeitung über APIs.</p>
+<p>Auch der Novemberleitfaden 2026 ergänzt Antworten zur sicheren API-Verwaltung.<sup><a aria-label="Quelle 1" href="#source-1">[1]</a></sup><sup><a aria-label="Quelle 6" href="#source-6">[6]</a></sup></p>
+<h3>Nur erforderliche personenbezogene Daten zurückgeben</h3>
+<p>Zeigt eine Oberfläche nur Namen und Bestellstatus an, während die API auch unnötige Telefonnummern, Anschriften oder Geburtsdaten liefert, entsteht ein Risiko.</p>
+<p>Der Leitfaden empfiehlt die Begrenzung der zurückgegebenen Datenarten und -mengen sowie wiederholter Aufrufe und Massenabfragen.</p>
+<h3>Anmeldung und Datenzugriffsrecht unterscheiden</h3>
+<p>Die bloße Anmeldung darf nicht zur Freigabe aller API-Anfragen führen.</p>
+<p>Der Server muss bei jeder Anfrage prüfen, ob Nutzer, Administrator oder Partner auf die betreffenden Daten und Funktionen zugreifen darf. Das Ausblenden bestimmter Daten in der Nutzeransicht allein bewirkt keine Zugriffskontrolle.</p>
+<h3>Auch alte APIs und Zugangsdaten inventarisieren</h3>
+<p>Nach einer Umstellung weiterhin extern erreichbare Altversionen oder aktive API-Schlüssel und Token ausgeschiedener oder lange inaktiver Nutzer können Angriffswege eröffnen.</p>
+<ul>
+<li>Verzeichnis produktiver APIs</li>
+<li>Von jeder API zurückgegebene personenbezogene Daten</li>
+<li>Zum Aufruf berechtigte Konten und Systeme</li>
+<li>Ausgabe und Entzug von API-Schlüsseln und Token</li>
+<li>Auffälligkeiten wie Massenabfragen und Zugriffe außerhalb der Arbeitszeit</li>
+</ul>
+<p>Diese Punkte sind laufend zu prüfen.</p>
+<p>Auch die Installation einer Firewall oder eines Angriffserkennungssystems allein genügt nicht. Erforderlich sind laufende Pflege der Regeln, Reaktion auf Auffälligkeiten und Protokollauswertung.</p>
+<h2 id="section-7">07. Verschlüsselte Daten erfordern eine eigene Schlüsselverwaltung</h2>
+<p>Art. 7 der Bekanntmachung verlangt je nach Speicherung oder Übertragung die Verschlüsselung gesetzlich bestimmter Informationen wie Authentifizierungsdaten und eindeutiger Personenkennungen mit sicheren Algorithmen.</p>
+<p>Da Umfang und Anforderungen von Datenart und Speicher- oder Übertragungsumgebung abhängen, prüfen Sie die in Art. 7 der Bekanntmachung erfassten Daten und Verarbeitungssituationen jeweils einzeln.<sup><a aria-label="Quelle 3" href="#source-3">[3]</a></sup></p>
+<p>Selbst bei starker Verschlüsselung kann ein Angreifer zusammen mit den Programmdateien den Entschlüsselungsschlüssel erlangen, wenn dieser im Quellcode oder in den Konfigurationsdateien desselben Programms im Klartext liegt.</p>
+<p>Der Leitfaden 2026 beschreibt Verwaltungsverfahren über den gesamten Lebenszyklus von Erzeugung, Verteilung, Verwendung und Aufbewahrung bis zu Austausch und Vernichtung. Er warnt ausdrücklich vor Klartextschlüsseln im Anwendungsquellcode und in Konfigurationsdateien.<sup><a aria-label="Quelle 1" href="#source-1">[1]</a></sup></p>
+<ul>
+<li>Sind Quellcodeverzeichnisse und Auslieferungsdateien frei von Schlüsseln?</li>
+<li>Sind Schlüssel für Entwicklung, Tests und Produktivbetrieb getrennt?</li>
+<li>Ist der Kreis zugriffsberechtigter Personen und Systeme auf das Nötigste beschränkt?</li>
+<li>Gibt es Verfahren zur Sicherung, Wiederherstellung, Erneuerung und Vernichtung?</li>
+<li>Ist bei Verdacht auf Offenlegung ein sofortiger Austausch möglich?</li>
+</ul>
+<p>Der im Fall SK Telecom betroffene USIM-Authentifizierungsschlüssel ist vom Entschlüsselungsschlüssel für Daten zu unterscheiden. Dass hochriskante Authentifizierungsdaten im Klartext und zahlreiche Serverzugangsdaten ohne gesonderte Beschränkung aufbewahrt wurden, vergrößerte jedoch das Schadensausmaß und die Zahl der Angriffswege. Das verdeutlicht die Bedeutung der Zugangsdatenverwaltung.<sup><a aria-label="Quelle 8" href="#source-8">[8]</a></sup></p>
+<h2 id="section-8">08. Bekannte Schwachstellen und Updates nicht langfristig vernachlässigen</h2>
+<p>Im laufenden Betrieb ist eine sofortige Installation von Patches mitunter schwierig. Sie kann Störungen verursachen oder an der fehlenden Kompatibilität älterer Geräte und Software mit neuen Versionen scheitern.</p>
+<p>Nach dem Leitfaden sind auch bei berechtigten Gründen für eine Verzögerung ergänzende Maßnahmen zur Risikominderung vorzusehen. Schwachstellenprüfung und Behebungsverfahren sollen ebenfalls in den internen Verwaltungsplan aufgenommen werden.<sup><a aria-label="Quelle 1" href="#source-1">[1]</a></sup></p>
+<p>Ein unbegrenzter Aufschub ist damit nicht gerechtfertigt.</p>
+<h3>Fälle der Universitäten Soonchunhyang und Kyungsung</h3>
+<p>Im November 2024 beschloss die Datenschutzkommission Geldsanktionen, Bußgelder und Abhilfemaßnahmen gegen die Soonchunhyang University und die Kyungsung University. Sie hatten einen im Oktober 2017 von Oracle bereitgestellten WebLogic-Sicherheitspatch mindestens sechs Jahre lang nicht installiert und waren über dieselbe Schwachstelle angegriffen worden.</p>
+<p>An der Universität Soonchunhyang waren außerdem die in der Firewall enthaltenen Funktionen für Webanwendungsschutz und Angriffsvorbeugung nicht konfiguriert. Einige Einwohnerregistrierungsnummern waren unverschlüsselt.<sup><a aria-label="Quelle 7" href="#source-7">[7]</a></sup></p>
+<h3>Fall SK Telecom</h3>
+<p>SK Telecom hatte trotz Kenntnis einer Betriebssystemschwachstelle, für die bereits 2016 Sicherheitswarnung und Patch veröffentlicht worden waren, das anfällige Betriebssystem installiert und bis zum Datenabfluss 2025 nicht aktualisiert.</p>
+<p>Obwohl Antivirensoftware die Ausnutzung der Schwachstelle hätte erkennen können, waren weder diese noch gleichwertige Alternativen ausreichend eingesetzt. Hinzu kamen Mängel bei Zugangsdaten, Zugriffskontrolle, Protokollprüfung und Verschlüsselung.<sup><a aria-label="Quelle 8" href="#source-8">[8]</a></sup></p>
+<p>Ist ein sofortiger Patch unmöglich, dokumentieren Sie Verzögerungsgründe, Schweregrad, vorläufige Sperren, Isolierung, Rechtebeschränkung, verstärkte Überwachung, alternative Schutzvorkehrungen, geplanten Installationstermin und Zuständigkeit und setzen Sie das Verfahren um.</p>
+<p>Wurde dasselbe Risiko trotz ähnlicher Vorfälle oder Warnungen erneut vernachlässigt, verliert der Hinweis auf schwere Vorhersehbarkeit zusätzlich an Überzeugungskraft.</p>
+<h2 id="section-9">09. KI-Red-Teaming und Schutz der Softwarelieferkette</h2>
+<p>Der Leitfaden erläutert, dass bei Verarbeitung personenbezogener Daten durch KI besondere Angriffe wie Prompt-Injection möglich sind. KI-spezifische Schwachstellenprüfungen können daher etwa durch KI-Red-Teaming erfolgen.</p>
+<p>Als Hilfsmittel nennt er Leitlinien zur Sicherheit der Softwarelieferkette und einen Leitfaden zum KI-Red-Teaming.<sup><a aria-label="Quelle 1" href="#source-1">[1]</a></sup></p>
+<p>Eine allgemeine Pflicht sämtlicher Verantwortlicher zum KI-Red-Teaming folgt daraus nicht.</p>
+<ul>
+<li>Offenlegung personenbezogener Daten durch Prompt-Injection</li>
+<li>Übermäßige Systemberechtigungen von Modellen oder Agenten</li>
+<li>Anbindung externer Werkzeuge, Erweiterungen und Datenquellen</li>
+<li>Externe Übertragung von Trainingsdaten und Gesprächsverläufen</li>
+<li>Lieferkettenrisiken bei quelloffenen Modellen, Bibliotheken und Bereitstellungswerkzeugen</li>
+<li>Übermittlung von Quellcode, Konfigurationsangaben und personenbezogenen Daten an externe Dienste bei Verwendung KI-gestützter Prüfwerkzeuge</li>
+</ul>
+<p>Diese Punkte sind passend zur Datenverarbeitung des jeweiligen KI-Systems zu untersuchen.</p>
+<p>Auch der Einsatz von KI als Sicherheitswerkzeug lässt die Übertragungs- und Sicherheitsrisiken des KI-Dienstes selbst bestehen.</p>
+<h2 id="section-10">10. Häufige Passwortwechsel und Post-Quanten-Kryptografie garantieren allein keine Sicherheit</h2>
+<h3>Passwortwechsel nach Risiken bemessen</h3>
+<p>Nach dem Leitfaden schreibt die Bekanntmachung weder Passwortaufbau noch Wechselrhythmus einheitlich vor. Verwaltungsstandards können nach Verarbeitungsumgebung und Systemeigenschaften festgelegt werden.</p>
+<p>Zu häufig erzwungene Wechsel können die Sicherheit sogar senken, wenn Nutzer einfache Passwörter wiederholen oder Kennwörter an unsicheren Orten notieren.<sup><a aria-label="Quelle 1" href="#source-1">[1]</a></sup></p>
+<p>Kombinieren Sie Wechselregeln mit Sperren für bereits offengelegte Passwörter, ausreichender Stärke, Mehrfaktorauthentifizierung, Verbot gemeinsamer Konten, Erkennung ungewöhnlicher Anmeldungen, sofortigem Wechsel bei Kompromittierungsverdacht und Entzug verwaister oder ungenutzter Konten.</p>
+<h3>Post-Quanten-Kryptografie dient vor allem der langfristigen Umstellungsplanung</h3>
+<p>Der Leitfaden berücksichtigt mit neuen Ausführungen zur Post-Quanten-Kryptografie künftige Veränderungen der Kryptosysteme durch die Entwicklung von Quantencomputern.<sup><a aria-label="Quelle 2" href="#source-2">[2]</a></sup></p>
+<p>Daraus entsteht keine neue Pflicht aller Unternehmen zur sofortigen vollständigen Umstellung.</p>
+<ul>
+<li>Welche sensiblen Daten benötigen langfristigen Schutz?</li>
+<li>Sind verwendete Algorithmen und die Lebensdauer der Schlüssel bekannt?</li>
+<li>Erlaubt die Systemarchitektur den Austausch kryptografischer Verfahren?</li>
+<li>Wie wird die Kompatibilität mit externer Software und Cloud-Diensten verwaltet?</li>
+</ul>
+<p>Diese Fragen sollten in die langfristige Verwaltung kryptografischer Systeme einfließen.</p>
+<h2 id="section-11">11. Was sollten Unternehmen zuerst prüfen?</h2>
+<h3>Allgemeine Verantwortliche für die Datenverarbeitung</h3>
+<div aria-label="Tabelle 3" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="Tabelle 3"><thead><tr><th>Prüfbereich</th><th>Kontrollfrage</th></tr></thead><tbody>
+<tr><td>IT-Bestand</td><td>Sind Verarbeitungssysteme, APIs, Administrationsseiten und externe Anbindungen erfasst?</td></tr>
+<tr><td>Authentifizierung</td><td>Ist die Stärke bei Kunden, Beschäftigten und Administratoren dem Verarbeitungsrisiko angemessen?</td></tr>
+<tr><td>Konten und Rechte</td><td>Sind gemeinsame und ehemalige Mitarbeiterkonten sowie lange ungenutzte API-Schlüssel und Token entfernt?</td></tr>
+<tr><td>APIs</td><td>Werden nur erforderliche Daten zurückgegeben und serverseitig bei jeder Anfrage die Rechte geprüft?</td></tr>
+<tr><td>Verschlüsselung</td><td>Entspricht die Verschlüsselung den Datenarten und Situationen nach Art. 7 der Bekanntmachung?</td></tr>
+<tr><td>Kryptografische Schlüssel</td><td>Wird der Lebenszyklus verwaltet und eine Klartextspeicherung in Quellcode und Konfiguration vermieden?</td></tr>
+<tr><td>Schwachstellen</td><td>Werden bekannte Schwachstellen und Patchstand regelmäßig geprüft?</td></tr>
+<tr><td>Verzögerte Patches</td><td>Sind bei verzögerter Installation Ersatzmaßnahmen, Verantwortliche und Frist festgelegt?</td></tr>
+<tr><td>KI-Systeme</td><td>Werden Prompt-Injection, externe Werkzeuge, externe Datenübertragung und Lieferkettenrisiken geprüft?</td></tr>
+<tr><td>Protokolle</td><td>Sind Auffälligkeiten wie Massenabfragen, Nachtzugriffe und wiederholte Fehlversuche erkennbar?</td></tr>
+<tr><td>Interner Verwaltungsplan</td><td>Entsprechen Risikoanalyse, Schwachstellenprüfung, Aktualisierung und Vorfallsreaktion der tatsächlichen Praxis?</td></tr>
+<tr><td>Berichtswege</td><td>Erhalten Datenschutzbeauftragte und Geschäftsleitung Berichte über wesentliche Risiken und offene Maßnahmen?</td></tr>
+</tbody></table></div><p class="ni-table-hint">Die Tabelle lässt sich seitlich scrollen.</p>
+<h3>Betreiber öffentlicher Systeme</h3>
+<p>Ab 1. Januar 2027 sind zusätzlich folgende Verfahren vorzubereiten.</p>
+<ul>
+<li>Mindestens jährliche Schwachstellenprüfung je öffentlichem System</li>
+<li>Mindestens jährlicher gesonderter Penetrationstest durch eine externe Fachstelle oder Fachperson</li>
+<li>Prüfung von Szenarien zu Dienstleistern, Wartungskonten, Lieferkette, externen Angriffsflächen und VPN</li>
+<li>Unverzügliche Behebung festgestellter Mängel</li>
+<li>Umsetzungskontrolle zum Abschluss der Abhilfemaßnahmen</li>
+<li>Dokumentation des gesamten Ablaufs von Prüfung, Feststellung, Behebung und Wiederholungsprävention</li>
+<li>Aufnahme in den internen Verwaltungsplan</li>
+</ul>
+<h2 id="law-noah-analysis">Analyse der Kanzlei LAW NOAH – Für die Datensicherheit zählt der tatsächliche Umgang mit Risiken</h2>
+<p>Im Leitfaden fallen Passkeys, APIs, KI, Post-Quanten-Kryptografie und Penetrationstests besonders auf.</p>
+<p>Rechtlich ist die Anschaffung bestimmter Sicherheitsprodukte hier nicht der entscheidende Punkt.</p>
+<p>Entscheidend ist, ob der Verantwortliche Datenumfang → Systemstruktur → Berechtigungen → externe Anbindungen → bekannte Schwachstellen → mögliche Verletzungen → erwartbare Schäden erfasst und risikogerechte Sicherheitsmaßnahmen tatsächlich betreibt.</p>
+<p>Bei neuen APIs ist zu kontrollieren, welche personenbezogenen Daten an wen gehen. Verschlüsselung erfordert auch Verwaltung der Entschlüsselungsschlüssel. Bei verzögerten Patches sind vorübergehende Schutzmaßnahmen und eine Abschlussfrist festzulegen. KI-Systeme erfordern neben klassischer Serversicherheit auch die Prüfung von Prompt-Injection, externen Werkzeugen, übermäßigen Rechten, externer Datenübertragung und Lieferkettenrisiken.</p>
+<p>Bei einem tatsächlichen Vorfall stellen sich vor allem folgende Fragen.</p>
+<blockquote><p>War das Risiko bekannt? Gab es ein Verfahren zu seiner Erkennung? Wurden nach Erkennung angemessene Maßnahmen getroffen? Sind Gründe für Untätigkeit und Alternativmaßnahmen dokumentiert? Erhielten Geschäftsleitung und Datenschutzbeauftragte darüber Bericht?</p></blockquote>
+<p>Sicherheitsmaßnahmen sollen Risiken schon vor einem Vorfall erkennen und verringern. Eine lange vernachlässigte bekannte Schwachstelle kann als anhaltende Pflichtverletzung über ein einmaliges Versehen hinaus bewertet werden.<sup><a aria-label="Quelle 11" href="#source-11">[11]</a></sup></p>
+<p>Datenschutzkonformität lässt sich daher mit Datenschutzerklärungen und Einwilligungsformularen allein nicht erreichen.</p>
+<p>Rechtsabteilung, Datenschutzbeauftragte (CPO), Informationssicherheit, Entwicklung, Infrastruktur und die für externe Auftragsverarbeiter Verantwortlichen müssen APIs, Konten, Schlüssel, Patches, Protokolle und Systemänderungen gemeinsam verwalten.</p>
+<p>Der neue Leitfaden ordnet diese Grundsätze für die heutige technische Umgebung neu.</p>
+<section class="ni-sources" id="sources"><h2>Quellen</h2><ol><li id="source-1"><a href="https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&amp;mCode=D010030000&amp;nttId=12611" rel="noopener noreferrer" target="_blank">Datenschutzkommission, Leitfaden zu den Standards für Sicherheitsmaßnahmen zum Schutz personenbezogener Daten, November 2026 ↗</a></li><li id="source-2"><a href="https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&amp;mCode=C020010000&amp;nttId=12609" rel="noopener noreferrer" target="_blank">Datenschutzkommission, Verständliche Überarbeitung des Sicherheitsleitfadens für veränderte technische Bedingungen, 5. November 2026 ↗</a></li><li id="source-3"><a href="https://www.law.go.kr/admRulLsInfoP.do?admRulId=73493&amp;efYd=0" rel="noopener noreferrer" target="_blank">Datenschutzkommission, Bekanntmachung Nr. 2026-9, Standards für Sicherheitsmaßnahmen zum Schutz personenbezogener Daten ↗</a></li><li id="source-4"><a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1034516269" rel="noopener noreferrer" target="_blank">Gesetz zum Schutz personenbezogener Daten, Art. 29, 39, 39-2, 64-2 und 75 ↗</a></li><li id="source-5"><a href="https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1034513709" rel="noopener noreferrer" target="_blank">Durchführungsverordnung zum Gesetz zum Schutz personenbezogener Daten, Art. 30 und 30-2 sowie Anlage 2 ↗</a></li><li id="source-6"><a href="https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&amp;mCode=&amp;nttId=12241" rel="noopener noreferrer" target="_blank">Datenschutzkommission, Aufruf zur Vermeidung von Datenabflüssen bei zunehmender API-Nutzung, 8. Juli 2026 ↗</a></li><li id="source-7"><a href="https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&amp;mCode=C020010000&amp;nttId=10756" rel="noopener noreferrer" target="_blank">Datenschutzkommission, Sanktionen gegen zwei Universitäten wegen Verletzung von Sicherheitspflichten, 14. November 2024 ↗</a></li><li id="source-8"><a href="https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?_sp=bb945836-ac3e-47e3-99b3-8c68c3c02b1c&amp;bbsId=BS074&amp;mCode=C020010000&amp;nttId=11453" rel="noopener noreferrer" target="_blank">Datenschutzkommission, Sanktionsbeschluss zum Datenabfluss bei SK Telecom, 28. August 2025 ↗</a></li><li id="source-9"><a href="https://law.go.kr/LSW/precInfoP.do?precSeq=193332" rel="noopener noreferrer" target="_blank">Oberster Gerichtshof Koreas, Urteil vom 25. Januar 2018, 2015다24904·24911·24928·24935 ↗</a></li><li id="source-10"><a href="https://law.go.kr/LSW/precInfoP.do?evtNo=2013%EB%8B%A443994%2C44003" rel="noopener noreferrer" target="_blank">Oberster Gerichtshof Koreas, Urteil vom 12. Februar 2015, 2013다43994·44003 ↗</a></li><li id="source-11"><a href="https://www.law.go.kr/LSW/precInfoP.do?precSeq=614495" rel="noopener noreferrer" target="_blank">Verwaltungsgericht Seoul, Urteil vom 14. August 2025, 2024구합70753 ↗</a></li></ol></section><div class="ni-editor-note"><p>Dieser Beitrag dient der allgemeinen rechtlichen Information. Die im Leitfaden beschriebenen Techniken und Beispiele begründen keine eigenständigen einheitlichen Rechtspflichten für alle Verantwortlichen. Anwendungsbereich und Schutzniveau hängen von Gesetz, Durchführungsverordnung und Bekanntmachung, Inhalt und Umfang der personenbezogenen Daten, Systemstruktur, Stand der Technik und Risikoumgebung ab.</p></div>
+<div class="ni-article-bottom"><a href="/de/note">← Insights</a><a href="/de/disclaimer">Rechtliche Hinweise</a></div></article></div><nav class="ni-related" aria-labelledby="ni-related-title"><h2 id="ni-related-title">Weitere Beiträge zum Thema</h2><ul><li><a href="/de/insights/2027-ai-personal-data-special-case">Bestehende Kundendaten für die KI-Entwicklung? Datenschutzrechtliche KI-Sonderregel 2027 und Verordnungsentwurf</a></li><li><a href="/de/insights/2026-ai-basic-act">KI-Rahmengesetz 2026 – Kennzeichnung generativer KI, Verantwortung für KI mit erheblichen Auswirkungen und Maßnahmen für Anbieter</a></li><li><a href="/de/insights/2026-pipa-amendments">Datenschutzreform vom September 2026 – Verantwortung der Geschäftsleitung, 72-Stunden-Frist und neue Geldsanktionen</a></li></ul></nav>
+</main>
+<footer class="footer">
+<div class="footer-brand"><strong>LAW NOAH</strong><p lang="ko">법률사무소 노아</p><p class="footer-tagline">Zuerst klären wir den Sachverhalt.</p></div>
+<div><p><b>Kanzleiinhaberin</b> Bo Gyeong Kim</p><p><b>Registrierungsnummer</b> 558-24-02459</p><p><b>Anschrift</b> Büro 401, 21-9 Hyeonam-ro, Yeoju-si, Gyeonggi-do 12638, Republik Korea</p></div>
+<div><p><a href="tel:+82318854255">+82 31 885 4255</a></p><p><a href="mailto:info@lawnoah.com">info@lawnoah.com</a></p><p>Beratung nach Terminvereinbarung</p><p><a href="/de/contact">Beratung anfragen →</a></p></div>
+<div class="footer-links"><a href="/de/privacy">Datenschutz</a><a href="/de/disclaimer">Rechtliche Hinweise</a></div>
+</footer></div>
+<script src="/script.js?v=16.1"></script>
+<script src="/assets/insights.js?v=15.0"></script>
+<script src="/assets/noah-metrics.js?v=1" defer></script>
+</body></html>
