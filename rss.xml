@@ -6,12 +6,699 @@
 <description>법률사무소 노아가 법률·제도 변화와 실무적 의미를 분석합니다.</description>
 <language>ko-KR</language>
 <atom:link href="https://lawnoah.com/rss.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 17 Dec 2026 09:00:00 +0900</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 09:00:00 +0900</lastBuildDate>
 <image>
 <url>https://lawnoah.com/assets/logo-burgundy-horizontal.png</url>
 <title>법률사무소 노아 인사이트</title>
 <link>https://lawnoah.com/note</link>
 </image>
+<item>
+<title>2027년 상장회사 전자주주총회 의무화 — 자산 2조 원 기준과 통신장애 시 결의 효력</title>
+<link>https://lawnoah.com/insights/electronic-shareholders-meeting-2027</link>
+<guid isPermaLink="true">https://lawnoah.com/insights/electronic-shareholders-meeting-2027</guid>
+<pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+<dc:date>2026-12-18T09:00:00+09:00</dc:date>
+<dc:creator>김보경</dc:creator>
+<dc:publisher>법률사무소 노아</dc:publisher>
+<category>기업·지배구조</category>
+<description><![CDATA[<p><img src="https://lawnoah.com/assets/lawnoah-insights-editorial.webp" alt="2027년 상장회사 전자주주총회 의무화 — 자산 2조 원 기준과 통신장애 시 결의 효력"/></p><p>2027년 2월에 임시주주총회, 3월에 정기주주총회를 여는 두 상장회사가 있습니다. 두 회사 모두 2026년 말 자산총액이 2조 원입니다.</p>
+<p>그런데 한 회사는 2월부터 전자출석을 허용해야 하고, 다른 회사는 3월 정기주총까지도 의무가 없을 수 있습니다. 왜 그럴까요?</p>
+<p><strong>자산총액이 처음 2조 원에 도달한 사업연도의 재무제표를 언제 승인했는지</strong>에 따라 첫 의무 개최일이 달라지기 때문입니다.</p>
+<p>법무부는 2026년 11월 25일 발표한 가이드라인에서 별도·개별재무제표를 기준으로 이 시점을 판단하는 방법을 제시했습니다.</p>
+<p>또 하나의 쟁점은 총회 당일에 발생합니다.</p>
+<p>이사 선임 표결 직전 온라인 주주들의 접속이 끊겼다면 의장은 현장 투표만으로 표결을 마쳐도 될까요?</p>
+<p>이때는 빠진 표의 수와 함께 <strong>주주가 토론과 표결에 다시 참여할 기회를 얻었는지</strong>를 살펴야 합니다.</p>
+<h2 id="section-1">01. 전자투표와 생중계를 이미 제공하는 회사도 준비해야 할까요?</h2>
+<p>2025년 7월 22일 공포된 개정 상법 제542조의14(전자주주총회)와 제542조의15(전자주주총회의 운영 등)는 2027년 1월 1일부터 시행됩니다.</p>
+<p>회사는 현장 총회장을 열고, 원격 주주도 실시간으로 의사진행과 결의에 참여할 수 있게 해야 합니다. 온라인으로 출석한 주주도 법적으로 총회장에 직접 출석한 것으로 봅니다.</p>
+<div aria-label="전자투표와 전자주주총회 비교" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">방식</th>
+<th scope="col">주주가 할 수 있는 일</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>사전 전자투표</td>
+<td>총회에 출석하지 않고 미리 의결권을 행사합니다. 전자투표는 늦어도 총회 전날 종료합니다.</td>
+</tr>
+<tr>
+<td>일방향 생중계</td>
+<td>진행 상황을 시청합니다. 시청만으로는 출석으로 집계되지 않습니다.</td>
+</tr>
+<tr>
+<td>전자위임장</td>
+<td>전자문서로 대리인의 권한을 증명합니다. 대리인의 출석과 표결은 따로 확인합니다.</td>
+</tr>
+<tr>
+<td><strong>전자주주총회</strong></td>
+<td>원격으로 출석해 질문하고 안건을 심의하며 실시간으로 표결합니다.</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<p>기존 전자투표는 상법 제368조의4와 상법 시행령 제13조에 근거합니다. 새로운 전자주주총회는 별도의 법적 근거와 운영 요건을 갖습니다.</p>
+<p>12월 15일 법무부·한국상장회사협의회·한국예탁결제원이 서울 건설회관에서 공동 개최한 시범주총에서는 온라인 주주가 수정안을 제안하고 현장과 온라인 주주 모두에게 그 취지를 직접 설명했습니다.</p>
+<p>사전 전자투표와 생중계만으로 구현하기 어려운 장면입니다.</p>
+<h2 id="section-2">02. 어느 회사가 언제부터 의무 대상일까요?</h2>
+<p><a href="https://www.law.go.kr/lsInfoP.do?efYd=20270101&amp;lsiSeq=288205" rel="noopener noreferrer" target="_blank">상법 시행령 제42조의2</a>는 최근 사업연도 말 자산총액이 <strong>2조 원 이상인 상장회사</strong>를 의무 대상으로 정합니다.</p>
+<p>법무부는 연결재무제표가 아닌 해당 회사의 별도·개별재무제표를 기준으로 보고, 정기주총에서 재무제표를 승인하는 회사에 대해 다음과 같이 해석했습니다.</p>
+<h3>12월 결산 상장회사 두 곳을 가정한 예시</h3>
+<p>두 회사 모두 2027년 3월 정기주총에서 2026년 재무제표를 승인하고 5월에도 임시주총을 엽니다.</p>
+<div aria-label="자산총액과 의무 적용 시점" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">별도재무제표상 자산총액</th>
+<th scope="col">2027년 2월 임시주총</th>
+<th scope="col">3월 승인 정기주총</th>
+<th scope="col">5월 임시주총</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A사 · 2025년 말 2조 원, 2026년 말 2조 원</td>
+<td>의무</td>
+<td>의무</td>
+<td>의무</td>
+</tr>
+<tr>
+<td>B사 · 2025년 말 1조 9천억 원, 2026년 말 처음 2조 원</td>
+<td>선택</td>
+<td>선택</td>
+<td>의무</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<p>A사는 2027년 첫 임시주총부터 준비해야 합니다.</p>
+<p>B사는 3월 정기주총에서 자발적으로 병행 개최할 수 있고, 승인 후 임시주총이 없다면 차기 정기주총이 첫 의무 개최 대상이 됩니다.</p>
+<p>법무부가 2025년 말 기준으로 집계한 대상은 코스피 201개사와 코스닥 9개사, 총 210개사입니다. 실제 적용 여부는 회사별로 다시 판단해야 합니다.</p>
+<h2 id="section-3">03. 정관과 이사회에서 무엇을 정해야 할까요?</h2>
+<p>의무 대상 회사는 정관으로 전자주주총회를 배제할 수 없습니다.</p>
+<p>그 밖의 상장회사는 정관에 달리 정한 내용이 없으면 이사회 결의로 병행 개최를 선택할 수 있습니다.</p>
+<p>회사가 직접 소집할 때는 이사회에서 일시·장소·안건과 함께 병행 개최 여부를 명확히 하고 의사록에 남깁니다.</p>
+<p>법무부는 의무 대상 회사에서 <strong>소수주주가 법원 허가를 받아 임시주총을 소집하는 경우에도 같은 의무가 적용된다</strong>고 봅니다.</p>
+<p>경영권 분쟁 중이라면 주주명부 대조와 시스템 운영에 누가 협조할지도 미리 정할 필요가 있습니다.</p>
+<h2 id="section-4">04. 소집통지와 사전신청은 어떻게 준비할까요?</h2>
+<p>상법 제542조의14 제5항과 시행령 제42조의5가 정한 <strong>소집통지 사항</strong>에는 다음 내용이 포함됩니다.</p>
+<ul>
+<li>전자주주총회 병행 개최 사실과 출석 방법</li>
+<li>의사진행에 참여하는 방법</li>
+<li>전자출석 사전신청 방법과 절차</li>
+<li>현장 출석 시 전자출석이 제한된다는 사실</li>
+<li>대리권 증명 방법</li>
+<li>접속과 참여에 필요한 기술사항</li>
+<li>질의·발언의 횟수와 시간을 미리 제한하는 경우 구체적인 기준과 내용</li>
+</ul>
+<p>회사는 총회 전날까지 전자출석을 신청하도록 할 수 있습니다.</p>
+<p>법무부 가이드라인에 따르면 월요일 총회라면 전날은 일요일입니다. 휴일이라는 이유로 금요일에 접수를 끝내지 않도록 주의해야 합니다.</p>
+<p>전날의 합리적인 마감 시각을 미리 정해 안내할 수 있지만, 선착순으로 신청 인원을 제한하는 방식은 피하는 것이 좋습니다.</p>
+<p>지원 기기와 브라우저, 시험 접속 방법, 기술지원 연락처를 한 화면에 모아 두면 주주가 문제가 생겼을 때 바로 조치할 수 있습니다.</p>
+<h2 id="section-5">05. 외부 관리기관에 맡기면 회사는 무엇을 해야 할까요?</h2>
+<p>상법 시행령 제42조의3·제42조의4에 따라 직접 운영하는 회사는 소집·운영 기준과 절차, 필요한 인력, 전산설비와 개인정보 보호 체계를 갖춰야 합니다.</p>
+<p>전자통신수단은 주주와 총회가 서로의 의사를 즉시 주고받을 수 있어야 합니다.</p>
+<div aria-label="직접 운영과 위탁 운영" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">구분</th>
+<th scope="col">회사 직접 운영</th>
+<th scope="col">관리기관 위탁</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>소집·운영 기준 및 절차</td>
+<td>회사가 마련</td>
+<td>회사가 마련</td>
+</tr>
+<tr>
+<td>운영 인력</td>
+<td>회사가 확보</td>
+<td>관리기관이 확보</td>
+</tr>
+<tr>
+<td>전산설비·개인정보 보호 체계</td>
+<td>회사가 확보</td>
+<td>관리기관이 확보</td>
+</tr>
+<tr>
+<td>정전·화재 대비 보완설비</td>
+<td>장애 대비 필요</td>
+<td>관리기관의 법정 요건</td>
+</tr>
+<tr>
+<td>총회의 적정한 운영</td>
+<td>회사의 의무</td>
+<td>회사의 의무 유지</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<p>법정 요건을 갖춘 관리기관에 운영을 위탁하면 회사가 인력과 물적 설비를 별도로 갖출 의무는 면제됩니다.</p>
+<p>다만 <strong>회사의 소집·운영 기준과 절차를 마련할 의무와 총회를 적정하게 운영할 책임은 남습니다.</strong></p>
+<p>위탁계약에는 다음 사항을 구체적으로 정해 두는 것이 좋습니다.</p>
+<ul>
+<li>장애 발생 시 최초 보고 기한</li>
+<li>예상 접속량 초과 시 시스템 증설</li>
+<li>장애 복구 책임자와 대응 절차</li>
+<li>접속·표결 기록 인도 기한</li>
+<li>분쟁 발생 시 자료 보존 및 제공</li>
+<li>개인정보 접근권한과 손해배상 범위</li>
+</ul>
+<h2 id="section-6">06. 사전 전자투표를 마치고 온라인 출석을 신청하면 기존 표는 어떻게 될까요?</h2>
+<p>주주가 이사 선임안에 미리 찬성표를 던진 뒤 전자출석을 신청했다고 가정해 보겠습니다.</p>
+<p>법무부는 <strong>출석 신청만으로는 기존 찬성표가 철회되지 않는다</strong>고 봅니다.</p>
+<p>별도로 철회 의사를 표시하거나 실제 전자출석 후 종전 의사를 철회·변경하는 절차가 필요합니다. 회사는 처리 방법을 미리 알리고 그에 따라 집계해야 합니다.</p>
+<p>전자출석 때에는 다음 세 가지를 확인합니다.</p>
+<h3>본인확인</h3>
+<p>상법 시행령 제42조의8은 다음 방법을 규정합니다.</p>
+<ol>
+<li>법정 운영기준 준수 인정을 받은 전자서명인증사업자의 인증</li>
+<li>정보통신망법상 본인확인기관의 인증</li>
+<li>앞의 두 방법으로 확인이 불가능한 경우 회사가 사전에 제공한 주주식별번호와 암호 등</li>
+</ol>
+<p>세 번째 방법은 보충적으로 사용할 수 있습니다.</p>
+<h3>대리인</h3>
+<p>적법한 대리인의 전자출석을 임의로 배제해서는 안 됩니다.</p>
+<p>서면 또는 전자문서로 위임 범위를 확인하고 접속한 사람이 해당 대리인인지도 확인합니다. 주주가 접속 암호를 넘겨주는 것만으로 대리권이 증명되지는 않습니다.</p>
+<h3>중복 방지</h3>
+<p>주주는 현장과 온라인에 동시에 출석할 수 없습니다.</p>
+<p>온라인 사전신청자가 현장에 오면 현장 출석을 허용하고 전자출석 신청을 철회 처리하는 것이 법무부의 권고입니다.</p>
+<h2 id="section-7">07. 질문을 두 번으로 제한했다면 수정안 제출도 막을 수 있을까요?</h2>
+<p>회사는 원활한 진행을 위해 질의·발언의 횟수와 시간을 미리 정할 수 있습니다.</p>
+<p>다만 법무부는 이 규정을 근거로 수정안 제출까지 제한할 수는 없다고 봅니다.</p>
+<p><strong>온라인 주주가 질의 기회를 모두 썼다는 이유로 수정안 제출 버튼까지 비활성화하면 문제가 될 수 있습니다.</strong></p>
+<p>현장 발언과 온라인 문자 질의에 서로 다른 방식을 쓰더라도 실질적인 참여 기회는 공평해야 합니다.</p>
+<p>비슷한 질문을 합치거나 안건과 무관한 질문을 제외했다면 그 이유를 남깁니다. 답하지 못한 질문의 답변과 질의 선정·병합 경과를 총회 후 홈페이지에 공개하는 방안도 검토할 수 있습니다.</p>
+<h2 id="section-8">08. 통신이 끊겼을 때 의장이 다음 날로 총회를 미룰 수 있을까요?</h2>
+<p>표결 마감 시간을 잠시 늦추는 조치와 총회를 다른 날로 연기하거나 이어서 여는 결정은 구별해야 합니다.</p>
+<p>상법 제372조에 따르면 연기·속행은 원칙적으로 주주총회 결의로 정합니다. 통신장애가 생기면 의장에게 직권으로 연기·속행을 결정할 권한을 주는 특례는 개정 상법에 채택되지 않았습니다.</p>
+<p>문제는 장애가 심할수록 연기 여부를 표결하는 일조차 어려워진다는 점입니다.</p>
+<p>법무부는 두 가지 준비 방안을 제시합니다.</p>
+<h3>첫째, 개회 직후 주주총회 결의로 권한을 위임하는 방법</h3>
+<p>총회가 정상적으로 진행될 수 없는 통신장애가 발생했을 때 의장이 연기·속행을 결정할 수 있도록 미리 결의합니다.</p>
+<h3>둘째, 정관 또는 주주총회 운영규정에 근거를 두는 방법</h3>
+<p>권한과 발동 요건을 정하고 소집통지 때 안내합니다.</p>
+<p>운영규정에 이 내용을 두는 경우 해당 조항에 관해 주주총회 결의를 받아 두는 것이 바람직하다는 의견입니다.</p>
+<p>이사회에서만 운영규정을 승인한 회사라면 총회 결의를 거칠 부분이 남아 있는지 확인해야 합니다.</p>
+<p>권한을 위임받은 의장도 실제 장애가 위임 조건에 해당하는지 확인한 뒤 결정해야 합니다.</p>
+<h2 id="section-9">09. 접속장애가 발생하면 결의가 취소될까요?</h2>
+<p><strong>장애가 발생했다는 사실만으로 결의의 효력이 정해지지는 않습니다.</strong></p>
+<p>아래는 일반적인 결의 하자 법리를 적용해 보는 가상의 사례입니다.</p>
+<div aria-label="접속장애 유형별 검토사항" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">상황</th>
+<th scope="col">판단할 쟁점</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>개인 기기의 접속이 끊겼지만 주주가 다시 접속해 토론과 표결에 참여</td>
+<td>어떤 기회를 실제로 놓쳤는지, 정상적인 참여가 가능했는지</td>
+</tr>
+<tr>
+<td>회사 인증 서버가 멈춰 다수 주주가 접속하지 못한 채 표결 종료</td>
+<td>장애 범위와 회사의 인지 시점, 복구와 마감 연장 가능성, 참여권 침해</td>
+</tr>
+<tr>
+<td>의무 대상 회사가 현장 총회만 열고 온라인 시청만 허용</td>
+<td>전자주주총회 개최 의무 위반과 그에 따른 소집절차·결의방법의 하자</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<p>소집절차나 결의방법이 법령 또는 정관에 위반되거나 현저하게 불공정하면 결의취소 사유가 될 수 있습니다.</p>
+<p><strong>누락된 표를 더하면 가결과 부결이 뒤바뀌어야만 취소를 청구할 수 있는 것은 아닙니다.</strong></p>
+<p>질문이나 수정안 설명을 듣지 못했다면 다른 주주들의 표결 판단에도 영향을 미칠 수 있습니다.</p>
+<p>상법 제379조에 따라 취소 사유가 있어도 법원은 결의 내용, 회사 현황과 여러 사정을 고려해 취소가 부적당하다고 보면 청구를 기각할 수 있습니다.</p>
+<p>표결 결과에 미친 영향과 회사의 사전 대비·복구 조치는 이러한 재량기각 판단에서도 고려될 수 있습니다.</p>
+<h3>결의취소·무효·부존재의 구별</h3>
+<div aria-label="결의취소·무효·부존재" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">구제 절차</th>
+<th scope="col">주요 판단 기준</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>결의취소의 소(제376조)</td>
+<td>절차·방법의 법령 또는 정관 위반, 현저한 불공정 또는 결의 내용의 정관 위반. 주주·이사·감사가 <strong>결의일부터 2개월 이내</strong> 제기</td>
+</tr>
+<tr>
+<td>결의무효확인의 소(제380조)</td>
+<td>결의 내용 자체가 법령에 위반</td>
+</tr>
+<tr>
+<td>결의부존재확인의 소(제380조)</td>
+<td>소집절차나 결의방법의 하자가 결의의 존재를 인정하기 어려울 정도로 중대</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<p>취소소송의 제소기간은 <strong>안건별 결의마다</strong> 판단합니다.</p>
+<p>이사 선임결의를 제때 다퉜더라도 같은 총회의 정관 변경결의까지 기한 내에 다툰 것으로 처리되지는 않습니다.</p>
+<h2 id="section-10">10. 어떤 자료를 5년간 보존해야 할까요?</h2>
+<div aria-label="보존 및 열람 대상" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">구분</th>
+<th scope="col">관리할 내용</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>의사록</td>
+<td>병행 개최 사실을 기재하고 현장·온라인의 토론과 표결 결과를 하나의 의사록에 정리합니다.</td>
+</tr>
+<tr>
+<td>법정 보존자료</td>
+<td>전자주주총회에서 주주에게 교부한 총회 관련 서류를 열람 가능한 형태로 총회 종료일부터 <strong>5년간 보존</strong>합니다.</td>
+</tr>
+<tr>
+<td>본점 비치·열람</td>
+<td>위 서류를 총회 종료일부터 <strong>3개월간 본점에 비치</strong>합니다. 주주는 영업시간 내에 열람을 청구할 수 있습니다.</td>
+</tr>
+<tr>
+<td>분쟁 대비 자료</td>
+<td>인증·접속·퇴장·재접속 시각, 질의 처리, 안건별 표결, 장애와 복구 내역은 보존 목적과 개인정보 처리 기준에 따라 별도로 관리합니다.</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<p>법무부는 법정 보존자료의 예로 소집통지서·소집공고문·의결권 행사 참고자료 등을 들고 있습니다.</p>
+<p>모든 접속기록에 일률적으로 5년 보존 의무가 생기지는 않습니다. 기존 사전 전자투표의 의결권 행사 기록에는 상법 제368조의4 제5항이 별도로 적용됩니다.</p>
+<h2 id="law-noah-analysis">LAW NOAH Analysis</h2>
+<h3>1. 첫 리허설은 3월 정기주총보다 이른 일정을 기준으로 잡아야 합니다</h3>
+<p>이미 의무 대상인 회사가 2월에 임시주총을 연다면 3월 정기주총에 맞춘 시스템 도입 일정은 늦습니다.</p>
+<p>첫 총회의 소집통지를 보내기 전에 접속 경로와 대리권 확인 방법, 발언 제한 기준을 안내할 수 있어야 합니다.</p>
+<h3>2. 이사 선임안과 감사위원 선임안의 집계 방식을 따로 시험합니다</h3>
+<p>집중투표를 정관으로 배제할 수 없는 대규모 상장회사도 실제 집중투표를 실시할 요건과 주주의 청구 여부를 확인해야 합니다.</p>
+<p>집중투표가 적용되면 한 후보에게 표를 몰아주거나 여러 후보에게 나눠 주는 경우를 시험합니다.</p>
+<p>감사위원이 되는 이사에 대해서는 해당 회사에서 분리선출 대상이 최소 2명으로 확대된 점을 반영하고, 안건별 3% 의결권 제한이 현장과 온라인 합산 과정에서도 정확히 적용되는지 확인합니다.</p>
+<h3>3. 서버 복구 시각과 주주의 참여가 회복된 시각은 다를 수 있습니다</h3>
+<p>대법원은 현장 주총이 약 12시간 늦게 열리고 장소 변경도 제대로 전달되지 않아 일부 주주가 참석 기회를 잃은 사건에서 소집절차가 현저히 불공정하다고 판단했습니다.</p>
+<p>해당 사건에서는 임원에 대한 주식매수선택권 부여 결의의 취소청구를 재량으로 기각하지도 않았습니다.</p>
+<p>전자주주총회에 관한 판결은 아니지만, 재개 공지를 어떻게 전달할지 생각해 볼 사례입니다.</p>
+<p>접속이 끊긴 주주에게 장애가 난 화면으로만 재개 시각을 알리면 정작 그 주주는 공지를 볼 수 없습니다.</p>
+<p>문자나 전자우편 등 대체 경로로 재개 사실을 알리고 재인증과 표결에 필요한 시간을 확보해야 합니다.</p>
+<h3>4. 장애 보고서에는 안건별로 무엇을 할 수 없었는지 남깁니다</h3>
+<p>예컨대 다음과 같은 상황을 가정해 보겠습니다.</p>
+<div aria-label="장애 발생 시간과 안건별 표결" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">시각</th>
+<th scope="col">진행 상황</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>오전 10시 10분</td>
+<td>제1호 의안 표결 종료</td>
+</tr>
+<tr>
+<td>오전 10시 15분</td>
+<td>전자출석 시스템 장애 발생</td>
+</tr>
+<tr>
+<td>오전 10시 20분</td>
+<td>제2호 의안 표결 종료</td>
+</tr>
+<tr>
+<td>오전 10시 24분</td>
+<td>시스템 복구</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<p>같은 총회에서도 두 결의의 검토 결과가 달라질 수 있습니다.</p>
+<p>관리기관에는 장애 시간대의 접속자 수와 함께 주주별 표결 접수 여부를 대조할 수 있는 자료를 요청하는 것이 좋습니다.</p>
+<h2 id="checklist">2027년 첫 주주총회 준비 체크리스트</h2>
+<div aria-label="주주총회 준비 체크리스트" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">담당</th>
+<th scope="col">확인사항</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>법무·재무</td>
+<td>별도재무제표상 2조 원 도달 시점, 승인일과 1월부터 3월까지의 임시주총 일정을 대조합니다.</td>
+</tr>
+<tr>
+<td>이사회·총회 담당자</td>
+<td>정관과 운영규정, 연기·속행 권한, 소집통지 사항을 확인합니다.</td>
+</tr>
+<tr>
+<td>관리기관</td>
+<td>대리인 변경, 중복 출석, 사전투표 철회, 수정안 접수와 안건별 집계를 시험합니다.</td>
+</tr>
+<tr>
+<td>장애 대응 담당자·의장</td>
+<td>관리기관이 장애 범위와 복구 예상 시각을 보고하면 의장이 표결 유보·재개 또는 연기·속행 절차를 판단하는 연습을 합니다.</td>
+</tr>
+<tr>
+<td>총회 종료 후</td>
+<td>의사록과 안건별 기록을 대조하고 법정 서류의 비치·열람 일정을 관리합니다.</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<h3>한국예탁결제원 이용 일정</h3>
+<p>12월 15일 발표에 따르면 한국예탁결제원은 <strong>2026년 12월 21일부터</strong> 상장회사의 정기주총 사전예약을 받을 예정입니다.</p>
+<p>자산총액 2조 원 미만 상장회사 또는 3월 1일부터 15일 사이에 정기주총을 여는 경우에 수수료를 30% 감면할 계획입니다.</p>
+<h2 id="sources">근거자료</h2>
+<ol class="ni-sources">
+<li id="source-1">국가법령정보센터 — <a href="https://law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=001702&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">상법 개정문과 부칙</a> · 법률 제20991호, 제21044호, 제21448호</li>
+<li id="source-2">국가법령정보센터 — <a href="https://www.law.go.kr/lsInfoP.do?efYd=20270101&amp;lsiSeq=288205" rel="noopener noreferrer" target="_blank">상법 시행령 2027년 1월 1일 시행본</a> · <a href="https://law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=003811&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">대통령령 제36511호 개정문과 부칙</a></li>
+<li id="source-3">국가법령정보센터 — <a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1026995207" rel="noopener noreferrer" target="_blank">상법 제368조의4 전자투표</a> · <a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1028616531" rel="noopener noreferrer" target="_blank">제372조·제373조 연기·속행 및 의사록</a> · <a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1026996983" rel="noopener noreferrer" target="_blank">제376조·제379조·제380조 결의의 하자</a></li>
+<li id="source-4">법무부 — <a href="https://www.moj.go.kr/bbs/moj/495/612621/artclView.do" rel="noopener noreferrer" target="_blank">전자주주총회의 원활한 개최 및 운영을 위한 가이드라인</a>, 2026. 11. 25.</li>
+<li id="source-5">법무부 — <a href="https://www.moj.go.kr/bbs/moj/182/495154/download.do#page=1" rel="noopener noreferrer" target="_blank">상법 시행령 입법예고 자료 중 의무 대상 회사 집계</a>, 2026. 5. 28.</li>
+<li id="source-6">법무부 — <a href="https://moj.go.kr/bbs/moj/182/613279/artclView.do" rel="noopener noreferrer" target="_blank">2026 시범주주총회 공동 개최 및 예탁결제원 이용 안내</a>, 2026. 12. 15.</li>
+<li id="source-7">대법원 — <a href="https://www.law.go.kr/precInfoP.do?evtNo=2001%EB%8B%A445584&amp;mode=0" rel="noopener noreferrer" target="_blank">2003. 7. 11. 선고 2001다45584 판결</a></li>
+<li id="source-8">대법원 — <a href="https://www.law.go.kr/%ED%8C%90%EB%A1%80/%282007%EB%8B%A451505%29" rel="noopener noreferrer" target="_blank">2010. 3. 11. 선고 2007다51505 판결</a></li>
+<li id="source-9">대법원 — <a href="https://www.law.go.kr/LSW/precInfoP.do?precSeq=103538" rel="noopener noreferrer" target="_blank">1987. 9. 8. 선고 86다카2971 판결</a></li>
+</ol>]]></description>
+<content:encoded><![CDATA[<p><img src="https://lawnoah.com/assets/lawnoah-insights-editorial.webp" alt="2027년 상장회사 전자주주총회 의무화 — 자산 2조 원 기준과 통신장애 시 결의 효력"/></p><p>2027년 2월에 임시주주총회, 3월에 정기주주총회를 여는 두 상장회사가 있습니다. 두 회사 모두 2026년 말 자산총액이 2조 원입니다.</p>
+<p>그런데 한 회사는 2월부터 전자출석을 허용해야 하고, 다른 회사는 3월 정기주총까지도 의무가 없을 수 있습니다. 왜 그럴까요?</p>
+<p><strong>자산총액이 처음 2조 원에 도달한 사업연도의 재무제표를 언제 승인했는지</strong>에 따라 첫 의무 개최일이 달라지기 때문입니다.</p>
+<p>법무부는 2026년 11월 25일 발표한 가이드라인에서 별도·개별재무제표를 기준으로 이 시점을 판단하는 방법을 제시했습니다.</p>
+<p>또 하나의 쟁점은 총회 당일에 발생합니다.</p>
+<p>이사 선임 표결 직전 온라인 주주들의 접속이 끊겼다면 의장은 현장 투표만으로 표결을 마쳐도 될까요?</p>
+<p>이때는 빠진 표의 수와 함께 <strong>주주가 토론과 표결에 다시 참여할 기회를 얻었는지</strong>를 살펴야 합니다.</p>
+<h2 id="section-1">01. 전자투표와 생중계를 이미 제공하는 회사도 준비해야 할까요?</h2>
+<p>2025년 7월 22일 공포된 개정 상법 제542조의14(전자주주총회)와 제542조의15(전자주주총회의 운영 등)는 2027년 1월 1일부터 시행됩니다.</p>
+<p>회사는 현장 총회장을 열고, 원격 주주도 실시간으로 의사진행과 결의에 참여할 수 있게 해야 합니다. 온라인으로 출석한 주주도 법적으로 총회장에 직접 출석한 것으로 봅니다.</p>
+<div aria-label="전자투표와 전자주주총회 비교" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">방식</th>
+<th scope="col">주주가 할 수 있는 일</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>사전 전자투표</td>
+<td>총회에 출석하지 않고 미리 의결권을 행사합니다. 전자투표는 늦어도 총회 전날 종료합니다.</td>
+</tr>
+<tr>
+<td>일방향 생중계</td>
+<td>진행 상황을 시청합니다. 시청만으로는 출석으로 집계되지 않습니다.</td>
+</tr>
+<tr>
+<td>전자위임장</td>
+<td>전자문서로 대리인의 권한을 증명합니다. 대리인의 출석과 표결은 따로 확인합니다.</td>
+</tr>
+<tr>
+<td><strong>전자주주총회</strong></td>
+<td>원격으로 출석해 질문하고 안건을 심의하며 실시간으로 표결합니다.</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<p>기존 전자투표는 상법 제368조의4와 상법 시행령 제13조에 근거합니다. 새로운 전자주주총회는 별도의 법적 근거와 운영 요건을 갖습니다.</p>
+<p>12월 15일 법무부·한국상장회사협의회·한국예탁결제원이 서울 건설회관에서 공동 개최한 시범주총에서는 온라인 주주가 수정안을 제안하고 현장과 온라인 주주 모두에게 그 취지를 직접 설명했습니다.</p>
+<p>사전 전자투표와 생중계만으로 구현하기 어려운 장면입니다.</p>
+<h2 id="section-2">02. 어느 회사가 언제부터 의무 대상일까요?</h2>
+<p><a href="https://www.law.go.kr/lsInfoP.do?efYd=20270101&amp;lsiSeq=288205" rel="noopener noreferrer" target="_blank">상법 시행령 제42조의2</a>는 최근 사업연도 말 자산총액이 <strong>2조 원 이상인 상장회사</strong>를 의무 대상으로 정합니다.</p>
+<p>법무부는 연결재무제표가 아닌 해당 회사의 별도·개별재무제표를 기준으로 보고, 정기주총에서 재무제표를 승인하는 회사에 대해 다음과 같이 해석했습니다.</p>
+<h3>12월 결산 상장회사 두 곳을 가정한 예시</h3>
+<p>두 회사 모두 2027년 3월 정기주총에서 2026년 재무제표를 승인하고 5월에도 임시주총을 엽니다.</p>
+<div aria-label="자산총액과 의무 적용 시점" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">별도재무제표상 자산총액</th>
+<th scope="col">2027년 2월 임시주총</th>
+<th scope="col">3월 승인 정기주총</th>
+<th scope="col">5월 임시주총</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A사 · 2025년 말 2조 원, 2026년 말 2조 원</td>
+<td>의무</td>
+<td>의무</td>
+<td>의무</td>
+</tr>
+<tr>
+<td>B사 · 2025년 말 1조 9천억 원, 2026년 말 처음 2조 원</td>
+<td>선택</td>
+<td>선택</td>
+<td>의무</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<p>A사는 2027년 첫 임시주총부터 준비해야 합니다.</p>
+<p>B사는 3월 정기주총에서 자발적으로 병행 개최할 수 있고, 승인 후 임시주총이 없다면 차기 정기주총이 첫 의무 개최 대상이 됩니다.</p>
+<p>법무부가 2025년 말 기준으로 집계한 대상은 코스피 201개사와 코스닥 9개사, 총 210개사입니다. 실제 적용 여부는 회사별로 다시 판단해야 합니다.</p>
+<h2 id="section-3">03. 정관과 이사회에서 무엇을 정해야 할까요?</h2>
+<p>의무 대상 회사는 정관으로 전자주주총회를 배제할 수 없습니다.</p>
+<p>그 밖의 상장회사는 정관에 달리 정한 내용이 없으면 이사회 결의로 병행 개최를 선택할 수 있습니다.</p>
+<p>회사가 직접 소집할 때는 이사회에서 일시·장소·안건과 함께 병행 개최 여부를 명확히 하고 의사록에 남깁니다.</p>
+<p>법무부는 의무 대상 회사에서 <strong>소수주주가 법원 허가를 받아 임시주총을 소집하는 경우에도 같은 의무가 적용된다</strong>고 봅니다.</p>
+<p>경영권 분쟁 중이라면 주주명부 대조와 시스템 운영에 누가 협조할지도 미리 정할 필요가 있습니다.</p>
+<h2 id="section-4">04. 소집통지와 사전신청은 어떻게 준비할까요?</h2>
+<p>상법 제542조의14 제5항과 시행령 제42조의5가 정한 <strong>소집통지 사항</strong>에는 다음 내용이 포함됩니다.</p>
+<ul>
+<li>전자주주총회 병행 개최 사실과 출석 방법</li>
+<li>의사진행에 참여하는 방법</li>
+<li>전자출석 사전신청 방법과 절차</li>
+<li>현장 출석 시 전자출석이 제한된다는 사실</li>
+<li>대리권 증명 방법</li>
+<li>접속과 참여에 필요한 기술사항</li>
+<li>질의·발언의 횟수와 시간을 미리 제한하는 경우 구체적인 기준과 내용</li>
+</ul>
+<p>회사는 총회 전날까지 전자출석을 신청하도록 할 수 있습니다.</p>
+<p>법무부 가이드라인에 따르면 월요일 총회라면 전날은 일요일입니다. 휴일이라는 이유로 금요일에 접수를 끝내지 않도록 주의해야 합니다.</p>
+<p>전날의 합리적인 마감 시각을 미리 정해 안내할 수 있지만, 선착순으로 신청 인원을 제한하는 방식은 피하는 것이 좋습니다.</p>
+<p>지원 기기와 브라우저, 시험 접속 방법, 기술지원 연락처를 한 화면에 모아 두면 주주가 문제가 생겼을 때 바로 조치할 수 있습니다.</p>
+<h2 id="section-5">05. 외부 관리기관에 맡기면 회사는 무엇을 해야 할까요?</h2>
+<p>상법 시행령 제42조의3·제42조의4에 따라 직접 운영하는 회사는 소집·운영 기준과 절차, 필요한 인력, 전산설비와 개인정보 보호 체계를 갖춰야 합니다.</p>
+<p>전자통신수단은 주주와 총회가 서로의 의사를 즉시 주고받을 수 있어야 합니다.</p>
+<div aria-label="직접 운영과 위탁 운영" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">구분</th>
+<th scope="col">회사 직접 운영</th>
+<th scope="col">관리기관 위탁</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>소집·운영 기준 및 절차</td>
+<td>회사가 마련</td>
+<td>회사가 마련</td>
+</tr>
+<tr>
+<td>운영 인력</td>
+<td>회사가 확보</td>
+<td>관리기관이 확보</td>
+</tr>
+<tr>
+<td>전산설비·개인정보 보호 체계</td>
+<td>회사가 확보</td>
+<td>관리기관이 확보</td>
+</tr>
+<tr>
+<td>정전·화재 대비 보완설비</td>
+<td>장애 대비 필요</td>
+<td>관리기관의 법정 요건</td>
+</tr>
+<tr>
+<td>총회의 적정한 운영</td>
+<td>회사의 의무</td>
+<td>회사의 의무 유지</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<p>법정 요건을 갖춘 관리기관에 운영을 위탁하면 회사가 인력과 물적 설비를 별도로 갖출 의무는 면제됩니다.</p>
+<p>다만 <strong>회사의 소집·운영 기준과 절차를 마련할 의무와 총회를 적정하게 운영할 책임은 남습니다.</strong></p>
+<p>위탁계약에는 다음 사항을 구체적으로 정해 두는 것이 좋습니다.</p>
+<ul>
+<li>장애 발생 시 최초 보고 기한</li>
+<li>예상 접속량 초과 시 시스템 증설</li>
+<li>장애 복구 책임자와 대응 절차</li>
+<li>접속·표결 기록 인도 기한</li>
+<li>분쟁 발생 시 자료 보존 및 제공</li>
+<li>개인정보 접근권한과 손해배상 범위</li>
+</ul>
+<h2 id="section-6">06. 사전 전자투표를 마치고 온라인 출석을 신청하면 기존 표는 어떻게 될까요?</h2>
+<p>주주가 이사 선임안에 미리 찬성표를 던진 뒤 전자출석을 신청했다고 가정해 보겠습니다.</p>
+<p>법무부는 <strong>출석 신청만으로는 기존 찬성표가 철회되지 않는다</strong>고 봅니다.</p>
+<p>별도로 철회 의사를 표시하거나 실제 전자출석 후 종전 의사를 철회·변경하는 절차가 필요합니다. 회사는 처리 방법을 미리 알리고 그에 따라 집계해야 합니다.</p>
+<p>전자출석 때에는 다음 세 가지를 확인합니다.</p>
+<h3>본인확인</h3>
+<p>상법 시행령 제42조의8은 다음 방법을 규정합니다.</p>
+<ol>
+<li>법정 운영기준 준수 인정을 받은 전자서명인증사업자의 인증</li>
+<li>정보통신망법상 본인확인기관의 인증</li>
+<li>앞의 두 방법으로 확인이 불가능한 경우 회사가 사전에 제공한 주주식별번호와 암호 등</li>
+</ol>
+<p>세 번째 방법은 보충적으로 사용할 수 있습니다.</p>
+<h3>대리인</h3>
+<p>적법한 대리인의 전자출석을 임의로 배제해서는 안 됩니다.</p>
+<p>서면 또는 전자문서로 위임 범위를 확인하고 접속한 사람이 해당 대리인인지도 확인합니다. 주주가 접속 암호를 넘겨주는 것만으로 대리권이 증명되지는 않습니다.</p>
+<h3>중복 방지</h3>
+<p>주주는 현장과 온라인에 동시에 출석할 수 없습니다.</p>
+<p>온라인 사전신청자가 현장에 오면 현장 출석을 허용하고 전자출석 신청을 철회 처리하는 것이 법무부의 권고입니다.</p>
+<h2 id="section-7">07. 질문을 두 번으로 제한했다면 수정안 제출도 막을 수 있을까요?</h2>
+<p>회사는 원활한 진행을 위해 질의·발언의 횟수와 시간을 미리 정할 수 있습니다.</p>
+<p>다만 법무부는 이 규정을 근거로 수정안 제출까지 제한할 수는 없다고 봅니다.</p>
+<p><strong>온라인 주주가 질의 기회를 모두 썼다는 이유로 수정안 제출 버튼까지 비활성화하면 문제가 될 수 있습니다.</strong></p>
+<p>현장 발언과 온라인 문자 질의에 서로 다른 방식을 쓰더라도 실질적인 참여 기회는 공평해야 합니다.</p>
+<p>비슷한 질문을 합치거나 안건과 무관한 질문을 제외했다면 그 이유를 남깁니다. 답하지 못한 질문의 답변과 질의 선정·병합 경과를 총회 후 홈페이지에 공개하는 방안도 검토할 수 있습니다.</p>
+<h2 id="section-8">08. 통신이 끊겼을 때 의장이 다음 날로 총회를 미룰 수 있을까요?</h2>
+<p>표결 마감 시간을 잠시 늦추는 조치와 총회를 다른 날로 연기하거나 이어서 여는 결정은 구별해야 합니다.</p>
+<p>상법 제372조에 따르면 연기·속행은 원칙적으로 주주총회 결의로 정합니다. 통신장애가 생기면 의장에게 직권으로 연기·속행을 결정할 권한을 주는 특례는 개정 상법에 채택되지 않았습니다.</p>
+<p>문제는 장애가 심할수록 연기 여부를 표결하는 일조차 어려워진다는 점입니다.</p>
+<p>법무부는 두 가지 준비 방안을 제시합니다.</p>
+<h3>첫째, 개회 직후 주주총회 결의로 권한을 위임하는 방법</h3>
+<p>총회가 정상적으로 진행될 수 없는 통신장애가 발생했을 때 의장이 연기·속행을 결정할 수 있도록 미리 결의합니다.</p>
+<h3>둘째, 정관 또는 주주총회 운영규정에 근거를 두는 방법</h3>
+<p>권한과 발동 요건을 정하고 소집통지 때 안내합니다.</p>
+<p>운영규정에 이 내용을 두는 경우 해당 조항에 관해 주주총회 결의를 받아 두는 것이 바람직하다는 의견입니다.</p>
+<p>이사회에서만 운영규정을 승인한 회사라면 총회 결의를 거칠 부분이 남아 있는지 확인해야 합니다.</p>
+<p>권한을 위임받은 의장도 실제 장애가 위임 조건에 해당하는지 확인한 뒤 결정해야 합니다.</p>
+<h2 id="section-9">09. 접속장애가 발생하면 결의가 취소될까요?</h2>
+<p><strong>장애가 발생했다는 사실만으로 결의의 효력이 정해지지는 않습니다.</strong></p>
+<p>아래는 일반적인 결의 하자 법리를 적용해 보는 가상의 사례입니다.</p>
+<div aria-label="접속장애 유형별 검토사항" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">상황</th>
+<th scope="col">판단할 쟁점</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>개인 기기의 접속이 끊겼지만 주주가 다시 접속해 토론과 표결에 참여</td>
+<td>어떤 기회를 실제로 놓쳤는지, 정상적인 참여가 가능했는지</td>
+</tr>
+<tr>
+<td>회사 인증 서버가 멈춰 다수 주주가 접속하지 못한 채 표결 종료</td>
+<td>장애 범위와 회사의 인지 시점, 복구와 마감 연장 가능성, 참여권 침해</td>
+</tr>
+<tr>
+<td>의무 대상 회사가 현장 총회만 열고 온라인 시청만 허용</td>
+<td>전자주주총회 개최 의무 위반과 그에 따른 소집절차·결의방법의 하자</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<p>소집절차나 결의방법이 법령 또는 정관에 위반되거나 현저하게 불공정하면 결의취소 사유가 될 수 있습니다.</p>
+<p><strong>누락된 표를 더하면 가결과 부결이 뒤바뀌어야만 취소를 청구할 수 있는 것은 아닙니다.</strong></p>
+<p>질문이나 수정안 설명을 듣지 못했다면 다른 주주들의 표결 판단에도 영향을 미칠 수 있습니다.</p>
+<p>상법 제379조에 따라 취소 사유가 있어도 법원은 결의 내용, 회사 현황과 여러 사정을 고려해 취소가 부적당하다고 보면 청구를 기각할 수 있습니다.</p>
+<p>표결 결과에 미친 영향과 회사의 사전 대비·복구 조치는 이러한 재량기각 판단에서도 고려될 수 있습니다.</p>
+<h3>결의취소·무효·부존재의 구별</h3>
+<div aria-label="결의취소·무효·부존재" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">구제 절차</th>
+<th scope="col">주요 판단 기준</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>결의취소의 소(제376조)</td>
+<td>절차·방법의 법령 또는 정관 위반, 현저한 불공정 또는 결의 내용의 정관 위반. 주주·이사·감사가 <strong>결의일부터 2개월 이내</strong> 제기</td>
+</tr>
+<tr>
+<td>결의무효확인의 소(제380조)</td>
+<td>결의 내용 자체가 법령에 위반</td>
+</tr>
+<tr>
+<td>결의부존재확인의 소(제380조)</td>
+<td>소집절차나 결의방법의 하자가 결의의 존재를 인정하기 어려울 정도로 중대</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<p>취소소송의 제소기간은 <strong>안건별 결의마다</strong> 판단합니다.</p>
+<p>이사 선임결의를 제때 다퉜더라도 같은 총회의 정관 변경결의까지 기한 내에 다툰 것으로 처리되지는 않습니다.</p>
+<h2 id="section-10">10. 어떤 자료를 5년간 보존해야 할까요?</h2>
+<div aria-label="보존 및 열람 대상" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">구분</th>
+<th scope="col">관리할 내용</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>의사록</td>
+<td>병행 개최 사실을 기재하고 현장·온라인의 토론과 표결 결과를 하나의 의사록에 정리합니다.</td>
+</tr>
+<tr>
+<td>법정 보존자료</td>
+<td>전자주주총회에서 주주에게 교부한 총회 관련 서류를 열람 가능한 형태로 총회 종료일부터 <strong>5년간 보존</strong>합니다.</td>
+</tr>
+<tr>
+<td>본점 비치·열람</td>
+<td>위 서류를 총회 종료일부터 <strong>3개월간 본점에 비치</strong>합니다. 주주는 영업시간 내에 열람을 청구할 수 있습니다.</td>
+</tr>
+<tr>
+<td>분쟁 대비 자료</td>
+<td>인증·접속·퇴장·재접속 시각, 질의 처리, 안건별 표결, 장애와 복구 내역은 보존 목적과 개인정보 처리 기준에 따라 별도로 관리합니다.</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<p>법무부는 법정 보존자료의 예로 소집통지서·소집공고문·의결권 행사 참고자료 등을 들고 있습니다.</p>
+<p>모든 접속기록에 일률적으로 5년 보존 의무가 생기지는 않습니다. 기존 사전 전자투표의 의결권 행사 기록에는 상법 제368조의4 제5항이 별도로 적용됩니다.</p>
+<h2 id="law-noah-analysis">LAW NOAH Analysis</h2>
+<h3>1. 첫 리허설은 3월 정기주총보다 이른 일정을 기준으로 잡아야 합니다</h3>
+<p>이미 의무 대상인 회사가 2월에 임시주총을 연다면 3월 정기주총에 맞춘 시스템 도입 일정은 늦습니다.</p>
+<p>첫 총회의 소집통지를 보내기 전에 접속 경로와 대리권 확인 방법, 발언 제한 기준을 안내할 수 있어야 합니다.</p>
+<h3>2. 이사 선임안과 감사위원 선임안의 집계 방식을 따로 시험합니다</h3>
+<p>집중투표를 정관으로 배제할 수 없는 대규모 상장회사도 실제 집중투표를 실시할 요건과 주주의 청구 여부를 확인해야 합니다.</p>
+<p>집중투표가 적용되면 한 후보에게 표를 몰아주거나 여러 후보에게 나눠 주는 경우를 시험합니다.</p>
+<p>감사위원이 되는 이사에 대해서는 해당 회사에서 분리선출 대상이 최소 2명으로 확대된 점을 반영하고, 안건별 3% 의결권 제한이 현장과 온라인 합산 과정에서도 정확히 적용되는지 확인합니다.</p>
+<h3>3. 서버 복구 시각과 주주의 참여가 회복된 시각은 다를 수 있습니다</h3>
+<p>대법원은 현장 주총이 약 12시간 늦게 열리고 장소 변경도 제대로 전달되지 않아 일부 주주가 참석 기회를 잃은 사건에서 소집절차가 현저히 불공정하다고 판단했습니다.</p>
+<p>해당 사건에서는 임원에 대한 주식매수선택권 부여 결의의 취소청구를 재량으로 기각하지도 않았습니다.</p>
+<p>전자주주총회에 관한 판결은 아니지만, 재개 공지를 어떻게 전달할지 생각해 볼 사례입니다.</p>
+<p>접속이 끊긴 주주에게 장애가 난 화면으로만 재개 시각을 알리면 정작 그 주주는 공지를 볼 수 없습니다.</p>
+<p>문자나 전자우편 등 대체 경로로 재개 사실을 알리고 재인증과 표결에 필요한 시간을 확보해야 합니다.</p>
+<h3>4. 장애 보고서에는 안건별로 무엇을 할 수 없었는지 남깁니다</h3>
+<p>예컨대 다음과 같은 상황을 가정해 보겠습니다.</p>
+<div aria-label="장애 발생 시간과 안건별 표결" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">시각</th>
+<th scope="col">진행 상황</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>오전 10시 10분</td>
+<td>제1호 의안 표결 종료</td>
+</tr>
+<tr>
+<td>오전 10시 15분</td>
+<td>전자출석 시스템 장애 발생</td>
+</tr>
+<tr>
+<td>오전 10시 20분</td>
+<td>제2호 의안 표결 종료</td>
+</tr>
+<tr>
+<td>오전 10시 24분</td>
+<td>시스템 복구</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<p>같은 총회에서도 두 결의의 검토 결과가 달라질 수 있습니다.</p>
+<p>관리기관에는 장애 시간대의 접속자 수와 함께 주주별 표결 접수 여부를 대조할 수 있는 자료를 요청하는 것이 좋습니다.</p>
+<h2 id="checklist">2027년 첫 주주총회 준비 체크리스트</h2>
+<div aria-label="주주총회 준비 체크리스트" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">담당</th>
+<th scope="col">확인사항</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>법무·재무</td>
+<td>별도재무제표상 2조 원 도달 시점, 승인일과 1월부터 3월까지의 임시주총 일정을 대조합니다.</td>
+</tr>
+<tr>
+<td>이사회·총회 담당자</td>
+<td>정관과 운영규정, 연기·속행 권한, 소집통지 사항을 확인합니다.</td>
+</tr>
+<tr>
+<td>관리기관</td>
+<td>대리인 변경, 중복 출석, 사전투표 철회, 수정안 접수와 안건별 집계를 시험합니다.</td>
+</tr>
+<tr>
+<td>장애 대응 담당자·의장</td>
+<td>관리기관이 장애 범위와 복구 예상 시각을 보고하면 의장이 표결 유보·재개 또는 연기·속행 절차를 판단하는 연습을 합니다.</td>
+</tr>
+<tr>
+<td>총회 종료 후</td>
+<td>의사록과 안건별 기록을 대조하고 법정 서류의 비치·열람 일정을 관리합니다.</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">표 전체를 보려면 가로로 이동하세요.</p>
+<h3>한국예탁결제원 이용 일정</h3>
+<p>12월 15일 발표에 따르면 한국예탁결제원은 <strong>2026년 12월 21일부터</strong> 상장회사의 정기주총 사전예약을 받을 예정입니다.</p>
+<p>자산총액 2조 원 미만 상장회사 또는 3월 1일부터 15일 사이에 정기주총을 여는 경우에 수수료를 30% 감면할 계획입니다.</p>
+<h2 id="sources">근거자료</h2>
+<ol class="ni-sources">
+<li id="source-1">국가법령정보센터 — <a href="https://law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=001702&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">상법 개정문과 부칙</a> · 법률 제20991호, 제21044호, 제21448호</li>
+<li id="source-2">국가법령정보센터 — <a href="https://www.law.go.kr/lsInfoP.do?efYd=20270101&amp;lsiSeq=288205" rel="noopener noreferrer" target="_blank">상법 시행령 2027년 1월 1일 시행본</a> · <a href="https://law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=003811&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">대통령령 제36511호 개정문과 부칙</a></li>
+<li id="source-3">국가법령정보센터 — <a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1026995207" rel="noopener noreferrer" target="_blank">상법 제368조의4 전자투표</a> · <a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1028616531" rel="noopener noreferrer" target="_blank">제372조·제373조 연기·속행 및 의사록</a> · <a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1026996983" rel="noopener noreferrer" target="_blank">제376조·제379조·제380조 결의의 하자</a></li>
+<li id="source-4">법무부 — <a href="https://www.moj.go.kr/bbs/moj/495/612621/artclView.do" rel="noopener noreferrer" target="_blank">전자주주총회의 원활한 개최 및 운영을 위한 가이드라인</a>, 2026. 11. 25.</li>
+<li id="source-5">법무부 — <a href="https://www.moj.go.kr/bbs/moj/182/495154/download.do#page=1" rel="noopener noreferrer" target="_blank">상법 시행령 입법예고 자료 중 의무 대상 회사 집계</a>, 2026. 5. 28.</li>
+<li id="source-6">법무부 — <a href="https://moj.go.kr/bbs/moj/182/613279/artclView.do" rel="noopener noreferrer" target="_blank">2026 시범주주총회 공동 개최 및 예탁결제원 이용 안내</a>, 2026. 12. 15.</li>
+<li id="source-7">대법원 — <a href="https://www.law.go.kr/precInfoP.do?evtNo=2001%EB%8B%A445584&amp;mode=0" rel="noopener noreferrer" target="_blank">2003. 7. 11. 선고 2001다45584 판결</a></li>
+<li id="source-8">대법원 — <a href="https://www.law.go.kr/%ED%8C%90%EB%A1%80/%282007%EB%8B%A451505%29" rel="noopener noreferrer" target="_blank">2010. 3. 11. 선고 2007다51505 판결</a></li>
+<li id="source-9">대법원 — <a href="https://www.law.go.kr/LSW/precInfoP.do?precSeq=103538" rel="noopener noreferrer" target="_blank">1987. 9. 8. 선고 86다카2971 판결</a></li>
+</ol>]]></content:encoded>
+<media:content url="https://lawnoah.com/assets/lawnoah-insights-editorial.webp" medium="image" type="image/webp"/>
+<media:thumbnail url="https://lawnoah.com/assets/lawnoah-insights-editorial.webp"/>
+<media:title>2027년 상장회사 전자주주총회 의무화 — 자산 2조 원 기준과 통신장애 시 결의 효력</media:title>
+</item>
 <item>
 <title>소멸시효가 완성된 빚을 일부 갚으면 나머지도 갚아야 할까? — 전원합의체 판례 변경과 후속 판결</title>
 <link>https://lawnoah.com/insights/2026-supreme-court-time-barred-debt-partial-payment</link>
@@ -5678,257 +6365,6 @@
 <media:content url="https://lawnoah.com/assets/hero-profile.jpg" medium="image" type="image/jpeg"/>
 <media:thumbnail url="https://lawnoah.com/assets/hero-profile.jpg"/>
 <media:title>2026년 국적법 개정 — 독립유공자 직계가족 배우자의 간이귀화와 복수국적</media:title>
-</item>
-<item>
-<title>2026년 전자상거래법 개정 — 중고거래 정보 제공, 리뷰 운영정책과 플랫폼의 책임</title>
-<link>https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments</link>
-<guid isPermaLink="true">https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments</guid>
-<pubDate>Wed, 23 Sep 2026 09:00:00 +0900</pubDate>
-<dc:date>2026-09-23T09:00:00+09:00</dc:date>
-<dc:creator>김보경</dc:creator>
-<dc:publisher>법률사무소 노아</dc:publisher>
-<category>기업·거래</category>
-<description><![CDATA[<p><img src="https://lawnoah.com/assets/hero-profile.jpg" alt="2026년 전자상거래법 개정 — 중고거래 정보 제공, 리뷰 운영정책과 플랫폼의 책임"/></p><aside class="ni-keypoints"><h2>핵심 요약</h2><ul><li><strong>사업자 판매자와 개인 판매자의 신원정보 체계가 구분됩니다.</strong> 개인 간 거래에서는 정보 확인과 분쟁 발생 후 정보 제공을 별도로 검토해야 합니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></li><li><strong>법원의 정보 요청과 구매자의 직접 요청은 요건이 다릅니다.</strong> 민사소송법 제294조에 따른 법원의 조사의 촉탁을 문서제출명령과 혼동하지 않아야 합니다.<sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup><sup><a aria-label="Source 4" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-4">[4]</a></sup></li><li><strong>리뷰를 게시하는 사업자는 네 가지 운영정보를 공개해야 합니다.</strong> 정책을 공개했다는 사실만으로 거짓 후기나 기만적인 운영까지 적법해지는 것은 아닙니다.<sup><a aria-label="Source 5" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup><sup><a aria-label="Source 7" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-7">[7]</a></sup></li><li><strong>동의의결의 신청 취소와 의결 후 취소는 다른 절차입니다.</strong> 국내대리인 지정과 관련 과태료는 2027년 1월 21일부터 별도로 시행됩니다.<sup><a aria-label="Source 8" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup><sup><a aria-label="Source 9" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-9">[9]</a></sup><sup><a aria-label="Source 12" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></li></ul></aside><h2 id="section-1">01. 7월 시행, 리뷰 계도기간, 내년 국내대리인 제도를 구별합니다</h2>
-<p>법률 제21312호로 2026년 1월 20일 공포된 전자상거래법 개정의 주요 규정은 <strong>2026년 7월 21일부터 시행</strong>되었습니다. 후속 시행령인 대통령령 제36507호는 2026년 7월 20일 공포되었으며, 주요 규정이 법률과 같이 7월 21일부터 시행되었습니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup></p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">구분</th><th scope="col">시행·운영 시점</th><th scope="col">재검토 기준일 현재</th></tr></thead><tbody><tr><td>개인 간 거래 중개의 정보 확인·분쟁 협조 의무</td><td>2026년 7월 21일</td><td>시행 중</td></tr><tr><td>사용후기 수집·처리 정보공개 의무</td><td>2026년 7월 21일</td><td>시행 중</td></tr><tr><td>사용후기 정보공개 관련 본격적인 법 적용</td><td>공정위 안내상 2026년 10월 22일부터</td><td>계도기간 운영 안내</td></tr><tr><td>동의의결 도입·임시중지명령 정비</td><td>2026년 7월 21일</td><td>시행 중</td></tr><tr><td>일정한 해외사업자의 국내대리인 지정 및 관련 제재</td><td>2027년 1월 21일</td><td>시행 예정</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>위 일정은 법률·시행령의 부칙과 공정위의 사용후기 정보공개 안내에 따른 것입니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup><sup><a aria-label="Source 6" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-6">[6]</a></sup></p>
-<aside class="ni-callout"><strong>리뷰 정보공개 의무가 10월에 처음 생기는 것은 아닙니다</strong><p>공정위는 2026년 9월 7일 문답서 배포 안내에서 7월 21일부터 3개월간 계도기간을 운영하고, 10월 22일부터 본격적으로 법을 적용할 예정이라고 설명했습니다. 이는 법률 시행일을 변경한 규정이 아니며, 개정법 전체에 대한 일괄적인 집행 유예로 확대해서도 안 됩니다.<sup><a aria-label="Source 6" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-6">[6]</a></sup></p></aside>
-<p>사업자는 현재 시행 중인 의무와 향후 시행될 의무를 나누어 준비하고, 실제 대응 시점에는 계도기간에 관한 최신 안내도 확인할 필요가 있습니다.</p>
-<h2 id="section-2">02. 개인 판매자와 사업자 판매자의 정보 확인 체계가 나뉩니다</h2>
-<p>개정법은 <strong>사업자인 판매자</strong>에 관한 신원정보 확인·제공을 제20조제2항에 두고, <strong>사업자가 아닌 개인 판매자</strong>의 거래에 관한 의무를 제20조의4로 분리하였습니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<p>시행령도 이에 맞추어 종전 제25조제2항을 삭제하고, 개인 판매자의 신원정보 확인 범위를 제25조의3에 새로 규정했습니다. <strong>삭제된 것은 종전의 개인 판매자 관련 규정이지, 사업자 판매자의 신원정보 확인 의무 전체가 아닙니다.</strong><sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup></p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">구분</th><th scope="col">개정 후 주요 근거</th><th scope="col">확인 방향</th></tr></thead><tbody><tr><td>사업자 판매자의 정보 확인·제공</td><td>법 제20조제2항·시행령 제25조제1항</td><td>청약 전 소비자에게 제공할 신원정보 확인</td></tr><tr><td>개인 판매자의 신원정보 확인</td><td>법 제20조의4제1항·시행령 제25조의3</td><td>개인 간 거래에 맞춘 확인 항목과 조건 적용</td></tr><tr><td>개인 간 분쟁 발생 후 정보 제공</td><td>법 제20조의4제2항</td><td>요청 주체와 법정 요건을 별도로 확인</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>이 변화는 조문 번호만 옮긴 것이 아니라, 개인 판매자의 정보 확인 범위와 분쟁 시 제공 경로를 별도로 정비한 것입니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup></p>
-<h3 id="section-2-1">개인 판매자에게 확인할 정보와 조건</h3>
-<p>시행령 제25조의3의 확인 대상은 다음과 같습니다.<sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup></p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">조호</th><th scope="col">정보</th><th scope="col">조건</th></tr></thead><tbody><tr><td>제1호</td><td>전화번호</td><td>확인 대상</td></tr><tr><td>제2호</td><td>전자우편주소</td><td><strong>제5호의 정보를 보유하지 않은 경우에만</strong> 해당</td></tr><tr><td>제3호</td><td>전자서명인증사업자 또는 신용정보회사 등을 통해 확인한 신원정보</td><td>중개업자가 보유한 경우</td></tr><tr><td>제4호</td><td>중개업자가 제공하는 개인 판매자의 신용도 정보</td><td>중개업자가 보유한 경우</td></tr><tr><td>제5호</td><td>정보통신망법 제23조의3제1항에 따라 지정된 본인확인기관을 통해 확인한 신원정보</td><td>중개업자가 보유한 경우</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>따라서 어떤 형태로든 본인확인을 했다는 이유만으로 전자우편주소 확인을 생략할 수 있는 것은 아닙니다. <strong>시행령 제25조의3제5호에 해당하는 정보를 보유하는지</strong>를 확인해야 합니다. 제3호부터 제5호까지의 정보도 보유하지 않은 사업자가 모두 새로 수집해야 한다는 의미는 아닙니다.<sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup></p>
-<p>실무적으로는 가입 단계의 확인 항목, 이미 보유한 정보, 분쟁이 생겼을 때 제공 가능한 정보를 구분하는 것이 좋습니다. <strong>정보를 확인하는 의무가 있다는 사실과 그 정보를 모든 이용자에게 공개할 수 있다는 것은 별개의 문제</strong>입니다.</p>
-<h2 id="section-3">03. 분쟁 시 정보 제공은 요청자와 절차에 따라 달라집니다</h2>
-<p>법 제20조의4제2항은 개인 판매자와 거래 상대방 사이에 분쟁이 발생하고, 다음의 법정 요청이 있는 경우 중개업자가 확인한 신원정보와 거래내역을 제공하여 분쟁 해결에 협조하도록 합니다.<sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">요청 주체</th><th scope="col">법정 요건</th></tr></thead><tbody><tr><td>소비자피해 분쟁조정기구</td><td>법 제33조에 따른 기구의 요청</td></tr><tr><td>법원</td><td>재판상 필요에 따라 <strong>민사소송법 제294조</strong>에 의하여 개인 판매자의 신원정보를 요청하는 경우</td></tr><tr><td>거래 상대방인 소비자</td><td>개인 판매자가 중개업자에게 해당 소비자에 대한 신원정보 제공을 동의한 경우</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>구매자의 직접 요청에는 판매자의 동의 조건이 있지만, 법원과 법정 분쟁조정기구의 요청에 관한 조항에는 같은 동의 조건이 규정되어 있지 않습니다. 세 경로를 동일하게 처리해서는 안 됩니다.<sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<h3 id="section-3-1">법원의 요청은 ‘조사의 촉탁’과 연결됩니다</h3>
-<p>민사소송법 제294조는 <strong>조사의 촉탁</strong>에 관한 조항입니다. 법원이 기관·단체·개인 등에 그 업무와 관련된 필요한 조사나 보관 문서의 등본·사본 송부를 촉탁할 수 있도록 합니다. 실무상 사실조회에 활용되는 근거이며, 제343조 이하의 문서제출 관련 절차와 구별됩니다.<sup><a aria-label="Source 4" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-4">[4]</a></sup></p>
-<p>따라서 전자상거래법상 정보 제공 경로를 “법원의 문서제출명령을 받아야만 한다”고 설명해서는 안 됩니다. 반대로 당사자가 고객센터에 사건번호만 알려주었다는 사정이 곧바로 법원의 법정 요청을 대신하는 것도 아닙니다.</p>
-<p>실무적으로는 <strong>요청한 법원, 사건, 법적 근거, 대상 거래와 요청 정보의 범위</strong>를 확인하여 처리하는 방식이 적절합니다.</p>
-<h3 id="section-3-2">개인 간 거래에 모든 소비자 규정이 그대로 적용되는 것은 아닙니다</h3>
-<p>제20조의4는 개인 판매자의 거래 상대방을 <strong>이 조에 한정하여 소비자로 본다</strong>고 규정합니다. 이 규정만으로 개인 간 중고거래에 전자상거래법상 청약철회 제도 전체가 일괄 적용된다고 단정할 수 없습니다.<sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<h3 id="section-3-3">결제대금예치는 ‘이용할 수 있는 경우’의 안내·권고 의무입니다</h3>
-<p>제20조의4제3항제1호는 법 제13조제2항제10호의 결제대금예치를 <strong>이용할 수 있는 경우</strong> 개인 판매자와 소비자에게 알리고 이용을 권고하도록 합니다. 같은 항 제2호는 개인 판매자와 사업자 판매자가 혼재하는 경우 구분하여 표시하도록 합니다.<sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<p>실제 거래에서 해당 예치제도를 이용할 수 없는 경우까지 이 조항의 안내·권고 의무를 일률적으로 적용하는 것은 적절하지 않습니다. 다만 <strong>플랫폼이 직접 예치서비스를 운영하지 않는다는 사정과 거래에서 예치제도를 이용할 수 없다는 사정은 구별</strong>해야 합니다. 서비스의 제공·연계 구조와 해당 거래에서의 이용 가능성을 확인할 필요가 있습니다.</p>
-<h3 id="section-3-4">플랫폼의 정보 협조 의무와 연대배상책임도 구별합니다</h3>
-<p>전자상거래법 제20조의2는 일정한 경우 통신판매중개자와 판매자의 연대배상책임을 규정합니다.<sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">근거</th><th scope="col">주요 요건</th></tr></thead><tbody><tr><td>제20조의2제1항</td><td>자신이 거래 당사자가 아니라는 고지를 하지 않은 경우, 판매자의 고의·과실로 소비자에게 발생한 재산상 손해</td></tr><tr><td>제20조의2제2항</td><td>제20조제2항에 따른 신원정보를 제공하지 않았거나 제공한 정보가 사실과 달라 소비자에게 발생한 재산상 손해</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p><strong>상당한 주의를 기울인 경우의 예외는 제2항 단서에 규정되어 있습니다.</strong> 이를 모든 유형의 연대책임에 공통되는 면책 규정으로 설명해서는 안 됩니다.<sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<p>또한 개정 후 제20조제2항은 사업자인 판매자의 신원정보 체계입니다. 따라서 <strong>개인 간 거래에서 제20조의4를 위반했다는 사실만으로 제20조의2제2항의 연대책임이 자동 성립한다고 단정하지 않아야 합니다.</strong> 판매자의 지위, 적용 조항, 손해와 인과관계, 그 밖의 계약상·손해배상책임을 나누어 검토해야 합니다.<sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<h2 id="section-4">04. 사용후기를 게시하는 사업자는 운영정보를 공개해야 합니다</h2>
-<p>법 제21조의4제1항은 전자상거래를 하는 사업자 또는 통신판매업자가 사이버몰 등을 통해 거래되는 상품·서비스에 관한 <strong>소비자의 사용후기를 게시하는 경우</strong> 수집·처리 정보를 공개하도록 합니다.<sup><a aria-label="Source 5" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup></p>
-<p>이 규정은 대형 플랫폼에만 적용되는 규정이 아닙니다. 해당 요건을 충족하는 자체 쇼핑몰도 적용 여부를 확인해야 합니다.</p>
-<p>반면 소비자 사용후기를 게시하지 않는 사업자에게 후기 게시 기능을 새로 설치하도록 요구하는 규정은 아닙니다. 다만 적용 기준이 ‘게시’이므로, <strong>별도의 후기 작성란이 없더라도 사업자가 소비자의 사용후기를 게시하고 있다면 적용 여부를 따져보아야 합니다.</strong> 기능의 명칭이나 설치 여부만으로 판단해서는 안 됩니다.<sup><a aria-label="Source 5" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup></p>
-<h3 id="section-4-1">법률의 위임에 따라 네 가지 항목을 공개합니다</h3>
-<p>법 제21조의4제2항은 공개 정보의 내용·범위와 방법·절차 등을 대통령령에 위임하고, 시행령 제27조의3이 다음 사항을 구체화합니다.<sup><a aria-label="Source 5" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup></p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">공개 항목</th><th scope="col">운영정책에서 설명할 내용</th></tr></thead><tbody><tr><td>작성 권한이 있는 사람의 범위</td><td>누가 후기를 작성할 수 있는지</td></tr><tr><td>게시기간</td><td>후기를 어느 기간 동안 게시하는지</td></tr><tr><td>등급평가 기준 및 등급에 따른 효과</td><td>어떤 기준으로 평가하고 그 결과가 어떻게 작용하는지</td></tr><tr><td>삭제 기준 및 삭제 시 이의제기 절차</td><td>어떤 사유로 삭제하고 이의는 어떻게 제기하는지</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>작성 권한의 범위를 공개하는 것과 작성자의 이름·연락처 등 개인 신원을 공개하는 것은 다른 문제입니다.<sup><a aria-label="Source 5" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup></p>
-<h3 id="section-4-2">공개 위치는 리뷰를 확인하는 첫 화면이 기준입니다</h3>
-<p>시행령 제27조의3은 소비자가 사용후기를 확인할 수 있는 <strong>첫 화면에서 정보를 볼 수 있도록</strong> 공개하게 합니다. 공간 제약이 있는 경우에는 그 첫 화면과 <strong>직접 연결되는 화면</strong>에서 공개할 수 있습니다.<sup><a aria-label="Source 5" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup></p>
-<p>따라서 회사 홈페이지 어딘가에 정책 문서가 있다는 사실만으로 충분하다고 보기는 어렵습니다. 실무적으로는 모바일 웹·앱·상품 상세페이지에서 실제 리뷰 화면을 열어 정책에 접근하는 과정을 확인하는 것이 좋습니다.</p>
-<h2 id="section-5">05. 운영정책 공개와 리뷰 처리의 적법성은 별개입니다</h2>
-<p>이번 개정은 리뷰 삭제를 전면 금지하는 규정이 아닙니다. 그러나 <strong>삭제 기준을 공개했다는 이유만으로 어떤 삭제행위든 적법해지는 것도 아닙니다.</strong> 정보공개 의무와 기만적 운영 여부를 별도로 검토해야 합니다.<sup><a aria-label="Source 5" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup><sup><a aria-label="Source 7" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-7">[7]</a></sup></p>
-<h3 id="section-5-1">거짓 후기나 선택적 비공개는 별도의 금지행위가 문제 될 수 있습니다</h3>
-<p>법 제21조제1항제1호는 거짓·과장된 사실이나 기만적 방법을 사용한 소비자 유인·거래, 청약철회나 계약 해지 방해 등을 금지합니다.<sup><a aria-label="Source 7" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-7">[7]</a></sup></p>
-<p>실제 소비자 후기처럼 거짓 내용을 게시하거나, 불리한 정보를 선택적으로 감추어 상품 평가를 오인하게 하는 방식은 이 금지행위에 해당하는지를 검토할 수 있습니다. 다만 모든 삭제·비공개가 곧바로 위법한 것은 아니며, <strong>무엇을 어떤 이유로 처리했고 소비자에게 어떤 인상을 주는지</strong>를 구체적으로 확인해야 합니다.</p>
-<p>대법원 2014. 6. 26. 선고 <strong>2012두1525 판결</strong>은 구법상 기만적 소비자 유인행위와 관련하여, 구매 판단에 영향을 주는 사실을 숨기거나 축소하는 등의 방법으로 소비자를 오인하게 할 우려가 있으면 충분하고 실제 유인 결과까지 요구되지는 않는다고 보았습니다.<sup><a aria-label="Source 7" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-7">[7]</a></sup></p>
-<p>이 판결은 이번에 신설된 리뷰 정보공개 조항을 직접 적용한 사례가 아닙니다. <strong>기존 기만행위 규제와 새 정보공개 의무를 함께 살펴야 한다는 법적 배경</strong>으로 구분하여 참고할 사항입니다.</p>
-<h3 id="section-5-2">이의제기 절차는 실제 처리 과정과 연결합니다</h3>
-<p>공개 정책에는 이의제기 방법이 있지만 실제로는 접수할 수 없거나, 고객센터와 자동 처리 시스템이 서로 다른 기준을 적용한다면 문구만 수정하는 것으로 운영 준비가 끝나지 않습니다.</p>
-<p>실무적으로는 <strong>대상 리뷰, 적용 정책의 버전, 삭제 사유, 이의제기 접수, 재검토 담당과 결과 안내</strong>를 연결하여 확인할 수 있도록 정리하는 것이 좋습니다. 이는 법정 서식을 제시하는 것이 아니라 내부 운영을 점검하기 위한 방법입니다.</p>
-<p>제21조의4와 시행령 제27조의3에 일률적인 ‘24시간 또는 48시간 처리기한’이 규정되어 있는 것은 아닙니다. 다만 해당 사업자에게 적용되는 다른 분쟁처리 규정이나 약정상 기한은 별도로 확인해야 합니다.<sup><a aria-label="Source 5" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup></p>
-<h2 id="section-6">06. 동의의결은 신청, 신청 취소, 의결 후 이행을 나누어 관리합니다</h2>
-<p>법 제32조의2는 공정위의 조사·심의를 받는 사업자가 거래질서 개선과 소비자 피해구제 등을 위한 동의의결을 신청할 수 있도록 합니다. 신청 시에는 사실관계, 시정방안, 피해구제·예방 방안을 서면으로 제시해야 합니다.<sup><a aria-label="Source 8" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup></p>
-<p>공정위는 제시된 방안이 법 위반으로 판단될 경우 예상되는 제재와 균형을 이루고, 거래질서 회복이나 소비자·다른 사업자의 보호에 적절한지 등을 판단하여 동의의결을 할 수 있습니다. 신청만으로 자동 승인되는 것은 아닙니다.<sup><a aria-label="Source 8" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup></p>
-<h3 id="section-6-1">의결 전에 신청을 취소하면 심의 절차가 진행됩니다</h3>
-<p>제32조의2제1항 단서는 동의의결 전에 신청인이 신청을 취소하면, 공정위가 동의의결을 하지 않고 <strong>이 법에 따른 심의 절차를 진행하도록</strong> 규정합니다.</p>
-<p>따라서 신청을 취소했다는 이유로 조사 대상 행위에 관한 사건 자체가 끝난다고 생각해서는 안 됩니다.<sup><a aria-label="Source 8" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup></p>
-<h3 id="section-6-2">동의의결은 법 위반을 인정한 결정과 다릅니다</h3>
-<p>제32조의2제4항에 따라 동의의결은 해당 행위가 법 위반임을 인정한 것을 의미하지 않습니다. 동의의결을 받았다는 사실만으로 법 위반이 확정되었다고 설명해서는 안 됩니다.<sup><a aria-label="Source 8" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup></p>
-<p>반대로 모든 민사상 분쟁이나 책임이 자동으로 해소되는 것으로 보아서도 안 됩니다. 실제 시정·피해구제 방안과 개별 청구의 관계는 따로 검토해야 합니다.</p>
-<h3 id="section-6-3">신청 취소와 이미 이루어진 동의의결의 취소는 다릅니다</h3>
-<p>제32조의2제5항은 동의의결의 절차와 취소에 공정거래법 제90조·제91조를 준용합니다.<sup><a aria-label="Source 8" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup><sup><a aria-label="Source 9" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-9">[9]</a></sup></p>
-<p>준용되는 제91조는 사실관계의 현저한 변경으로 시정방안이 부적절해진 경우, 불완전·부정확한 정보나 부정한 방법으로 의결을 받은 경우, 정당한 이유 없이 이행하지 않은 경우 등에 의결을 취소할 수 있도록 합니다. 취소 사유에 따라 중단된 심의 절차를 다시 진행하는 문제도 발생할 수 있습니다.<sup><a aria-label="Source 9" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-9">[9]</a></sup></p>
-<h3 id="section-6-4">이행강제금과 이행관리까지 준비해야 합니다</h3>
-<p>전자상거래법 제32조의3은 정당한 이유 없이 이행기한을 넘긴 경우 <strong>1일당 200만원 이하의 이행강제금</strong>을 부과할 수 있도록 합니다. 기한이 지난 날부터 동의의결이 이행되거나 취소되기 전까지가 대상이며, 매번 일률적으로 하루 200만원이 부과된다는 뜻은 아닙니다.<sup><a aria-label="Source 8" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup></p>
-<p>시행령 제34조의2는 이행계획의 이행 여부 점검과 관련 자료 제출 요청 업무를 한국소비자원에 위탁합니다. 사업자는 신청 단계부터 환급·시정 대상, 담당자, 일정과 이행 증빙을 구체화하는 것이 좋습니다.<sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup><sup><a aria-label="Source 8" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup></p>
-<h2 id="section-7">07. 임시중지명령과 과태료는 각각의 요건을 확인합니다</h2>
-<h3 id="section-7-1">모든 전자상거래법 위반이 임시중지명령의 대상은 아닙니다</h3>
-<p>개정 제32조의4는 문제 되는 행위의 중지 또는 전자상거래·통신판매의 전부나 일부의 일시 중지를 명할 수 있도록 합니다. 다음 요건을 모두 충족해야 합니다.<sup><a aria-label="Source 10" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-10">[10]</a></sup></p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">요건</th><th scope="col">확인할 내용</th></tr></thead><tbody><tr><td>금지행위의 명백성</td><td>법 제21조제1항제1호에 해당하는 행위임이 명백하다고 판단되는지</td></tr><tr><td>긴급한 예방 필요성</td><td>다수 소비자에게 회복하기 어려운 손해가 확산될 우려가 있어 긴급히 예방할 필요가 있는지</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>제21조제1항제1호는 거짓·과장 또는 기만적 방법에 의한 소비자 유인·거래뿐 아니라 청약철회·계약 해지 방해도 포함합니다. <strong>단순 민원 접수나 다른 조항의 위반만으로 위 요건이 모두 충족되는 것은 아닙니다.</strong><sup><a aria-label="Source 7" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-7">[7]</a></sup><sup><a aria-label="Source 10" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-10">[10]</a></sup></p>
-<p>공정위는 임시중지를 위해 호스팅서비스 제공자나 통신판매중개자 등에게 필요한 조치를 요청할 수 있으며, 요청받은 사업자는 정당한 사유가 없으면 따라야 합니다. 명령과 협조 요청의 대상·범위를 확인할 연락체계가 필요합니다.<sup><a aria-label="Source 10" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-10">[10]</a></sup></p>
-<h3 id="section-7-2">과태료 상한과 실제 부과액은 다릅니다</h3>
-<p>기준일 현재 시행 중인 주요 과태료 근거와 상한은 다음과 같습니다.<sup><a aria-label="Source 11" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-11">[11]</a></sup></p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">위반 유형</th><th scope="col">근거</th><th scope="col">법정 상한</th></tr></thead><tbody><tr><td>개인 판매자의 신원정보 미확인</td><td>제45조제4항제6호의2</td><td>1천만원 이하</td></tr><tr><td>법정 요건에 따른 신원정보·거래내역 미제공</td><td>제45조제4항제6호의3</td><td>1천만원 이하</td></tr><tr><td>결제대금예치 안내·권고 또는 판매자 구분 표시 의무 위반</td><td>제45조제4항제6호의4</td><td>1천만원 이하</td></tr><tr><td>사용후기 수집·처리 정보 미공개</td><td><strong>제45조제4항제8호</strong></td><td><strong>1천만원 이하</strong></td></tr><tr><td>제18조제2항에 따른 대금 환급 의무 위반</td><td><strong>제45조제3항제1호의2</strong></td><td><strong>2천만원 이하</strong></td></tr><tr><td>임시중지명령 위반</td><td><strong>제45조제1항</strong></td><td><strong>1억원 이하</strong></td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>위 조항 번호와 금액은 법률 본문에 규정되어 있습니다. 다만 실제 부과액은 시행령의 부과기준 등을 적용하여 판단해야 합니다.<sup><a aria-label="Source 11" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-11">[11]</a></sup></p>
-<p>특히 대금 환급 항목은 환불을 요구받으면 언제나 환급해야 한다는 규정이 아닙니다. <strong>제18조제2항에 따른 환급의무가 발생했는지</strong>를 먼저 판단해야 합니다.</p>
-<p>또한 과태료, 동의의결 불이행에 대한 이행강제금, 소비자의 대금 반환·손해배상 청구는 별개의 제도입니다. 행정제재가 이루어진다는 사실만으로 개별 소비자에게 피해금이 자동 지급되는 것은 아닙니다.</p>
-<h2 id="section-8">08. 해외사업자의 국내대리인 지정과 제재는 2027년부터 시행됩니다</h2>
-<p>법 제20조의5와 시행령 제25조의4에 따른 국내대리인 지정제도는 <strong>2027년 1월 21일 시행 예정</strong>입니다. 관련 과태료 규정도 같은 날부터 시행됩니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup><sup><a aria-label="Source 12" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<h3 id="section-8-1">국내 주소·영업소가 없다는 전제를 먼저 확인합니다</h3>
-<p>대상은 국내에 주소나 영업소가 없는 통신판매업자 또는 통신판매중개자 중 다음 기준의 어느 하나에 해당하는 사업자입니다.<sup><a aria-label="Source 12" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">기준</th><th scope="col">주요 내용</th></tr></thead><tbody><tr><td>전체 매출액</td><td>전년도 전체 매출액 1조원 이상. 법인은 직전 사업연도 기준</td></tr><tr><td>국내 소비자 규모</td><td>전년도 말 기준 직전 3개월간 운영 사이버몰에 접속한 국내 소비자가 <strong>월평균 100만명 이상</strong></td></tr><tr><td>특정 명령을 받은 경우</td><td>법 위반으로 현저한 소비자 피해가 발생했거나 발생할 우려가 있는 경우로서, 법정 보고 또는 자료·물건 제출 명령을 받은 경우</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>국내 소비자 수 기준은 <strong>월평균</strong>입니다. 다른 법률의 일평균 이용자 수 기준과 혼동하지 않아야 합니다.<sup><a aria-label="Source 12" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<h3 id="section-8-2">판매업자와 중개자의 국내대리인 업무가 다릅니다</h3>
-<p>법 제20조의5제1항은 대리할 사항을 다음과 같이 구분합니다.<sup><a aria-label="Source 12" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">해외사업자의 지위</th><th scope="col">국내대리인이 대리하는 주요 사항</th></tr></thead><tbody><tr><td>통신판매업자</td><td>제13조제5항에 따른 거래조건 중 <strong>제13조제2항제8호에 관한 거래조건의 이행</strong></td></tr><tr><td>통신판매중개자</td><td>제20조제3항에 따른 소비자 불만·분쟁 해결에 필요한 조치</td></tr><tr><td>공통 사항</td><td>제39조제2항에 따라 준용되는 공정거래법 제81조제1항제3호의 보고·자료·물건 제출 관련 처분 이행</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>제13조제2항제8호는 소비자피해보상의 처리, 상품·서비스에 대한 불만, 소비자와 사업자 사이의 분쟁 처리에 관한 사항입니다. <strong>해당 조항의 범위를 넘어 모든 거래조건이나 판매자의 모든 채무를 대리인이 대신 부담한다고 설명해서는 안 됩니다.</strong><sup><a aria-label="Source 12" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<p>국내대리인은 국내 주소 또는 영업소가 있는 자여야 합니다. 해외사업자가 설립했거나 지배적 영향력을 행사하는 국내 법인이 있다면 그 법인 중에서 지정해야 하며, 해외사업자와 유효한 연락수단도 확보해야 합니다.<sup><a aria-label="Source 12" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<h3 id="section-8-3">지정 후 제출·공개와 위반 시 제재도 함께 확인합니다</h3>
-<p>시행령 제25조의4제3항은 지정·변경 후 지체 없이 국내대리인의 법정 정보를 공정위에 서면으로 제출하고, 운영하는 사이버몰 등의 첫 화면에 공개하도록 합니다.<sup><a aria-label="Source 12" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<p>2027년 1월 21일부터 시행되는 관련 과태료는 다음과 같습니다.<sup><a aria-label="Source 11" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-11">[11]</a></sup><sup><a aria-label="Source 12" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">위반 유형</th><th scope="col">근거</th><th scope="col">법정 상한</th></tr></thead><tbody><tr><td>국내대리인 미지정</td><td>제45조제3항제1호의3</td><td>2천만원 이하</td></tr><tr><td>법정 요건을 위반한 국내대리인 지정</td><td>같은 항 제1호의4</td><td>2천만원 이하</td></tr><tr><td>국내대리인 정보 미제출 또는 미공개</td><td>같은 항 제1호의5</td><td>2천만원 이하</td></tr><tr><td>지정 대상 여부 확인을 위한 자료 미제출 또는 거짓 자료 제출</td><td>같은 항 제1호의6</td><td>2천만원 이하</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>이 규정들은 기준일 현재 시행 예정입니다. 이미 시행 중인 리뷰 정보공개 위반 등의 과태료와 적용 시점을 구별해야 합니다.<sup><a aria-label="Source 11" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-11">[11]</a></sup><sup><a aria-label="Source 12" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<h2 id="section-9">09. LAW NOAH Analysis — 거래와 정보 처리의 흐름을 먼저 정리합니다</h2>
-<p>다음은 법령이 모든 사업자에게 같은 양식을 요구한다는 의미가 아니라, 개정사항을 실제 서비스에 반영하기 위한 실무적 제안입니다.</p>
-<h3 id="section-9-1">1) ‘플랫폼’이라는 이름보다 거래별 역할을 구분합니다</h3>
-<p>같은 서비스에서도 직접 판매, 사업자 판매자의 거래 중개, 개인 간 거래 중개가 함께 이루어질 수 있습니다.</p>
-<p>상품·거래 유형별로 <strong>판매자, 중개자, 리뷰 운영자, 결제·환급 담당자, 분쟁 요청을 받는 사람</strong>을 정리하는 것이 좋습니다. 그다음 각 역할에 신원정보 확인, 공개, 분쟁 처리와 책임 규정을 연결할 수 있습니다.</p>
-<p>특히 ‘개인 판매자’라는 화면 표시만으로 검토를 끝내지 말고, 실제 판매자의 지위와 적용하는 절차가 일치하는지 살펴야 합니다.</p>
-<h3 id="section-9-2">2) 개인정보를 더 모으기보다 요청별 처리 절차를 구분합니다</h3>
-<p>분쟁 대응은 정보를 많이 보유하는 것만으로 완성되지 않습니다. 구매자의 직접 요청, 법정 분쟁조정기구의 요청, 법원의 조사의 촉탁을 나누어 처리할 수 있어야 합니다.</p>
-<p>실무적으로는 다음 흐름을 정리할 수 있습니다.</p>
-<p><strong>요청 접수 → 요청자와 법적 근거 확인 → 대상 거래 특정 → 제공 범위 확인 → 필요한 동의 확인 → 처리 결과와 근거 기록</strong></p>
-<p>법원의 요청과 당사자의 요청을 같은 동의 절차로 묶거나, 반대로 분쟁이 있다는 이유만으로 모든 정보를 제공하지 않도록 하는 것이 핵심입니다. 기록의 보관기간과 접근권한도 정보의 목적에 맞추어 별도로 정해야 합니다.</p>
-<h3 id="section-9-3">3) 공개 정책과 실제 처리결정을 연결합니다</h3>
-<p>리뷰 정책은 문구 작성만으로 끝낼 일이 아닙니다. 화면 구현, 고객센터 안내, 자동 등급평가·삭제 기능이 같은 기준을 적용하는지 확인해야 합니다.</p>
-<p>개별 처리결정에 관하여 <strong>적용 정책의 버전, 사유, 처리 시점, 이의제기와 재검토 결과</strong>를 확인할 수 있도록 관리하는 방안을 검토할 수 있습니다.</p>
-<p>소비자도 거래나 리뷰 분쟁이 생기면 당시 화면, 주문·결제내역, 문의·답변, 공개 정책을 함께 정리해 두는 편이 좋습니다. 무엇을 요청했고 어떤 이유로 거절되었는지를 구체화하는 데 도움이 됩니다.</p>
-<h2 id="section-10">10. 전자상거래 운영 점검 체크리스트</h2>
-<p>다음은 내부 검토용 예시이며, 모든 항목이 모든 사업자에게 동일하게 적용되는 것은 아닙니다.</p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">점검 영역</th><th scope="col">주요 확인사항</th></tr></thead><tbody><tr><td>시행일</td><td>7월 시행, 리뷰 계도기간, 2027년 국내대리인 시행을 구분했는지</td></tr><tr><td>거래 유형</td><td>직접 판매·사업자 중개·개인 간 거래 중개를 구별했는지</td></tr><tr><td>정보 확인 체계</td><td>종전 시행령 제25조제2항 삭제와 제25조의3 신설을 반영했는지</td></tr><tr><td>개인 판매자 정보</td><td>전자우편주소 조건과 제3호부터 제5호까지의 보유 조건을 확인했는지</td></tr><tr><td>정보 제공 요청</td><td>구매자·법정 분쟁조정기구·법원의 요청을 구분하는지</td></tr><tr><td>법원의 요청</td><td>민사소송법 제294조의 조사의 촉탁과 문서제출명령을 구별하는지</td></tr><tr><td>결제대금예치</td><td>실제 이용 가능성과 안내·권고 여부를 확인했는지</td></tr><tr><td>책임 구조</td><td>정보 협조 의무와 연대배상책임의 적용 요건을 따로 검토했는지</td></tr><tr><td>리뷰 공개</td><td>작성 권한·게시기간·등급평가와 효과·삭제 및 이의제기 절차를 공개하는지</td></tr><tr><td>공개 위치</td><td>리뷰 첫 화면 또는 요건에 맞는 직접 연결 화면에서 확인 가능한지</td></tr><tr><td>리뷰 운영</td><td>공개 정책과 실제 게시·평가·삭제 기준이 일치하는지</td></tr><tr><td>동의의결</td><td>신청 취소, 의결 후 취소, 이행관리와 증빙을 구분했는지</td></tr><tr><td>임시중지명령</td><td>대상 금지행위와 긴급성 요건, 요청받은 조치의 범위를 확인했는지</td></tr><tr><td>과태료</td><td>법정 상한·실제 부과기준·시행 시점을 구분했는지</td></tr><tr><td>해외사업자</td><td>국내대리인 대상 기준과 법정 대리 업무, 제출·공개 절차를 준비하는지</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>이번 개정에 대한 대응은 개인정보를 무조건 더 수집하거나 리뷰 삭제를 모두 중단하는 데 있지 않습니다.</p>
-<p><strong>거래 상대방의 지위, 정보 제공의 법적 경로, 리뷰 운영 기준, 분쟁 발생 후의 책임과 조치를 구분하고, 그 기준이 실제 화면과 업무 처리에 일치하도록 만드는 것</strong>이 중요합니다.</p><section class="ni-sources" id="sources"><h2>근거자료</h2><ol><li id="source-1"><strong>국가법령정보센터 — 전자상거래법 일부개정법률 제21312호 및 부칙</strong><p>주요 규정의 2026년 7월 21일 시행, 국내대리인·관련 과태료의 2027년 1월 21일 시행 등.</p><div><a href="https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=009318&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">개정문·부칙 ↗</a></div></li><li id="source-2"><strong>국가법령정보센터 — 전자상거래법 시행령 일부개정령 제36507호 및 부칙</strong><p>제25조제2항 삭제, 개인 판매자의 확인 정보, 리뷰 정보공개, 국내대리인과 이행관리의 후속 규정.</p><div><a href="https://law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=009338&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">시행령 개정문·부칙 ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=03&amp;joNo=0025&amp;lsiSeq=288143&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">제25조의3 ↗</a></div></li><li id="source-3"><strong>국가법령정보센터 — 전자상거래법 제20조·제20조의2·제20조의4</strong><p>사업자·개인 판매자에 관한 의무의 구분, 정보 제공 경로와 연대책임의 연결 구조.</p><div><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0020&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">제20조 ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=02&amp;joNo=0020&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">제20조의2 ↗</a> · <a href="https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=009318&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">제20조의4·개정문 ↗</a></div></li><li id="source-4"><strong>국가법령정보센터 — 민사소송법 제294조·제343조</strong><p>조사의 촉탁과 문서제출 관련 절차의 구별.</p><div><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0294&amp;lsiSeq=252393&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">제294조 — 조사의 촉탁 ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0343&amp;lsiSeq=252393&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">제343조 — 문서제출 관련 절차 ↗</a></div></li><li id="source-5"><strong>국가법령정보센터 — 전자상거래법 제21조의4 및 시행령 제27조의3</strong><p>사용후기를 게시하는 경우의 정보공개 의무, 위임 구조, 공개 항목과 위치.</p><div><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=04&amp;joNo=0021&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">법 제21조의4 ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=03&amp;joNo=0027&amp;lsiSeq=288143&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">시행령 제27조의3 ↗</a></div></li><li id="source-6"><strong>공정거래위원회 — 「사이버몰 소비자 사용후기(리뷰) 운영정책, 이렇게 공개해주세요」, 2026년 9월 7일</strong><p>KDI 경제교육·정보센터 수록 공정위 자료. 문답서 배포와 계도기간·법 적용 일정 안내.</p><div><a href="https://eiec.kdi.re.kr/policy/materialView.do?depth1=K0000&amp;depth2=K0400&amp;device=&amp;num=286434&amp;pg=&amp;pp=&amp;search_txt=&amp;topic=&amp;type=J" rel="noopener noreferrer" target="_blank">공정위 자료 — KDI 수록본 ↗</a></div></li><li id="source-7"><strong>국가법령정보센터 — 전자상거래법 제21조제1항제1호 및 대법원 2014. 6. 26. 선고 2012두1525 판결</strong><p>기만적 소비자 유인행위의 금지와 판단에 관한 법리.</p><div><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0021&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">제21조 ↗</a> · <a href="https://www.law.go.kr/LSW/precInfoP.do?evtNo=2012%EB%91%901525" rel="noopener noreferrer" target="_blank">2012두1525 판결 ↗</a></div></li><li id="source-8"><strong>국가법령정보센터 — 전자상거래법 제32조의2·제32조의3 및 시행령 제34조의2</strong><p>동의의결 신청·신청 취소·법 위반 인정과의 구별, 이행강제금과 이행관리 위탁.</p><div><a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1031806429" rel="noopener noreferrer" target="_blank">제32조의2 ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=03&amp;joNo=0032&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">제32조의3 ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=02&amp;joNo=0034&amp;lsiSeq=288143&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">시행령 제34조의2 ↗</a></div></li><li id="source-9"><strong>국가법령정보센터 — 공정거래법 제90조·제91조</strong><p>전자상거래법 제32조의2제5항에 따라 준용되는 동의의결 절차와 취소.</p><div><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0090&amp;lsiSeq=285951&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">제90조 ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0091&amp;lsiSeq=285951&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">제91조 ↗</a></div></li><li id="source-10"><strong>국가법령정보센터 — 전자상거래법 제32조의4 및 개정문</strong><p>임시중지명령의 대상·요건과 관련 사업자에 대한 조치 요청.</p><div><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=04&amp;joNo=0032&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">제32조의4 ↗</a> · <a href="https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=009318&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">개정문 ↗</a></div></li><li id="source-11"><strong>국가법령정보센터 — 전자상거래법 제45조 및 법률 제21312호 부칙</strong><p>현재 시행 중인 과태료와 국내대리인 관련 시행 예정 과태료의 구분.</p><div><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0045&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">제45조 ↗</a> · <a href="https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=009318&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">시행일·부칙 ↗</a></div></li><li id="source-12"><strong>국가법령정보센터 — 전자상거래법 제20조의5·제13조제2항제8호·제5항 및 시행령 제25조의4</strong><p>국내대리인 지정 대상, 사업자 유형별 대리 업무, 지정·정보 제출·공개 의무.</p><div><a href="https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=009318&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">제20조의5·개정문 ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0013&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">제13조 ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=04&amp;joNo=0025&amp;lsiSeq=288143&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">시행령 제25조의4 ↗</a></div></li></ol></section><div class="ni-editor-note"><p>이 글은 승인된 2026년 9월 23일 한국어 재검토본을 바탕으로 작성되었습니다. 이후 개정 또는 실무 변경 여부를 별도로 확인해야 합니다.</p><p>이 콘텐츠는 일반적인 법률정보이며 개별 사건에 대한 법률자문이 아닙니다. 적용 법령과 구체적인 사실관계에 따라 판단이 달라질 수 있습니다.</p></div><div class="ni-article-bottom"><a href="https://lawnoah.com/note">← 인사이트 목록으로</a><a href="https://lawnoah.com/contact">법률상담 문의 →</a></div>]]></description>
-<content:encoded><![CDATA[<p><img src="https://lawnoah.com/assets/hero-profile.jpg" alt="2026년 전자상거래법 개정 — 중고거래 정보 제공, 리뷰 운영정책과 플랫폼의 책임"/></p><aside class="ni-keypoints"><h2>핵심 요약</h2><ul><li><strong>사업자 판매자와 개인 판매자의 신원정보 체계가 구분됩니다.</strong> 개인 간 거래에서는 정보 확인과 분쟁 발생 후 정보 제공을 별도로 검토해야 합니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></li><li><strong>법원의 정보 요청과 구매자의 직접 요청은 요건이 다릅니다.</strong> 민사소송법 제294조에 따른 법원의 조사의 촉탁을 문서제출명령과 혼동하지 않아야 합니다.<sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup><sup><a aria-label="Source 4" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-4">[4]</a></sup></li><li><strong>리뷰를 게시하는 사업자는 네 가지 운영정보를 공개해야 합니다.</strong> 정책을 공개했다는 사실만으로 거짓 후기나 기만적인 운영까지 적법해지는 것은 아닙니다.<sup><a aria-label="Source 5" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup><sup><a aria-label="Source 7" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-7">[7]</a></sup></li><li><strong>동의의결의 신청 취소와 의결 후 취소는 다른 절차입니다.</strong> 국내대리인 지정과 관련 과태료는 2027년 1월 21일부터 별도로 시행됩니다.<sup><a aria-label="Source 8" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup><sup><a aria-label="Source 9" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-9">[9]</a></sup><sup><a aria-label="Source 12" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></li></ul></aside><h2 id="section-1">01. 7월 시행, 리뷰 계도기간, 내년 국내대리인 제도를 구별합니다</h2>
-<p>법률 제21312호로 2026년 1월 20일 공포된 전자상거래법 개정의 주요 규정은 <strong>2026년 7월 21일부터 시행</strong>되었습니다. 후속 시행령인 대통령령 제36507호는 2026년 7월 20일 공포되었으며, 주요 규정이 법률과 같이 7월 21일부터 시행되었습니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup></p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">구분</th><th scope="col">시행·운영 시점</th><th scope="col">재검토 기준일 현재</th></tr></thead><tbody><tr><td>개인 간 거래 중개의 정보 확인·분쟁 협조 의무</td><td>2026년 7월 21일</td><td>시행 중</td></tr><tr><td>사용후기 수집·처리 정보공개 의무</td><td>2026년 7월 21일</td><td>시행 중</td></tr><tr><td>사용후기 정보공개 관련 본격적인 법 적용</td><td>공정위 안내상 2026년 10월 22일부터</td><td>계도기간 운영 안내</td></tr><tr><td>동의의결 도입·임시중지명령 정비</td><td>2026년 7월 21일</td><td>시행 중</td></tr><tr><td>일정한 해외사업자의 국내대리인 지정 및 관련 제재</td><td>2027년 1월 21일</td><td>시행 예정</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>위 일정은 법률·시행령의 부칙과 공정위의 사용후기 정보공개 안내에 따른 것입니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup><sup><a aria-label="Source 6" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-6">[6]</a></sup></p>
-<aside class="ni-callout"><strong>리뷰 정보공개 의무가 10월에 처음 생기는 것은 아닙니다</strong><p>공정위는 2026년 9월 7일 문답서 배포 안내에서 7월 21일부터 3개월간 계도기간을 운영하고, 10월 22일부터 본격적으로 법을 적용할 예정이라고 설명했습니다. 이는 법률 시행일을 변경한 규정이 아니며, 개정법 전체에 대한 일괄적인 집행 유예로 확대해서도 안 됩니다.<sup><a aria-label="Source 6" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-6">[6]</a></sup></p></aside>
-<p>사업자는 현재 시행 중인 의무와 향후 시행될 의무를 나누어 준비하고, 실제 대응 시점에는 계도기간에 관한 최신 안내도 확인할 필요가 있습니다.</p>
-<h2 id="section-2">02. 개인 판매자와 사업자 판매자의 정보 확인 체계가 나뉩니다</h2>
-<p>개정법은 <strong>사업자인 판매자</strong>에 관한 신원정보 확인·제공을 제20조제2항에 두고, <strong>사업자가 아닌 개인 판매자</strong>의 거래에 관한 의무를 제20조의4로 분리하였습니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<p>시행령도 이에 맞추어 종전 제25조제2항을 삭제하고, 개인 판매자의 신원정보 확인 범위를 제25조의3에 새로 규정했습니다. <strong>삭제된 것은 종전의 개인 판매자 관련 규정이지, 사업자 판매자의 신원정보 확인 의무 전체가 아닙니다.</strong><sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup></p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">구분</th><th scope="col">개정 후 주요 근거</th><th scope="col">확인 방향</th></tr></thead><tbody><tr><td>사업자 판매자의 정보 확인·제공</td><td>법 제20조제2항·시행령 제25조제1항</td><td>청약 전 소비자에게 제공할 신원정보 확인</td></tr><tr><td>개인 판매자의 신원정보 확인</td><td>법 제20조의4제1항·시행령 제25조의3</td><td>개인 간 거래에 맞춘 확인 항목과 조건 적용</td></tr><tr><td>개인 간 분쟁 발생 후 정보 제공</td><td>법 제20조의4제2항</td><td>요청 주체와 법정 요건을 별도로 확인</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>이 변화는 조문 번호만 옮긴 것이 아니라, 개인 판매자의 정보 확인 범위와 분쟁 시 제공 경로를 별도로 정비한 것입니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup></p>
-<h3 id="section-2-1">개인 판매자에게 확인할 정보와 조건</h3>
-<p>시행령 제25조의3의 확인 대상은 다음과 같습니다.<sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup></p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">조호</th><th scope="col">정보</th><th scope="col">조건</th></tr></thead><tbody><tr><td>제1호</td><td>전화번호</td><td>확인 대상</td></tr><tr><td>제2호</td><td>전자우편주소</td><td><strong>제5호의 정보를 보유하지 않은 경우에만</strong> 해당</td></tr><tr><td>제3호</td><td>전자서명인증사업자 또는 신용정보회사 등을 통해 확인한 신원정보</td><td>중개업자가 보유한 경우</td></tr><tr><td>제4호</td><td>중개업자가 제공하는 개인 판매자의 신용도 정보</td><td>중개업자가 보유한 경우</td></tr><tr><td>제5호</td><td>정보통신망법 제23조의3제1항에 따라 지정된 본인확인기관을 통해 확인한 신원정보</td><td>중개업자가 보유한 경우</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>따라서 어떤 형태로든 본인확인을 했다는 이유만으로 전자우편주소 확인을 생략할 수 있는 것은 아닙니다. <strong>시행령 제25조의3제5호에 해당하는 정보를 보유하는지</strong>를 확인해야 합니다. 제3호부터 제5호까지의 정보도 보유하지 않은 사업자가 모두 새로 수집해야 한다는 의미는 아닙니다.<sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup></p>
-<p>실무적으로는 가입 단계의 확인 항목, 이미 보유한 정보, 분쟁이 생겼을 때 제공 가능한 정보를 구분하는 것이 좋습니다. <strong>정보를 확인하는 의무가 있다는 사실과 그 정보를 모든 이용자에게 공개할 수 있다는 것은 별개의 문제</strong>입니다.</p>
-<h2 id="section-3">03. 분쟁 시 정보 제공은 요청자와 절차에 따라 달라집니다</h2>
-<p>법 제20조의4제2항은 개인 판매자와 거래 상대방 사이에 분쟁이 발생하고, 다음의 법정 요청이 있는 경우 중개업자가 확인한 신원정보와 거래내역을 제공하여 분쟁 해결에 협조하도록 합니다.<sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">요청 주체</th><th scope="col">법정 요건</th></tr></thead><tbody><tr><td>소비자피해 분쟁조정기구</td><td>법 제33조에 따른 기구의 요청</td></tr><tr><td>법원</td><td>재판상 필요에 따라 <strong>민사소송법 제294조</strong>에 의하여 개인 판매자의 신원정보를 요청하는 경우</td></tr><tr><td>거래 상대방인 소비자</td><td>개인 판매자가 중개업자에게 해당 소비자에 대한 신원정보 제공을 동의한 경우</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>구매자의 직접 요청에는 판매자의 동의 조건이 있지만, 법원과 법정 분쟁조정기구의 요청에 관한 조항에는 같은 동의 조건이 규정되어 있지 않습니다. 세 경로를 동일하게 처리해서는 안 됩니다.<sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<h3 id="section-3-1">법원의 요청은 ‘조사의 촉탁’과 연결됩니다</h3>
-<p>민사소송법 제294조는 <strong>조사의 촉탁</strong>에 관한 조항입니다. 법원이 기관·단체·개인 등에 그 업무와 관련된 필요한 조사나 보관 문서의 등본·사본 송부를 촉탁할 수 있도록 합니다. 실무상 사실조회에 활용되는 근거이며, 제343조 이하의 문서제출 관련 절차와 구별됩니다.<sup><a aria-label="Source 4" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-4">[4]</a></sup></p>
-<p>따라서 전자상거래법상 정보 제공 경로를 “법원의 문서제출명령을 받아야만 한다”고 설명해서는 안 됩니다. 반대로 당사자가 고객센터에 사건번호만 알려주었다는 사정이 곧바로 법원의 법정 요청을 대신하는 것도 아닙니다.</p>
-<p>실무적으로는 <strong>요청한 법원, 사건, 법적 근거, 대상 거래와 요청 정보의 범위</strong>를 확인하여 처리하는 방식이 적절합니다.</p>
-<h3 id="section-3-2">개인 간 거래에 모든 소비자 규정이 그대로 적용되는 것은 아닙니다</h3>
-<p>제20조의4는 개인 판매자의 거래 상대방을 <strong>이 조에 한정하여 소비자로 본다</strong>고 규정합니다. 이 규정만으로 개인 간 중고거래에 전자상거래법상 청약철회 제도 전체가 일괄 적용된다고 단정할 수 없습니다.<sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<h3 id="section-3-3">결제대금예치는 ‘이용할 수 있는 경우’의 안내·권고 의무입니다</h3>
-<p>제20조의4제3항제1호는 법 제13조제2항제10호의 결제대금예치를 <strong>이용할 수 있는 경우</strong> 개인 판매자와 소비자에게 알리고 이용을 권고하도록 합니다. 같은 항 제2호는 개인 판매자와 사업자 판매자가 혼재하는 경우 구분하여 표시하도록 합니다.<sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<p>실제 거래에서 해당 예치제도를 이용할 수 없는 경우까지 이 조항의 안내·권고 의무를 일률적으로 적용하는 것은 적절하지 않습니다. 다만 <strong>플랫폼이 직접 예치서비스를 운영하지 않는다는 사정과 거래에서 예치제도를 이용할 수 없다는 사정은 구별</strong>해야 합니다. 서비스의 제공·연계 구조와 해당 거래에서의 이용 가능성을 확인할 필요가 있습니다.</p>
-<h3 id="section-3-4">플랫폼의 정보 협조 의무와 연대배상책임도 구별합니다</h3>
-<p>전자상거래법 제20조의2는 일정한 경우 통신판매중개자와 판매자의 연대배상책임을 규정합니다.<sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">근거</th><th scope="col">주요 요건</th></tr></thead><tbody><tr><td>제20조의2제1항</td><td>자신이 거래 당사자가 아니라는 고지를 하지 않은 경우, 판매자의 고의·과실로 소비자에게 발생한 재산상 손해</td></tr><tr><td>제20조의2제2항</td><td>제20조제2항에 따른 신원정보를 제공하지 않았거나 제공한 정보가 사실과 달라 소비자에게 발생한 재산상 손해</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p><strong>상당한 주의를 기울인 경우의 예외는 제2항 단서에 규정되어 있습니다.</strong> 이를 모든 유형의 연대책임에 공통되는 면책 규정으로 설명해서는 안 됩니다.<sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<p>또한 개정 후 제20조제2항은 사업자인 판매자의 신원정보 체계입니다. 따라서 <strong>개인 간 거래에서 제20조의4를 위반했다는 사실만으로 제20조의2제2항의 연대책임이 자동 성립한다고 단정하지 않아야 합니다.</strong> 판매자의 지위, 적용 조항, 손해와 인과관계, 그 밖의 계약상·손해배상책임을 나누어 검토해야 합니다.<sup><a aria-label="Source 3" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<h2 id="section-4">04. 사용후기를 게시하는 사업자는 운영정보를 공개해야 합니다</h2>
-<p>법 제21조의4제1항은 전자상거래를 하는 사업자 또는 통신판매업자가 사이버몰 등을 통해 거래되는 상품·서비스에 관한 <strong>소비자의 사용후기를 게시하는 경우</strong> 수집·처리 정보를 공개하도록 합니다.<sup><a aria-label="Source 5" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup></p>
-<p>이 규정은 대형 플랫폼에만 적용되는 규정이 아닙니다. 해당 요건을 충족하는 자체 쇼핑몰도 적용 여부를 확인해야 합니다.</p>
-<p>반면 소비자 사용후기를 게시하지 않는 사업자에게 후기 게시 기능을 새로 설치하도록 요구하는 규정은 아닙니다. 다만 적용 기준이 ‘게시’이므로, <strong>별도의 후기 작성란이 없더라도 사업자가 소비자의 사용후기를 게시하고 있다면 적용 여부를 따져보아야 합니다.</strong> 기능의 명칭이나 설치 여부만으로 판단해서는 안 됩니다.<sup><a aria-label="Source 5" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup></p>
-<h3 id="section-4-1">법률의 위임에 따라 네 가지 항목을 공개합니다</h3>
-<p>법 제21조의4제2항은 공개 정보의 내용·범위와 방법·절차 등을 대통령령에 위임하고, 시행령 제27조의3이 다음 사항을 구체화합니다.<sup><a aria-label="Source 5" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup></p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">공개 항목</th><th scope="col">운영정책에서 설명할 내용</th></tr></thead><tbody><tr><td>작성 권한이 있는 사람의 범위</td><td>누가 후기를 작성할 수 있는지</td></tr><tr><td>게시기간</td><td>후기를 어느 기간 동안 게시하는지</td></tr><tr><td>등급평가 기준 및 등급에 따른 효과</td><td>어떤 기준으로 평가하고 그 결과가 어떻게 작용하는지</td></tr><tr><td>삭제 기준 및 삭제 시 이의제기 절차</td><td>어떤 사유로 삭제하고 이의는 어떻게 제기하는지</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>작성 권한의 범위를 공개하는 것과 작성자의 이름·연락처 등 개인 신원을 공개하는 것은 다른 문제입니다.<sup><a aria-label="Source 5" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup></p>
-<h3 id="section-4-2">공개 위치는 리뷰를 확인하는 첫 화면이 기준입니다</h3>
-<p>시행령 제27조의3은 소비자가 사용후기를 확인할 수 있는 <strong>첫 화면에서 정보를 볼 수 있도록</strong> 공개하게 합니다. 공간 제약이 있는 경우에는 그 첫 화면과 <strong>직접 연결되는 화면</strong>에서 공개할 수 있습니다.<sup><a aria-label="Source 5" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup></p>
-<p>따라서 회사 홈페이지 어딘가에 정책 문서가 있다는 사실만으로 충분하다고 보기는 어렵습니다. 실무적으로는 모바일 웹·앱·상품 상세페이지에서 실제 리뷰 화면을 열어 정책에 접근하는 과정을 확인하는 것이 좋습니다.</p>
-<h2 id="section-5">05. 운영정책 공개와 리뷰 처리의 적법성은 별개입니다</h2>
-<p>이번 개정은 리뷰 삭제를 전면 금지하는 규정이 아닙니다. 그러나 <strong>삭제 기준을 공개했다는 이유만으로 어떤 삭제행위든 적법해지는 것도 아닙니다.</strong> 정보공개 의무와 기만적 운영 여부를 별도로 검토해야 합니다.<sup><a aria-label="Source 5" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup><sup><a aria-label="Source 7" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-7">[7]</a></sup></p>
-<h3 id="section-5-1">거짓 후기나 선택적 비공개는 별도의 금지행위가 문제 될 수 있습니다</h3>
-<p>법 제21조제1항제1호는 거짓·과장된 사실이나 기만적 방법을 사용한 소비자 유인·거래, 청약철회나 계약 해지 방해 등을 금지합니다.<sup><a aria-label="Source 7" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-7">[7]</a></sup></p>
-<p>실제 소비자 후기처럼 거짓 내용을 게시하거나, 불리한 정보를 선택적으로 감추어 상품 평가를 오인하게 하는 방식은 이 금지행위에 해당하는지를 검토할 수 있습니다. 다만 모든 삭제·비공개가 곧바로 위법한 것은 아니며, <strong>무엇을 어떤 이유로 처리했고 소비자에게 어떤 인상을 주는지</strong>를 구체적으로 확인해야 합니다.</p>
-<p>대법원 2014. 6. 26. 선고 <strong>2012두1525 판결</strong>은 구법상 기만적 소비자 유인행위와 관련하여, 구매 판단에 영향을 주는 사실을 숨기거나 축소하는 등의 방법으로 소비자를 오인하게 할 우려가 있으면 충분하고 실제 유인 결과까지 요구되지는 않는다고 보았습니다.<sup><a aria-label="Source 7" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-7">[7]</a></sup></p>
-<p>이 판결은 이번에 신설된 리뷰 정보공개 조항을 직접 적용한 사례가 아닙니다. <strong>기존 기만행위 규제와 새 정보공개 의무를 함께 살펴야 한다는 법적 배경</strong>으로 구분하여 참고할 사항입니다.</p>
-<h3 id="section-5-2">이의제기 절차는 실제 처리 과정과 연결합니다</h3>
-<p>공개 정책에는 이의제기 방법이 있지만 실제로는 접수할 수 없거나, 고객센터와 자동 처리 시스템이 서로 다른 기준을 적용한다면 문구만 수정하는 것으로 운영 준비가 끝나지 않습니다.</p>
-<p>실무적으로는 <strong>대상 리뷰, 적용 정책의 버전, 삭제 사유, 이의제기 접수, 재검토 담당과 결과 안내</strong>를 연결하여 확인할 수 있도록 정리하는 것이 좋습니다. 이는 법정 서식을 제시하는 것이 아니라 내부 운영을 점검하기 위한 방법입니다.</p>
-<p>제21조의4와 시행령 제27조의3에 일률적인 ‘24시간 또는 48시간 처리기한’이 규정되어 있는 것은 아닙니다. 다만 해당 사업자에게 적용되는 다른 분쟁처리 규정이나 약정상 기한은 별도로 확인해야 합니다.<sup><a aria-label="Source 5" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup></p>
-<h2 id="section-6">06. 동의의결은 신청, 신청 취소, 의결 후 이행을 나누어 관리합니다</h2>
-<p>법 제32조의2는 공정위의 조사·심의를 받는 사업자가 거래질서 개선과 소비자 피해구제 등을 위한 동의의결을 신청할 수 있도록 합니다. 신청 시에는 사실관계, 시정방안, 피해구제·예방 방안을 서면으로 제시해야 합니다.<sup><a aria-label="Source 8" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup></p>
-<p>공정위는 제시된 방안이 법 위반으로 판단될 경우 예상되는 제재와 균형을 이루고, 거래질서 회복이나 소비자·다른 사업자의 보호에 적절한지 등을 판단하여 동의의결을 할 수 있습니다. 신청만으로 자동 승인되는 것은 아닙니다.<sup><a aria-label="Source 8" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup></p>
-<h3 id="section-6-1">의결 전에 신청을 취소하면 심의 절차가 진행됩니다</h3>
-<p>제32조의2제1항 단서는 동의의결 전에 신청인이 신청을 취소하면, 공정위가 동의의결을 하지 않고 <strong>이 법에 따른 심의 절차를 진행하도록</strong> 규정합니다.</p>
-<p>따라서 신청을 취소했다는 이유로 조사 대상 행위에 관한 사건 자체가 끝난다고 생각해서는 안 됩니다.<sup><a aria-label="Source 8" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup></p>
-<h3 id="section-6-2">동의의결은 법 위반을 인정한 결정과 다릅니다</h3>
-<p>제32조의2제4항에 따라 동의의결은 해당 행위가 법 위반임을 인정한 것을 의미하지 않습니다. 동의의결을 받았다는 사실만으로 법 위반이 확정되었다고 설명해서는 안 됩니다.<sup><a aria-label="Source 8" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup></p>
-<p>반대로 모든 민사상 분쟁이나 책임이 자동으로 해소되는 것으로 보아서도 안 됩니다. 실제 시정·피해구제 방안과 개별 청구의 관계는 따로 검토해야 합니다.</p>
-<h3 id="section-6-3">신청 취소와 이미 이루어진 동의의결의 취소는 다릅니다</h3>
-<p>제32조의2제5항은 동의의결의 절차와 취소에 공정거래법 제90조·제91조를 준용합니다.<sup><a aria-label="Source 8" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup><sup><a aria-label="Source 9" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-9">[9]</a></sup></p>
-<p>준용되는 제91조는 사실관계의 현저한 변경으로 시정방안이 부적절해진 경우, 불완전·부정확한 정보나 부정한 방법으로 의결을 받은 경우, 정당한 이유 없이 이행하지 않은 경우 등에 의결을 취소할 수 있도록 합니다. 취소 사유에 따라 중단된 심의 절차를 다시 진행하는 문제도 발생할 수 있습니다.<sup><a aria-label="Source 9" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-9">[9]</a></sup></p>
-<h3 id="section-6-4">이행강제금과 이행관리까지 준비해야 합니다</h3>
-<p>전자상거래법 제32조의3은 정당한 이유 없이 이행기한을 넘긴 경우 <strong>1일당 200만원 이하의 이행강제금</strong>을 부과할 수 있도록 합니다. 기한이 지난 날부터 동의의결이 이행되거나 취소되기 전까지가 대상이며, 매번 일률적으로 하루 200만원이 부과된다는 뜻은 아닙니다.<sup><a aria-label="Source 8" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup></p>
-<p>시행령 제34조의2는 이행계획의 이행 여부 점검과 관련 자료 제출 요청 업무를 한국소비자원에 위탁합니다. 사업자는 신청 단계부터 환급·시정 대상, 담당자, 일정과 이행 증빙을 구체화하는 것이 좋습니다.<sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup><sup><a aria-label="Source 8" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup></p>
-<h2 id="section-7">07. 임시중지명령과 과태료는 각각의 요건을 확인합니다</h2>
-<h3 id="section-7-1">모든 전자상거래법 위반이 임시중지명령의 대상은 아닙니다</h3>
-<p>개정 제32조의4는 문제 되는 행위의 중지 또는 전자상거래·통신판매의 전부나 일부의 일시 중지를 명할 수 있도록 합니다. 다음 요건을 모두 충족해야 합니다.<sup><a aria-label="Source 10" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-10">[10]</a></sup></p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">요건</th><th scope="col">확인할 내용</th></tr></thead><tbody><tr><td>금지행위의 명백성</td><td>법 제21조제1항제1호에 해당하는 행위임이 명백하다고 판단되는지</td></tr><tr><td>긴급한 예방 필요성</td><td>다수 소비자에게 회복하기 어려운 손해가 확산될 우려가 있어 긴급히 예방할 필요가 있는지</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>제21조제1항제1호는 거짓·과장 또는 기만적 방법에 의한 소비자 유인·거래뿐 아니라 청약철회·계약 해지 방해도 포함합니다. <strong>단순 민원 접수나 다른 조항의 위반만으로 위 요건이 모두 충족되는 것은 아닙니다.</strong><sup><a aria-label="Source 7" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-7">[7]</a></sup><sup><a aria-label="Source 10" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-10">[10]</a></sup></p>
-<p>공정위는 임시중지를 위해 호스팅서비스 제공자나 통신판매중개자 등에게 필요한 조치를 요청할 수 있으며, 요청받은 사업자는 정당한 사유가 없으면 따라야 합니다. 명령과 협조 요청의 대상·범위를 확인할 연락체계가 필요합니다.<sup><a aria-label="Source 10" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-10">[10]</a></sup></p>
-<h3 id="section-7-2">과태료 상한과 실제 부과액은 다릅니다</h3>
-<p>기준일 현재 시행 중인 주요 과태료 근거와 상한은 다음과 같습니다.<sup><a aria-label="Source 11" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-11">[11]</a></sup></p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">위반 유형</th><th scope="col">근거</th><th scope="col">법정 상한</th></tr></thead><tbody><tr><td>개인 판매자의 신원정보 미확인</td><td>제45조제4항제6호의2</td><td>1천만원 이하</td></tr><tr><td>법정 요건에 따른 신원정보·거래내역 미제공</td><td>제45조제4항제6호의3</td><td>1천만원 이하</td></tr><tr><td>결제대금예치 안내·권고 또는 판매자 구분 표시 의무 위반</td><td>제45조제4항제6호의4</td><td>1천만원 이하</td></tr><tr><td>사용후기 수집·처리 정보 미공개</td><td><strong>제45조제4항제8호</strong></td><td><strong>1천만원 이하</strong></td></tr><tr><td>제18조제2항에 따른 대금 환급 의무 위반</td><td><strong>제45조제3항제1호의2</strong></td><td><strong>2천만원 이하</strong></td></tr><tr><td>임시중지명령 위반</td><td><strong>제45조제1항</strong></td><td><strong>1억원 이하</strong></td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>위 조항 번호와 금액은 법률 본문에 규정되어 있습니다. 다만 실제 부과액은 시행령의 부과기준 등을 적용하여 판단해야 합니다.<sup><a aria-label="Source 11" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-11">[11]</a></sup></p>
-<p>특히 대금 환급 항목은 환불을 요구받으면 언제나 환급해야 한다는 규정이 아닙니다. <strong>제18조제2항에 따른 환급의무가 발생했는지</strong>를 먼저 판단해야 합니다.</p>
-<p>또한 과태료, 동의의결 불이행에 대한 이행강제금, 소비자의 대금 반환·손해배상 청구는 별개의 제도입니다. 행정제재가 이루어진다는 사실만으로 개별 소비자에게 피해금이 자동 지급되는 것은 아닙니다.</p>
-<h2 id="section-8">08. 해외사업자의 국내대리인 지정과 제재는 2027년부터 시행됩니다</h2>
-<p>법 제20조의5와 시행령 제25조의4에 따른 국내대리인 지정제도는 <strong>2027년 1월 21일 시행 예정</strong>입니다. 관련 과태료 규정도 같은 날부터 시행됩니다.<sup><a aria-label="Source 1" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 2" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup><sup><a aria-label="Source 12" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<h3 id="section-8-1">국내 주소·영업소가 없다는 전제를 먼저 확인합니다</h3>
-<p>대상은 국내에 주소나 영업소가 없는 통신판매업자 또는 통신판매중개자 중 다음 기준의 어느 하나에 해당하는 사업자입니다.<sup><a aria-label="Source 12" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">기준</th><th scope="col">주요 내용</th></tr></thead><tbody><tr><td>전체 매출액</td><td>전년도 전체 매출액 1조원 이상. 법인은 직전 사업연도 기준</td></tr><tr><td>국내 소비자 규모</td><td>전년도 말 기준 직전 3개월간 운영 사이버몰에 접속한 국내 소비자가 <strong>월평균 100만명 이상</strong></td></tr><tr><td>특정 명령을 받은 경우</td><td>법 위반으로 현저한 소비자 피해가 발생했거나 발생할 우려가 있는 경우로서, 법정 보고 또는 자료·물건 제출 명령을 받은 경우</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>국내 소비자 수 기준은 <strong>월평균</strong>입니다. 다른 법률의 일평균 이용자 수 기준과 혼동하지 않아야 합니다.<sup><a aria-label="Source 12" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<h3 id="section-8-2">판매업자와 중개자의 국내대리인 업무가 다릅니다</h3>
-<p>법 제20조의5제1항은 대리할 사항을 다음과 같이 구분합니다.<sup><a aria-label="Source 12" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">해외사업자의 지위</th><th scope="col">국내대리인이 대리하는 주요 사항</th></tr></thead><tbody><tr><td>통신판매업자</td><td>제13조제5항에 따른 거래조건 중 <strong>제13조제2항제8호에 관한 거래조건의 이행</strong></td></tr><tr><td>통신판매중개자</td><td>제20조제3항에 따른 소비자 불만·분쟁 해결에 필요한 조치</td></tr><tr><td>공통 사항</td><td>제39조제2항에 따라 준용되는 공정거래법 제81조제1항제3호의 보고·자료·물건 제출 관련 처분 이행</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>제13조제2항제8호는 소비자피해보상의 처리, 상품·서비스에 대한 불만, 소비자와 사업자 사이의 분쟁 처리에 관한 사항입니다. <strong>해당 조항의 범위를 넘어 모든 거래조건이나 판매자의 모든 채무를 대리인이 대신 부담한다고 설명해서는 안 됩니다.</strong><sup><a aria-label="Source 12" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<p>국내대리인은 국내 주소 또는 영업소가 있는 자여야 합니다. 해외사업자가 설립했거나 지배적 영향력을 행사하는 국내 법인이 있다면 그 법인 중에서 지정해야 하며, 해외사업자와 유효한 연락수단도 확보해야 합니다.<sup><a aria-label="Source 12" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<h3 id="section-8-3">지정 후 제출·공개와 위반 시 제재도 함께 확인합니다</h3>
-<p>시행령 제25조의4제3항은 지정·변경 후 지체 없이 국내대리인의 법정 정보를 공정위에 서면으로 제출하고, 운영하는 사이버몰 등의 첫 화면에 공개하도록 합니다.<sup><a aria-label="Source 12" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<p>2027년 1월 21일부터 시행되는 관련 과태료는 다음과 같습니다.<sup><a aria-label="Source 11" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-11">[11]</a></sup><sup><a aria-label="Source 12" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">위반 유형</th><th scope="col">근거</th><th scope="col">법정 상한</th></tr></thead><tbody><tr><td>국내대리인 미지정</td><td>제45조제3항제1호의3</td><td>2천만원 이하</td></tr><tr><td>법정 요건을 위반한 국내대리인 지정</td><td>같은 항 제1호의4</td><td>2천만원 이하</td></tr><tr><td>국내대리인 정보 미제출 또는 미공개</td><td>같은 항 제1호의5</td><td>2천만원 이하</td></tr><tr><td>지정 대상 여부 확인을 위한 자료 미제출 또는 거짓 자료 제출</td><td>같은 항 제1호의6</td><td>2천만원 이하</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>이 규정들은 기준일 현재 시행 예정입니다. 이미 시행 중인 리뷰 정보공개 위반 등의 과태료와 적용 시점을 구별해야 합니다.<sup><a aria-label="Source 11" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-11">[11]</a></sup><sup><a aria-label="Source 12" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<h2 id="section-9">09. LAW NOAH Analysis — 거래와 정보 처리의 흐름을 먼저 정리합니다</h2>
-<p>다음은 법령이 모든 사업자에게 같은 양식을 요구한다는 의미가 아니라, 개정사항을 실제 서비스에 반영하기 위한 실무적 제안입니다.</p>
-<h3 id="section-9-1">1) ‘플랫폼’이라는 이름보다 거래별 역할을 구분합니다</h3>
-<p>같은 서비스에서도 직접 판매, 사업자 판매자의 거래 중개, 개인 간 거래 중개가 함께 이루어질 수 있습니다.</p>
-<p>상품·거래 유형별로 <strong>판매자, 중개자, 리뷰 운영자, 결제·환급 담당자, 분쟁 요청을 받는 사람</strong>을 정리하는 것이 좋습니다. 그다음 각 역할에 신원정보 확인, 공개, 분쟁 처리와 책임 규정을 연결할 수 있습니다.</p>
-<p>특히 ‘개인 판매자’라는 화면 표시만으로 검토를 끝내지 말고, 실제 판매자의 지위와 적용하는 절차가 일치하는지 살펴야 합니다.</p>
-<h3 id="section-9-2">2) 개인정보를 더 모으기보다 요청별 처리 절차를 구분합니다</h3>
-<p>분쟁 대응은 정보를 많이 보유하는 것만으로 완성되지 않습니다. 구매자의 직접 요청, 법정 분쟁조정기구의 요청, 법원의 조사의 촉탁을 나누어 처리할 수 있어야 합니다.</p>
-<p>실무적으로는 다음 흐름을 정리할 수 있습니다.</p>
-<p><strong>요청 접수 → 요청자와 법적 근거 확인 → 대상 거래 특정 → 제공 범위 확인 → 필요한 동의 확인 → 처리 결과와 근거 기록</strong></p>
-<p>법원의 요청과 당사자의 요청을 같은 동의 절차로 묶거나, 반대로 분쟁이 있다는 이유만으로 모든 정보를 제공하지 않도록 하는 것이 핵심입니다. 기록의 보관기간과 접근권한도 정보의 목적에 맞추어 별도로 정해야 합니다.</p>
-<h3 id="section-9-3">3) 공개 정책과 실제 처리결정을 연결합니다</h3>
-<p>리뷰 정책은 문구 작성만으로 끝낼 일이 아닙니다. 화면 구현, 고객센터 안내, 자동 등급평가·삭제 기능이 같은 기준을 적용하는지 확인해야 합니다.</p>
-<p>개별 처리결정에 관하여 <strong>적용 정책의 버전, 사유, 처리 시점, 이의제기와 재검토 결과</strong>를 확인할 수 있도록 관리하는 방안을 검토할 수 있습니다.</p>
-<p>소비자도 거래나 리뷰 분쟁이 생기면 당시 화면, 주문·결제내역, 문의·답변, 공개 정책을 함께 정리해 두는 편이 좋습니다. 무엇을 요청했고 어떤 이유로 거절되었는지를 구체화하는 데 도움이 됩니다.</p>
-<h2 id="section-10">10. 전자상거래 운영 점검 체크리스트</h2>
-<p>다음은 내부 검토용 예시이며, 모든 항목이 모든 사업자에게 동일하게 적용되는 것은 아닙니다.</p>
-<div aria-label="개정 내용 비교표" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="개정 내용 비교표"><thead><tr><th scope="col">점검 영역</th><th scope="col">주요 확인사항</th></tr></thead><tbody><tr><td>시행일</td><td>7월 시행, 리뷰 계도기간, 2027년 국내대리인 시행을 구분했는지</td></tr><tr><td>거래 유형</td><td>직접 판매·사업자 중개·개인 간 거래 중개를 구별했는지</td></tr><tr><td>정보 확인 체계</td><td>종전 시행령 제25조제2항 삭제와 제25조의3 신설을 반영했는지</td></tr><tr><td>개인 판매자 정보</td><td>전자우편주소 조건과 제3호부터 제5호까지의 보유 조건을 확인했는지</td></tr><tr><td>정보 제공 요청</td><td>구매자·법정 분쟁조정기구·법원의 요청을 구분하는지</td></tr><tr><td>법원의 요청</td><td>민사소송법 제294조의 조사의 촉탁과 문서제출명령을 구별하는지</td></tr><tr><td>결제대금예치</td><td>실제 이용 가능성과 안내·권고 여부를 확인했는지</td></tr><tr><td>책임 구조</td><td>정보 협조 의무와 연대배상책임의 적용 요건을 따로 검토했는지</td></tr><tr><td>리뷰 공개</td><td>작성 권한·게시기간·등급평가와 효과·삭제 및 이의제기 절차를 공개하는지</td></tr><tr><td>공개 위치</td><td>리뷰 첫 화면 또는 요건에 맞는 직접 연결 화면에서 확인 가능한지</td></tr><tr><td>리뷰 운영</td><td>공개 정책과 실제 게시·평가·삭제 기준이 일치하는지</td></tr><tr><td>동의의결</td><td>신청 취소, 의결 후 취소, 이행관리와 증빙을 구분했는지</td></tr><tr><td>임시중지명령</td><td>대상 금지행위와 긴급성 요건, 요청받은 조치의 범위를 확인했는지</td></tr><tr><td>과태료</td><td>법정 상한·실제 부과기준·시행 시점을 구분했는지</td></tr><tr><td>해외사업자</td><td>국내대리인 대상 기준과 법정 대리 업무, 제출·공개 절차를 준비하는지</td></tr></tbody></table></div><p class="ni-table-hint">표는 좌우로 스크롤하여 확인할 수 있습니다.</p>
-<p>이번 개정에 대한 대응은 개인정보를 무조건 더 수집하거나 리뷰 삭제를 모두 중단하는 데 있지 않습니다.</p>
-<p><strong>거래 상대방의 지위, 정보 제공의 법적 경로, 리뷰 운영 기준, 분쟁 발생 후의 책임과 조치를 구분하고, 그 기준이 실제 화면과 업무 처리에 일치하도록 만드는 것</strong>이 중요합니다.</p><section class="ni-sources" id="sources"><h2>근거자료</h2><ol><li id="source-1"><strong>국가법령정보센터 — 전자상거래법 일부개정법률 제21312호 및 부칙</strong><p>주요 규정의 2026년 7월 21일 시행, 국내대리인·관련 과태료의 2027년 1월 21일 시행 등.</p><div><a href="https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=009318&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">개정문·부칙 ↗</a></div></li><li id="source-2"><strong>국가법령정보센터 — 전자상거래법 시행령 일부개정령 제36507호 및 부칙</strong><p>제25조제2항 삭제, 개인 판매자의 확인 정보, 리뷰 정보공개, 국내대리인과 이행관리의 후속 규정.</p><div><a href="https://law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=009338&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">시행령 개정문·부칙 ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=03&amp;joNo=0025&amp;lsiSeq=288143&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">제25조의3 ↗</a></div></li><li id="source-3"><strong>국가법령정보센터 — 전자상거래법 제20조·제20조의2·제20조의4</strong><p>사업자·개인 판매자에 관한 의무의 구분, 정보 제공 경로와 연대책임의 연결 구조.</p><div><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0020&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">제20조 ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=02&amp;joNo=0020&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">제20조의2 ↗</a> · <a href="https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=009318&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">제20조의4·개정문 ↗</a></div></li><li id="source-4"><strong>국가법령정보센터 — 민사소송법 제294조·제343조</strong><p>조사의 촉탁과 문서제출 관련 절차의 구별.</p><div><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0294&amp;lsiSeq=252393&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">제294조 — 조사의 촉탁 ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0343&amp;lsiSeq=252393&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">제343조 — 문서제출 관련 절차 ↗</a></div></li><li id="source-5"><strong>국가법령정보센터 — 전자상거래법 제21조의4 및 시행령 제27조의3</strong><p>사용후기를 게시하는 경우의 정보공개 의무, 위임 구조, 공개 항목과 위치.</p><div><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=04&amp;joNo=0021&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">법 제21조의4 ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=03&amp;joNo=0027&amp;lsiSeq=288143&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">시행령 제27조의3 ↗</a></div></li><li id="source-6"><strong>공정거래위원회 — 「사이버몰 소비자 사용후기(리뷰) 운영정책, 이렇게 공개해주세요」, 2026년 9월 7일</strong><p>KDI 경제교육·정보센터 수록 공정위 자료. 문답서 배포와 계도기간·법 적용 일정 안내.</p><div><a href="https://eiec.kdi.re.kr/policy/materialView.do?depth1=K0000&amp;depth2=K0400&amp;device=&amp;num=286434&amp;pg=&amp;pp=&amp;search_txt=&amp;topic=&amp;type=J" rel="noopener noreferrer" target="_blank">공정위 자료 — KDI 수록본 ↗</a></div></li><li id="source-7"><strong>국가법령정보센터 — 전자상거래법 제21조제1항제1호 및 대법원 2014. 6. 26. 선고 2012두1525 판결</strong><p>기만적 소비자 유인행위의 금지와 판단에 관한 법리.</p><div><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0021&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">제21조 ↗</a> · <a href="https://www.law.go.kr/LSW/precInfoP.do?evtNo=2012%EB%91%901525" rel="noopener noreferrer" target="_blank">2012두1525 판결 ↗</a></div></li><li id="source-8"><strong>국가법령정보센터 — 전자상거래법 제32조의2·제32조의3 및 시행령 제34조의2</strong><p>동의의결 신청·신청 취소·법 위반 인정과의 구별, 이행강제금과 이행관리 위탁.</p><div><a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1031806429" rel="noopener noreferrer" target="_blank">제32조의2 ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=03&amp;joNo=0032&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">제32조의3 ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=02&amp;joNo=0034&amp;lsiSeq=288143&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">시행령 제34조의2 ↗</a></div></li><li id="source-9"><strong>국가법령정보센터 — 공정거래법 제90조·제91조</strong><p>전자상거래법 제32조의2제5항에 따라 준용되는 동의의결 절차와 취소.</p><div><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0090&amp;lsiSeq=285951&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">제90조 ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0091&amp;lsiSeq=285951&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">제91조 ↗</a></div></li><li id="source-10"><strong>국가법령정보센터 — 전자상거래법 제32조의4 및 개정문</strong><p>임시중지명령의 대상·요건과 관련 사업자에 대한 조치 요청.</p><div><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=04&amp;joNo=0032&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">제32조의4 ↗</a> · <a href="https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=009318&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">개정문 ↗</a></div></li><li id="source-11"><strong>국가법령정보센터 — 전자상거래법 제45조 및 법률 제21312호 부칙</strong><p>현재 시행 중인 과태료와 국내대리인 관련 시행 예정 과태료의 구분.</p><div><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0045&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">제45조 ↗</a> · <a href="https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=009318&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">시행일·부칙 ↗</a></div></li><li id="source-12"><strong>국가법령정보센터 — 전자상거래법 제20조의5·제13조제2항제8호·제5항 및 시행령 제25조의4</strong><p>국내대리인 지정 대상, 사업자 유형별 대리 업무, 지정·정보 제출·공개 의무.</p><div><a href="https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=009318&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">제20조의5·개정문 ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0013&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">제13조 ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=04&amp;joNo=0025&amp;lsiSeq=288143&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">시행령 제25조의4 ↗</a></div></li></ol></section><div class="ni-editor-note"><p>이 글은 승인된 2026년 9월 23일 한국어 재검토본을 바탕으로 작성되었습니다. 이후 개정 또는 실무 변경 여부를 별도로 확인해야 합니다.</p><p>이 콘텐츠는 일반적인 법률정보이며 개별 사건에 대한 법률자문이 아닙니다. 적용 법령과 구체적인 사실관계에 따라 판단이 달라질 수 있습니다.</p></div><div class="ni-article-bottom"><a href="https://lawnoah.com/note">← 인사이트 목록으로</a><a href="https://lawnoah.com/contact">법률상담 문의 →</a></div>]]></content:encoded>
-<media:content url="https://lawnoah.com/assets/hero-profile.jpg" medium="image" type="image/jpeg"/>
-<media:thumbnail url="https://lawnoah.com/assets/hero-profile.jpg"/>
-<media:title>2026년 전자상거래법 개정 — 중고거래 정보 제공, 리뷰 운영정책과 플랫폼의 책임</media:title>
 </item>
 </channel>
 </rss>

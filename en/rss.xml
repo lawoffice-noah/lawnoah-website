@@ -6,12 +6,655 @@
 <description>Analysis of changes to Korean law and regulation by LAW OFFICE NOAH.</description>
 <language>en</language>
 <atom:link href="https://lawnoah.com/en/rss.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 17 Dec 2026 09:00:00 +0900</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 09:00:00 +0900</lastBuildDate>
 <image>
 <url>https://lawnoah.com/assets/logo-burgundy-horizontal.png</url>
 <title>LAW NOAH Insights</title>
 <link>https://lawnoah.com/en/note</link>
 </image>
+<item>
+<title>Korea’s 2027 Electronic Shareholders’ Meeting Mandate — The KRW 2 Trillion Threshold and the Validity of Resolutions After a Connection Failure</title>
+<link>https://lawnoah.com/en/insights/electronic-shareholders-meeting-2027</link>
+<guid isPermaLink="true">https://lawnoah.com/en/insights/electronic-shareholders-meeting-2027</guid>
+<pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+<dc:date>2026-12-18T09:00:00+09:00</dc:date>
+<dc:creator>Bokyung Kim</dc:creator>
+<dc:publisher>LAW OFFICE NOAH</dc:publisher>
+<category>Corporate Governance</category>
+<description><![CDATA[<p><img src="https://lawnoah.com/assets/lawnoah-insights-editorial.webp" alt="Korea’s 2027 Electronic Shareholders’ Meeting Mandate — The KRW 2 Trillion Threshold and the Validity of Resolutions After a Connection Failure"/></p><p>Two listed companies in Korea each plan to hold an extraordinary shareholders’ meeting in February 2027 and an annual meeting in March. Both have total assets of KRW 2 trillion at the end of 2026. One must offer remote attendance as early as February. The other may still have a choice at its March annual meeting. Why?</p>
+<p>The first meeting subject to the mandate depends on <strong>when the company approved its financial statements for the fiscal year in which its assets first reached KRW 2 trillion</strong>. In guidelines issued on November 25, 2026, Korea’s Ministry of Justice explained how to determine that date using the company’s separate or individual financial statements.</p>
+<p>Another question arises on the day of the meeting. If shareholders attending online lose their connection just before a vote to elect directors, can the chair close the polls using only the votes cast in the room?</p>
+<p>Alongside the number of votes missing from the tally, a key issue is <strong>whether shareholders had a chance to rejoin the discussion and vote</strong>.</p>
+<h2 id="section-1">01. Do companies that already offer electronic voting and live streaming need to do more?</h2>
+<p>Articles 542-14 and 542-15 of the Korean Commercial Act, which govern electronic shareholders’ meetings and their conduct, take effect on January 1, 2027. The amendments were promulgated on July 22, 2025.</p>
+<p>Under the new hybrid format, the company must hold a meeting at a physical venue and allow remote shareholders to participate in the proceedings and vote in real time. The law treats shareholders who attend electronically as present at the meeting venue.</p>
+<div aria-label="Types of participation" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Method</th>
+<th scope="col">What shareholders can do</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Advance electronic voting</td>
+<td>Vote without attending the meeting. Electronic voting closes no later than the day before the meeting.</td>
+</tr>
+<tr>
+<td>One-way live streaming</td>
+<td>Watch the proceedings. Viewing alone does not count as attendance.</td>
+</tr>
+<tr>
+<td>Electronic proxy authorization</td>
+<td>Document a proxy holder’s authority electronically. The company verifies attendance and votes separately.</td>
+</tr>
+<tr>
+<td><strong>Electronic shareholders’ meeting</strong></td>
+<td>Attend remotely, ask questions, deliberate on proposals and vote in real time.</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">Scroll horizontally to see the full table.</p>
+<p>Article 368-4 of the Commercial Act and Article 13 of its Enforcement Decree govern advance electronic voting. Separate provisions govern the conduct of electronic shareholders’ meetings.</p>
+<p>On December 15, the Ministry of Justice, the Korea Listed Companies Association and the Korea Securities Depository jointly hosted a mock shareholders’ meeting at the Construction Association Building in Seoul. A shareholder attending online proposed an amendment and explained it directly to participants both in the room and online. Advance voting and a one-way stream alone would leave little scope for that exchange.</p>
+<h2 id="section-2">02. Which companies must comply, and when?</h2>
+<p><a href="https://www.law.go.kr/lsInfoP.do?efYd=20270101&amp;lsiSeq=288205" rel="noopener noreferrer" target="_blank">Article 42-2 of the Enforcement Decree of the Commercial Act</a> applies the mandate to <strong>listed companies with total assets of at least KRW 2 trillion</strong> at the end of their most recent fiscal year.</p>
+<p>The Ministry uses the company’s own separate or individual financial statements, excluding group consolidation. Its interpretation of the start date for companies whose shareholders approve the financial statements at the annual meeting is illustrated below.</p>
+<h3>Two listed companies with December fiscal year-ends</h3>
+<p>Both companies approve their 2026 financial statements at the March 2027 annual meeting and hold another extraordinary meeting in May.</p>
+<div aria-label="First mandatory meeting" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Total assets on separate financial statements</th>
+<th scope="col">February 2027 extraordinary meeting</th>
+<th scope="col">March annual meeting approving the accounts</th>
+<th scope="col">May extraordinary meeting</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Company A · KRW 2 trillion at both year-end 2025 and year-end 2026</td>
+<td>Required</td>
+<td>Required</td>
+<td>Required</td>
+</tr>
+<tr>
+<td>Company B · KRW 1.9 trillion at year-end 2025, first reaching KRW 2 trillion at year-end 2026</td>
+<td>Optional</td>
+<td>Optional</td>
+<td>Required</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">Scroll horizontally to see the full table.</p>
+<p>Company A must be ready for its first extraordinary meeting in 2027.</p>
+<p>Company B may voluntarily hold its March annual meeting in hybrid form. If it holds no extraordinary meeting after approval, its next annual meeting will be the first at which it must offer remote attendance.</p>
+<p>Using year-end 2025 figures, the Ministry identified 210 companies within the threshold, including 201 on the KOSPI and nine on the KOSDAQ. Each company should reassess its own position.</p>
+<h2 id="section-3">03. What should the articles of incorporation and the board address?</h2>
+<p>A company subject to the mandate cannot opt out through its articles of incorporation. Other listed companies may choose a hybrid meeting by board resolution unless their articles provide otherwise.</p>
+<p>When the company convenes the meeting, the board should specify the meeting format along with the date, time, venue and agenda, and record its decision in the minutes.</p>
+<p>The Ministry takes the view that <strong>the mandate also applies when minority shareholders obtain court permission to convene an extraordinary meeting</strong> of a company within its scope. In a contest for corporate control, the parties should establish in advance who will help verify the shareholder register and operate the meeting system.</p>
+<h2 id="section-4">04. What should the meeting notice and advance registration process cover?</h2>
+<p>Article 542-14(5) of the Commercial Act and Article 42-5 of the Enforcement Decree require the <strong>meeting notice</strong> to cover the following points.</p>
+<ul>
+<li>The hybrid format and how to attend</li>
+<li>How to participate in the proceedings</li>
+<li>How to register in advance for remote attendance</li>
+<li>Restrictions on electronic attendance for those attending in person</li>
+<li>How a proxy holder can establish authority</li>
+<li>Technical requirements for connecting and participating</li>
+<li>The specific criteria and limits if the company sets the number or length of questions and remarks in advance</li>
+</ul>
+<p>A company may require shareholders to register for remote attendance by the day before the meeting.</p>
+<p>Under the Ministry’s guidelines, the day before a Monday meeting is Sunday. Companies should avoid closing registration on Friday simply because Sunday is a nonbusiness day. A company may set and announce a reasonable cutoff time on the preceding day. The Ministry discourages first-come, first-served caps on registrations.</p>
+<p>A single page listing supported devices and browsers, connection test instructions and technical support contacts can help shareholders resolve problems quickly.</p>
+<h2 id="section-5">05. What responsibilities remain with a company that outsources the meeting?</h2>
+<p>Under Articles 42-3 and 42-4 of the Enforcement Decree, a company running its own meeting must have procedures for convening and conducting the meeting, adequate personnel, IT infrastructure and safeguards for personal information.</p>
+<p>The communication system must allow immediate two-way exchanges between remote shareholders and the meeting.</p>
+<div aria-label="In-house and outsourced meetings" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Requirement</th>
+<th scope="col">In-house operation</th>
+<th scope="col">Outsourced operation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Rules and procedures for convening and conducting the meeting</td>
+<td>Company</td>
+<td>Company</td>
+</tr>
+<tr>
+<td>Operating personnel</td>
+<td>Company</td>
+<td>Service provider</td>
+</tr>
+<tr>
+<td>IT infrastructure and personal information safeguards</td>
+<td>Company</td>
+<td>Service provider</td>
+</tr>
+<tr>
+<td>Backup systems for power failures and fires</td>
+<td>Contingency planning needed</td>
+<td>Statutory requirement for the provider</td>
+</tr>
+<tr>
+<td>Proper conduct of the meeting</td>
+<td>Company’s duty</td>
+<td>Company retains the duty</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">Scroll horizontally to see the full table.</p>
+<p>A company that entrusts the relevant procedures to a provider meeting the statutory requirements is exempt from separately maintaining the required personnel and facilities.</p>
+<p><strong>The company remains responsible for establishing its own rules and procedures and conducting the meeting properly.</strong></p>
+<p>The service agreement should address the following matters.</p>
+<ul>
+<li>The deadline for the first incident report</li>
+<li>Additional capacity if connections exceed projections</li>
+<li>Who leads recovery and what steps to take</li>
+<li>Deadlines for delivering connection and voting records</li>
+<li>Preservation and production of records in a dispute</li>
+<li>Access to personal information and the scope of liability for damages</li>
+</ul>
+<h2 id="section-6">06. What happens to an advance vote when the shareholder registers to attend online?</h2>
+<p>Suppose a shareholder votes in advance in favor of a director candidate and later registers to attend electronically.</p>
+<p>In the Ministry’s view, <strong>registration alone does not withdraw the earlier vote</strong>. The shareholder must separately indicate a withdrawal or attend electronically and withdraw or change the vote. The company should explain the procedure in advance and tally the votes accordingly.</p>
+<p>Three checks are particularly important for remote attendance.</p>
+<h3>Identity verification</h3>
+<p>Article 42-8 of the Enforcement Decree provides for the following methods.</p>
+<ol>
+<li>Authentication by an electronic signature certification provider recognized as complying with the statutory operating standards</li>
+<li>Authentication by an identity verification agency under Korea’s Information and Communications Network Act</li>
+<li>A company-provided method, such as a shareholder identification number and password issued in advance, if verification by either of the first two methods is impossible</li>
+</ol>
+<p>The third method is a fallback.</p>
+<h3>Proxy holders</h3>
+<p>A company should not arbitrarily exclude an authorized proxy holder from attending electronically. It should check the scope of authority in a written or electronic document and verify the identity of the person logging in. Sharing a shareholder’s password alone does not establish authority to act as a proxy.</p>
+<h3>Preventing duplicate attendance</h3>
+<p>A shareholder cannot attend in person and electronically at the same time. If a shareholder who registered online arrives at the venue, the Ministry recommends admitting the shareholder in person and treating the advance registration for electronic attendance as withdrawn.</p>
+<h2 id="section-7">07. Can a two-question limit also prevent a shareholder from proposing an amendment?</h2>
+<p>A company may set limits in advance on the number and length of questions and remarks to keep the meeting running smoothly. In the Ministry’s view, that power does not extend to restricting the submission of proposed amendments.</p>
+<p><strong>A system that disables the amendment button once a remote shareholder has asked two questions could create a legal problem.</strong></p>
+<p>Spoken comments in the room and written questions online may follow different procedures, but shareholders should have a fair opportunity to participate through either channel.</p>
+<p>If the chair combines similar questions or excludes a question unrelated to the agenda, the company should record the reasons. It can also consider posting answers to outstanding questions on its website after the meeting and explaining how it selected and grouped questions.</p>
+<h2 id="section-8">08. Can the chair postpone the meeting until the next day if the connection fails?</h2>
+<p>Briefly extending a voting deadline is a different decision from postponing a meeting or reconvening it on another day.</p>
+<p>Under Article 372 of the Commercial Act, shareholders generally decide by resolution whether to postpone or continue the meeting at a later time. The amendments did not adopt a proposed provision that would have given the chair independent authority to make that decision in the event of a communications failure.</p>
+<p>The more severe the outage, the harder it may be to hold a vote on postponement itself. The Ministry suggests two ways to prepare.</p>
+<h3>Obtain shareholder authorization immediately after the meeting opens</h3>
+<p>Shareholders can adopt a resolution authorizing the chair to postpone or reconvene the meeting if a communications failure makes it difficult to proceed normally.</p>
+<h3>Establish authority in the articles of incorporation or the meeting rules</h3>
+<p>Specify the chair’s authority and the conditions for exercising it, and disclose those terms in the meeting notice. If the company relies on its meeting rules, the Ministry recommends obtaining shareholder approval of the relevant provision.</p>
+<p>A company whose board alone has approved the meeting rules should review whether to seek a shareholder resolution. Even with delegated authority, the chair must assess whether the actual outage meets the conditions for exercising that authority.</p>
+<h2 id="section-9">09. Can a connection failure lead to a resolution being set aside?</h2>
+<p><strong>An outage alone does not determine whether a resolution is valid.</strong> The following hypothetical examples illustrate how the general rules on defects in shareholder resolutions might apply.</p>
+<div aria-label="Outage scenarios" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Scenario</th>
+<th scope="col">Questions to examine</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A shareholder loses the connection on a personal device, reconnects and participates in the discussion and vote.</td>
+<td>What, if anything, did the shareholder miss? Was full participation possible after reconnection?</td>
+</tr>
+<tr>
+<td>The company’s authentication server fails, and voting closes while many shareholders are locked out.</td>
+<td>How widespread was the outage? When did the company learn of it? Could it have restored access or extended voting? How did the outage affect participation rights?</td>
+</tr>
+<tr>
+<td>A company subject to the mandate holds an in-person meeting with a viewing-only webcast.</td>
+<td>Did the company breach its duty to hold an electronic meeting? What defects resulted in the convening or voting procedure?</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">Scroll horizontally to see the full table.</p>
+<p>A court may set a resolution aside if the procedure for calling the meeting or adopting the resolution violated the law or the articles of incorporation, or was grossly unfair.</p>
+<p><strong>A shareholder can seek to set aside a resolution without showing that the missing votes would have reversed the outcome.</strong> If other shareholders could not hear a question or the explanation of a proposed amendment, that too could have influenced their votes.</p>
+<p>Under Article 379 of the Commercial Act, even if grounds exist to set a resolution aside, the court may dismiss the claim if it considers that remedy inappropriate in light of the resolution’s substance, the company’s circumstances and other relevant factors. The impact on the vote, the company’s preparations and its recovery efforts may inform that exercise of discretion.</p>
+<h3>Setting aside a resolution, declaring it void and finding that no resolution exists</h3>
+<div aria-label="Remedies for defects" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Remedy</th>
+<th scope="col">Principal grounds</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Action to set aside a resolution (Article 376)</td>
+<td>The convening or voting procedure violated the law or the articles of incorporation, or was grossly unfair. A resolution that breaches the articles in substance also qualifies. A shareholder, director or statutory auditor must file <strong>within two months of the resolution</strong>.</td>
+</tr>
+<tr>
+<td>Action for a declaration that a resolution is void (Article 380)</td>
+<td>The substance of the resolution violates the law.</td>
+</tr>
+<tr>
+<td>Action for a declaration that no resolution exists (Article 380)</td>
+<td>The defect in the convening or voting procedure is so serious that the law cannot recognize the resolution as having been adopted.</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">Scroll horizontally to see the full table.</p>
+<p>The deadline for an action to set aside a resolution applies <strong>separately to each resolution</strong>. A timely challenge to the election of directors does not preserve the deadline for challenging an amendment to the articles of incorporation adopted at the same meeting.</p>
+<h2 id="section-10">10. Which records must the company retain for five years?</h2>
+<div aria-label="Record retention" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Category</th>
+<th scope="col">What to keep or make available</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Minutes</td>
+<td>Record the hybrid format and combine the discussion and voting results from both channels in a single set of minutes.</td>
+</tr>
+<tr>
+<td>Statutory records (Article 42-9 of the Enforcement Decree)</td>
+<td>Keep the meeting documents provided to shareholders at the electronic meeting in a form accessible for inspection <strong>for five years from the close of the meeting</strong>.</td>
+</tr>
+<tr>
+<td>Inspection at the head office</td>
+<td>Keep those documents <strong>at the head office for three months from the close of the meeting</strong>. Shareholders may request access during business hours.</td>
+</tr>
+<tr>
+<td>Records for potential disputes</td>
+<td>Manage authentication, login, departure and reconnection times, question handling, voting by agenda item, outages and recovery records separately in line with the purpose of retention and applicable privacy requirements.</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">Scroll horizontally to see the full table.</p>
+<p>The Ministry identifies the meeting notice, public announcement and supporting voting materials as examples of documents subject to the retention requirement.</p>
+<p>The five-year rule does not automatically cover every connection log. Article 368-4(5) of the Commercial Act separately governs records of votes cast electronically in advance.</p>
+<h2 id="law-noah-analysis">LAW NOAH Analysis</h2>
+<h3>1. Schedule the first rehearsal around the earliest meeting</h3>
+<p>If a company already subject to the mandate has an extraordinary meeting in February, a system rollout timed for the March annual meeting will be too late. Before sending the notice for the first meeting, the company must be ready to explain how shareholders can connect, how proxy holders can prove their authority and what limits apply to questions and remarks.</p>
+<h3>2. Test vote counting separately for director and audit committee elections</h3>
+<p>Even where a large listed company cannot exclude cumulative voting through its articles, it must check whether the conditions for cumulative voting are met and whether shareholders have requested it.</p>
+<p>Where cumulative voting applies, test both allocating all votes to one candidate and distributing votes among several. For companies subject to the expanded separate election requirement, at least two directors who will serve on the audit committee must now be elected separately. Check that the applicable 3% voting limits for each proposal work correctly when the system combines votes from the venue and online.</p>
+<h3>3. Restoring the server and restoring participation may happen at different times</h3>
+<p>In a case involving an in-person meeting, the Supreme Court of Korea found the convening procedure grossly unfair. The meeting opened about 12 hours late, and the company failed to communicate a venue change properly, denying some shareholders the opportunity to attend.</p>
+<p>The Court also declined to exercise its discretion to dismiss the challenge to a resolution granting stock options to executives.</p>
+<p>The case concerned a physical meeting, but it raises a practical question for electronic meetings. How will the company tell disconnected shareholders when proceedings will resume?</p>
+<p>An announcement posted only on the failed system may never reach the people who need it most. Companies should have another way to notify shareholders, such as text or email, and allow enough time for them to authenticate again and vote.</p>
+<h3>4. Record what shareholders could not do for each agenda item</h3>
+<p>Consider this hypothetical sequence.</p>
+<div aria-label="Outage and voting timeline" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Time</th>
+<th scope="col">Event</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>10:10 a.m.</td>
+<td>Voting closes on Item 1.</td>
+</tr>
+<tr>
+<td>10:15 a.m.</td>
+<td>The electronic attendance system fails.</td>
+</tr>
+<tr>
+<td>10:20 a.m.</td>
+<td>Voting closes on Item 2.</td>
+</tr>
+<tr>
+<td>10:24 a.m.</td>
+<td>The system comes back online.</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">Scroll horizontally to see the full table.</p>
+<p>The two resolutions may warrant different conclusions even though shareholders adopted both at the same meeting. Ask the provider for the number of users connected during the incident and records that allow the company to verify whether it received each shareholder’s vote.</p>
+<h2 id="checklist">Checklist for the first shareholders’ meeting of 2027</h2>
+<div aria-label="Meeting checklist" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Responsible team or stage</th>
+<th scope="col">Checks</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Legal and finance</td>
+<td>Compare the date the company first reached KRW 2 trillion in assets on its separate financial statements, the approval date and any extraordinary meetings scheduled for January through March.</td>
+</tr>
+<tr>
+<td>Board and meeting organizers</td>
+<td>Review the articles, meeting rules, authority to postpone or reconvene and required contents of the notice.</td>
+</tr>
+<tr>
+<td>Service provider</td>
+<td>Test proxy changes, duplicate attendance controls, withdrawal of advance votes, submission of amendments and vote counting by agenda item.</td>
+</tr>
+<tr>
+<td>Incident response team and chair</td>
+<td>Rehearse the provider reporting the scope of an outage and expected recovery time, followed by the chair assessing whether to pause or resume voting or initiate postponement or continuation procedures.</td>
+</tr>
+<tr>
+<td>After the meeting</td>
+<td>Reconcile the minutes with the records for each agenda item and manage the timetable for keeping statutory documents available for inspection.</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">Scroll horizontally to see the full table.</p>
+<h3>Korea Securities Depository reservations</h3>
+<p>According to the December 15 announcement, the Korea Securities Depository plans to open advance reservations for listed companies’ annual meetings on <strong>December 21, 2026</strong>.</p>
+<p>It also plans to offer a 30% fee reduction to listed companies with less than KRW 2 trillion in total assets or companies holding their annual meetings between March 1 and March 15.</p>
+<h2 id="sources">Sources</h2>
+<ol class="ni-sources">
+<li id="source-1">Korean Law Information Center — <a href="https://law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=001702&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">Amendments to the Commercial Act and supplementary provisions</a>, Acts Nos. 20991, 21044 and 21448</li>
+<li id="source-2">Korean Law Information Center — <a href="https://www.law.go.kr/lsInfoP.do?efYd=20270101&amp;lsiSeq=288205" rel="noopener noreferrer" target="_blank">Enforcement Decree of the Commercial Act, effective January 1, 2027</a> · <a href="https://law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=003811&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">Presidential Decree No. 36511, amendments and supplementary provisions</a></li>
+<li id="source-3">Korean Law Information Center — Commercial Act, <a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1026995207" rel="noopener noreferrer" target="_blank">Article 368-4 on electronic voting</a> · <a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1028616531" rel="noopener noreferrer" target="_blank">Articles 372 and 373 on postponement, continuation and minutes</a> · <a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1026996983" rel="noopener noreferrer" target="_blank">Articles 376, 379 and 380 on defects in resolutions</a></li>
+<li id="source-4">Ministry of Justice — <a href="https://www.moj.go.kr/bbs/moj/495/612621/artclView.do" rel="noopener noreferrer" target="_blank">Guidelines for Convening and Conducting Electronic Shareholders’ Meetings</a>, November 25, 2026</li>
+<li id="source-5">Ministry of Justice — <a href="https://www.moj.go.kr/bbs/moj/182/495154/download.do#page=1" rel="noopener noreferrer" target="_blank">Number of companies covered, from the notice of proposed amendments to the Enforcement Decree of the Commercial Act</a>, May 28, 2026</li>
+<li id="source-6">Ministry of Justice — <a href="https://moj.go.kr/bbs/moj/182/613279/artclView.do" rel="noopener noreferrer" target="_blank">2026 Mock Shareholders’ Meeting and Korea Securities Depository service information</a>, December 15, 2026</li>
+<li id="source-7">Supreme Court of Korea — <a href="https://www.law.go.kr/precInfoP.do?evtNo=2001%EB%8B%A445584&amp;mode=0" rel="noopener noreferrer" target="_blank">Judgment 2001Da45584, July 11, 2003</a></li>
+<li id="source-8">Supreme Court of Korea — <a href="https://www.law.go.kr/%ED%8C%90%EB%A1%80/%282007%EB%8B%A451505%29" rel="noopener noreferrer" target="_blank">Judgment 2007Da51505, March 11, 2010</a></li>
+<li id="source-9">Supreme Court of Korea — <a href="https://www.law.go.kr/LSW/precInfoP.do?precSeq=103538" rel="noopener noreferrer" target="_blank">Judgment 86DaKa2971, September 8, 1987</a></li>
+</ol>]]></description>
+<content:encoded><![CDATA[<p><img src="https://lawnoah.com/assets/lawnoah-insights-editorial.webp" alt="Korea’s 2027 Electronic Shareholders’ Meeting Mandate — The KRW 2 Trillion Threshold and the Validity of Resolutions After a Connection Failure"/></p><p>Two listed companies in Korea each plan to hold an extraordinary shareholders’ meeting in February 2027 and an annual meeting in March. Both have total assets of KRW 2 trillion at the end of 2026. One must offer remote attendance as early as February. The other may still have a choice at its March annual meeting. Why?</p>
+<p>The first meeting subject to the mandate depends on <strong>when the company approved its financial statements for the fiscal year in which its assets first reached KRW 2 trillion</strong>. In guidelines issued on November 25, 2026, Korea’s Ministry of Justice explained how to determine that date using the company’s separate or individual financial statements.</p>
+<p>Another question arises on the day of the meeting. If shareholders attending online lose their connection just before a vote to elect directors, can the chair close the polls using only the votes cast in the room?</p>
+<p>Alongside the number of votes missing from the tally, a key issue is <strong>whether shareholders had a chance to rejoin the discussion and vote</strong>.</p>
+<h2 id="section-1">01. Do companies that already offer electronic voting and live streaming need to do more?</h2>
+<p>Articles 542-14 and 542-15 of the Korean Commercial Act, which govern electronic shareholders’ meetings and their conduct, take effect on January 1, 2027. The amendments were promulgated on July 22, 2025.</p>
+<p>Under the new hybrid format, the company must hold a meeting at a physical venue and allow remote shareholders to participate in the proceedings and vote in real time. The law treats shareholders who attend electronically as present at the meeting venue.</p>
+<div aria-label="Types of participation" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Method</th>
+<th scope="col">What shareholders can do</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Advance electronic voting</td>
+<td>Vote without attending the meeting. Electronic voting closes no later than the day before the meeting.</td>
+</tr>
+<tr>
+<td>One-way live streaming</td>
+<td>Watch the proceedings. Viewing alone does not count as attendance.</td>
+</tr>
+<tr>
+<td>Electronic proxy authorization</td>
+<td>Document a proxy holder’s authority electronically. The company verifies attendance and votes separately.</td>
+</tr>
+<tr>
+<td><strong>Electronic shareholders’ meeting</strong></td>
+<td>Attend remotely, ask questions, deliberate on proposals and vote in real time.</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">Scroll horizontally to see the full table.</p>
+<p>Article 368-4 of the Commercial Act and Article 13 of its Enforcement Decree govern advance electronic voting. Separate provisions govern the conduct of electronic shareholders’ meetings.</p>
+<p>On December 15, the Ministry of Justice, the Korea Listed Companies Association and the Korea Securities Depository jointly hosted a mock shareholders’ meeting at the Construction Association Building in Seoul. A shareholder attending online proposed an amendment and explained it directly to participants both in the room and online. Advance voting and a one-way stream alone would leave little scope for that exchange.</p>
+<h2 id="section-2">02. Which companies must comply, and when?</h2>
+<p><a href="https://www.law.go.kr/lsInfoP.do?efYd=20270101&amp;lsiSeq=288205" rel="noopener noreferrer" target="_blank">Article 42-2 of the Enforcement Decree of the Commercial Act</a> applies the mandate to <strong>listed companies with total assets of at least KRW 2 trillion</strong> at the end of their most recent fiscal year.</p>
+<p>The Ministry uses the company’s own separate or individual financial statements, excluding group consolidation. Its interpretation of the start date for companies whose shareholders approve the financial statements at the annual meeting is illustrated below.</p>
+<h3>Two listed companies with December fiscal year-ends</h3>
+<p>Both companies approve their 2026 financial statements at the March 2027 annual meeting and hold another extraordinary meeting in May.</p>
+<div aria-label="First mandatory meeting" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Total assets on separate financial statements</th>
+<th scope="col">February 2027 extraordinary meeting</th>
+<th scope="col">March annual meeting approving the accounts</th>
+<th scope="col">May extraordinary meeting</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Company A · KRW 2 trillion at both year-end 2025 and year-end 2026</td>
+<td>Required</td>
+<td>Required</td>
+<td>Required</td>
+</tr>
+<tr>
+<td>Company B · KRW 1.9 trillion at year-end 2025, first reaching KRW 2 trillion at year-end 2026</td>
+<td>Optional</td>
+<td>Optional</td>
+<td>Required</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">Scroll horizontally to see the full table.</p>
+<p>Company A must be ready for its first extraordinary meeting in 2027.</p>
+<p>Company B may voluntarily hold its March annual meeting in hybrid form. If it holds no extraordinary meeting after approval, its next annual meeting will be the first at which it must offer remote attendance.</p>
+<p>Using year-end 2025 figures, the Ministry identified 210 companies within the threshold, including 201 on the KOSPI and nine on the KOSDAQ. Each company should reassess its own position.</p>
+<h2 id="section-3">03. What should the articles of incorporation and the board address?</h2>
+<p>A company subject to the mandate cannot opt out through its articles of incorporation. Other listed companies may choose a hybrid meeting by board resolution unless their articles provide otherwise.</p>
+<p>When the company convenes the meeting, the board should specify the meeting format along with the date, time, venue and agenda, and record its decision in the minutes.</p>
+<p>The Ministry takes the view that <strong>the mandate also applies when minority shareholders obtain court permission to convene an extraordinary meeting</strong> of a company within its scope. In a contest for corporate control, the parties should establish in advance who will help verify the shareholder register and operate the meeting system.</p>
+<h2 id="section-4">04. What should the meeting notice and advance registration process cover?</h2>
+<p>Article 542-14(5) of the Commercial Act and Article 42-5 of the Enforcement Decree require the <strong>meeting notice</strong> to cover the following points.</p>
+<ul>
+<li>The hybrid format and how to attend</li>
+<li>How to participate in the proceedings</li>
+<li>How to register in advance for remote attendance</li>
+<li>Restrictions on electronic attendance for those attending in person</li>
+<li>How a proxy holder can establish authority</li>
+<li>Technical requirements for connecting and participating</li>
+<li>The specific criteria and limits if the company sets the number or length of questions and remarks in advance</li>
+</ul>
+<p>A company may require shareholders to register for remote attendance by the day before the meeting.</p>
+<p>Under the Ministry’s guidelines, the day before a Monday meeting is Sunday. Companies should avoid closing registration on Friday simply because Sunday is a nonbusiness day. A company may set and announce a reasonable cutoff time on the preceding day. The Ministry discourages first-come, first-served caps on registrations.</p>
+<p>A single page listing supported devices and browsers, connection test instructions and technical support contacts can help shareholders resolve problems quickly.</p>
+<h2 id="section-5">05. What responsibilities remain with a company that outsources the meeting?</h2>
+<p>Under Articles 42-3 and 42-4 of the Enforcement Decree, a company running its own meeting must have procedures for convening and conducting the meeting, adequate personnel, IT infrastructure and safeguards for personal information.</p>
+<p>The communication system must allow immediate two-way exchanges between remote shareholders and the meeting.</p>
+<div aria-label="In-house and outsourced meetings" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Requirement</th>
+<th scope="col">In-house operation</th>
+<th scope="col">Outsourced operation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Rules and procedures for convening and conducting the meeting</td>
+<td>Company</td>
+<td>Company</td>
+</tr>
+<tr>
+<td>Operating personnel</td>
+<td>Company</td>
+<td>Service provider</td>
+</tr>
+<tr>
+<td>IT infrastructure and personal information safeguards</td>
+<td>Company</td>
+<td>Service provider</td>
+</tr>
+<tr>
+<td>Backup systems for power failures and fires</td>
+<td>Contingency planning needed</td>
+<td>Statutory requirement for the provider</td>
+</tr>
+<tr>
+<td>Proper conduct of the meeting</td>
+<td>Company’s duty</td>
+<td>Company retains the duty</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">Scroll horizontally to see the full table.</p>
+<p>A company that entrusts the relevant procedures to a provider meeting the statutory requirements is exempt from separately maintaining the required personnel and facilities.</p>
+<p><strong>The company remains responsible for establishing its own rules and procedures and conducting the meeting properly.</strong></p>
+<p>The service agreement should address the following matters.</p>
+<ul>
+<li>The deadline for the first incident report</li>
+<li>Additional capacity if connections exceed projections</li>
+<li>Who leads recovery and what steps to take</li>
+<li>Deadlines for delivering connection and voting records</li>
+<li>Preservation and production of records in a dispute</li>
+<li>Access to personal information and the scope of liability for damages</li>
+</ul>
+<h2 id="section-6">06. What happens to an advance vote when the shareholder registers to attend online?</h2>
+<p>Suppose a shareholder votes in advance in favor of a director candidate and later registers to attend electronically.</p>
+<p>In the Ministry’s view, <strong>registration alone does not withdraw the earlier vote</strong>. The shareholder must separately indicate a withdrawal or attend electronically and withdraw or change the vote. The company should explain the procedure in advance and tally the votes accordingly.</p>
+<p>Three checks are particularly important for remote attendance.</p>
+<h3>Identity verification</h3>
+<p>Article 42-8 of the Enforcement Decree provides for the following methods.</p>
+<ol>
+<li>Authentication by an electronic signature certification provider recognized as complying with the statutory operating standards</li>
+<li>Authentication by an identity verification agency under Korea’s Information and Communications Network Act</li>
+<li>A company-provided method, such as a shareholder identification number and password issued in advance, if verification by either of the first two methods is impossible</li>
+</ol>
+<p>The third method is a fallback.</p>
+<h3>Proxy holders</h3>
+<p>A company should not arbitrarily exclude an authorized proxy holder from attending electronically. It should check the scope of authority in a written or electronic document and verify the identity of the person logging in. Sharing a shareholder’s password alone does not establish authority to act as a proxy.</p>
+<h3>Preventing duplicate attendance</h3>
+<p>A shareholder cannot attend in person and electronically at the same time. If a shareholder who registered online arrives at the venue, the Ministry recommends admitting the shareholder in person and treating the advance registration for electronic attendance as withdrawn.</p>
+<h2 id="section-7">07. Can a two-question limit also prevent a shareholder from proposing an amendment?</h2>
+<p>A company may set limits in advance on the number and length of questions and remarks to keep the meeting running smoothly. In the Ministry’s view, that power does not extend to restricting the submission of proposed amendments.</p>
+<p><strong>A system that disables the amendment button once a remote shareholder has asked two questions could create a legal problem.</strong></p>
+<p>Spoken comments in the room and written questions online may follow different procedures, but shareholders should have a fair opportunity to participate through either channel.</p>
+<p>If the chair combines similar questions or excludes a question unrelated to the agenda, the company should record the reasons. It can also consider posting answers to outstanding questions on its website after the meeting and explaining how it selected and grouped questions.</p>
+<h2 id="section-8">08. Can the chair postpone the meeting until the next day if the connection fails?</h2>
+<p>Briefly extending a voting deadline is a different decision from postponing a meeting or reconvening it on another day.</p>
+<p>Under Article 372 of the Commercial Act, shareholders generally decide by resolution whether to postpone or continue the meeting at a later time. The amendments did not adopt a proposed provision that would have given the chair independent authority to make that decision in the event of a communications failure.</p>
+<p>The more severe the outage, the harder it may be to hold a vote on postponement itself. The Ministry suggests two ways to prepare.</p>
+<h3>Obtain shareholder authorization immediately after the meeting opens</h3>
+<p>Shareholders can adopt a resolution authorizing the chair to postpone or reconvene the meeting if a communications failure makes it difficult to proceed normally.</p>
+<h3>Establish authority in the articles of incorporation or the meeting rules</h3>
+<p>Specify the chair’s authority and the conditions for exercising it, and disclose those terms in the meeting notice. If the company relies on its meeting rules, the Ministry recommends obtaining shareholder approval of the relevant provision.</p>
+<p>A company whose board alone has approved the meeting rules should review whether to seek a shareholder resolution. Even with delegated authority, the chair must assess whether the actual outage meets the conditions for exercising that authority.</p>
+<h2 id="section-9">09. Can a connection failure lead to a resolution being set aside?</h2>
+<p><strong>An outage alone does not determine whether a resolution is valid.</strong> The following hypothetical examples illustrate how the general rules on defects in shareholder resolutions might apply.</p>
+<div aria-label="Outage scenarios" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Scenario</th>
+<th scope="col">Questions to examine</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A shareholder loses the connection on a personal device, reconnects and participates in the discussion and vote.</td>
+<td>What, if anything, did the shareholder miss? Was full participation possible after reconnection?</td>
+</tr>
+<tr>
+<td>The company’s authentication server fails, and voting closes while many shareholders are locked out.</td>
+<td>How widespread was the outage? When did the company learn of it? Could it have restored access or extended voting? How did the outage affect participation rights?</td>
+</tr>
+<tr>
+<td>A company subject to the mandate holds an in-person meeting with a viewing-only webcast.</td>
+<td>Did the company breach its duty to hold an electronic meeting? What defects resulted in the convening or voting procedure?</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">Scroll horizontally to see the full table.</p>
+<p>A court may set a resolution aside if the procedure for calling the meeting or adopting the resolution violated the law or the articles of incorporation, or was grossly unfair.</p>
+<p><strong>A shareholder can seek to set aside a resolution without showing that the missing votes would have reversed the outcome.</strong> If other shareholders could not hear a question or the explanation of a proposed amendment, that too could have influenced their votes.</p>
+<p>Under Article 379 of the Commercial Act, even if grounds exist to set a resolution aside, the court may dismiss the claim if it considers that remedy inappropriate in light of the resolution’s substance, the company’s circumstances and other relevant factors. The impact on the vote, the company’s preparations and its recovery efforts may inform that exercise of discretion.</p>
+<h3>Setting aside a resolution, declaring it void and finding that no resolution exists</h3>
+<div aria-label="Remedies for defects" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Remedy</th>
+<th scope="col">Principal grounds</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Action to set aside a resolution (Article 376)</td>
+<td>The convening or voting procedure violated the law or the articles of incorporation, or was grossly unfair. A resolution that breaches the articles in substance also qualifies. A shareholder, director or statutory auditor must file <strong>within two months of the resolution</strong>.</td>
+</tr>
+<tr>
+<td>Action for a declaration that a resolution is void (Article 380)</td>
+<td>The substance of the resolution violates the law.</td>
+</tr>
+<tr>
+<td>Action for a declaration that no resolution exists (Article 380)</td>
+<td>The defect in the convening or voting procedure is so serious that the law cannot recognize the resolution as having been adopted.</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">Scroll horizontally to see the full table.</p>
+<p>The deadline for an action to set aside a resolution applies <strong>separately to each resolution</strong>. A timely challenge to the election of directors does not preserve the deadline for challenging an amendment to the articles of incorporation adopted at the same meeting.</p>
+<h2 id="section-10">10. Which records must the company retain for five years?</h2>
+<div aria-label="Record retention" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Category</th>
+<th scope="col">What to keep or make available</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Minutes</td>
+<td>Record the hybrid format and combine the discussion and voting results from both channels in a single set of minutes.</td>
+</tr>
+<tr>
+<td>Statutory records (Article 42-9 of the Enforcement Decree)</td>
+<td>Keep the meeting documents provided to shareholders at the electronic meeting in a form accessible for inspection <strong>for five years from the close of the meeting</strong>.</td>
+</tr>
+<tr>
+<td>Inspection at the head office</td>
+<td>Keep those documents <strong>at the head office for three months from the close of the meeting</strong>. Shareholders may request access during business hours.</td>
+</tr>
+<tr>
+<td>Records for potential disputes</td>
+<td>Manage authentication, login, departure and reconnection times, question handling, voting by agenda item, outages and recovery records separately in line with the purpose of retention and applicable privacy requirements.</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">Scroll horizontally to see the full table.</p>
+<p>The Ministry identifies the meeting notice, public announcement and supporting voting materials as examples of documents subject to the retention requirement.</p>
+<p>The five-year rule does not automatically cover every connection log. Article 368-4(5) of the Commercial Act separately governs records of votes cast electronically in advance.</p>
+<h2 id="law-noah-analysis">LAW NOAH Analysis</h2>
+<h3>1. Schedule the first rehearsal around the earliest meeting</h3>
+<p>If a company already subject to the mandate has an extraordinary meeting in February, a system rollout timed for the March annual meeting will be too late. Before sending the notice for the first meeting, the company must be ready to explain how shareholders can connect, how proxy holders can prove their authority and what limits apply to questions and remarks.</p>
+<h3>2. Test vote counting separately for director and audit committee elections</h3>
+<p>Even where a large listed company cannot exclude cumulative voting through its articles, it must check whether the conditions for cumulative voting are met and whether shareholders have requested it.</p>
+<p>Where cumulative voting applies, test both allocating all votes to one candidate and distributing votes among several. For companies subject to the expanded separate election requirement, at least two directors who will serve on the audit committee must now be elected separately. Check that the applicable 3% voting limits for each proposal work correctly when the system combines votes from the venue and online.</p>
+<h3>3. Restoring the server and restoring participation may happen at different times</h3>
+<p>In a case involving an in-person meeting, the Supreme Court of Korea found the convening procedure grossly unfair. The meeting opened about 12 hours late, and the company failed to communicate a venue change properly, denying some shareholders the opportunity to attend.</p>
+<p>The Court also declined to exercise its discretion to dismiss the challenge to a resolution granting stock options to executives.</p>
+<p>The case concerned a physical meeting, but it raises a practical question for electronic meetings. How will the company tell disconnected shareholders when proceedings will resume?</p>
+<p>An announcement posted only on the failed system may never reach the people who need it most. Companies should have another way to notify shareholders, such as text or email, and allow enough time for them to authenticate again and vote.</p>
+<h3>4. Record what shareholders could not do for each agenda item</h3>
+<p>Consider this hypothetical sequence.</p>
+<div aria-label="Outage and voting timeline" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Time</th>
+<th scope="col">Event</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>10:10 a.m.</td>
+<td>Voting closes on Item 1.</td>
+</tr>
+<tr>
+<td>10:15 a.m.</td>
+<td>The electronic attendance system fails.</td>
+</tr>
+<tr>
+<td>10:20 a.m.</td>
+<td>Voting closes on Item 2.</td>
+</tr>
+<tr>
+<td>10:24 a.m.</td>
+<td>The system comes back online.</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">Scroll horizontally to see the full table.</p>
+<p>The two resolutions may warrant different conclusions even though shareholders adopted both at the same meeting. Ask the provider for the number of users connected during the incident and records that allow the company to verify whether it received each shareholder’s vote.</p>
+<h2 id="checklist">Checklist for the first shareholders’ meeting of 2027</h2>
+<div aria-label="Meeting checklist" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Responsible team or stage</th>
+<th scope="col">Checks</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Legal and finance</td>
+<td>Compare the date the company first reached KRW 2 trillion in assets on its separate financial statements, the approval date and any extraordinary meetings scheduled for January through March.</td>
+</tr>
+<tr>
+<td>Board and meeting organizers</td>
+<td>Review the articles, meeting rules, authority to postpone or reconvene and required contents of the notice.</td>
+</tr>
+<tr>
+<td>Service provider</td>
+<td>Test proxy changes, duplicate attendance controls, withdrawal of advance votes, submission of amendments and vote counting by agenda item.</td>
+</tr>
+<tr>
+<td>Incident response team and chair</td>
+<td>Rehearse the provider reporting the scope of an outage and expected recovery time, followed by the chair assessing whether to pause or resume voting or initiate postponement or continuation procedures.</td>
+</tr>
+<tr>
+<td>After the meeting</td>
+<td>Reconcile the minutes with the records for each agenda item and manage the timetable for keeping statutory documents available for inspection.</td>
+</tr>
+</tbody></table></div><p class="ni-table-hint">Scroll horizontally to see the full table.</p>
+<h3>Korea Securities Depository reservations</h3>
+<p>According to the December 15 announcement, the Korea Securities Depository plans to open advance reservations for listed companies’ annual meetings on <strong>December 21, 2026</strong>.</p>
+<p>It also plans to offer a 30% fee reduction to listed companies with less than KRW 2 trillion in total assets or companies holding their annual meetings between March 1 and March 15.</p>
+<h2 id="sources">Sources</h2>
+<ol class="ni-sources">
+<li id="source-1">Korean Law Information Center — <a href="https://law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=001702&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">Amendments to the Commercial Act and supplementary provisions</a>, Acts Nos. 20991, 21044 and 21448</li>
+<li id="source-2">Korean Law Information Center — <a href="https://www.law.go.kr/lsInfoP.do?efYd=20270101&amp;lsiSeq=288205" rel="noopener noreferrer" target="_blank">Enforcement Decree of the Commercial Act, effective January 1, 2027</a> · <a href="https://law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=003811&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">Presidential Decree No. 36511, amendments and supplementary provisions</a></li>
+<li id="source-3">Korean Law Information Center — Commercial Act, <a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1026995207" rel="noopener noreferrer" target="_blank">Article 368-4 on electronic voting</a> · <a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1028616531" rel="noopener noreferrer" target="_blank">Articles 372 and 373 on postponement, continuation and minutes</a> · <a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1026996983" rel="noopener noreferrer" target="_blank">Articles 376, 379 and 380 on defects in resolutions</a></li>
+<li id="source-4">Ministry of Justice — <a href="https://www.moj.go.kr/bbs/moj/495/612621/artclView.do" rel="noopener noreferrer" target="_blank">Guidelines for Convening and Conducting Electronic Shareholders’ Meetings</a>, November 25, 2026</li>
+<li id="source-5">Ministry of Justice — <a href="https://www.moj.go.kr/bbs/moj/182/495154/download.do#page=1" rel="noopener noreferrer" target="_blank">Number of companies covered, from the notice of proposed amendments to the Enforcement Decree of the Commercial Act</a>, May 28, 2026</li>
+<li id="source-6">Ministry of Justice — <a href="https://moj.go.kr/bbs/moj/182/613279/artclView.do" rel="noopener noreferrer" target="_blank">2026 Mock Shareholders’ Meeting and Korea Securities Depository service information</a>, December 15, 2026</li>
+<li id="source-7">Supreme Court of Korea — <a href="https://www.law.go.kr/precInfoP.do?evtNo=2001%EB%8B%A445584&amp;mode=0" rel="noopener noreferrer" target="_blank">Judgment 2001Da45584, July 11, 2003</a></li>
+<li id="source-8">Supreme Court of Korea — <a href="https://www.law.go.kr/%ED%8C%90%EB%A1%80/%282007%EB%8B%A451505%29" rel="noopener noreferrer" target="_blank">Judgment 2007Da51505, March 11, 2010</a></li>
+<li id="source-9">Supreme Court of Korea — <a href="https://www.law.go.kr/LSW/precInfoP.do?precSeq=103538" rel="noopener noreferrer" target="_blank">Judgment 86DaKa2971, September 8, 1987</a></li>
+</ol>]]></content:encoded>
+<media:content url="https://lawnoah.com/assets/lawnoah-insights-editorial.webp" medium="image" type="image/webp"/>
+<media:thumbnail url="https://lawnoah.com/assets/lawnoah-insights-editorial.webp"/>
+<media:title>Korea’s 2027 Electronic Shareholders’ Meeting Mandate — The KRW 2 Trillion Threshold and the Validity of Resolutions After a Connection Failure</media:title>
+</item>
 <item>
 <title>If You Pay Part of a Time-Barred Debt, Must You Pay the Rest? — Korea’s New Rule and Two Follow-Up Rulings</title>
 <link>https://lawnoah.com/en/insights/2026-supreme-court-time-barred-debt-partial-payment</link>
@@ -5442,257 +6085,6 @@ I request a refund of the additional amount or cancellation without a fee.</code
 <media:content url="https://lawnoah.com/assets/hero-profile.jpg" medium="image" type="image/jpeg"/>
 <media:thumbnail url="https://lawnoah.com/assets/hero-profile.jpg"/>
 <media:title>South Korea’s 2026 Nationality Act Amendment — Simplified Naturalisation and Multiple Nationality for Spouses of Independence Patriots’ Lineal Relatives</media:title>
-</item>
-<item>
-<title>South Korea’s 2026 E-Commerce Act Amendments — Private-Seller Information, Review Policies and Platform Liability</title>
-<link>https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments</link>
-<guid isPermaLink="true">https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments</guid>
-<pubDate>Wed, 23 Sep 2026 09:00:00 +0900</pubDate>
-<dc:date>2026-09-23T09:00:00+09:00</dc:date>
-<dc:creator>Bokyung Kim</dc:creator>
-<dc:publisher>LAW OFFICE NOAH</dc:publisher>
-<category>Corporate &amp; Commercial</category>
-<description><![CDATA[<p><img src="https://lawnoah.com/assets/hero-profile.jpg" alt="South Korea’s 2026 E-Commerce Act Amendments — Private-Seller Information, Review Policies and Platform Liability"/></p><aside class="ni-keypoints"><h2>Key takeaways</h2><ul><li><strong>Business sellers and private sellers have separate identity-information frameworks.</strong> Verification and disclosure following a private-party dispute require separate analysis.<sup><a aria-label="Source 1" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 3" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></li><li><strong>A court request and a buyer’s direct request have different conditions.</strong> A court request for investigation under Civil Procedure Act Article 294 should not be confused with a document-production order.<sup><a aria-label="Source 3" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup><sup><a aria-label="Source 4" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-4">[4]</a></sup></li><li><strong>Businesses publishing reviews must disclose four categories of operating information.</strong> Disclosure of a policy does not itself legitimise false reviews or deceptive operation.<sup><a aria-label="Source 5" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup><sup><a aria-label="Source 7" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-7">[7]</a></sup></li><li><strong>Withdrawal of a consent-decision application differs from revocation after a decision.</strong> Domestic-representative requirements and related administrative fines take effect separately on 21 January 2027.<sup><a aria-label="Source 8" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup><sup><a aria-label="Source 9" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-9">[9]</a></sup><sup><a aria-label="Source 12" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></li></ul></aside><h2 id="section-1">01. Distinguish the July Commencement, Review-Disclosure Guidance Period and Next Year’s Domestic-Representative Rules</h2>
-<p>The principal provisions of the E-Commerce Act amendment, promulgated on 20 January 2026 as Act No. 21312, <strong>took effect on 21 July 2026</strong>. The implementing amendment to the Enforcement Decree, Presidential Decree No. 36507, was promulgated on 20 July 2026, with its principal provisions likewise taking effect on 21 July.<sup><a aria-label="Source 1" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 2" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup></p>
-<div aria-label="Comparison of changes" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="Comparison of changes"><thead><tr><th scope="col">Area</th><th scope="col">Commencement or operational date</th><th scope="col">Position at the review date</th></tr></thead><tbody><tr><td>Information verification and dispute cooperation for intermediated private-party transactions</td><td>21 July 2026</td><td>In force</td></tr><tr><td>Disclosure of consumer-review collection and handling information</td><td>21 July 2026</td><td>In force</td></tr><tr><td>Full enforcement of review-information disclosure requirements</td><td>From 22 October 2026, according to KFTC guidance</td><td>Guidance period announced</td></tr><tr><td>Introduction of consent decisions and revision of temporary suspension orders</td><td>21 July 2026</td><td>In force</td></tr><tr><td>Domestic representatives for certain overseas businesses and related sanctions</td><td>21 January 2027</td><td>Not yet in force</td></tr></tbody></table></div><p class="ni-table-hint">Scroll horizontally to read the full table.</p>
-<p>These dates follow the supplementary provisions to the Act and Enforcement Decree and the Korea Fair Trade Commission’s (KFTC) guidance on review-information disclosure.<sup><a aria-label="Source 1" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 2" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup><sup><a aria-label="Source 6" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-6">[6]</a></sup></p>
-<aside class="ni-callout"><strong>The review-disclosure obligation does not first arise in October</strong><p>In its 7 September 2026 announcement of a question-and-answer guide, the KFTC explained that it would operate a three-month guidance period from 21 July and begin full application of the law on 22 October. This does not amend the statutory commencement date and should not be extended into a blanket enforcement deferral for the entire amended Act.<sup><a aria-label="Source 6" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-6">[6]</a></sup></p></aside>
-<p>Businesses should separate obligations already in force from those taking effect later and check the latest guidance-period announcements when responding in practice.</p>
-<h2 id="section-2">02. Separate Information-Verification Frameworks Apply to Business and Private Sellers</h2>
-<p>The amended Act retains identity verification and disclosure for <strong>sellers acting as businesses</strong> in Article 20(2), while separating the obligations relating to transactions by <strong>private sellers who are not businesses</strong> into Article 20-4.<sup><a aria-label="Source 1" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 3" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<p>The Enforcement Decree correspondingly deletes former Article 25(2) and introduces Article 25-3 to specify the identity information to be verified for private sellers. <strong>The deleted provision is the former private-seller rule, not the entire identity-verification obligation for business sellers.</strong><sup><a aria-label="Source 2" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup></p>
-<div aria-label="Comparison of changes" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="Comparison of changes"><thead><tr><th scope="col">Area</th><th scope="col">Principal provisions after amendment</th><th scope="col">Review focus</th></tr></thead><tbody><tr><td>Verification and disclosure for business sellers</td><td>Article 20(2) of the Act; Article 25(1) of the Decree</td><td>Identity information to be provided to consumers before they place an order</td></tr><tr><td>Verification of private sellers’ identity information</td><td>Article 20-4(1) of the Act; Article 25-3 of the Decree</td><td>Information categories and conditions tailored to private-party transactions</td></tr><tr><td>Disclosure after a private-party dispute arises</td><td>Article 20-4(2) of the Act</td><td>Separate examination of the requester and statutory conditions</td></tr></tbody></table></div><p class="ni-table-hint">Scroll horizontally to read the full table.</p>
-<p>This is more than a renumbering exercise: the scope of verification and the routes for disclosure in a private-seller dispute have been separately revised.<sup><a aria-label="Source 1" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 2" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup></p>
-<h3 id="section-2-1">Information to Verify for Private Sellers and the Relevant Conditions</h3>
-<p>Article 25-3 of the Enforcement Decree specifies the following information.<sup><a aria-label="Source 2" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup></p>
-<div aria-label="Comparison of changes" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="Comparison of changes"><thead><tr><th scope="col">Item</th><th scope="col">Information</th><th scope="col">Condition</th></tr></thead><tbody><tr><td>Item 1</td><td>Telephone number</td><td>Subject to verification</td></tr><tr><td>Item 2</td><td>Email address</td><td>Applies <strong>only where the intermediary does not hold the information under item 5</strong></td></tr><tr><td>Item 3</td><td>Identity information verified through an electronic-signature certification provider, credit information company or similar provider</td><td>Where held by the intermediary</td></tr><tr><td>Item 4</td><td>Information on the private seller’s creditworthiness provided by the intermediary</td><td>Where held by the intermediary</td></tr><tr><td>Item 5</td><td>Identity information verified through an identity-verification agency designated under Article 23-3(1) of the Information and Communications Network Act</td><td>Where held by the intermediary</td></tr></tbody></table></div><p class="ni-table-hint">Scroll horizontally to read the full table.</p>
-<p>Performing some form of identity check therefore does not automatically permit email verification to be omitted. The question is <strong>whether the intermediary holds information falling within Article 25-3, item 5 of the Decree</strong>. Items 3 to 5 likewise do not mean that every intermediary must newly collect all such information where it does not already hold it.<sup><a aria-label="Source 2" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup></p>
-<p>In practice, distinguish information verified at registration, information already held and information that can be supplied when a dispute arises. <strong>An obligation to verify information and permission to disclose it to every user are separate matters.</strong></p>
-<h2 id="section-3">03. Disclosure in a Dispute Depends on the Requester and Procedure</h2>
-<p>Article 20-4(2) requires an intermediary to cooperate in resolving a dispute between a private seller and the other party by supplying the verified identity information and transaction history when a qualifying statutory request is made.<sup><a aria-label="Source 3" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<div aria-label="Comparison of changes" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="Comparison of changes"><thead><tr><th scope="col">Requester</th><th scope="col">Statutory condition</th></tr></thead><tbody><tr><td>Consumer-dispute mediation body</td><td>A request by a body under Article 33 of the Act</td></tr><tr><td>Court</td><td>A request for the private seller’s identity information where required for proceedings under <strong>Article 294 of the Civil Procedure Act</strong></td></tr><tr><td>Consumer who is the other party to the transaction</td><td>The private seller has consented to the intermediary providing identity information to that consumer</td></tr></tbody></table></div><p class="ni-table-hint">Scroll horizontally to read the full table.</p>
-<p>A buyer’s direct request is subject to the seller’s consent condition. The provisions governing requests by a court or a statutory mediation body do not contain the same condition. The three routes should not be treated identically.<sup><a aria-label="Source 3" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<h3 id="section-3-1">The Court Route Is a Request for Investigation, Not Necessarily a Document-Production Order</h3>
-<p>Article 294 of the Civil Procedure Act concerns <strong>a court request for investigation</strong>. It allows a court to request an institution, organisation or individual to make an investigation necessary in relation to its work, or to send transcripts or copies of documents in its custody. It is used in practice as a basis for court enquiries into facts and is distinct from the document-production procedures under Article 343 and the following provisions.<sup><a aria-label="Source 4" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-4">[4]</a></sup></p>
-<p>The E-Commerce Act disclosure route should therefore not be described as requiring a court order to produce documents in every case. Equally, a party’s merely giving customer support a case number does not substitute for the court’s statutory request.</p>
-<p>A practical process should verify <strong>the requesting court, the case, the legal basis, the transaction concerned and the scope of the requested information</strong>.</p>
-<h3 id="section-3-2">Not Every Consumer Rule Automatically Applies to Private-Party Transactions</h3>
-<p>Article 20-4 treats the other party to a private seller’s transaction as a consumer <strong>for the purposes of that Article only</strong>. That rule alone does not make the Act’s entire withdrawal framework automatically applicable to every private second-hand transaction.<sup><a aria-label="Source 3" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<h3 id="section-3-3">Escrow Must Be Explained and Recommended Where It Is Available</h3>
-<p>Article 20-4(3)1 requires private sellers and consumers to be informed of, and encouraged to use, the payment escrow contemplated by Article 13(2)10 <strong>where it is available</strong>. Article 20-4(3)2 requires appropriate identification of private sellers and business sellers where they are mixed on the service.<sup><a aria-label="Source 3" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<p>The notification and recommendation duty should not be applied indiscriminately where that escrow arrangement is unavailable for the transaction. However, <strong>a platform not operating an escrow service itself and escrow being unavailable for the transaction are different facts</strong>. Examine how the service is supplied or connected and whether it can actually be used in the transaction concerned.</p>
-<h3 id="section-3-4">Information Cooperation and Joint and Several Liability Are Also Different</h3>
-<p>Article 20-2 of the E-Commerce Act provides for joint and several liability of an intermediary and seller in specified circumstances.<sup><a aria-label="Source 3" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<div aria-label="Comparison of changes" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="Comparison of changes"><thead><tr><th scope="col">Provision</th><th scope="col">Principal conditions</th></tr></thead><tbody><tr><td>Article 20-2(1)</td><td>Where the intermediary failed to disclose that it was not a party to the transaction: pecuniary loss caused to a consumer by the seller’s intentional or negligent conduct</td></tr><tr><td>Article 20-2(2)</td><td>Pecuniary loss caused to a consumer by failure to provide identity information under Article 20(2), or by providing information that is not true</td></tr></tbody></table></div><p class="ni-table-hint">Scroll horizontally to read the full table.</p>
-<p><strong>The exception for having exercised reasonable care is set out in the proviso to paragraph (2).</strong> It should not be presented as a common exemption applicable to every form of joint and several liability.<sup><a aria-label="Source 3" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<p>After amendment, Article 20(2) concerns the identity-information framework for business sellers. Accordingly, <strong>a breach of Article 20-4 in a private-party transaction should not, by itself, be treated as automatically establishing liability under Article 20-2(2)</strong>. The seller’s status, the applicable provision, loss and causation, and any separate contractual or damages liability require distinct examination.<sup><a aria-label="Source 3" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<h2 id="section-4">04. Businesses Publishing Consumer Reviews Must Disclose How They Operate Them</h2>
-<p>Article 21-4(1) requires an e-commerce business or mail-order seller to disclose review collection and handling information <strong>where it publishes consumer reviews</strong> of goods or services traded through an online marketplace or similar channel.<sup><a aria-label="Source 5" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup></p>
-<p>The provision is not confined to large platforms. A business operating its own online shop should also examine whether it falls within the requirements.</p>
-<p>Conversely, it does not require a business that publishes no consumer reviews to install a new review function. Because the trigger is publication, however, <strong>a business publishing consumer reviews should assess applicability even if there is no separate form through which consumers can write reviews</strong>. Neither a feature’s name nor its installation status is conclusive.<sup><a aria-label="Source 5" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup></p>
-<h3 id="section-4-1">Four Categories Are Specified Under the Act’s Delegation</h3>
-<p>Article 21-4(2) delegates the content and scope of the information and the disclosure methods and procedures to Presidential Decree. Article 27-3 of the Enforcement Decree specifies the following.<sup><a aria-label="Source 5" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup></p>
-<div aria-label="Comparison of changes" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="Comparison of changes"><thead><tr><th scope="col">Disclosure category</th><th scope="col">What the operating policy should explain</th></tr></thead><tbody><tr><td>Persons entitled to write reviews</td><td>Who may submit a review</td></tr><tr><td>Publication period</td><td>How long reviews are published</td></tr><tr><td>Grading criteria and consequences of each grade</td><td>How reviews are assessed and what effects the assessment has</td></tr><tr><td>Removal criteria and objection procedure following removal</td><td>Why a review may be removed and how an objection can be raised</td></tr></tbody></table></div><p class="ni-table-hint">Scroll horizontally to read the full table.</p>
-<p>Disclosing who is entitled to write reviews is different from publishing an author’s personal identity, such as their name or contact information.<sup><a aria-label="Source 5" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup></p>
-<h3 id="section-4-2">The Starting Point Is the First Screen on Which Reviews Can Be Viewed</h3>
-<p>Article 27-3 requires disclosure so that consumers can view the information <strong>on the first screen on which they can see reviews</strong>. Where space is limited, it may be provided on a screen <strong>directly linked to that first screen</strong>.<sup><a aria-label="Source 5" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup></p>
-<p>The mere existence of a policy document somewhere on a company website should therefore not be assumed sufficient. A useful practical check is to open the actual review screen on the mobile website, app and product page and follow the route to the policy.</p>
-<h2 id="section-5">05. Policy Disclosure and the Lawfulness of Review Handling Are Separate</h2>
-<p>The amendment does not prohibit every review removal. But <strong>publishing removal criteria does not make every removal lawful</strong> either. The information-disclosure requirement and potentially deceptive operation should be assessed separately.<sup><a aria-label="Source 5" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup><sup><a aria-label="Source 7" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-7">[7]</a></sup></p>
-<h3 id="section-5-1">False Reviews and Selective Concealment May Engage a Separate Prohibition</h3>
-<p>Article 21(1)1 prohibits attracting consumers or conducting transactions through false or exaggerated statements or deceptive methods, as well as obstructing withdrawal or contract termination by such means.<sup><a aria-label="Source 7" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-7">[7]</a></sup></p>
-<p>Posting fabricated content as if it were a genuine consumer review, or selectively concealing adverse information so as to misrepresent a product’s evaluation, may require examination under this prohibition. Not every removal or decision not to display a review is automatically unlawful. Identify <strong>what was handled, why it was handled that way and what impression was given to consumers</strong>.</p>
-<p>In <strong>Supreme Court decision 2012Du1525, delivered on 26 June 2014</strong>, the Court addressed deceptive consumer inducement under the former law. It held that conduct liable to mislead consumers by concealing or minimising facts affecting purchasing decisions can suffice; proof that consumers were actually induced is not additionally required.<sup><a aria-label="Source 7" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-7">[7]</a></sup></p>
-<p>That decision did not directly apply the newly introduced review-information provision. It should be treated as <strong>legal background for examining existing deception rules alongside the new disclosure obligation</strong>.</p>
-<h3 id="section-5-2">Connect the Objection Procedure to Actual Handling</h3>
-<p>Where a published policy describes an objection procedure that cannot actually be accessed, or customer support and automated systems apply different standards, amending the wording alone does not complete operational preparation.</p>
-<p>A useful internal record links <strong>the review concerned, the policy version, the reason for removal, receipt of the objection, responsibility for reconsideration and communication of the result</strong>. This is a suggested operational check, not a prescribed statutory form.</p>
-<p>Article 21-4 and Article 27-3 of the Decree do not prescribe a uniform 24-hour or 48-hour handling deadline. Any other applicable dispute-handling rules or contractual deadlines must nevertheless be checked separately.<sup><a aria-label="Source 5" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup></p>
-<h2 id="section-6">06. Manage the Application, Withdrawal and Implementation of a Consent Decision Separately</h2>
-<p>Article 32-2 allows a business subject to KFTC investigation or deliberation to apply for a consent decision intended to improve trading conditions and provide consumer redress. The application must set out the facts, proposed corrective measures and measures to remedy or prevent harm in writing.<sup><a aria-label="Source 8" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup></p>
-<p>The KFTC may make a consent decision after assessing matters including whether the proposals are balanced against the sanctions expected if an infringement were found and are appropriate for restoring fair trading conditions or protecting consumers and other businesses. Filing an application does not produce automatic approval.<sup><a aria-label="Source 8" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup></p>
-<h3 id="section-6-1">Withdrawing the Application Before a Decision Leads to Deliberation Under the Act</h3>
-<p>The proviso to Article 32-2(1) requires the KFTC, where the applicant withdraws the application before a consent decision is made, not to make that decision and instead <strong>to proceed with deliberation under the Act</strong>.</p>
-<p>Withdrawal should therefore not be mistaken for termination of the underlying case concerning the conduct under investigation.<sup><a aria-label="Source 8" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup></p>
-<h3 id="section-6-2">A Consent Decision Is Not a Finding of Infringement</h3>
-<p>Under Article 32-2(4), a consent decision does not mean that the conduct has been recognised as violating the Act. The existence of a consent decision should not be described as establishing an infringement.<sup><a aria-label="Source 8" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup></p>
-<p>Nor should it be taken as automatically resolving every civil dispute or liability. The relationship between the actual corrective or redress measures and individual claims needs separate examination.</p>
-<h3 id="section-6-3">Withdrawal of an Application Differs from Revocation of an Existing Decision</h3>
-<p>Article 32-2(5) applies Articles 90 and 91 of the Monopoly Regulation and Fair Trade Act to the consent-decision procedure and revocation.<sup><a aria-label="Source 8" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup><sup><a aria-label="Source 9" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-9">[9]</a></sup></p>
-<p>The incorporated Article 91 permits revocation in circumstances such as a material change in the facts making the corrective measures inappropriate, a decision obtained through incomplete or inaccurate information or other improper means, or failure to comply without a justifiable reason. Depending on the ground for revocation, resumption of the suspended deliberation procedure may also arise.<sup><a aria-label="Source 9" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-9">[9]</a></sup></p>
-<h3 id="section-6-4">Plan for Enforcement Charges and Implementation Monitoring</h3>
-<p>Article 32-3 of the E-Commerce Act permits an <strong>enforcement charge of up to KRW 2 million per day</strong> where the implementation deadline is missed without a justifiable reason. It concerns the period after the deadline until the consent decision is implemented or revoked; it does not mean that KRW 2 million is automatically charged for every day in every case.<sup><a aria-label="Source 8" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup></p>
-<p>Article 34-2 of the Decree entrusts the Korea Consumer Agency with checking implementation of the plan and requesting relevant material. Businesses should identify the refund or corrective-action population, responsible personnel, timetable and evidence of implementation from the application stage.<sup><a aria-label="Source 2" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup><sup><a aria-label="Source 8" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup></p>
-<h2 id="section-7">07. Temporary Suspension Orders and Administrative Fines Have Separate Conditions</h2>
-<h3 id="section-7-1">Not Every E-Commerce Act Infringement Qualifies for a Temporary Suspension Order</h3>
-<p>Revised Article 32-4 permits an order to stop the conduct concerned or temporarily suspend all or part of the e-commerce or mail-order business. Both of the following conditions must be satisfied.<sup><a aria-label="Source 10" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-10">[10]</a></sup></p>
-<div aria-label="Comparison of changes" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="Comparison of changes"><thead><tr><th scope="col">Condition</th><th scope="col">Matter to establish</th></tr></thead><tbody><tr><td>Clear prohibited conduct</td><td>Whether the conduct is clearly considered to fall within Article 21(1)1 of the Act</td></tr><tr><td>Urgent need to prevent harm</td><td>Whether there is an urgent need to prevent the spread of irreparable harm to numerous consumers</td></tr></tbody></table></div><p class="ni-table-hint">Scroll horizontally to read the full table.</p>
-<p>Article 21(1)1 covers not only attracting consumers or conducting transactions through false, exaggerated or deceptive methods, but also obstructing withdrawal or contract termination. <strong>The mere receipt of a complaint or breach of another provision does not establish all the above conditions.</strong><sup><a aria-label="Source 7" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-7">[7]</a></sup><sup><a aria-label="Source 10" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-10">[10]</a></sup></p>
-<p>The KFTC may request necessary measures from hosting-service providers, mail-order intermediaries and others to implement the temporary suspension. Recipients must comply unless they have a justifiable reason not to. A contact process is needed to establish the subject and scope of the order or cooperation request.<sup><a aria-label="Source 10" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-10">[10]</a></sup></p>
-<h3 id="section-7-2">Statutory Fine Ceilings Differ from the Amount Actually Imposed</h3>
-<p>The principal administrative fines already in force at the reference date are as follows.<sup><a aria-label="Source 11" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-11">[11]</a></sup></p>
-<div aria-label="Comparison of changes" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="Comparison of changes"><thead><tr><th scope="col">Violation</th><th scope="col">Provision</th><th scope="col">Statutory ceiling</th></tr></thead><tbody><tr><td>Failure to verify a private seller’s identity information</td><td>Article 45(4), item 6-2</td><td>KRW 10 million</td></tr><tr><td>Failure to provide identity information and transaction history when the statutory conditions apply</td><td>Article 45(4), item 6-3</td><td>KRW 10 million</td></tr><tr><td>Failure to notify and recommend available escrow or distinguish seller categories</td><td>Article 45(4), item 6-4</td><td>KRW 10 million</td></tr><tr><td>Failure to disclose review collection and handling information</td><td><strong>Article 45(4), item 8</strong></td><td><strong>KRW 10 million</strong></td></tr><tr><td>Breach of the refund obligation under Article 18(2)</td><td><strong>Article 45(3), item 1-2</strong></td><td><strong>KRW 20 million</strong></td></tr><tr><td>Breach of a temporary suspension order</td><td><strong>Article 45(1)</strong></td><td><strong>KRW 100 million</strong></td></tr></tbody></table></div><p class="ni-table-hint">Scroll horizontally to read the full table.</p>
-<p>The provision numbers and amounts above are specified in the Act. The amount actually imposed must be assessed under the Decree’s applicable criteria and other relevant rules.<sup><a aria-label="Source 11" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-11">[11]</a></sup></p>
-<p>In particular, the refund entry does not require a refund whenever someone requests one. The initial question is <strong>whether a refund obligation under Article 18(2) has arisen</strong>.</p>
-<p>Administrative fines, enforcement charges for failure to implement a consent decision, and a consumer’s refund or damages claim are separate mechanisms. An administrative sanction does not automatically transfer compensation to an individual consumer.</p>
-<h2 id="section-8">08. Domestic Representatives for Overseas Businesses and Related Sanctions Begin in 2027</h2>
-<p>The domestic-representative framework under Article 20-5 of the Act and Article 25-4 of the Decree <strong>takes effect on 21 January 2027</strong>. The related administrative-fine provisions take effect on the same date.<sup><a aria-label="Source 1" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 2" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup><sup><a aria-label="Source 12" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<h3 id="section-8-1">First Check the Absence of a Korean Address or Place of Business</h3>
-<p>The framework covers mail-order sellers or mail-order intermediaries with no address or place of business in Korea that meet any one of the following criteria.<sup><a aria-label="Source 12" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<div aria-label="Comparison of changes" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="Comparison of changes"><thead><tr><th scope="col">Criterion</th><th scope="col">Principal requirements</th></tr></thead><tbody><tr><td>Total revenue</td><td>Total revenue of at least KRW 1 trillion in the preceding year; the preceding business year for a corporation</td></tr><tr><td>Domestic consumer scale</td><td>At least <strong>one million domestic consumers per month on average</strong> accessing the online marketplace operated by the business during the three months preceding the end of the prior year</td></tr><tr><td>Receipt of a specified order</td><td>Receipt of a statutory order to report or submit material or items where an infringement has caused, or is likely to cause, significant consumer harm</td></tr></tbody></table></div><p class="ni-table-hint">Scroll horizontally to read the full table.</p>
-<p>The domestic-consumer criterion is a <strong>monthly average</strong>. It should not be confused with daily-average user thresholds under other legislation.<sup><a aria-label="Source 12" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<h3 id="section-8-2">The Representative’s Duties Differ for Sellers and Intermediaries</h3>
-<p>Article 20-5(1) distinguishes the matters to be handled by the representative as follows.<sup><a aria-label="Source 12" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<div aria-label="Comparison of changes" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="Comparison of changes"><thead><tr><th scope="col">Overseas business’s role</th><th scope="col">Principal matters handled by the domestic representative</th></tr></thead><tbody><tr><td>Mail-order seller</td><td>Of the transaction terms to be performed under Article 13(5), <strong>performance of those concerning Article 13(2)8</strong></td></tr><tr><td>Mail-order intermediary</td><td>Necessary measures to resolve consumer complaints and disputes under Article 20(3)</td></tr><tr><td>Common matters</td><td>Compliance with reporting and material/item-submission dispositions under Article 81(1)3 of the Monopoly Regulation and Fair Trade Act, as applied through Article 39(2)</td></tr></tbody></table></div><p class="ni-table-hint">Scroll horizontally to read the full table.</p>
-<p>Article 13(2)8 concerns compensation for consumer harm, complaints about goods or services, and the handling of disputes between consumers and businesses. <strong>The representative should not be described as assuming every transaction term or all of the seller’s liabilities beyond that provision’s scope.</strong><sup><a aria-label="Source 12" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<p>The domestic representative must have an address or place of business in Korea. Where the overseas business has established a Korean corporation or exercises a controlling influence over one, it must select the representative from among those corporations. An effective means of communication with the overseas business must also be secured.<sup><a aria-label="Source 12" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<h3 id="section-8-3">Check Post-Appointment Filing, Disclosure and Sanctions Together</h3>
-<p>Article 25-4(3) of the Decree requires the prescribed representative information to be submitted to the KFTC in writing without delay after appointment or a change, and disclosed on the first screen of the online marketplace or similar service operated by the business.<sup><a aria-label="Source 12" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<p>The related administrative fines taking effect on 21 January 2027 are as follows.<sup><a aria-label="Source 11" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-11">[11]</a></sup><sup><a aria-label="Source 12" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<div aria-label="Comparison of changes" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="Comparison of changes"><thead><tr><th scope="col">Violation</th><th scope="col">Provision</th><th scope="col">Statutory ceiling</th></tr></thead><tbody><tr><td>Failure to appoint a domestic representative</td><td>Article 45(3), item 1-3</td><td>KRW 20 million</td></tr><tr><td>Appointment contrary to statutory requirements</td><td>Item 1-4 of the same paragraph</td><td>KRW 20 million</td></tr><tr><td>Failure to submit or disclose representative information</td><td>Item 1-5 of the same paragraph</td><td>KRW 20 million</td></tr><tr><td>Failure to submit information, or submission of false information, for determining whether appointment is required</td><td>Item 1-6 of the same paragraph</td><td>KRW 20 million</td></tr></tbody></table></div><p class="ni-table-hint">Scroll horizontally to read the full table.</p>
-<p>These provisions are not yet in force at the reference date. Their commencement must be distinguished from fines for breaches of review-disclosure requirements and other obligations already in force.<sup><a aria-label="Source 11" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-11">[11]</a></sup><sup><a aria-label="Source 12" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<h2 id="section-9">09. LAW NOAH Analysis — Map Transactions and Information Handling First</h2>
-<p>The following are practical suggestions for implementing the amendments, not a statement that the law requires every business to use the same form.</p>
-<h3 id="section-9-1">1) Identify Roles Transaction by Transaction Rather Than Relying on the Label “Platform”</h3>
-<p>One service may combine direct sales, intermediation for business sellers and intermediation for private-party transactions.</p>
-<p>For each product or transaction type, identify <strong>the seller, intermediary, review operator, payment/refund personnel and recipient of dispute requests</strong>. Then connect each role with the relevant verification, disclosure, dispute-handling and liability rules.</p>
-<p>In particular, do not end the assessment with a “private seller” label on screen. Check whether the seller’s actual status matches the procedures being applied.</p>
-<h3 id="section-9-2">2) Separate Request-Handling Routes Instead of Merely Collecting More Personal Information</h3>
-<p>Holding more information does not, on its own, complete dispute preparation. A process should distinguish a buyer’s direct request, a statutory mediation body’s request and a court request for investigation.</p>
-<p>A possible workflow is:</p>
-<p><strong>Receive the request → verify the requester and legal basis → identify the transaction → establish the disclosure scope → check any required consent → record the outcome and grounds</strong></p>
-<p>The objective is to avoid subjecting a court request and a party’s request to the same consent process, or disclosing everything merely because there is a dispute. Record-retention periods and access rights should also be defined separately in light of the purpose of the information.</p>
-<h3 id="section-9-3">3) Connect Published Policies to Actual Decisions</h3>
-<p>Review policies are not completed simply by drafting text. Screen implementation, customer-support guidance and automated grading/removal functions should apply consistent criteria.</p>
-<p>For individual decisions, consider retaining a record of <strong>the applicable policy version, reason, handling time, objection and reconsideration outcome</strong>.</p>
-<p>Consumers facing a transaction or review dispute should likewise organise contemporaneous screenshots, order and payment records, enquiries, responses and the published policy. This helps identify precisely what was requested and why it was refused.</p>
-<h2 id="section-10">10. E-Commerce Operations Checklist</h2>
-<p>The following is an example for internal review. Not every item applies identically to every business.</p>
-<div aria-label="Comparison of changes" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="Comparison of changes"><thead><tr><th scope="col">Area</th><th scope="col">Question to check</th></tr></thead><tbody><tr><td>Commencement</td><td>Are the July commencement, review guidance period and 2027 representative rules distinguished?</td></tr><tr><td>Transaction type</td><td>Are direct sales, business-seller intermediation and private-party intermediation separated?</td></tr><tr><td>Verification framework</td><td>Are deletion of former Article 25(2) and introduction of Article 25-3 reflected in the process?</td></tr><tr><td>Private-seller information</td><td>Have the email condition and the “where held” conditions for items 3 to 5 been checked?</td></tr><tr><td>Disclosure requests</td><td>Are buyers, statutory mediation bodies and courts handled under the appropriate separate routes?</td></tr><tr><td>Court requests</td><td>Is the investigation-request procedure under Civil Procedure Act Article 294 distinguished from a document-production order?</td></tr><tr><td>Escrow</td><td>Have actual availability, notification and recommendation been checked?</td></tr><tr><td>Liability</td><td>Are information-cooperation duties and the conditions for joint and several liability assessed separately?</td></tr><tr><td>Review disclosures</td><td>Are authorship eligibility, publication period, grading and its effects, removal and objections disclosed?</td></tr><tr><td>Disclosure location</td><td>Is the information visible on the first review screen or a qualifying directly linked screen?</td></tr><tr><td>Review operations</td><td>Do published policies match actual publication, grading and removal criteria?</td></tr><tr><td>Consent decisions</td><td>Are application withdrawal, subsequent revocation, implementation monitoring and evidence separated?</td></tr><tr><td>Temporary suspension</td><td>Have the relevant prohibited conduct, urgency and scope of requested measures been checked?</td></tr><tr><td>Administrative fines</td><td>Are statutory ceilings, actual assessment criteria and commencement dates distinguished?</td></tr><tr><td>Overseas businesses</td><td>Are the appointment criteria, statutory representative duties and filing/disclosure process prepared?</td></tr></tbody></table></div><p class="ni-table-hint">Scroll horizontally to read the full table.</p>
-<p>Responding to this amendment does not mean indiscriminately collecting more personal information or stopping all review removals.</p>
-<p>The priority is <strong>to distinguish the counterparty’s status, the lawful disclosure route, review-operation criteria and post-dispute responsibilities and measures, and make those standards consistent with actual screens and workflows</strong>.</p><section class="ni-sources" id="sources"><h2>Sources</h2><ol><li id="source-1"><strong>National Law Information Center — E-Commerce Act Amendment No. 21312 and supplementary provisions</strong><p>Commencement of the principal provisions on 21 July 2026 and of domestic-representative rules and related administrative fines on 21 January 2027.</p><div><a href="https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=009318&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">Amendment and supplementary provisions ↗</a></div></li><li id="source-2"><strong>National Law Information Center — Enforcement Decree Amendment No. 36507 and supplementary provisions</strong><p>Deletion of Article 25(2) and implementing provisions on private-seller information, review disclosure, domestic representatives and implementation monitoring.</p><div><a href="https://law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=009338&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">Decree amendment and supplementary provisions ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=03&amp;joNo=0025&amp;lsiSeq=288143&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Article 25-3 ↗</a></div></li><li id="source-3"><strong>National Law Information Center — E-Commerce Act Articles 20, 20-2 and 20-4</strong><p>Separate obligations for business and private sellers, disclosure routes and the relationship with joint and several liability.</p><div><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0020&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Article 20 ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=02&amp;joNo=0020&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Article 20-2 ↗</a> · <a href="https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=009318&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">Article 20-4 and amendment ↗</a></div></li><li id="source-4"><strong>National Law Information Center — Civil Procedure Act Articles 294 and 343</strong><p>Distinction between a court request for investigation and document-production procedures.</p><div><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0294&amp;lsiSeq=252393&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Article 294 — court request for investigation ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0343&amp;lsiSeq=252393&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Article 343 — document-production procedure ↗</a></div></li><li id="source-5"><strong>National Law Information Center — E-Commerce Act Article 21-4 and Enforcement Decree Article 27-3</strong><p>Disclosure when consumer reviews are published, statutory delegation, disclosure categories and location.</p><div><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=04&amp;joNo=0021&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Act Article 21-4 ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=03&amp;joNo=0027&amp;lsiSeq=288143&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Decree Article 27-3 ↗</a></div></li><li id="source-6"><strong>KFTC — guidance on disclosing online consumer-review operating policies, 7 September 2026</strong><p>KFTC material hosted by the KDI Economic Information and Education Center: question-and-answer guide, guidance period and enforcement timetable.</p><div><a href="https://eiec.kdi.re.kr/policy/materialView.do?depth1=K0000&amp;depth2=K0400&amp;device=&amp;num=286434&amp;pg=&amp;pp=&amp;search_txt=&amp;topic=&amp;type=J" rel="noopener noreferrer" target="_blank">KFTC announcement — KDI copy ↗</a></div></li><li id="source-7"><strong>National Law Information Center — E-Commerce Act Article 21(1)1 and Supreme Court decision 2012Du1525, 26 June 2014</strong><p>Prohibition of deceptive consumer inducement and the legal principles for its assessment.</p><div><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0021&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Article 21 ↗</a> · <a href="https://www.law.go.kr/LSW/precInfoP.do?evtNo=2012%EB%91%901525" rel="noopener noreferrer" target="_blank">Decision 2012Du1525 ↗</a></div></li><li id="source-8"><strong>National Law Information Center — E-Commerce Act Articles 32-2 and 32-3; Enforcement Decree Article 34-2</strong><p>Consent-decision applications and withdrawal, distinction from an infringement finding, enforcement charges and delegated implementation monitoring.</p><div><a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1031806429" rel="noopener noreferrer" target="_blank">Article 32-2 ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=03&amp;joNo=0032&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Article 32-3 ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=02&amp;joNo=0034&amp;lsiSeq=288143&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Decree Article 34-2 ↗</a></div></li><li id="source-9"><strong>National Law Information Center — Monopoly Regulation and Fair Trade Act Articles 90 and 91</strong><p>Consent-decision procedure and revocation incorporated by E-Commerce Act Article 32-2(5).</p><div><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0090&amp;lsiSeq=285951&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Article 90 ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0091&amp;lsiSeq=285951&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Article 91 ↗</a></div></li><li id="source-10"><strong>National Law Information Center — E-Commerce Act Article 32-4 and amendment</strong><p>Scope and conditions of temporary suspension orders and requests for measures by related businesses.</p><div><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=04&amp;joNo=0032&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Article 32-4 ↗</a> · <a href="https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=009318&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">Amendment ↗</a></div></li><li id="source-11"><strong>National Law Information Center — E-Commerce Act Article 45 and supplementary provisions to Act No. 21312</strong><p>Distinction between administrative fines already in force and future domestic-representative fines.</p><div><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0045&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Article 45 ↗</a> · <a href="https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=009318&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">Commencement and supplementary provisions ↗</a></div></li><li id="source-12"><strong>National Law Information Center — E-Commerce Act Articles 20-5, 13(2)8 and 13(5); Enforcement Decree Article 25-4</strong><p>Appointment criteria, representative duties by business type, appointment and information filing/disclosure requirements.</p><div><a href="https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=009318&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">Article 20-5 and amendment ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0013&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Article 13 ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=04&amp;joNo=0025&amp;lsiSeq=288143&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Decree Article 25-4 ↗</a></div></li></ol></section><div class="ni-editor-note"><p>This English report translates the approved Korean report reviewed on 23 September 2026. It is an explanatory translation, not an official translation of Korean legislation. Subsequent changes in law or practice should be checked separately.</p><p>This content provides general legal information, not legal advice for an individual matter. The applicable law and the specific facts may lead to a different assessment.</p></div><div class="ni-article-bottom"><a href="https://lawnoah.com/en/note">← Back to insights</a><a href="https://lawnoah.com/en/contact">Contact the office →</a></div>]]></description>
-<content:encoded><![CDATA[<p><img src="https://lawnoah.com/assets/hero-profile.jpg" alt="South Korea’s 2026 E-Commerce Act Amendments — Private-Seller Information, Review Policies and Platform Liability"/></p><aside class="ni-keypoints"><h2>Key takeaways</h2><ul><li><strong>Business sellers and private sellers have separate identity-information frameworks.</strong> Verification and disclosure following a private-party dispute require separate analysis.<sup><a aria-label="Source 1" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 3" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></li><li><strong>A court request and a buyer’s direct request have different conditions.</strong> A court request for investigation under Civil Procedure Act Article 294 should not be confused with a document-production order.<sup><a aria-label="Source 3" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup><sup><a aria-label="Source 4" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-4">[4]</a></sup></li><li><strong>Businesses publishing reviews must disclose four categories of operating information.</strong> Disclosure of a policy does not itself legitimise false reviews or deceptive operation.<sup><a aria-label="Source 5" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup><sup><a aria-label="Source 7" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-7">[7]</a></sup></li><li><strong>Withdrawal of a consent-decision application differs from revocation after a decision.</strong> Domestic-representative requirements and related administrative fines take effect separately on 21 January 2027.<sup><a aria-label="Source 8" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup><sup><a aria-label="Source 9" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-9">[9]</a></sup><sup><a aria-label="Source 12" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></li></ul></aside><h2 id="section-1">01. Distinguish the July Commencement, Review-Disclosure Guidance Period and Next Year’s Domestic-Representative Rules</h2>
-<p>The principal provisions of the E-Commerce Act amendment, promulgated on 20 January 2026 as Act No. 21312, <strong>took effect on 21 July 2026</strong>. The implementing amendment to the Enforcement Decree, Presidential Decree No. 36507, was promulgated on 20 July 2026, with its principal provisions likewise taking effect on 21 July.<sup><a aria-label="Source 1" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 2" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup></p>
-<div aria-label="Comparison of changes" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="Comparison of changes"><thead><tr><th scope="col">Area</th><th scope="col">Commencement or operational date</th><th scope="col">Position at the review date</th></tr></thead><tbody><tr><td>Information verification and dispute cooperation for intermediated private-party transactions</td><td>21 July 2026</td><td>In force</td></tr><tr><td>Disclosure of consumer-review collection and handling information</td><td>21 July 2026</td><td>In force</td></tr><tr><td>Full enforcement of review-information disclosure requirements</td><td>From 22 October 2026, according to KFTC guidance</td><td>Guidance period announced</td></tr><tr><td>Introduction of consent decisions and revision of temporary suspension orders</td><td>21 July 2026</td><td>In force</td></tr><tr><td>Domestic representatives for certain overseas businesses and related sanctions</td><td>21 January 2027</td><td>Not yet in force</td></tr></tbody></table></div><p class="ni-table-hint">Scroll horizontally to read the full table.</p>
-<p>These dates follow the supplementary provisions to the Act and Enforcement Decree and the Korea Fair Trade Commission’s (KFTC) guidance on review-information disclosure.<sup><a aria-label="Source 1" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 2" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup><sup><a aria-label="Source 6" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-6">[6]</a></sup></p>
-<aside class="ni-callout"><strong>The review-disclosure obligation does not first arise in October</strong><p>In its 7 September 2026 announcement of a question-and-answer guide, the KFTC explained that it would operate a three-month guidance period from 21 July and begin full application of the law on 22 October. This does not amend the statutory commencement date and should not be extended into a blanket enforcement deferral for the entire amended Act.<sup><a aria-label="Source 6" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-6">[6]</a></sup></p></aside>
-<p>Businesses should separate obligations already in force from those taking effect later and check the latest guidance-period announcements when responding in practice.</p>
-<h2 id="section-2">02. Separate Information-Verification Frameworks Apply to Business and Private Sellers</h2>
-<p>The amended Act retains identity verification and disclosure for <strong>sellers acting as businesses</strong> in Article 20(2), while separating the obligations relating to transactions by <strong>private sellers who are not businesses</strong> into Article 20-4.<sup><a aria-label="Source 1" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 3" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<p>The Enforcement Decree correspondingly deletes former Article 25(2) and introduces Article 25-3 to specify the identity information to be verified for private sellers. <strong>The deleted provision is the former private-seller rule, not the entire identity-verification obligation for business sellers.</strong><sup><a aria-label="Source 2" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup></p>
-<div aria-label="Comparison of changes" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="Comparison of changes"><thead><tr><th scope="col">Area</th><th scope="col">Principal provisions after amendment</th><th scope="col">Review focus</th></tr></thead><tbody><tr><td>Verification and disclosure for business sellers</td><td>Article 20(2) of the Act; Article 25(1) of the Decree</td><td>Identity information to be provided to consumers before they place an order</td></tr><tr><td>Verification of private sellers’ identity information</td><td>Article 20-4(1) of the Act; Article 25-3 of the Decree</td><td>Information categories and conditions tailored to private-party transactions</td></tr><tr><td>Disclosure after a private-party dispute arises</td><td>Article 20-4(2) of the Act</td><td>Separate examination of the requester and statutory conditions</td></tr></tbody></table></div><p class="ni-table-hint">Scroll horizontally to read the full table.</p>
-<p>This is more than a renumbering exercise: the scope of verification and the routes for disclosure in a private-seller dispute have been separately revised.<sup><a aria-label="Source 1" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 2" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup></p>
-<h3 id="section-2-1">Information to Verify for Private Sellers and the Relevant Conditions</h3>
-<p>Article 25-3 of the Enforcement Decree specifies the following information.<sup><a aria-label="Source 2" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup></p>
-<div aria-label="Comparison of changes" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="Comparison of changes"><thead><tr><th scope="col">Item</th><th scope="col">Information</th><th scope="col">Condition</th></tr></thead><tbody><tr><td>Item 1</td><td>Telephone number</td><td>Subject to verification</td></tr><tr><td>Item 2</td><td>Email address</td><td>Applies <strong>only where the intermediary does not hold the information under item 5</strong></td></tr><tr><td>Item 3</td><td>Identity information verified through an electronic-signature certification provider, credit information company or similar provider</td><td>Where held by the intermediary</td></tr><tr><td>Item 4</td><td>Information on the private seller’s creditworthiness provided by the intermediary</td><td>Where held by the intermediary</td></tr><tr><td>Item 5</td><td>Identity information verified through an identity-verification agency designated under Article 23-3(1) of the Information and Communications Network Act</td><td>Where held by the intermediary</td></tr></tbody></table></div><p class="ni-table-hint">Scroll horizontally to read the full table.</p>
-<p>Performing some form of identity check therefore does not automatically permit email verification to be omitted. The question is <strong>whether the intermediary holds information falling within Article 25-3, item 5 of the Decree</strong>. Items 3 to 5 likewise do not mean that every intermediary must newly collect all such information where it does not already hold it.<sup><a aria-label="Source 2" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup></p>
-<p>In practice, distinguish information verified at registration, information already held and information that can be supplied when a dispute arises. <strong>An obligation to verify information and permission to disclose it to every user are separate matters.</strong></p>
-<h2 id="section-3">03. Disclosure in a Dispute Depends on the Requester and Procedure</h2>
-<p>Article 20-4(2) requires an intermediary to cooperate in resolving a dispute between a private seller and the other party by supplying the verified identity information and transaction history when a qualifying statutory request is made.<sup><a aria-label="Source 3" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<div aria-label="Comparison of changes" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="Comparison of changes"><thead><tr><th scope="col">Requester</th><th scope="col">Statutory condition</th></tr></thead><tbody><tr><td>Consumer-dispute mediation body</td><td>A request by a body under Article 33 of the Act</td></tr><tr><td>Court</td><td>A request for the private seller’s identity information where required for proceedings under <strong>Article 294 of the Civil Procedure Act</strong></td></tr><tr><td>Consumer who is the other party to the transaction</td><td>The private seller has consented to the intermediary providing identity information to that consumer</td></tr></tbody></table></div><p class="ni-table-hint">Scroll horizontally to read the full table.</p>
-<p>A buyer’s direct request is subject to the seller’s consent condition. The provisions governing requests by a court or a statutory mediation body do not contain the same condition. The three routes should not be treated identically.<sup><a aria-label="Source 3" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<h3 id="section-3-1">The Court Route Is a Request for Investigation, Not Necessarily a Document-Production Order</h3>
-<p>Article 294 of the Civil Procedure Act concerns <strong>a court request for investigation</strong>. It allows a court to request an institution, organisation or individual to make an investigation necessary in relation to its work, or to send transcripts or copies of documents in its custody. It is used in practice as a basis for court enquiries into facts and is distinct from the document-production procedures under Article 343 and the following provisions.<sup><a aria-label="Source 4" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-4">[4]</a></sup></p>
-<p>The E-Commerce Act disclosure route should therefore not be described as requiring a court order to produce documents in every case. Equally, a party’s merely giving customer support a case number does not substitute for the court’s statutory request.</p>
-<p>A practical process should verify <strong>the requesting court, the case, the legal basis, the transaction concerned and the scope of the requested information</strong>.</p>
-<h3 id="section-3-2">Not Every Consumer Rule Automatically Applies to Private-Party Transactions</h3>
-<p>Article 20-4 treats the other party to a private seller’s transaction as a consumer <strong>for the purposes of that Article only</strong>. That rule alone does not make the Act’s entire withdrawal framework automatically applicable to every private second-hand transaction.<sup><a aria-label="Source 3" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<h3 id="section-3-3">Escrow Must Be Explained and Recommended Where It Is Available</h3>
-<p>Article 20-4(3)1 requires private sellers and consumers to be informed of, and encouraged to use, the payment escrow contemplated by Article 13(2)10 <strong>where it is available</strong>. Article 20-4(3)2 requires appropriate identification of private sellers and business sellers where they are mixed on the service.<sup><a aria-label="Source 3" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<p>The notification and recommendation duty should not be applied indiscriminately where that escrow arrangement is unavailable for the transaction. However, <strong>a platform not operating an escrow service itself and escrow being unavailable for the transaction are different facts</strong>. Examine how the service is supplied or connected and whether it can actually be used in the transaction concerned.</p>
-<h3 id="section-3-4">Information Cooperation and Joint and Several Liability Are Also Different</h3>
-<p>Article 20-2 of the E-Commerce Act provides for joint and several liability of an intermediary and seller in specified circumstances.<sup><a aria-label="Source 3" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<div aria-label="Comparison of changes" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="Comparison of changes"><thead><tr><th scope="col">Provision</th><th scope="col">Principal conditions</th></tr></thead><tbody><tr><td>Article 20-2(1)</td><td>Where the intermediary failed to disclose that it was not a party to the transaction: pecuniary loss caused to a consumer by the seller’s intentional or negligent conduct</td></tr><tr><td>Article 20-2(2)</td><td>Pecuniary loss caused to a consumer by failure to provide identity information under Article 20(2), or by providing information that is not true</td></tr></tbody></table></div><p class="ni-table-hint">Scroll horizontally to read the full table.</p>
-<p><strong>The exception for having exercised reasonable care is set out in the proviso to paragraph (2).</strong> It should not be presented as a common exemption applicable to every form of joint and several liability.<sup><a aria-label="Source 3" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<p>After amendment, Article 20(2) concerns the identity-information framework for business sellers. Accordingly, <strong>a breach of Article 20-4 in a private-party transaction should not, by itself, be treated as automatically establishing liability under Article 20-2(2)</strong>. The seller’s status, the applicable provision, loss and causation, and any separate contractual or damages liability require distinct examination.<sup><a aria-label="Source 3" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-3">[3]</a></sup></p>
-<h2 id="section-4">04. Businesses Publishing Consumer Reviews Must Disclose How They Operate Them</h2>
-<p>Article 21-4(1) requires an e-commerce business or mail-order seller to disclose review collection and handling information <strong>where it publishes consumer reviews</strong> of goods or services traded through an online marketplace or similar channel.<sup><a aria-label="Source 5" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup></p>
-<p>The provision is not confined to large platforms. A business operating its own online shop should also examine whether it falls within the requirements.</p>
-<p>Conversely, it does not require a business that publishes no consumer reviews to install a new review function. Because the trigger is publication, however, <strong>a business publishing consumer reviews should assess applicability even if there is no separate form through which consumers can write reviews</strong>. Neither a feature’s name nor its installation status is conclusive.<sup><a aria-label="Source 5" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup></p>
-<h3 id="section-4-1">Four Categories Are Specified Under the Act’s Delegation</h3>
-<p>Article 21-4(2) delegates the content and scope of the information and the disclosure methods and procedures to Presidential Decree. Article 27-3 of the Enforcement Decree specifies the following.<sup><a aria-label="Source 5" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup></p>
-<div aria-label="Comparison of changes" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="Comparison of changes"><thead><tr><th scope="col">Disclosure category</th><th scope="col">What the operating policy should explain</th></tr></thead><tbody><tr><td>Persons entitled to write reviews</td><td>Who may submit a review</td></tr><tr><td>Publication period</td><td>How long reviews are published</td></tr><tr><td>Grading criteria and consequences of each grade</td><td>How reviews are assessed and what effects the assessment has</td></tr><tr><td>Removal criteria and objection procedure following removal</td><td>Why a review may be removed and how an objection can be raised</td></tr></tbody></table></div><p class="ni-table-hint">Scroll horizontally to read the full table.</p>
-<p>Disclosing who is entitled to write reviews is different from publishing an author’s personal identity, such as their name or contact information.<sup><a aria-label="Source 5" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup></p>
-<h3 id="section-4-2">The Starting Point Is the First Screen on Which Reviews Can Be Viewed</h3>
-<p>Article 27-3 requires disclosure so that consumers can view the information <strong>on the first screen on which they can see reviews</strong>. Where space is limited, it may be provided on a screen <strong>directly linked to that first screen</strong>.<sup><a aria-label="Source 5" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup></p>
-<p>The mere existence of a policy document somewhere on a company website should therefore not be assumed sufficient. A useful practical check is to open the actual review screen on the mobile website, app and product page and follow the route to the policy.</p>
-<h2 id="section-5">05. Policy Disclosure and the Lawfulness of Review Handling Are Separate</h2>
-<p>The amendment does not prohibit every review removal. But <strong>publishing removal criteria does not make every removal lawful</strong> either. The information-disclosure requirement and potentially deceptive operation should be assessed separately.<sup><a aria-label="Source 5" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup><sup><a aria-label="Source 7" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-7">[7]</a></sup></p>
-<h3 id="section-5-1">False Reviews and Selective Concealment May Engage a Separate Prohibition</h3>
-<p>Article 21(1)1 prohibits attracting consumers or conducting transactions through false or exaggerated statements or deceptive methods, as well as obstructing withdrawal or contract termination by such means.<sup><a aria-label="Source 7" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-7">[7]</a></sup></p>
-<p>Posting fabricated content as if it were a genuine consumer review, or selectively concealing adverse information so as to misrepresent a product’s evaluation, may require examination under this prohibition. Not every removal or decision not to display a review is automatically unlawful. Identify <strong>what was handled, why it was handled that way and what impression was given to consumers</strong>.</p>
-<p>In <strong>Supreme Court decision 2012Du1525, delivered on 26 June 2014</strong>, the Court addressed deceptive consumer inducement under the former law. It held that conduct liable to mislead consumers by concealing or minimising facts affecting purchasing decisions can suffice; proof that consumers were actually induced is not additionally required.<sup><a aria-label="Source 7" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-7">[7]</a></sup></p>
-<p>That decision did not directly apply the newly introduced review-information provision. It should be treated as <strong>legal background for examining existing deception rules alongside the new disclosure obligation</strong>.</p>
-<h3 id="section-5-2">Connect the Objection Procedure to Actual Handling</h3>
-<p>Where a published policy describes an objection procedure that cannot actually be accessed, or customer support and automated systems apply different standards, amending the wording alone does not complete operational preparation.</p>
-<p>A useful internal record links <strong>the review concerned, the policy version, the reason for removal, receipt of the objection, responsibility for reconsideration and communication of the result</strong>. This is a suggested operational check, not a prescribed statutory form.</p>
-<p>Article 21-4 and Article 27-3 of the Decree do not prescribe a uniform 24-hour or 48-hour handling deadline. Any other applicable dispute-handling rules or contractual deadlines must nevertheless be checked separately.<sup><a aria-label="Source 5" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-5">[5]</a></sup></p>
-<h2 id="section-6">06. Manage the Application, Withdrawal and Implementation of a Consent Decision Separately</h2>
-<p>Article 32-2 allows a business subject to KFTC investigation or deliberation to apply for a consent decision intended to improve trading conditions and provide consumer redress. The application must set out the facts, proposed corrective measures and measures to remedy or prevent harm in writing.<sup><a aria-label="Source 8" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup></p>
-<p>The KFTC may make a consent decision after assessing matters including whether the proposals are balanced against the sanctions expected if an infringement were found and are appropriate for restoring fair trading conditions or protecting consumers and other businesses. Filing an application does not produce automatic approval.<sup><a aria-label="Source 8" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup></p>
-<h3 id="section-6-1">Withdrawing the Application Before a Decision Leads to Deliberation Under the Act</h3>
-<p>The proviso to Article 32-2(1) requires the KFTC, where the applicant withdraws the application before a consent decision is made, not to make that decision and instead <strong>to proceed with deliberation under the Act</strong>.</p>
-<p>Withdrawal should therefore not be mistaken for termination of the underlying case concerning the conduct under investigation.<sup><a aria-label="Source 8" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup></p>
-<h3 id="section-6-2">A Consent Decision Is Not a Finding of Infringement</h3>
-<p>Under Article 32-2(4), a consent decision does not mean that the conduct has been recognised as violating the Act. The existence of a consent decision should not be described as establishing an infringement.<sup><a aria-label="Source 8" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup></p>
-<p>Nor should it be taken as automatically resolving every civil dispute or liability. The relationship between the actual corrective or redress measures and individual claims needs separate examination.</p>
-<h3 id="section-6-3">Withdrawal of an Application Differs from Revocation of an Existing Decision</h3>
-<p>Article 32-2(5) applies Articles 90 and 91 of the Monopoly Regulation and Fair Trade Act to the consent-decision procedure and revocation.<sup><a aria-label="Source 8" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup><sup><a aria-label="Source 9" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-9">[9]</a></sup></p>
-<p>The incorporated Article 91 permits revocation in circumstances such as a material change in the facts making the corrective measures inappropriate, a decision obtained through incomplete or inaccurate information or other improper means, or failure to comply without a justifiable reason. Depending on the ground for revocation, resumption of the suspended deliberation procedure may also arise.<sup><a aria-label="Source 9" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-9">[9]</a></sup></p>
-<h3 id="section-6-4">Plan for Enforcement Charges and Implementation Monitoring</h3>
-<p>Article 32-3 of the E-Commerce Act permits an <strong>enforcement charge of up to KRW 2 million per day</strong> where the implementation deadline is missed without a justifiable reason. It concerns the period after the deadline until the consent decision is implemented or revoked; it does not mean that KRW 2 million is automatically charged for every day in every case.<sup><a aria-label="Source 8" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup></p>
-<p>Article 34-2 of the Decree entrusts the Korea Consumer Agency with checking implementation of the plan and requesting relevant material. Businesses should identify the refund or corrective-action population, responsible personnel, timetable and evidence of implementation from the application stage.<sup><a aria-label="Source 2" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup><sup><a aria-label="Source 8" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-8">[8]</a></sup></p>
-<h2 id="section-7">07. Temporary Suspension Orders and Administrative Fines Have Separate Conditions</h2>
-<h3 id="section-7-1">Not Every E-Commerce Act Infringement Qualifies for a Temporary Suspension Order</h3>
-<p>Revised Article 32-4 permits an order to stop the conduct concerned or temporarily suspend all or part of the e-commerce or mail-order business. Both of the following conditions must be satisfied.<sup><a aria-label="Source 10" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-10">[10]</a></sup></p>
-<div aria-label="Comparison of changes" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="Comparison of changes"><thead><tr><th scope="col">Condition</th><th scope="col">Matter to establish</th></tr></thead><tbody><tr><td>Clear prohibited conduct</td><td>Whether the conduct is clearly considered to fall within Article 21(1)1 of the Act</td></tr><tr><td>Urgent need to prevent harm</td><td>Whether there is an urgent need to prevent the spread of irreparable harm to numerous consumers</td></tr></tbody></table></div><p class="ni-table-hint">Scroll horizontally to read the full table.</p>
-<p>Article 21(1)1 covers not only attracting consumers or conducting transactions through false, exaggerated or deceptive methods, but also obstructing withdrawal or contract termination. <strong>The mere receipt of a complaint or breach of another provision does not establish all the above conditions.</strong><sup><a aria-label="Source 7" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-7">[7]</a></sup><sup><a aria-label="Source 10" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-10">[10]</a></sup></p>
-<p>The KFTC may request necessary measures from hosting-service providers, mail-order intermediaries and others to implement the temporary suspension. Recipients must comply unless they have a justifiable reason not to. A contact process is needed to establish the subject and scope of the order or cooperation request.<sup><a aria-label="Source 10" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-10">[10]</a></sup></p>
-<h3 id="section-7-2">Statutory Fine Ceilings Differ from the Amount Actually Imposed</h3>
-<p>The principal administrative fines already in force at the reference date are as follows.<sup><a aria-label="Source 11" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-11">[11]</a></sup></p>
-<div aria-label="Comparison of changes" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="Comparison of changes"><thead><tr><th scope="col">Violation</th><th scope="col">Provision</th><th scope="col">Statutory ceiling</th></tr></thead><tbody><tr><td>Failure to verify a private seller’s identity information</td><td>Article 45(4), item 6-2</td><td>KRW 10 million</td></tr><tr><td>Failure to provide identity information and transaction history when the statutory conditions apply</td><td>Article 45(4), item 6-3</td><td>KRW 10 million</td></tr><tr><td>Failure to notify and recommend available escrow or distinguish seller categories</td><td>Article 45(4), item 6-4</td><td>KRW 10 million</td></tr><tr><td>Failure to disclose review collection and handling information</td><td><strong>Article 45(4), item 8</strong></td><td><strong>KRW 10 million</strong></td></tr><tr><td>Breach of the refund obligation under Article 18(2)</td><td><strong>Article 45(3), item 1-2</strong></td><td><strong>KRW 20 million</strong></td></tr><tr><td>Breach of a temporary suspension order</td><td><strong>Article 45(1)</strong></td><td><strong>KRW 100 million</strong></td></tr></tbody></table></div><p class="ni-table-hint">Scroll horizontally to read the full table.</p>
-<p>The provision numbers and amounts above are specified in the Act. The amount actually imposed must be assessed under the Decree’s applicable criteria and other relevant rules.<sup><a aria-label="Source 11" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-11">[11]</a></sup></p>
-<p>In particular, the refund entry does not require a refund whenever someone requests one. The initial question is <strong>whether a refund obligation under Article 18(2) has arisen</strong>.</p>
-<p>Administrative fines, enforcement charges for failure to implement a consent decision, and a consumer’s refund or damages claim are separate mechanisms. An administrative sanction does not automatically transfer compensation to an individual consumer.</p>
-<h2 id="section-8">08. Domestic Representatives for Overseas Businesses and Related Sanctions Begin in 2027</h2>
-<p>The domestic-representative framework under Article 20-5 of the Act and Article 25-4 of the Decree <strong>takes effect on 21 January 2027</strong>. The related administrative-fine provisions take effect on the same date.<sup><a aria-label="Source 1" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-1">[1]</a></sup><sup><a aria-label="Source 2" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-2">[2]</a></sup><sup><a aria-label="Source 12" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<h3 id="section-8-1">First Check the Absence of a Korean Address or Place of Business</h3>
-<p>The framework covers mail-order sellers or mail-order intermediaries with no address or place of business in Korea that meet any one of the following criteria.<sup><a aria-label="Source 12" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<div aria-label="Comparison of changes" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="Comparison of changes"><thead><tr><th scope="col">Criterion</th><th scope="col">Principal requirements</th></tr></thead><tbody><tr><td>Total revenue</td><td>Total revenue of at least KRW 1 trillion in the preceding year; the preceding business year for a corporation</td></tr><tr><td>Domestic consumer scale</td><td>At least <strong>one million domestic consumers per month on average</strong> accessing the online marketplace operated by the business during the three months preceding the end of the prior year</td></tr><tr><td>Receipt of a specified order</td><td>Receipt of a statutory order to report or submit material or items where an infringement has caused, or is likely to cause, significant consumer harm</td></tr></tbody></table></div><p class="ni-table-hint">Scroll horizontally to read the full table.</p>
-<p>The domestic-consumer criterion is a <strong>monthly average</strong>. It should not be confused with daily-average user thresholds under other legislation.<sup><a aria-label="Source 12" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<h3 id="section-8-2">The Representative’s Duties Differ for Sellers and Intermediaries</h3>
-<p>Article 20-5(1) distinguishes the matters to be handled by the representative as follows.<sup><a aria-label="Source 12" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<div aria-label="Comparison of changes" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="Comparison of changes"><thead><tr><th scope="col">Overseas business’s role</th><th scope="col">Principal matters handled by the domestic representative</th></tr></thead><tbody><tr><td>Mail-order seller</td><td>Of the transaction terms to be performed under Article 13(5), <strong>performance of those concerning Article 13(2)8</strong></td></tr><tr><td>Mail-order intermediary</td><td>Necessary measures to resolve consumer complaints and disputes under Article 20(3)</td></tr><tr><td>Common matters</td><td>Compliance with reporting and material/item-submission dispositions under Article 81(1)3 of the Monopoly Regulation and Fair Trade Act, as applied through Article 39(2)</td></tr></tbody></table></div><p class="ni-table-hint">Scroll horizontally to read the full table.</p>
-<p>Article 13(2)8 concerns compensation for consumer harm, complaints about goods or services, and the handling of disputes between consumers and businesses. <strong>The representative should not be described as assuming every transaction term or all of the seller’s liabilities beyond that provision’s scope.</strong><sup><a aria-label="Source 12" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<p>The domestic representative must have an address or place of business in Korea. Where the overseas business has established a Korean corporation or exercises a controlling influence over one, it must select the representative from among those corporations. An effective means of communication with the overseas business must also be secured.<sup><a aria-label="Source 12" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<h3 id="section-8-3">Check Post-Appointment Filing, Disclosure and Sanctions Together</h3>
-<p>Article 25-4(3) of the Decree requires the prescribed representative information to be submitted to the KFTC in writing without delay after appointment or a change, and disclosed on the first screen of the online marketplace or similar service operated by the business.<sup><a aria-label="Source 12" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<p>The related administrative fines taking effect on 21 January 2027 are as follows.<sup><a aria-label="Source 11" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-11">[11]</a></sup><sup><a aria-label="Source 12" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<div aria-label="Comparison of changes" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="Comparison of changes"><thead><tr><th scope="col">Violation</th><th scope="col">Provision</th><th scope="col">Statutory ceiling</th></tr></thead><tbody><tr><td>Failure to appoint a domestic representative</td><td>Article 45(3), item 1-3</td><td>KRW 20 million</td></tr><tr><td>Appointment contrary to statutory requirements</td><td>Item 1-4 of the same paragraph</td><td>KRW 20 million</td></tr><tr><td>Failure to submit or disclose representative information</td><td>Item 1-5 of the same paragraph</td><td>KRW 20 million</td></tr><tr><td>Failure to submit information, or submission of false information, for determining whether appointment is required</td><td>Item 1-6 of the same paragraph</td><td>KRW 20 million</td></tr></tbody></table></div><p class="ni-table-hint">Scroll horizontally to read the full table.</p>
-<p>These provisions are not yet in force at the reference date. Their commencement must be distinguished from fines for breaches of review-disclosure requirements and other obligations already in force.<sup><a aria-label="Source 11" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-11">[11]</a></sup><sup><a aria-label="Source 12" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments#source-12">[12]</a></sup></p>
-<h2 id="section-9">09. LAW NOAH Analysis — Map Transactions and Information Handling First</h2>
-<p>The following are practical suggestions for implementing the amendments, not a statement that the law requires every business to use the same form.</p>
-<h3 id="section-9-1">1) Identify Roles Transaction by Transaction Rather Than Relying on the Label “Platform”</h3>
-<p>One service may combine direct sales, intermediation for business sellers and intermediation for private-party transactions.</p>
-<p>For each product or transaction type, identify <strong>the seller, intermediary, review operator, payment/refund personnel and recipient of dispute requests</strong>. Then connect each role with the relevant verification, disclosure, dispute-handling and liability rules.</p>
-<p>In particular, do not end the assessment with a “private seller” label on screen. Check whether the seller’s actual status matches the procedures being applied.</p>
-<h3 id="section-9-2">2) Separate Request-Handling Routes Instead of Merely Collecting More Personal Information</h3>
-<p>Holding more information does not, on its own, complete dispute preparation. A process should distinguish a buyer’s direct request, a statutory mediation body’s request and a court request for investigation.</p>
-<p>A possible workflow is:</p>
-<p><strong>Receive the request → verify the requester and legal basis → identify the transaction → establish the disclosure scope → check any required consent → record the outcome and grounds</strong></p>
-<p>The objective is to avoid subjecting a court request and a party’s request to the same consent process, or disclosing everything merely because there is a dispute. Record-retention periods and access rights should also be defined separately in light of the purpose of the information.</p>
-<h3 id="section-9-3">3) Connect Published Policies to Actual Decisions</h3>
-<p>Review policies are not completed simply by drafting text. Screen implementation, customer-support guidance and automated grading/removal functions should apply consistent criteria.</p>
-<p>For individual decisions, consider retaining a record of <strong>the applicable policy version, reason, handling time, objection and reconsideration outcome</strong>.</p>
-<p>Consumers facing a transaction or review dispute should likewise organise contemporaneous screenshots, order and payment records, enquiries, responses and the published policy. This helps identify precisely what was requested and why it was refused.</p>
-<h2 id="section-10">10. E-Commerce Operations Checklist</h2>
-<p>The following is an example for internal review. Not every item applies identically to every business.</p>
-<div aria-label="Comparison of changes" class="ni-table-wrap" role="region" tabindex="0"><table aria-label="Comparison of changes"><thead><tr><th scope="col">Area</th><th scope="col">Question to check</th></tr></thead><tbody><tr><td>Commencement</td><td>Are the July commencement, review guidance period and 2027 representative rules distinguished?</td></tr><tr><td>Transaction type</td><td>Are direct sales, business-seller intermediation and private-party intermediation separated?</td></tr><tr><td>Verification framework</td><td>Are deletion of former Article 25(2) and introduction of Article 25-3 reflected in the process?</td></tr><tr><td>Private-seller information</td><td>Have the email condition and the “where held” conditions for items 3 to 5 been checked?</td></tr><tr><td>Disclosure requests</td><td>Are buyers, statutory mediation bodies and courts handled under the appropriate separate routes?</td></tr><tr><td>Court requests</td><td>Is the investigation-request procedure under Civil Procedure Act Article 294 distinguished from a document-production order?</td></tr><tr><td>Escrow</td><td>Have actual availability, notification and recommendation been checked?</td></tr><tr><td>Liability</td><td>Are information-cooperation duties and the conditions for joint and several liability assessed separately?</td></tr><tr><td>Review disclosures</td><td>Are authorship eligibility, publication period, grading and its effects, removal and objections disclosed?</td></tr><tr><td>Disclosure location</td><td>Is the information visible on the first review screen or a qualifying directly linked screen?</td></tr><tr><td>Review operations</td><td>Do published policies match actual publication, grading and removal criteria?</td></tr><tr><td>Consent decisions</td><td>Are application withdrawal, subsequent revocation, implementation monitoring and evidence separated?</td></tr><tr><td>Temporary suspension</td><td>Have the relevant prohibited conduct, urgency and scope of requested measures been checked?</td></tr><tr><td>Administrative fines</td><td>Are statutory ceilings, actual assessment criteria and commencement dates distinguished?</td></tr><tr><td>Overseas businesses</td><td>Are the appointment criteria, statutory representative duties and filing/disclosure process prepared?</td></tr></tbody></table></div><p class="ni-table-hint">Scroll horizontally to read the full table.</p>
-<p>Responding to this amendment does not mean indiscriminately collecting more personal information or stopping all review removals.</p>
-<p>The priority is <strong>to distinguish the counterparty’s status, the lawful disclosure route, review-operation criteria and post-dispute responsibilities and measures, and make those standards consistent with actual screens and workflows</strong>.</p><section class="ni-sources" id="sources"><h2>Sources</h2><ol><li id="source-1"><strong>National Law Information Center — E-Commerce Act Amendment No. 21312 and supplementary provisions</strong><p>Commencement of the principal provisions on 21 July 2026 and of domestic-representative rules and related administrative fines on 21 January 2027.</p><div><a href="https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=009318&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">Amendment and supplementary provisions ↗</a></div></li><li id="source-2"><strong>National Law Information Center — Enforcement Decree Amendment No. 36507 and supplementary provisions</strong><p>Deletion of Article 25(2) and implementing provisions on private-seller information, review disclosure, domestic representatives and implementation monitoring.</p><div><a href="https://law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=009338&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">Decree amendment and supplementary provisions ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=03&amp;joNo=0025&amp;lsiSeq=288143&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Article 25-3 ↗</a></div></li><li id="source-3"><strong>National Law Information Center — E-Commerce Act Articles 20, 20-2 and 20-4</strong><p>Separate obligations for business and private sellers, disclosure routes and the relationship with joint and several liability.</p><div><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0020&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Article 20 ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=02&amp;joNo=0020&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Article 20-2 ↗</a> · <a href="https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=009318&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">Article 20-4 and amendment ↗</a></div></li><li id="source-4"><strong>National Law Information Center — Civil Procedure Act Articles 294 and 343</strong><p>Distinction between a court request for investigation and document-production procedures.</p><div><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0294&amp;lsiSeq=252393&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Article 294 — court request for investigation ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0343&amp;lsiSeq=252393&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Article 343 — document-production procedure ↗</a></div></li><li id="source-5"><strong>National Law Information Center — E-Commerce Act Article 21-4 and Enforcement Decree Article 27-3</strong><p>Disclosure when consumer reviews are published, statutory delegation, disclosure categories and location.</p><div><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=04&amp;joNo=0021&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Act Article 21-4 ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=03&amp;joNo=0027&amp;lsiSeq=288143&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Decree Article 27-3 ↗</a></div></li><li id="source-6"><strong>KFTC — guidance on disclosing online consumer-review operating policies, 7 September 2026</strong><p>KFTC material hosted by the KDI Economic Information and Education Center: question-and-answer guide, guidance period and enforcement timetable.</p><div><a href="https://eiec.kdi.re.kr/policy/materialView.do?depth1=K0000&amp;depth2=K0400&amp;device=&amp;num=286434&amp;pg=&amp;pp=&amp;search_txt=&amp;topic=&amp;type=J" rel="noopener noreferrer" target="_blank">KFTC announcement — KDI copy ↗</a></div></li><li id="source-7"><strong>National Law Information Center — E-Commerce Act Article 21(1)1 and Supreme Court decision 2012Du1525, 26 June 2014</strong><p>Prohibition of deceptive consumer inducement and the legal principles for its assessment.</p><div><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0021&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Article 21 ↗</a> · <a href="https://www.law.go.kr/LSW/precInfoP.do?evtNo=2012%EB%91%901525" rel="noopener noreferrer" target="_blank">Decision 2012Du1525 ↗</a></div></li><li id="source-8"><strong>National Law Information Center — E-Commerce Act Articles 32-2 and 32-3; Enforcement Decree Article 34-2</strong><p>Consent-decision applications and withdrawal, distinction from an infringement finding, enforcement charges and delegated implementation monitoring.</p><div><a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1031806429" rel="noopener noreferrer" target="_blank">Article 32-2 ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=03&amp;joNo=0032&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Article 32-3 ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=02&amp;joNo=0034&amp;lsiSeq=288143&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Decree Article 34-2 ↗</a></div></li><li id="source-9"><strong>National Law Information Center — Monopoly Regulation and Fair Trade Act Articles 90 and 91</strong><p>Consent-decision procedure and revocation incorporated by E-Commerce Act Article 32-2(5).</p><div><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0090&amp;lsiSeq=285951&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Article 90 ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0091&amp;lsiSeq=285951&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Article 91 ↗</a></div></li><li id="source-10"><strong>National Law Information Center — E-Commerce Act Article 32-4 and amendment</strong><p>Scope and conditions of temporary suspension orders and requests for measures by related businesses.</p><div><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=04&amp;joNo=0032&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Article 32-4 ↗</a> · <a href="https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=009318&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">Amendment ↗</a></div></li><li id="source-11"><strong>National Law Information Center — E-Commerce Act Article 45 and supplementary provisions to Act No. 21312</strong><p>Distinction between administrative fines already in force and future domestic-representative fines.</p><div><a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0045&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Article 45 ↗</a> · <a href="https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=009318&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">Commencement and supplementary provisions ↗</a></div></li><li id="source-12"><strong>National Law Information Center — E-Commerce Act Articles 20-5, 13(2)8 and 13(5); Enforcement Decree Article 25-4</strong><p>Appointment criteria, representative duties by business type, appointment and information filing/disclosure requirements.</p><div><a href="https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&amp;lsId=009318&amp;lsRvsGubun=all" rel="noopener noreferrer" target="_blank">Article 20-5 and amendment ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=00&amp;joNo=0013&amp;lsiSeq=282793&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Article 13 ↗</a> · <a href="https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&amp;joBrNo=04&amp;joNo=0025&amp;lsiSeq=288143&amp;urlMode=lsScJoRltInfoR" rel="noopener noreferrer" target="_blank">Decree Article 25-4 ↗</a></div></li></ol></section><div class="ni-editor-note"><p>This English report translates the approved Korean report reviewed on 23 September 2026. It is an explanatory translation, not an official translation of Korean legislation. Subsequent changes in law or practice should be checked separately.</p><p>This content provides general legal information, not legal advice for an individual matter. The applicable law and the specific facts may lead to a different assessment.</p></div><div class="ni-article-bottom"><a href="https://lawnoah.com/en/note">← Back to insights</a><a href="https://lawnoah.com/en/contact">Contact the office →</a></div>]]></content:encoded>
-<media:content url="https://lawnoah.com/assets/hero-profile.jpg" medium="image" type="image/jpeg"/>
-<media:thumbnail url="https://lawnoah.com/assets/hero-profile.jpg"/>
-<media:title>South Korea’s 2026 E-Commerce Act Amendments — Private-Seller Information, Review Policies and Platform Liability</media:title>
 </item>
 </channel>
 </rss>
