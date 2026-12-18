@@ -132,6 +132,10 @@ def enhance_legacy(text, rel, cluster):
             routing = '상담폼을 제출하면 Resend가 네이버웍스(NAVER WORKS) 그룹 주소인 info@lawnoah.com으로 문의를 발송합니다. 메일은 그룹에 등록된 사무소 구성원의 메일함으로 전달됩니다.' if lang == 'ko' else 'Resend sends your inquiry to info@lawnoah.com, our NAVER WORKS mailing list. Each member of the list receives a copy in their office mailbox.'
             pos = text.index('</p>', text.index('class="ln-disclosure"')) + 4
             text = text[:pos] + f'<p class="ln-routing">{routing}</p>' + text[pos:]
+        if 'class="ln-mail-transfer"' not in text:
+            notice = {'ko': 'Resend는 상담 메일을 일본 도쿄에서 발송하고, 미국에 메일 본문과 전송 로그를 30일간 보관합니다. 백업 보관기간은 7일입니다.', 'en': 'Resend sends your inquiry from Tokyo, Japan, and stores the email content and delivery logs in the United States for 30 days. It retains backups for 7 days.'}[lang]
+            pos = text.index('</p>', text.index('class="ln-routing"')) + 4
+            text = text[:pos] + f'<p class="ln-mail-transfer">{notice}</p>' + text[pos:]
     control = picker(lang, route, cluster)
     text = text.replace("Bokyung Kim", "Bo Gyeong Kim").replace("Bo-Gyeong Kim", "Bo Gyeong Kim")
     text = re.sub(r'<details class="ln-language">.*?</details>', '', text, flags=re.S)

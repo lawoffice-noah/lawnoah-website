@@ -86,6 +86,14 @@ class LiveDisclosureTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     gate.verify_live_disclosures(*fixtures(rel, fake), rel)
 
+    def test_wrong_sending_region_is_rejected(self):
+        for rel in ('privacy.html', 'en/contact.html', 'de/privacy.html', 'ja/privacy.html', 'zh-cn/privacy.html'):
+            with self.subTest(rel=rel):
+                live, _ = fixtures(rel)
+                live.select_one('.ln-mail-transfer').string = 'Resend 30 / 7'
+                with self.assertRaisesRegex(ValueError, 'expected sending'):
+                    gate.check_document(live, rel, *gate.table(gate.ROOT)[rel])
+
     def test_stale_policies_and_form_notices_are_rejected(self):
         for rel, selector in [('privacy.html', '#p2 .ln-replied-period'),
                               ('en/privacy.html', '#p4 .ln-mail-settings'),

@@ -68,6 +68,15 @@ def check_phone_contact(soup, rel):
     ensure('현암로 21-9' in soup.select_one('#location').get_text(), f'{rel}: missing office address')
 
 
+def check_delivery_region(block, lang, rel):
+    labels = {'ko': ('일본', '도쿄', '미국'), 'en': ('Japan', 'Tokyo', 'United States'),
+              'ja': ('日本', '東京', '米国'), 'de': ('Japan', 'Tokio', 'USA'), 'zh-cn': ('日本', '东京', '美国')}
+    ensure(block is not None, f'{rel}: missing delivery notice')
+    notes = block.select('.ln-mail-transfer')
+    ensure(len(notes) == 1 and all(t in notes[0].get_text() for t in (*labels[lang], 'Resend', '30', '7')),
+           f'{rel}: expected sending, storage and retention notice')
+
+
 def check_document(soup, rel, url, expected):
     lang, route = split_rel(rel)
     ensure(soup.html.get('lang')==CODES[lang], rel)
@@ -101,6 +110,7 @@ def check_document(soup, rel, url, expected):
         check_phone_contact(soup, rel)
     elif route in {"contact", "privacy"}:
         anchor = 'form#contactForm .ln-disclosure' if route == 'contact' else 'section#p4'
+        check_delivery_region(soup.select_one('#p5' if route=='privacy' else '.ln-disclosure'), lang, rel)
         notices = soup.select(anchor + " .ln-routing")
         ensure(len(notices) == 1 and all(term in notices[0].get_text()
                for term in ("NAVER WORKS", "Resend", "info@lawnoah.com")), f'{rel}: delivery notice')
@@ -191,7 +201,7 @@ def verify_live_disclosures(soup, wanted, rel):
     if route not in ('privacy', 'contact'):
         return
     if route == 'privacy':
-        selectors = ('#p2', '#p4', '#p6')
+        selectors = ('#p2', '#p4', '#p5 .ln-mail-transfer', '#p6')
     elif lang in PHONE_ONLY:
         selectors = ('.ln-phone-only', '#location')
         # The office address in the location block can also have a protected mailto link.
@@ -202,7 +212,7 @@ def verify_live_disclosures(soup, wanted, rel):
                 link['href'] = 'mailto:' + address
             _verify_delivery_address(block, rel)
     else:
-        selectors = ('form#contactForm .ln-disclosure .ln-routing', 'form#contactForm .ln-disclosure > p:first-child')
+        selectors = ('form#contactForm .ln-disclosure .ln-routing', 'form#contactForm .ln-disclosure > p:first-child', '.ln-disclosure .ln-mail-transfer')
     for notice in soup.select('.ln-routing'):
         _verify_delivery_address(notice, rel)
 
@@ -238,6 +248,8 @@ def local(root):
         lang, route = split_rel(rel)
         if route == 'contact' and lang not in PHONE_ONLY:
             policy = BeautifulSoup((root/rel).with_name('privacy.html').read_text(encoding="utf-8"), "lxml")
+            ensure(policy.select_one('#p5 .ln-mail-transfer').get_text() == soup.select_one('.ln-disclosure .ln-mail-transfer').get_text(),
+                   f'{rel}: mail transfer mismatch')
             period = policy.select_one('#p2 .ln-replied-period').get_text(strip=True)
             ensure(period and period in soup.select_one('.ln-disclosure strong').get_text(), f'{rel}: retention mismatch')
             ensure(policy.select_one('#p4 .ln-routing').get_text() == soup.select_one('.ln-disclosure .ln-routing').get_text(),
