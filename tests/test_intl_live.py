@@ -28,6 +28,13 @@ def fixtures(rel, replacement=None):
 
 
 class LiveDisclosureTests(unittest.TestCase):
+    def test_verifier_identifies_itself_for_discovery_files(self):
+        for path in ('/robots.txt', '/sitemap.xml', '/ja/rss.xml', '/en/contact'):
+            req = gate.production_request(gate.BASE + path)
+            self.assertEqual(req.full_url, gate.BASE + path)
+            self.assertEqual(req.get_header('User-agent'), 'LAW-NOAH-Production-Verify/1.0')
+            self.assertEqual(req.get_header('Cache-control'), 'no-cache')
+
     def test_plain_and_protected_addresses_in_all_editions(self):
         pages = gate.table(gate.ROOT)
         for rel, (url, alternates) in pages.items():
