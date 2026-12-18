@@ -1,5 +1,6 @@
 // Exercise the real Pages Function with a closed transport. No secrets or network.
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { onRequestPost } from '../functions/api/contact.js';
 
 const errorLog = [];
@@ -59,10 +60,12 @@ for (const [lang,category] of Object.entries({ko:"민사",en:"Civil",ja:"相続"
       assert.equal(body.from,'Law Office Noah <'+target+'>');
       assert.equal(body.reply_to,synth);
       assert.deepEqual(Object.keys(body).sort(),['from','reply_to','subject','text','to']);
-      for(const text of [valid.name,category,valid.message,synth]) {
+      for(const text of [valid.name,change.matter ?? category,valid.message,synth]) {
         assert.ok(body.text.includes(text),ctx);
         assert.ok(!body.subject.includes(text));
       }
+      const field = lang === 'en' ? 'Matter' : '상담 분야';
+      assert.ok(body.text.split('\n').includes(field + ': ' + (change.matter ?? category)), ctx);
       if(!['ko','en'].includes(lang)) assert.ok(body.subject.includes(lang.toUpperCase()));
       assert.equal(body.text.includes('DEMO_CO'),lang==='en');
       assert.doesNotMatch(mail.body,/192\.0\.2\.10|NEVER_COPY|fake-pass|fake-secret|turnstileToken|startedAt|consentTransfer/);
@@ -71,6 +74,14 @@ for (const [lang,category] of Object.entries({ko:"민사",en:"Civil",ja:"相続"
     total++;
   }
   await run('normal',{},200,1);
+  // Exercise every value in the published forms, as well as older cached forms above.
+  const prefix = lang === 'ko' ? '' : lang.toLowerCase() + '/';
+  const page = readFileSync(new URL('../' + prefix + 'contact.html', import.meta.url), 'utf8');
+  const select = page.match(/<select\b[^>]*name="matter"[^>]*>([\s\S]*?)<\/select>/)[1];
+  const choices = [...select.matchAll(/<option value="([^"]+)"/g)].map(match => match[1]);
+  assert.deepEqual(choices, ['이혼·가사','민사·부동산','형사','학교폭력','상속','노동',
+                             '기업법무·계약','행정','개인회생','개인파산','기타'], lang);
+  for (const matter of choices) await run('choice ' + matter, {matter}, 200, 1);
   for (const bad of ['',undefined,null,'zh','fr','xx',0,['ko']]) {
     await run('invalid language',{lang:bad},400);
   }

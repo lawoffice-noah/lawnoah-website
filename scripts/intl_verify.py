@@ -14,7 +14,7 @@ import xml.etree.ElementTree as ET
 
 from bs4 import BeautifulSoup
 
-from intl_site import BASE, CODES, LANGS, NAMES, PERSON, groups, alternates, split_rel, local_url
+from intl_site import BASE, CODES, LANGS, NAMES, PERSON, groups, alternates, split_rel, local_url, matter_labels
 from intl_insights import load_insights
 from indexnow_notify import canonical_url_for_path
 
@@ -61,6 +61,16 @@ def check_delivery_region(block, lang, rel):
            f'{rel}: expected sending, storage and retention notice')
 
 
+def check_matters(soup, lang, rel):
+    selectors = soup.select('form#contactForm select[name="matter"]')
+    ensure(len(selectors) == 1 and selectors[0].has_attr('required'), f'{rel}: matter selector')
+    options = selectors[0].select('option')
+    ensure(options and options[0].get('value') == '' and options[0].get_text(strip=True),
+           f'{rel}: matter placeholder')
+    actual = [(opt.get('value'), opt.get_text(strip=True)) for opt in options[1:]]
+    ensure(actual == list(matter_labels(lang).items()), f'{rel}: matter values, order or labels')
+
+
 def check_document(soup, rel, url, expected):
     lang, route = split_rel(rel)
     ensure(soup.html.get('lang')==CODES[lang], rel)
@@ -88,6 +98,8 @@ def check_document(soup, rel, url, expected):
         graph.extend(data.get('@graph',[data]))
     ensure("knowsLanguage" not in json.dumps(graph), rel)
     if route == "attorney":
+        if lang in ("ja", "zh-cn"):
+            ensure(soup.h1.get_text(strip=True) == PERSON[lang], f'{rel}: attorney heading')
         ensure(not any(h.get_text(strip=True) in ("언어","Languages","Sprachen","対応言語","语言能力") for h in soup.select(".profile-facts h3")),rel)
     if route in {"contact", "privacy"}:
         ensure(not soup.select_one('.ln-form-scope'), f'{rel}: stale form scope')
@@ -105,6 +117,7 @@ def check_document(soup, rel, url, expected):
                    f'{rel}: retention period')
             ensure(len(soup.select("#p6 p")) >= 2, f'{rel}: disposal procedure')
     if route == "contact":
+        check_matters(soup, lang, rel)
         ensure(not soup.select_one('.ln-phone-only'), f'{rel}: unexpected telephone-only mode')
         ensure(len(soup.select('form'))==1 and soup.select_one('form#contactForm[method=post][action="/api/contact"]'), f'{rel}: intake form')
         locale = soup.select('form#contactForm input[type=hidden][name=lang]')
@@ -119,6 +132,7 @@ def check_document(soup, rel, url, expected):
     for item in graph:
         if item.get('@type')=='Person' and item.get('@id')==BASE+'/#attorney':
             ensure(item.get("name")==PERSON[lang],rel)
+            ensure("金寶京" in item.get("alternateName", []), f'{rel}: official name')
         if item.get('@type')=='Article':
             ensure(item["author"]["name"]==PERSON[lang],rel)
     if lang in LANGS:

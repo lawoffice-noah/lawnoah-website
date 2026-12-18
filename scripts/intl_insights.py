@@ -16,7 +16,7 @@ from xml.etree import ElementTree as ET
 BASE = "https://lawnoah.com"
 KST = timezone(timedelta(hours=9))
 LANGS = {"ja": "ja", "de": "de", "zh-cn": "zh-CN"}
-AUTHORS = {"ja": "金寶京（キム・ボギョン）", "de": "Bo Gyeong Kim", "zh-cn": "金寶京（简体：金宝京）"}
+AUTHORS = {"ja": "金宝京（キム・ボギョン）", "de": "Bo Gyeong Kim", "zh-cn": "金宝京"}
 PER_PAGE = 4
 MARK = "<!-- LAW NOAH intl-insights -->"
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")

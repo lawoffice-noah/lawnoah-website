@@ -88,6 +88,7 @@ def exercise(page, server, lang, counts):
             if key != 'matter':
                 field(key).fill(value)
         fields['matter'] = field('matter').select_option(index=1)[0]
+        assert fields['matter'] == '이혼·가사'
 
     populate()
     for key in ('consentPrivacy', 'consentTransfer'):
@@ -124,6 +125,7 @@ def exercise(page, server, lang, counts):
         assert response.status == code and response.headers['cache-control'] == 'no-store', scenario
         payload = response.request.post_data_json
         assert payload['lang'].lower() == lang and payload['message'] == message
+        assert payload['matter'] == fields['matter']
         assert 'cf-turnstile-response' not in payload
         assert len(server.events) == n
         event = server.events[-1]

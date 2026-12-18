@@ -30,6 +30,38 @@ MEASURE = '<script src="/assets/noah-metrics.js?v=1" defer></script>'
 MAP_SEARCH = "https://map.naver.com/p/search/경기도%20여주시%20현암로%2021-9%20401호"
 
 
+# The Korean intake list determines both order and the values delivered to the office.
+# Practice pages have their own market-specific topics and must not drive these options.
+MATTERS = {
+    "이혼·가사": {"en": "Divorce and family law", "ja": "離婚・家事事件",
+                "de": "Scheidung und Familienrecht", "zh-cn": "离婚与家事"},
+    "민사·부동산": {"en": "Civil and real estate matters", "ja": "民事・不動産",
+                  "de": "Zivil- und Immobilienrecht", "zh-cn": "民事与房地产"},
+    "형사": {"en": "Criminal matters", "ja": "刑事事件", "de": "Strafrecht", "zh-cn": "刑事案件"},
+    "학교폭력": {"en": "School violence and bullying", "ja": "学校暴力・いじめ",
+               "de": "Gewalt und Mobbing an Schulen", "zh-cn": "校园暴力与欺凌"},
+    "상속": {"en": "Inheritance", "ja": "相続", "de": "Erbrecht", "zh-cn": "继承"},
+    "노동": {"en": "Employment and labor law", "ja": "労働問題", "de": "Arbeitsrecht", "zh-cn": "劳动法律事务"},
+    "기업법무·계약": {"en": "Corporate law and contracts", "ja": "企業法務・契約",
+                    "de": "Unternehmensrecht und Verträge", "zh-cn": "企业法务与合同"},
+    "행정": {"en": "Administrative law", "ja": "行政事件", "de": "Verwaltungsrecht", "zh-cn": "行政案件"},
+    "개인회생": {"en": "Individual rehabilitation", "ja": "韓国の個人回生",
+               "de": "Private Schuldensanierung", "zh-cn": "韩国个人债务重整（个人回生）"},
+    "개인파산": {"en": "Personal bankruptcy", "ja": "韓国の個人破産",
+               "de": "Privatinsolvenz", "zh-cn": "韩国个人破产"},
+    "기타": {"en": "Other", "ja": "その他", "de": "Sonstiges", "zh-cn": "其他"},
+}
+
+
+def matter_labels(lang):
+    return {key: key if lang == "ko" else labels[lang] for key, labels in MATTERS.items()}
+
+
+def matter_options(lang):
+    return "".join(f'<option value="{esc(value)}">{esc(label)}</option>'
+                   for value, label in matter_labels(lang).items())
+
+
 def prefix(lang):
     return "" if lang == "ko" else "/" + lang
 
@@ -109,6 +141,12 @@ def enhance_legacy(text, rel, cluster):
     if route == 'attorney':
         text = re.sub(r'[ \t]*<section>\s*<h3>(?:언어|Languages)</h3>\s*<ul>.*?</ul>\s*</section>', '', text, flags=re.S)
     if route == 'contact':
+        # Keep the localized placeholder and replace only the matter choices.
+        text, count = re.subn(
+            r'(<select\b[^>]*\bname="matter"[^>]*>\s*<option value="">[^<]*</option>).*?(</select>)',
+            lambda m: m[1] + matter_options(lang) + m[2], text, flags=re.S)
+        if count != 1:
+            raise ValueError(f"Expected one matter selector in {rel}")
         # Avoid submitting personal details in the URL if JS fails or is disabled.
         text = re.sub(r'<form\b(?![^>]*\bmethod=)(?=[^>]*\bid="contactForm")',
                       '<form method="post" action="/api/contact"',text)
@@ -395,7 +433,7 @@ class Edition:
     def contact(self):
         c = {k:esc(v) for k,v in self.copy["contact"].items()}
         n, l, url = self.nav, self.labels, self.url
-        options = ''.join(f'<option>{esc(a["name"])}</option>' for a in self.copy["services"].values())
+        options = matter_options(self.lang)
         policy = BeautifulSoup(self.copy["privacy"], "html.parser")
         providers = []
         rows = policy.select("#p5 tr")
@@ -418,7 +456,7 @@ class Edition:
 <div class="form-row">
 <label>{c["name"]} <em>*</em><input autocomplete="name" maxlength="100" name="name" required type="text"></label>
 <label>{c["email"]} <em>*</em><input autocomplete="email" maxlength="254" name="email" required type="email"></label></div>
-<label>{c["matter"]} <em>*</em><select name="matter" required><option value="">{c["choose"]}</option>{options}<option>{c["other"]}</option></select></label>
+<label>{c["matter"]} <em>*</em><select name="matter" required><option value="">{c["choose"]}</option>{options}</select></label>
 <label>{c["message"]} <em>*</em><textarea name="message" minlength="10" maxlength="3000" required rows="8" placeholder="{c["placeholder"]}"></textarea>
 <small class="field-help"><span id="messageCount">0</span>/3000</small></label>
 <div class="privacy-alert"><strong>{c["warningTitle"]}</strong><p>{c["warning"]}</p></div>
