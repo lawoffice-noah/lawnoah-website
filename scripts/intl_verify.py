@@ -264,11 +264,18 @@ def local(root):
     print(json.dumps(dict(pages=len(pages),fragment_links=len(anchors),locales=list(CODES),validation="PASS")))
 
 
+def production_request(url):
+    # Always identify the verifier, including for robots, sitemap and feeds.
+    return Request(url, headers={"User-Agent": "LAW-NOAH-Production-Verify/1.0",
+                                 "Cache-Control": "no-cache",
+                                 "Accept": "text/html,application/xml,application/rss+xml,text/plain,*/*;q=0.8"})
+
+
 def live(root):
     pages=table(root)
     def page_read(item):
         rel, (url,expected)=item
-        req=Request(url,headers={"User-Agent":"LAW-NOAH-Production-Verify/1.0","Cache-Control":"no-cache"})
+        req=production_request(url)
         with urlopen(req,timeout=15) as response:
             ensure(response.status==200 and response.url==url and 'noindex' not in response.headers.get('X-Robots-Tag','').lower(),rel)
             soup=BeautifulSoup(response.read().decode("utf-8"),"lxml")
@@ -280,7 +287,7 @@ def live(root):
                [e.get("href") for e in wanted.select('link[type="application/rss+xml"]')],rel)
     def feed_read(lang):
         rel=lang+"/rss.xml"
-        with urlopen(BASE+'/'+rel,timeout=15) as response:
+        with urlopen(production_request(BASE+'/'+rel),timeout=15) as response:
             ensure(response.status==200 and 'application/rss+xml' in response.headers.get('Content-Type',''),rel)
             remote=ET.fromstring(response.read())
         item_links=lambda t:[x.findtext("link") for x in t.findall('channel/item')]
@@ -293,13 +300,15 @@ def live(root):
         issues=[]
         if not checked_map:
             try:
-                with urlopen(BASE+'/sitemap.xml',timeout=15) as response:
+                resource = 'sitemap.xml'
+                with urlopen(production_request(BASE+'/sitemap.xml'),timeout=15) as response:
                     ensure(parse_table(ET.fromstring(response.read()))==pages,'Live alternate links differ from checkout')
-                with urlopen(BASE+'/robots.txt',timeout=15) as response:
+                resource = 'robots.txt'
+                with urlopen(production_request(BASE+'/robots.txt'),timeout=15) as response:
                     crawl_check(response.read().decode('utf-8-sig'),pages)
                 checked_map=True
             except Exception as exc:
-                issues.append(f'Sitemap or robots: {exc}')
+                issues.append(f'{resource}: {exc}')
         with concurrent.futures.ThreadPoolExecutor(3) as pool:
             tasks={pool.submit(page_read,item):item[0] for item in pending.items()}
             for task,rel in tasks.items():
