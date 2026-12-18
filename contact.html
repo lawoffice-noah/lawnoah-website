@@ -7,8 +7,11 @@
 <title>상담 문의·오시는 길 | 법률사무소 노아</title>
 <meta content="법률사무소 노아 김보경 대표변호사 상담 예약 및 오시는 길. 경기도 여주시 현암로 21-9, 401호(여주지원 정문 앞). 대표전화 031-885-4255." name="description"/>
 <link href="https://lawnoah.com/contact" rel="canonical"/>
-<link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/contact"/>
+<link rel="alternate" hreflang="ko" href="https://lawnoah.com/contact"/>
 <link rel="alternate" hreflang="en" href="https://lawnoah.com/en/contact"/>
+<link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/contact"/>
+<link rel="alternate" hreflang="de" href="https://lawnoah.com/de/contact"/>
+<link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/contact"/>
 <link rel="alternate" hreflang="x-default" href="https://lawnoah.com/contact"/>
 <meta content="website" property="og:type"/>
 <meta content="상담 문의·오시는 길 | 법률사무소 노아" property="og:title"/>
@@ -21,6 +24,7 @@
 <link href="styles.css?v=14.8" rel="stylesheet"/>
   <link rel="stylesheet" href="/assets/top-navigation.css?v=1.2"/>
 <meta property="og:url" content="https://lawnoah.com/contact"/>
+<link rel="stylesheet" href="/assets/languages.css?v=1"/>
 <link rel="alternate" type="application/rss+xml" title="법률사무소 노아 인사이트 RSS" href="https://lawnoah.com/rss.xml"/>
 <script id="lawnoah-page-jsonld" type="application/ld+json">
 {
@@ -103,9 +107,10 @@
       "@id": "https://lawnoah.com/#attorney",
       "name": "김보경",
       "alternateName": [
+        "金寶京",
         "Bo Gyeong Kim",
-        "Bokyung Kim",
-        "Bo-Gyeong Kim"
+        "キム・ボギョン",
+        "金宝京"
       ],
       "jobTitle": "대표변호사",
       "url": "https://lawnoah.com/attorney",
@@ -144,20 +149,20 @@
 <a href="/note">인사이트</a>
 <a href="/contact">상담문의</a>
 </nav>
-<div class="side-bottom"><div><a aria-current="page" href="/contact">KR</a><span>/</span><a href="/en/contact">EN</a></div><small>© LAW OFFICE NOAH</small></div>
+<div class="side-bottom"><details class="ln-language"><summary aria-label="언어 선택 · 한국어"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 12h20"/></svg><span>한국어</span></summary><div><a href="/contact" lang="ko" aria-current="page">한국어</a><a href="/en/contact" lang="en">English</a><a href="/ja/contact" lang="ja">日本語</a><a href="/de/contact" lang="de">Deutsch</a><a href="/zh-cn/contact" lang="zh-CN">简体中文</a></div></details><small>© LAW OFFICE NOAH</small></div>
 </aside>
 <header class="mobile-header">
 <a class="brand brand-kr mobile-brand-kr" href="/" aria-label="법률사무소 노아"><span>법률사무소</span> 노아<small>LAW OFFICE NOAH</small></a>
-<button aria-controls="mobileNav" aria-expanded="false" class="mobile-menu-button" type="button">MENU</button>
-<nav aria-label="모바일 메뉴" class="mobile-nav" id="mobileNav">
-<a href="/practice">업무분야</a><a href="/attorney">대표변호사</a><a href="/contact">상담문의</a><a href="/en/contact">EN</a>
+<details class="ln-language"><summary aria-label="언어 선택 · 한국어"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 12h20"/></svg><span>한국어</span></summary><div><a href="/contact" lang="ko" aria-current="page">한국어</a><a href="/en/contact" lang="en">English</a><a href="/ja/contact" lang="ja">日本語</a><a href="/de/contact" lang="de">Deutsch</a><a href="/zh-cn/contact" lang="zh-CN">简体中文</a></div></details><button aria-controls="mobileNav" aria-expanded="false" class="mobile-menu-button" type="button">MENU</button>
+<nav aria-label="모바일 메뉴" class="mobile-nav" id="mobileNav"><a href="/note">인사이트</a>
+<a href="/practice">업무분야</a><a href="/attorney">대표변호사</a><a href="/contact">상담문의</a>
 </nav>
 </header>
 <div class="page">
 <main>
 <section class="subhero contact-subhero"><span class="eyebrow">CONTACT</span><h1>상담 문의</h1><p>상담은 예약제로 운영됩니다.<br/>현재 상황을 간단히 남겨주시면 확인 후 회신드립니다.</p></section>
 <section class="contact-wrap">
-<form class="contact-form reveal" id="contactForm" novalidate="">
+<form method="post" action="/api/contact" class="contact-form reveal" id="contactForm" novalidate="">
 <input aria-hidden="true" autocomplete="off" class="honeypot" name="website" tabindex="-1" type="text"/>
 <input id="startedAt" name="startedAt" type="hidden"/>
 <input name="lang" type="hidden" value="ko"/>
@@ -166,7 +171,7 @@
 <label>문의 내용 <em>*</em><textarea maxlength="3000" minlength="10" name="message" placeholder="사건의 현재 단계와 궁금한 점을 간단히 적어주세요. 주민등록번호, 계좌번호, 의료정보 등 불필요한 민감정보는 입력하지 마세요." required="" rows="8"></textarea><small class="field-help"><span id="messageCount">0</span>/3000</small></label>
 <div class="privacy-alert"><strong>자료 전송 전 확인</strong><p>이 문의폼은 사건기록 원본이나 민감한 개인정보를 전송하기 위한 보안자료실이 아닙니다. 수임이 확정되기 전에는 불필요한 민감정보나 원본자료를 보내지 마세요.</p></div>
 <p class="policy-inline-links">문의 제출 전 <a href="/privacy">개인정보처리방침</a>과 <a href="/disclaimer">면책공고</a>를 확인해 주세요.</p>
-<div class="consent-box">
+<div class="ln-disclosure"><p><strong>상담 문의를 검토하고 답변하기 위해 이름, 이메일, 상담 분야, 문의 내용과 양식 언어를 수집합니다. 회신한 문의는 사무소의 최종 회신일부터 1년, 회신하지 않은 문의는 접수일부터 30일간 보관합니다. 그 전에라도 개인정보가 불필요해지면 지체 없이 파기합니다.</strong></p><p class="ln-routing">상담폼을 제출하면 Resend가 네이버웍스(NAVER WORKS) 그룹 주소인 info@lawnoah.com으로 문의를 발송합니다. 메일은 그룹에 등록된 사무소 구성원의 메일함으로 전달됩니다.</p><p>동의하지 않으려면 해당 항목을 선택하지 마세요. 하나라도 동의하지 않으면 온라인 신청이 어렵습니다. 전화 문의도 가능합니다.</p><a href="/privacy#p2" target="_blank" rel="noopener">수집·이용 안내 ↗</a> · <a href="/privacy#p5" target="_blank" rel="noopener">국외 이전 대상과 보유기간 ↗</a></div><div class="consent-box">
 <label class="check-label"><input name="consentPrivacy" required="" type="checkbox"/><span><b>[필수]</b> 개인정보 수집·이용에 동의합니다. </span></label>
 
 <label class="check-label"><input name="consentTransfer" required="" type="checkbox"/><span><b>[필수]</b> 개인정보 국외 이전에 동의합니다.</span></label>
@@ -190,6 +195,7 @@
 <div class="footer-links"><a href="/privacy">개인정보처리방침</a><a href="/disclaimer">면책공고</a></div>
 </footer>
 </div>
-<script src="script.js?v=14.8"></script>
+<script src="script.js?v=16.0"></script>
+<script src="/assets/noah-metrics.js?v=1" defer></script>
 </body>
 </html>

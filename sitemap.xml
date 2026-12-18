@@ -2,8 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://lawnoah.com/</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/home-hero-stone.webp</image:loc>
@@ -12,8 +15,11 @@
   </url>
   <url>
     <loc>https://lawnoah.com/attorney</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/attorney" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/attorney" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/attorney" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/attorney" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/attorney" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/attorney" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/attorney" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
@@ -22,8 +28,11 @@
   </url>
   <url>
     <loc>https://lawnoah.com/contact</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/contact" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/contact" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/contact" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/contact" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/contact" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/contact" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/contact" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
@@ -31,9 +40,224 @@
     </image:image>
   </url>
   <url>
-    <loc>https://lawnoah.com/disclaimer</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/disclaimer" />
+    <loc>https://lawnoah.com/de/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/home-hero-stone.webp</image:loc>
+      <image:caption>Koreanisches Recht. Klare Entscheidungen.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/de/about</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/about" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/about" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Die Kanzlei LAW NOAH</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/de/attorney</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/attorney" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/attorney" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/attorney" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/attorney" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/attorney" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/attorney" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Bo Gyeong Kim</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/de/contact</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/contact" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/contact" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/contact" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/contact" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/contact" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Kontakt und Beratung</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/de/disclaimer</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/disclaimer" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/disclaimer" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/disclaimer" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/disclaimer" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/disclaimer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/disclaimer" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Rechtliche Hinweise</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/de/note</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/note" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/note" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/note" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/note" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/note" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/note" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Einblicke ins koreanische Recht</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/de/practice</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Rechtsgebiete</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/de/practice/civil</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/civil" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/civil" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/civil" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/civil" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Zivilverfahren und Schadensersatz in Südkorea</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/de/practice/contracts</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/contracts" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/contracts" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/contracts" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/contracts" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Verträge mit koreanischen Geschäftspartnern</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/de/practice/corporate-disputes</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/corporate-disputes" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/corporate-disputes" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/corporate-disputes" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/corporate-disputes" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Handels- und Gesellschaftsstreitigkeiten in Südkorea</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/de/practice/criminal</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/criminal" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/criminal" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/criminal" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/criminal" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Strafverteidigung und Vertretung von Geschädigten in Südkorea</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/de/practice/family</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/family" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/family" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/family" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/family" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Internationale Scheidung und Familienrecht in Südkorea</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/de/practice/inheritance</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/inheritance" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/inheritance" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/inheritance" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/inheritance" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Erbschaft mit Bezug zu Südkorea</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/de/practice/ma</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/ma" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/ma" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/ma" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/ma" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Unternehmenskauf und Legal Due Diligence in Südkorea</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/de/practice/market-entry</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/market-entry" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/market-entry" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/market-entry" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/market-entry" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Unternehmensgründung und Investitionen in Südkorea</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/de/practice/real-estate</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/real-estate" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/real-estate" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/real-estate" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/real-estate" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Immobilien- und Mietstreitigkeiten in Südkorea</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/de/practice/recovery</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/recovery" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/recovery" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/recovery" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/recovery" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Forderungseinzug in Südkorea</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/de/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/privacy" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Datenschutz</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/disclaimer</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/disclaimer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/disclaimer" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/disclaimer" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/disclaimer" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/disclaimer" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/disclaimer" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
@@ -42,8 +266,11 @@
   </url>
   <url>
     <loc>https://lawnoah.com/en/</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/home-hero-stone.webp</image:loc>
@@ -52,8 +279,11 @@
   </url>
   <url>
     <loc>https://lawnoah.com/en/attorney</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/attorney" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/attorney" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/attorney" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/attorney" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/attorney" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/attorney" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/attorney" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
@@ -62,8 +292,11 @@
   </url>
   <url>
     <loc>https://lawnoah.com/en/contact</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/contact" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/contact" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/contact" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/contact" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/contact" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/contact" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/contact" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
@@ -72,8 +305,11 @@
   </url>
   <url>
     <loc>https://lawnoah.com/en/disclaimer</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/disclaimer" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/disclaimer" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/disclaimer" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/disclaimer" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/disclaimer" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/disclaimer" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/disclaimer" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
@@ -83,7 +319,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2026-2027-labor-standards-rest-annual-leave</loc>
     <lastmod>2026-11-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-2027-labor-standards-rest-annual-leave" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-2027-labor-standards-rest-annual-leave" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-2027-labor-standards-rest-annual-leave" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-2027-labor-standards-rest-annual-leave" />
     <image:image>
@@ -94,7 +330,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2026-ai-basic-act</loc>
     <lastmod>2026-09-21</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-ai-basic-act" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-ai-basic-act" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-ai-basic-act" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-ai-basic-act" />
     <image:image>
@@ -105,7 +341,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2026-ai-virtual-person-advertising</loc>
     <lastmod>2026-11-27</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-ai-virtual-person-advertising" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-ai-virtual-person-advertising" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-ai-virtual-person-advertising" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-ai-virtual-person-advertising" />
     <image:image>
@@ -116,7 +352,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2026-airfare-total-price-disclosure</loc>
     <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-airfare-total-price-disclosure" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-airfare-total-price-disclosure" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-airfare-total-price-disclosure" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-airfare-total-price-disclosure" />
     <image:image>
@@ -127,7 +363,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2026-child-support-advance-amendments</loc>
     <lastmod>2026-09-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-child-support-advance-amendments" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-child-support-advance-amendments" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-child-support-advance-amendments" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-child-support-advance-amendments" />
     <image:image>
@@ -138,7 +374,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2026-dark-pattern-interface-guideline</loc>
     <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-dark-pattern-interface-guideline" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-dark-pattern-interface-guideline" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-dark-pattern-interface-guideline" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-dark-pattern-interface-guideline" />
     <image:image>
@@ -149,7 +385,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments</loc>
     <lastmod>2026-09-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments" />
     <image:image>
@@ -160,7 +396,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2026-electronic-financial-transactions-pg-settlement-protection</loc>
     <lastmod>2026-12-15</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-electronic-financial-transactions-pg-settlement-protection" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection" />
     <image:image>
@@ -171,7 +407,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2026-equal-employment-amendments</loc>
     <lastmod>2026-11-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-equal-employment-amendments" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-equal-employment-amendments" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-equal-employment-amendments" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-equal-employment-amendments" />
     <image:image>
@@ -182,7 +418,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2026-inheritance-reserved-share-amendments</loc>
     <lastmod>2026-09-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-inheritance-reserved-share-amendments" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments" />
     <image:image>
@@ -193,7 +429,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2026-jeonse-fraud-minimum-guarantee</loc>
     <lastmod>2026-11-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-jeonse-fraud-minimum-guarantee" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-jeonse-fraud-minimum-guarantee" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-jeonse-fraud-minimum-guarantee" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-jeonse-fraud-minimum-guarantee" />
     <image:image>
@@ -204,7 +440,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2026-life-safety-framework-act-victim-rights</loc>
     <lastmod>2026-12-15</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-life-safety-framework-act-victim-rights" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-life-safety-framework-act-victim-rights" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-life-safety-framework-act-victim-rights" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-life-safety-framework-act-victim-rights" />
     <image:image>
@@ -215,7 +451,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2026-nationality-act-amendments</loc>
     <lastmod>2026-09-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-nationality-act-amendments" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-nationality-act-amendments" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-nationality-act-amendments" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-nationality-act-amendments" />
     <image:image>
@@ -226,7 +462,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2026-occupational-safety-health-amendments</loc>
     <lastmod>2026-11-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-occupational-safety-health-amendments" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-occupational-safety-health-amendments" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-occupational-safety-health-amendments" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-occupational-safety-health-amendments" />
     <image:image>
@@ -237,7 +473,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2026-origin-labeling-platform-notice</loc>
     <lastmod>2026-11-13</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-origin-labeling-platform-notice" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-origin-labeling-platform-notice" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-origin-labeling-platform-notice" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-origin-labeling-platform-notice" />
     <image:image>
@@ -248,7 +484,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2026-personal-data-safeguards-guide</loc>
     <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-personal-data-safeguards-guide" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-personal-data-safeguards-guide" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-personal-data-safeguards-guide" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-personal-data-safeguards-guide" />
     <image:image>
@@ -259,7 +495,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2026-pipa-amendments</loc>
     <lastmod>2026-09-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-pipa-amendments" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-pipa-amendments" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-pipa-amendments" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-pipa-amendments" />
     <image:image>
@@ -270,7 +506,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2026-public-hygiene-lodging-platform-amendments</loc>
     <lastmod>2026-11-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-public-hygiene-lodging-platform-amendments" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-public-hygiene-lodging-platform-amendments" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-public-hygiene-lodging-platform-amendments" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-public-hygiene-lodging-platform-amendments" />
     <image:image>
@@ -281,7 +517,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2026-school-violence-disabled-students</loc>
     <lastmod>2026-09-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-school-violence-disabled-students" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-school-violence-disabled-students" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-school-violence-disabled-students" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-school-violence-disabled-students" />
     <image:image>
@@ -292,7 +528,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2026-specific-building-regularization</loc>
     <lastmod>2026-12-06</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-specific-building-regularization" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-specific-building-regularization" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-specific-building-regularization" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-specific-building-regularization" />
     <image:image>
@@ -303,7 +539,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2026-sports-leisure-standard-agency-agreement</loc>
     <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-sports-leisure-standard-agency-agreement" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-sports-leisure-standard-agency-agreement" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-sports-leisure-standard-agency-agreement" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-sports-leisure-standard-agency-agreement" />
     <image:image>
@@ -314,7 +550,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2026-stalking-field-investigation-amendments</loc>
     <lastmod>2026-09-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-stalking-field-investigation-amendments" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments" />
     <image:image>
@@ -325,7 +561,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2026-subcontract-energy-indexation-amendments</loc>
     <lastmod>2026-11-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-subcontract-energy-indexation-amendments" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-subcontract-energy-indexation-amendments" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-subcontract-energy-indexation-amendments" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-subcontract-energy-indexation-amendments" />
     <image:image>
@@ -336,7 +572,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2026-supreme-court-attachment-mutual-rescission</loc>
     <lastmod>2026-12-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-supreme-court-attachment-mutual-rescission" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission" />
     <image:image>
@@ -347,7 +583,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2026-supreme-court-litigation-enforcement-costs-default-interest</loc>
     <lastmod>2026-12-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-supreme-court-litigation-enforcement-costs-default-interest" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-supreme-court-litigation-enforcement-costs-default-interest" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-supreme-court-litigation-enforcement-costs-default-interest" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-supreme-court-litigation-enforcement-costs-default-interest" />
     <image:image>
@@ -358,7 +594,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2026-supreme-court-time-barred-debt-partial-payment</loc>
     <lastmod>2026-12-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-supreme-court-time-barred-debt-partial-payment" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-supreme-court-time-barred-debt-partial-payment" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-supreme-court-time-barred-debt-partial-payment" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-supreme-court-time-barred-debt-partial-payment" />
     <image:image>
@@ -369,7 +605,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2026-treasury-shares-amendments</loc>
     <lastmod>2026-11-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-treasury-shares-amendments" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-treasury-shares-amendments" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-treasury-shares-amendments" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-treasury-shares-amendments" />
     <image:image>
@@ -380,7 +616,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund</loc>
     <lastmod>2026-11-13</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-voice-phishing-virtual-asset-refund" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-voice-phishing-virtual-asset-refund" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-voice-phishing-virtual-asset-refund" />
     <image:image>
@@ -391,7 +627,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2026-youth-sexual-protection-act-sunflower-center</loc>
     <lastmod>2026-12-14</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-youth-sexual-protection-act-sunflower-center" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-youth-sexual-protection-act-sunflower-center" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-youth-sexual-protection-act-sunflower-center" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-youth-sexual-protection-act-sunflower-center" />
     <image:image>
@@ -402,7 +638,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2027-ai-personal-data-special-case</loc>
     <lastmod>2026-11-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2027-ai-personal-data-special-case" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2027-ai-personal-data-special-case" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2027-ai-personal-data-special-case" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2027-ai-personal-data-special-case" />
     <image:image>
@@ -413,7 +649,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2027-fair-trade-evidence-reinvestigation</loc>
     <lastmod>2026-11-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2027-fair-trade-evidence-reinvestigation" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2027-fair-trade-evidence-reinvestigation" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2027-fair-trade-evidence-reinvestigation" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2027-fair-trade-evidence-reinvestigation" />
     <image:image>
@@ -424,7 +660,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2027-game-industry-domestic-agent-user-protection</loc>
     <lastmod>2026-11-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2027-game-industry-domestic-agent-user-protection" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2027-game-industry-domestic-agent-user-protection" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2027-game-industry-domestic-agent-user-protection" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2027-game-industry-domestic-agent-user-protection" />
     <image:image>
@@ -435,7 +671,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2027-large-retail-payment-deadlines</loc>
     <lastmod>2026-11-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2027-large-retail-payment-deadlines" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2027-large-retail-payment-deadlines" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2027-large-retail-payment-deadlines" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2027-large-retail-payment-deadlines" />
     <image:image>
@@ -446,7 +682,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2027-stalking-victim-protection-order</loc>
     <lastmod>2026-12-14</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2027-stalking-victim-protection-order" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2027-stalking-victim-protection-order" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2027-stalking-victim-protection-order" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2027-stalking-victim-protection-order" />
     <image:image>
@@ -457,7 +693,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/2027-vacant-buildings-special-act</loc>
     <lastmod>2026-11-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2027-vacant-buildings-special-act" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2027-vacant-buildings-special-act" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2027-vacant-buildings-special-act" />
     <image:image>
@@ -468,7 +704,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/electronic-shareholders-meeting-2027</loc>
     <lastmod>2026-12-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/electronic-shareholders-meeting-2027" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/electronic-shareholders-meeting-2027" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/electronic-shareholders-meeting-2027" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/electronic-shareholders-meeting-2027" />
     <image:image>
@@ -478,7 +714,7 @@
   </url>
   <url>
     <loc>https://lawnoah.com/en/insights/topics/corporate</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/topics/corporate" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/topics/corporate" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/topics/corporate" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/topics/corporate" />
     <image:image>
@@ -488,7 +724,7 @@
   </url>
   <url>
     <loc>https://lawnoah.com/en/insights/topics/individuals</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/topics/individuals" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/topics/individuals" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/topics/individuals" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/topics/individuals" />
     <image:image>
@@ -498,7 +734,7 @@
   </url>
   <url>
     <loc>https://lawnoah.com/en/insights/topics/regulatory</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/topics/regulatory" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/topics/regulatory" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/topics/regulatory" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/topics/regulatory" />
     <image:image>
@@ -508,7 +744,7 @@
   </url>
   <url>
     <loc>https://lawnoah.com/en/insights/topics/technology</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/topics/technology" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/topics/technology" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/topics/technology" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/topics/technology" />
     <image:image>
@@ -519,7 +755,7 @@
   <url>
     <loc>https://lawnoah.com/en/insights/trade-secret-brokerage-hacking-2027</loc>
     <lastmod>2026-11-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/trade-secret-brokerage-hacking-2027" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/trade-secret-brokerage-hacking-2027" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/trade-secret-brokerage-hacking-2027" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/trade-secret-brokerage-hacking-2027" />
     <image:image>
@@ -529,8 +765,11 @@
   </url>
   <url>
     <loc>https://lawnoah.com/en/note</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/note" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/note" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/note" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/note" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/note" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/note" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/note" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
@@ -539,7 +778,7 @@
   </url>
   <url>
     <loc>https://lawnoah.com/en/note-page-10</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/note-page-10" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/note-page-10" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/note-page-10" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/note-page-10" />
     <image:image>
@@ -549,7 +788,7 @@
   </url>
   <url>
     <loc>https://lawnoah.com/en/note-page-2</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/note-page-2" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/note-page-2" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/note-page-2" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/note-page-2" />
     <image:image>
@@ -559,7 +798,7 @@
   </url>
   <url>
     <loc>https://lawnoah.com/en/note-page-3</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/note-page-3" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/note-page-3" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/note-page-3" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/note-page-3" />
     <image:image>
@@ -569,7 +808,7 @@
   </url>
   <url>
     <loc>https://lawnoah.com/en/note-page-4</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/note-page-4" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/note-page-4" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/note-page-4" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/note-page-4" />
     <image:image>
@@ -579,7 +818,7 @@
   </url>
   <url>
     <loc>https://lawnoah.com/en/note-page-5</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/note-page-5" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/note-page-5" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/note-page-5" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/note-page-5" />
     <image:image>
@@ -589,7 +828,7 @@
   </url>
   <url>
     <loc>https://lawnoah.com/en/note-page-6</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/note-page-6" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/note-page-6" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/note-page-6" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/note-page-6" />
     <image:image>
@@ -599,7 +838,7 @@
   </url>
   <url>
     <loc>https://lawnoah.com/en/note-page-7</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/note-page-7" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/note-page-7" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/note-page-7" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/note-page-7" />
     <image:image>
@@ -609,7 +848,7 @@
   </url>
   <url>
     <loc>https://lawnoah.com/en/note-page-8</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/note-page-8" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/note-page-8" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/note-page-8" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/note-page-8" />
     <image:image>
@@ -619,7 +858,7 @@
   </url>
   <url>
     <loc>https://lawnoah.com/en/note-page-9</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/note-page-9" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/note-page-9" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/note-page-9" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/note-page-9" />
     <image:image>
@@ -629,8 +868,11 @@
   </url>
   <url>
     <loc>https://lawnoah.com/en/practice</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/practice" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
@@ -639,8 +881,11 @@
   </url>
   <url>
     <loc>https://lawnoah.com/en/privacy</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/privacy" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/privacy" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/privacy" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
@@ -650,7 +895,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2026-2027-labor-standards-rest-annual-leave</loc>
     <lastmod>2026-11-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-2027-labor-standards-rest-annual-leave" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-2027-labor-standards-rest-annual-leave" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-2027-labor-standards-rest-annual-leave" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-2027-labor-standards-rest-annual-leave" />
     <image:image>
@@ -661,7 +906,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2026-ai-basic-act</loc>
     <lastmod>2026-09-21</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-ai-basic-act" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-ai-basic-act" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-ai-basic-act" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-ai-basic-act" />
     <image:image>
@@ -672,7 +917,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2026-ai-virtual-person-advertising</loc>
     <lastmod>2026-11-27</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-ai-virtual-person-advertising" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-ai-virtual-person-advertising" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-ai-virtual-person-advertising" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-ai-virtual-person-advertising" />
     <image:image>
@@ -683,7 +928,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2026-airfare-total-price-disclosure</loc>
     <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-airfare-total-price-disclosure" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-airfare-total-price-disclosure" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-airfare-total-price-disclosure" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-airfare-total-price-disclosure" />
     <image:image>
@@ -694,7 +939,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2026-child-support-advance-amendments</loc>
     <lastmod>2026-09-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-child-support-advance-amendments" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-child-support-advance-amendments" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-child-support-advance-amendments" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-child-support-advance-amendments" />
     <image:image>
@@ -705,7 +950,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2026-dark-pattern-interface-guideline</loc>
     <lastmod>2026-11-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-dark-pattern-interface-guideline" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-dark-pattern-interface-guideline" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-dark-pattern-interface-guideline" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-dark-pattern-interface-guideline" />
     <image:image>
@@ -716,7 +961,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments</loc>
     <lastmod>2026-09-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-ecommerce-consumer-protection-amendments" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-ecommerce-consumer-protection-amendments" />
     <image:image>
@@ -727,7 +972,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection</loc>
     <lastmod>2026-12-15</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-electronic-financial-transactions-pg-settlement-protection" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-electronic-financial-transactions-pg-settlement-protection" />
     <image:image>
@@ -738,7 +983,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2026-equal-employment-amendments</loc>
     <lastmod>2026-11-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-equal-employment-amendments" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-equal-employment-amendments" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-equal-employment-amendments" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-equal-employment-amendments" />
     <image:image>
@@ -749,7 +994,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments</loc>
     <lastmod>2026-09-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-inheritance-reserved-share-amendments" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-inheritance-reserved-share-amendments" />
     <image:image>
@@ -760,7 +1005,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2026-jeonse-fraud-minimum-guarantee</loc>
     <lastmod>2026-11-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-jeonse-fraud-minimum-guarantee" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-jeonse-fraud-minimum-guarantee" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-jeonse-fraud-minimum-guarantee" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-jeonse-fraud-minimum-guarantee" />
     <image:image>
@@ -771,7 +1016,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2026-life-safety-framework-act-victim-rights</loc>
     <lastmod>2026-12-15</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-life-safety-framework-act-victim-rights" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-life-safety-framework-act-victim-rights" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-life-safety-framework-act-victim-rights" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-life-safety-framework-act-victim-rights" />
     <image:image>
@@ -782,7 +1027,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2026-nationality-act-amendments</loc>
     <lastmod>2026-09-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-nationality-act-amendments" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-nationality-act-amendments" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-nationality-act-amendments" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-nationality-act-amendments" />
     <image:image>
@@ -793,7 +1038,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2026-occupational-safety-health-amendments</loc>
     <lastmod>2026-11-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-occupational-safety-health-amendments" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-occupational-safety-health-amendments" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-occupational-safety-health-amendments" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-occupational-safety-health-amendments" />
     <image:image>
@@ -804,7 +1049,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2026-origin-labeling-platform-notice</loc>
     <lastmod>2026-11-13</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-origin-labeling-platform-notice" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-origin-labeling-platform-notice" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-origin-labeling-platform-notice" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-origin-labeling-platform-notice" />
     <image:image>
@@ -815,7 +1060,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2026-personal-data-safeguards-guide</loc>
     <lastmod>2026-12-04</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-personal-data-safeguards-guide" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-personal-data-safeguards-guide" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-personal-data-safeguards-guide" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-personal-data-safeguards-guide" />
     <image:image>
@@ -826,7 +1071,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2026-pipa-amendments</loc>
     <lastmod>2026-09-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-pipa-amendments" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-pipa-amendments" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-pipa-amendments" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-pipa-amendments" />
     <image:image>
@@ -837,7 +1082,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2026-public-hygiene-lodging-platform-amendments</loc>
     <lastmod>2026-11-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-public-hygiene-lodging-platform-amendments" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-public-hygiene-lodging-platform-amendments" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-public-hygiene-lodging-platform-amendments" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-public-hygiene-lodging-platform-amendments" />
     <image:image>
@@ -848,7 +1093,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2026-school-violence-disabled-students</loc>
     <lastmod>2026-09-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-school-violence-disabled-students" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-school-violence-disabled-students" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-school-violence-disabled-students" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-school-violence-disabled-students" />
     <image:image>
@@ -859,7 +1104,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2026-specific-building-regularization</loc>
     <lastmod>2026-12-06</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-specific-building-regularization" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-specific-building-regularization" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-specific-building-regularization" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-specific-building-regularization" />
     <image:image>
@@ -870,7 +1115,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2026-sports-leisure-standard-agency-agreement</loc>
     <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-sports-leisure-standard-agency-agreement" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-sports-leisure-standard-agency-agreement" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-sports-leisure-standard-agency-agreement" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-sports-leisure-standard-agency-agreement" />
     <image:image>
@@ -881,7 +1126,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2026-stalking-field-investigation-amendments</loc>
     <lastmod>2026-09-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-stalking-field-investigation-amendments" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-stalking-field-investigation-amendments" />
     <image:image>
@@ -892,7 +1137,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2026-subcontract-energy-indexation-amendments</loc>
     <lastmod>2026-11-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-subcontract-energy-indexation-amendments" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-subcontract-energy-indexation-amendments" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-subcontract-energy-indexation-amendments" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-subcontract-energy-indexation-amendments" />
     <image:image>
@@ -903,7 +1148,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission</loc>
     <lastmod>2026-12-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-supreme-court-attachment-mutual-rescission" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-supreme-court-attachment-mutual-rescission" />
     <image:image>
@@ -914,7 +1159,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2026-supreme-court-litigation-enforcement-costs-default-interest</loc>
     <lastmod>2026-12-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-supreme-court-litigation-enforcement-costs-default-interest" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-supreme-court-litigation-enforcement-costs-default-interest" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-supreme-court-litigation-enforcement-costs-default-interest" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-supreme-court-litigation-enforcement-costs-default-interest" />
     <image:image>
@@ -925,7 +1170,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2026-supreme-court-time-barred-debt-partial-payment</loc>
     <lastmod>2026-12-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-supreme-court-time-barred-debt-partial-payment" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-supreme-court-time-barred-debt-partial-payment" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-supreme-court-time-barred-debt-partial-payment" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-supreme-court-time-barred-debt-partial-payment" />
     <image:image>
@@ -936,7 +1181,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2026-treasury-shares-amendments</loc>
     <lastmod>2026-11-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-treasury-shares-amendments" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-treasury-shares-amendments" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-treasury-shares-amendments" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-treasury-shares-amendments" />
     <image:image>
@@ -947,7 +1192,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2026-voice-phishing-virtual-asset-refund</loc>
     <lastmod>2026-11-13</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-voice-phishing-virtual-asset-refund" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-voice-phishing-virtual-asset-refund" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-voice-phishing-virtual-asset-refund" />
     <image:image>
@@ -958,7 +1203,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2026-youth-sexual-protection-act-sunflower-center</loc>
     <lastmod>2026-12-14</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2026-youth-sexual-protection-act-sunflower-center" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2026-youth-sexual-protection-act-sunflower-center" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2026-youth-sexual-protection-act-sunflower-center" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2026-youth-sexual-protection-act-sunflower-center" />
     <image:image>
@@ -969,7 +1214,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2027-ai-personal-data-special-case</loc>
     <lastmod>2026-11-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2027-ai-personal-data-special-case" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2027-ai-personal-data-special-case" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2027-ai-personal-data-special-case" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2027-ai-personal-data-special-case" />
     <image:image>
@@ -980,7 +1225,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2027-fair-trade-evidence-reinvestigation</loc>
     <lastmod>2026-11-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2027-fair-trade-evidence-reinvestigation" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2027-fair-trade-evidence-reinvestigation" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2027-fair-trade-evidence-reinvestigation" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2027-fair-trade-evidence-reinvestigation" />
     <image:image>
@@ -991,7 +1236,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2027-game-industry-domestic-agent-user-protection</loc>
     <lastmod>2026-11-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2027-game-industry-domestic-agent-user-protection" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2027-game-industry-domestic-agent-user-protection" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2027-game-industry-domestic-agent-user-protection" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2027-game-industry-domestic-agent-user-protection" />
     <image:image>
@@ -1002,7 +1247,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2027-large-retail-payment-deadlines</loc>
     <lastmod>2026-11-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2027-large-retail-payment-deadlines" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2027-large-retail-payment-deadlines" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2027-large-retail-payment-deadlines" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2027-large-retail-payment-deadlines" />
     <image:image>
@@ -1013,7 +1258,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2027-stalking-victim-protection-order</loc>
     <lastmod>2026-12-14</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2027-stalking-victim-protection-order" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2027-stalking-victim-protection-order" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2027-stalking-victim-protection-order" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2027-stalking-victim-protection-order" />
     <image:image>
@@ -1024,7 +1269,7 @@
   <url>
     <loc>https://lawnoah.com/insights/2027-vacant-buildings-special-act</loc>
     <lastmod>2026-11-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/2027-vacant-buildings-special-act" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/2027-vacant-buildings-special-act" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/2027-vacant-buildings-special-act" />
     <image:image>
@@ -1035,7 +1280,7 @@
   <url>
     <loc>https://lawnoah.com/insights/electronic-shareholders-meeting-2027</loc>
     <lastmod>2026-12-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/electronic-shareholders-meeting-2027" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/electronic-shareholders-meeting-2027" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/electronic-shareholders-meeting-2027" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/electronic-shareholders-meeting-2027" />
     <image:image>
@@ -1045,7 +1290,7 @@
   </url>
   <url>
     <loc>https://lawnoah.com/insights/topics/corporate</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/topics/corporate" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/topics/corporate" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/topics/corporate" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/topics/corporate" />
     <image:image>
@@ -1055,7 +1300,7 @@
   </url>
   <url>
     <loc>https://lawnoah.com/insights/topics/individuals</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/topics/individuals" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/topics/individuals" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/topics/individuals" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/topics/individuals" />
     <image:image>
@@ -1065,7 +1310,7 @@
   </url>
   <url>
     <loc>https://lawnoah.com/insights/topics/regulatory</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/topics/regulatory" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/topics/regulatory" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/topics/regulatory" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/topics/regulatory" />
     <image:image>
@@ -1075,7 +1320,7 @@
   </url>
   <url>
     <loc>https://lawnoah.com/insights/topics/technology</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/topics/technology" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/topics/technology" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/topics/technology" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/topics/technology" />
     <image:image>
@@ -1086,7 +1331,7 @@
   <url>
     <loc>https://lawnoah.com/insights/trade-secret-brokerage-hacking-2027</loc>
     <lastmod>2026-11-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/insights/trade-secret-brokerage-hacking-2027" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/insights/trade-secret-brokerage-hacking-2027" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/insights/trade-secret-brokerage-hacking-2027" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/insights/trade-secret-brokerage-hacking-2027" />
     <image:image>
@@ -1095,9 +1340,224 @@
     </image:image>
   </url>
   <url>
-    <loc>https://lawnoah.com/note</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/note" />
+    <loc>https://lawnoah.com/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/home-hero-stone.webp</image:loc>
+      <image:caption>韓国での紛争と取引に、 どう向き合うか。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/ja/about</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/about" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/about" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>韓国の法律事務所ノア</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/ja/attorney</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/attorney" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/attorney" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/attorney" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/attorney" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/attorney" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/attorney" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>金寶京（キム・ボギョン）</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/ja/contact</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/contact" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/contact" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/contact" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/contact" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/contact" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>ご相談・お問い合わせ</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/ja/disclaimer</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/disclaimer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/disclaimer" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/disclaimer" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/disclaimer" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/disclaimer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/disclaimer" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>免責事項</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/ja/note</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/note" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/note" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/note" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/note" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/note" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/note" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>韓国法の動向</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/ja/practice</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>取扱業務</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/ja/practice/civil</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/civil" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/civil" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/civil" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/civil" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>韓国の民事訴訟と損害賠償請求</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/ja/practice/contracts</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/contracts" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/contracts" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/contracts" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/contracts" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>韓国企業との取引契約と韓国法に関する企業法務</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/ja/practice/corporate-disputes</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/corporate-disputes" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/corporate-disputes" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/corporate-disputes" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/corporate-disputes" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>韓国での企業間紛争と合弁会社の株主間紛争</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/ja/practice/criminal</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/criminal" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/criminal" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/criminal" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/criminal" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>韓国の刑事事件と警察・検察からの呼出し</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/ja/practice/family</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/family" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/family" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/family" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/family" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>日韓の国際離婚、親権・養育費と財産分与</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/ja/practice/inheritance</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/inheritance" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/inheritance" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/inheritance" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/inheritance" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>韓国に財産がある場合の日韓の国際相続</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/ja/practice/ma</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/ma" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/ma" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/ma" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/ma" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>韓国企業のM&amp;A・出資と法務デューデリジェンス</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/ja/practice/market-entry</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/market-entry" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/market-entry" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/market-entry" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/market-entry" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>日本企業の韓国進出と現地法人の設立・投資</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/ja/practice/real-estate</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/real-estate" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/real-estate" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/real-estate" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/real-estate" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>韓国の不動産紛争とチョンセ保証金の返還</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/ja/practice/recovery</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/recovery" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/recovery" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/recovery" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/recovery" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>韓国での債権回収と売掛金・貸付金の請求</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/ja/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/privacy" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>プライバシーポリシー</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/note</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/note" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/note" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/note" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/note" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/note" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/note" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
@@ -1106,7 +1566,7 @@
   </url>
   <url>
     <loc>https://lawnoah.com/note-page-10</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/note-page-10" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/note-page-10" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/note-page-10" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/note-page-10" />
     <image:image>
@@ -1116,7 +1576,7 @@
   </url>
   <url>
     <loc>https://lawnoah.com/note-page-2</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/note-page-2" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/note-page-2" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/note-page-2" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/note-page-2" />
     <image:image>
@@ -1126,7 +1586,7 @@
   </url>
   <url>
     <loc>https://lawnoah.com/note-page-3</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/note-page-3" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/note-page-3" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/note-page-3" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/note-page-3" />
     <image:image>
@@ -1136,7 +1596,7 @@
   </url>
   <url>
     <loc>https://lawnoah.com/note-page-4</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/note-page-4" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/note-page-4" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/note-page-4" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/note-page-4" />
     <image:image>
@@ -1146,7 +1606,7 @@
   </url>
   <url>
     <loc>https://lawnoah.com/note-page-5</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/note-page-5" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/note-page-5" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/note-page-5" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/note-page-5" />
     <image:image>
@@ -1156,7 +1616,7 @@
   </url>
   <url>
     <loc>https://lawnoah.com/note-page-6</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/note-page-6" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/note-page-6" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/note-page-6" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/note-page-6" />
     <image:image>
@@ -1166,7 +1626,7 @@
   </url>
   <url>
     <loc>https://lawnoah.com/note-page-7</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/note-page-7" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/note-page-7" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/note-page-7" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/note-page-7" />
     <image:image>
@@ -1176,7 +1636,7 @@
   </url>
   <url>
     <loc>https://lawnoah.com/note-page-8</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/note-page-8" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/note-page-8" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/note-page-8" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/note-page-8" />
     <image:image>
@@ -1186,7 +1646,7 @@
   </url>
   <url>
     <loc>https://lawnoah.com/note-page-9</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/note-page-9" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/note-page-9" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/note-page-9" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/note-page-9" />
     <image:image>
@@ -1196,8 +1656,11 @@
   </url>
   <url>
     <loc>https://lawnoah.com/practice</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/practice" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
@@ -1206,12 +1669,227 @@
   </url>
   <url>
     <loc>https://lawnoah.com/privacy</loc>
-    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://lawnoah.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/privacy" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/privacy" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/privacy" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
       <image:caption>개인정보처리방침</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/zh-cn/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/home-hero-stone.webp</image:loc>
+      <image:caption>在韩国处理纠纷， 为跨境交易把关</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/zh-cn/about</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/about" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/about" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>关于 LAW NOAH</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/zh-cn/attorney</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/attorney" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/attorney" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/attorney" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/attorney" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/attorney" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/attorney" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>金寶京（简体：金宝京）</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/zh-cn/contact</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/contact" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/contact" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/contact" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/contact" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/contact" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>预约咨询与来访</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/zh-cn/disclaimer</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/disclaimer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/disclaimer" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/disclaimer" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/disclaimer" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/disclaimer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/disclaimer" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>免责声明</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/zh-cn/note</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/note" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/note" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/note" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/note" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/note" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/note" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>韩国法律观察</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/zh-cn/practice</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>韩国法律服务</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/zh-cn/practice/civil</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/civil" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/civil" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/civil" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/civil" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>韩国民事诉讼与损害赔偿纠纷</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/zh-cn/practice/contracts</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/contracts" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/contracts" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/contracts" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/contracts" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>与韩国企业签约及跨境商事合同审查</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/zh-cn/practice/corporate-disputes</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/corporate-disputes" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/corporate-disputes" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/corporate-disputes" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/corporate-disputes" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>韩国公司股东纠纷与中韩商事争议</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/zh-cn/practice/criminal</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/criminal" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/criminal" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/criminal" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/criminal" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>韩国刑事案件的调查应对、辩护与报案</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/zh-cn/practice/family</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/family" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/family" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/family" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/family" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>中韩跨国离婚、亲权与财产分割</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/zh-cn/practice/inheritance</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/inheritance" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/inheritance" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/inheritance" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/inheritance" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>在韩国办理跨境继承与遗产分割</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/zh-cn/practice/ma</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/ma" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/ma" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/ma" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/ma" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>收购韩国企业与并购法律尽职调查（M&amp;A）</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/zh-cn/practice/market-entry</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/market-entry" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/market-entry" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/market-entry" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/market-entry" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>中国企业进入韩国市场与在韩设立公司</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/zh-cn/practice/real-estate</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/real-estate" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/real-estate" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/real-estate" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/real-estate" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>韩国房地产纠纷与租赁保证金返还</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/zh-cn/practice/recovery</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/recovery" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/recovery" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/recovery" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/recovery" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>韩国客户拖欠货款与在韩债权回收</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/zh-cn/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/privacy" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/privacy" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>个人信息处理方针</image:caption>
     </image:image>
   </url>
 </urlset>

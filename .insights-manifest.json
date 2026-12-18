@@ -2,6 +2,7 @@
   "version": 1,
   "preview": false,
   "paths": [
+    "de/note.html",
     "en/insights/2026-2027-labor-standards-rest-annual-leave.html",
     "en/insights/2026-ai-basic-act.html",
     "en/insights/2026-ai-virtual-person-advertising.html",
@@ -94,6 +95,7 @@
     "insights/topics/regulatory.html",
     "insights/topics/technology.html",
     "insights/trade-secret-brokerage-hacking-2027.html",
+    "ja/note.html",
     "note-page-10.html",
     "note-page-2.html",
     "note-page-3.html",
@@ -103,6 +105,7 @@
     "note-page-7.html",
     "note-page-8.html",
     "note-page-9.html",
-    "note.html"
+    "note.html",
+    "zh-cn/note.html"
   ]
 }

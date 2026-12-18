@@ -1,3 +1,5 @@
+import { recordAccepted } from './measure.js';
+
 const json = (body, status = 200) => new Response(JSON.stringify(body), {
   status,
   headers: {
@@ -8,6 +10,11 @@ const json = (body, status = 200) => new Response(JSON.stringify(body), {
 
 const clean = (v, max) => String(v || '').trim().slice(0, max);
 const validEmail = (v) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) && v.length <= 254;
+
+// Only the Korean and English forms are open. Do not accept a new locale
+// through a stale page or let it fall through to the legacy Korean default.
+const acceptsInquiries = lang => ['ko', 'en'].includes(lang);
+const unavailable = () => json({ error: 'Online inquiries unavailable' }, 403);
 
 const isAllowedOrigin = (origin) => {
   if (!origin) return true;
@@ -36,20 +43,33 @@ export async function onRequestPost(context) {
     const { request, env } = context;
     const origin = request.headers.get('Origin') || '';
     if (!isAllowedOrigin(origin)) return json({ error: 'Invalid origin' }, 403);
+    const referer = request.headers.get('Referer');
+    if (referer) {
+      try {
+        const path = decodeURIComponent(new URL(referer).pathname);
+        if (/^\/+(ja|de|zh-cn)(\/|$)/i.test(path)) return unavailable();
+      } catch {
+        return json({ error: 'Invalid referer' }, 403);
+      }
+    }
 
     const type = request.headers.get('content-type') || '';
     if (!type.includes('application/json')) return json({ error: 'Unsupported content type' }, 415);
 
-    const data = await request.json();
+    const data = await request.json().catch(() => null);
+    if (!data || typeof data !== 'object' || Array.isArray(data)) {
+      return json({ error: 'Invalid required fields' }, 400);
+    }
+    const lang = data.lang;
+    if (typeof lang !== 'string' || !acceptsInquiries(lang)) return unavailable();
     if (clean(data.website, 200)) return json({ ok: true }); // honeypot
 
     const startedAt = Number(data.startedAt || 0);
     const elapsed = Date.now() - startedAt;
-    if (!startedAt || elapsed < 500 || elapsed > 2 * 60 * 60 * 1000) {
+    if (!Number.isFinite(startedAt) || !startedAt || elapsed < 500 || elapsed > 2 * 60 * 60 * 1000) {
       return json({ error: 'Invalid form session' }, 400);
     }
 
-    const lang = clean(data.lang, 2) === 'en' ? 'en' : 'ko';
     const name = clean(data.name, 100);
     const email = clean(data.email, 254);
     const matter = clean(data.matter, 120);
@@ -58,7 +78,8 @@ export async function onRequestPost(context) {
     const position = clean(data.position, 100);
     const country = clean(data.country, 100);
 
-    if (!name || !validEmail(email) || !matter || message.length < 10) {
+    if (![data.name, data.email, data.matter, data.message].every(v => typeof v === 'string')
+        || !name || !validEmail(email) || !matter || message.length < 10 || /[\r\n]/.test(name + matter)) {
       return json({ error: 'Invalid required fields' }, 400);
     }
     if (data.consentPrivacy !== true || data.consentTransfer !== true) {
@@ -81,9 +102,10 @@ export async function onRequestPost(context) {
     const resendApiKey = clean(env.RESEND_API_KEY, 500);
     if (!resendApiKey) return json({ error: 'Mail service is not configured' }, 503);
 
+    // Keep names and case categories out of email notification previews.
     const subject = lang === 'en'
-      ? `[Law Office Noah Inquiry] ${name} · ${matter}`
-      : `[법률사무소 노아 상담문의] ${name} · ${matter}`;
+      ? '[Law Office Noah Inquiry]'
+      : '[법률사무소 노아 상담문의' + (lang === 'ko' ? '' : ' · ' + lang.toUpperCase()) + ']';
 
     const lines = lang === 'en'
       ? [
@@ -127,9 +149,10 @@ export async function onRequestPost(context) {
       return json({ error: 'Mail delivery failed' }, 502);
     }
 
+    recordAccepted(env, lang);
     return json({ ok: true });
-  } catch (error) {
-    console.error('Contact form server error', error?.message || 'unknown');
+  } catch {
+    console.error('Contact form server error');
     return json({ error: 'Server error' }, 500);
   }
 }

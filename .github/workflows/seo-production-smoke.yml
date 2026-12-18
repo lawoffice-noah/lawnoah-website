@@ -7,11 +7,25 @@ on:
     paths:
       - 'rss.xml'
       - 'en/rss.xml'
+      - 'ja/rss.xml'
+      - 'de/rss.xml'
+      - 'zh-cn/rss.xml'
+      - 'ja/**/*.html'
+      - 'de/**/*.html'
+      - 'zh-cn/**/*.html'
+      - 'locales/*.json'
+      - '.github/insights/**'
+      - '.insights-manifest.json'
       - 'sitemap.xml'
       - 'robots.txt'
       - '502e7907102e43ec8490f27ad785d849.txt'
       - '_headers'
+      - '_redirects'
+      - 'functions/_middleware.js'
       - 'scripts/seo_normalize.py'
+      - 'scripts/intl_site.py'
+      - 'scripts/intl_insights.py'
+      - 'scripts/intl_verify.py'
       - '.github/workflows/seo-production-smoke.yml'
   workflow_dispatch:
 
@@ -25,9 +39,11 @@ concurrency:
 jobs:
   verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -136,3 +152,9 @@ jobs:
                   if attempt == 20:
                       raise SystemExit('\n'.join(errors[-5:]))
                   time.sleep(30)
+      # Check live pages only against a production revision, never a PR or a preview branch.
+      - name: Verify published international pages and nonempty localized feeds
+        if: github.ref == 'refs/heads/main'
+        run: |
+          python -m pip install --quiet beautifulsoup4 lxml
+          python scripts/intl_verify.py --live

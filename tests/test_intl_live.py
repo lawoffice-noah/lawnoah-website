@@ -1,0 +1,137 @@
+"""Local fixtures for pages returned by the production CDN. No network or email."""
+from pathlib import Path
+import sys
+import unittest
+
+from bs4 import BeautifulSoup
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import intl_verify as gate
+
+
+def protected(address='info@lawnoah.com', key=37, tag='a'):
+    value = bytes([key] + [key ^ b for b in address.encode('ascii')]).hex()
+    link = ' href="/cdn-cgi/l/email-protection"' if tag == 'a' else ''
+    return (f'<{tag} class="__cf_email__" data-cfemail="{value}"{link}>'
+            f'[email&#160;protected]</{tag}>')
+
+
+def fixtures(rel, replacement=None):
+    text = (gate.ROOT / rel).read_text(encoding='utf-8')
+    approved = BeautifulSoup(text, 'lxml')
+    live = BeautifulSoup(text, 'lxml')
+    if replacement:
+        notice = live.select_one('.ln-routing')
+        fragment = str(notice).replace('info@lawnoah.com', replacement)
+        notice.replace_with(BeautifulSoup(fragment, 'lxml').select_one('.ln-routing'))
+    return live, approved
+
+
+class LiveDisclosureTests(unittest.TestCase):
+    def test_plain_and_protected_addresses_in_all_editions(self):
+        pages = gate.table(gate.ROOT)
+        for rel, (url, alternates) in pages.items():
+            lang, route = gate.split_rel(rel)
+            if route not in ('privacy', 'contact') or (route == 'contact' and lang in gate.PHONE_ONLY):
+                continue
+            for replacement in (None, protected(), protected(key=255, tag='span')):
+                with self.subTest(rel=rel, replacement=replacement):
+                    live, approved = fixtures(rel, replacement)
+                    gate.verify_live_disclosures(live, approved, rel)
+                    gate.check_document(live, rel, url, alternates)
+
+    def test_local_verification_does_not_allow_protected_markup(self):
+        rel = 'en/contact.html'
+        live, _ = fixtures(rel, protected())
+        with self.assertRaisesRegex(ValueError, 'delivery notice'):
+            gate.check_document(live, rel, *gate.table(gate.ROOT)[rel])
+
+    def test_unknown_addresses_and_arbitrary_placeholders_are_rejected(self):
+        rel = 'ja/privacy.html'
+        for fake in ('[email protected]', protected('user@lawnoah.com'), protected() + protected(),
+                     protected().replace('data-cfemail="', 'data-cfemail="xx'),
+                     protected().replace('[email&#160;protected]', 'wrong@lawnoah.com'),
+                     protected().replace('/cdn-cgi/l/email-protection', 'https://example.invalid'),
+                     protected().replace('__cf_email__', 'something-else')):
+            with self.subTest(fake=fake):
+                with self.assertRaises(ValueError):
+                    gate.verify_live_disclosures(*fixtures(rel, fake), rel)
+
+    def test_stale_policies_and_form_notices_are_rejected(self):
+        for rel, selector in [('privacy.html', '#p2 .ln-replied-period'),
+                              ('en/privacy.html', '#p4 .ln-mail-settings'),
+                              ('zh-cn/privacy.html', '#p6 p:last-child'),
+                              ('contact.html', '.ln-disclosure strong')]:
+            with self.subTest(rel=rel):
+                live, approved = fixtures(rel, protected())
+                live.select_one(selector).string = 'Previous release'
+                with self.assertRaisesRegex(ValueError, 'deployed disclosure differs'):
+                    gate.verify_live_disclosures(live, approved, rel)
+
+    def test_policy_link_drift_is_rejected(self):
+        rel = 'de/privacy.html'
+        live, approved = fixtures(rel)
+        live.select_one('#p4 a')['href'] = 'https://example.invalid'
+        with self.assertRaisesRegex(ValueError, 'deployed disclosure differs'):
+            gate.verify_live_disclosures(live, approved, rel)
+
+    def test_missing_unanswered_retention_is_rejected(self):
+        for rel in ('privacy.html', 'en/privacy.html', 'ja/privacy.html', 'de/privacy.html', 'zh-cn/privacy.html'):
+            with self.subTest(rel=rel):
+                live, _ = fixtures(rel)
+                period = live.select_one('#p2 .ln-replied-period')
+                period.string = period.get_text().replace('30', '90')
+                with self.assertRaisesRegex(ValueError, 'retention period'):
+                    gate.check_document(live, rel, *gate.table(gate.ROOT)[rel])
+
+    def test_phone_only_and_protected_location_links(self):
+        self.assertEqual(gate.PHONE_ONLY, {'ja', 'de', 'zh-cn'})
+        pages = gate.table(gate.ROOT)
+        for lang in gate.PHONE_ONLY:
+            rel = f'{lang}/contact.html'
+            with self.subTest(rel=rel):
+                live, approved = fixtures(rel)
+                gate.check_document(live, rel, *pages[rel])
+                gate.verify_live_disclosures(live, approved, rel)
+                link = live.select_one('#location a[href="mailto:info@lawnoah.com"]')
+                label = BeautifulSoup(protected(key=89, tag='span'), 'lxml').span
+                link.clear()
+                link.append(label)
+                link['href'] = '/cdn-cgi/l/email-protection#' + label['data-cfemail']
+                gate.verify_live_disclosures(live, approved, rel)
+                gate.check_document(live, rel, *pages[rel])
+
+    def test_phone_only_rejects_stale_content_and_wrong_telephone(self):
+        rel = 'ja/contact.html'
+        for selector in ('.ln-phone-only p', '#location p'):
+            with self.subTest(selector=selector):
+                live, approved = fixtures(rel)
+                live.select_one(selector).string = 'Previous release'
+                with self.assertRaisesRegex(ValueError, 'deployed disclosure differs'):
+                    gate.verify_live_disclosures(live, approved, rel)
+        live, _ = fixtures(rel)
+        live.select_one('.ln-phone-only a[href^="tel:"]')['href'] = 'tel:000'
+        with self.assertRaisesRegex(ValueError, 'office telephone'):
+            gate.check_document(live, rel, *gate.table(gate.ROOT)[rel])
+
+    def test_intake_outside_phone_panel_is_rejected(self):
+        rel = 'zh-cn/contact.html'
+        for html in ('<form hidden method="post" action="/api/contact"></form>',
+                     '<input type="hidden">', '<textarea></textarea>', '<button formaction="/api/contact"></button>'):
+            with self.subTest(html=html):
+                live, _ = fixtures(rel)
+                live.body.append(BeautifulSoup(html, 'lxml').body.extract())
+                with self.assertRaisesRegex(ValueError, 'unexpected online intake'):
+                    gate.check_document(live, rel, *gate.table(gate.ROOT)[rel])
+
+    def test_phone_notice_cannot_replace_legacy_form(self):
+        for rel in ('contact.html', 'en/contact.html'):
+            with self.subTest(rel=rel):
+                live, _ = fixtures(rel)
+                live.select_one('form#contactForm').replace_with(fixtures('ja/contact.html')[0].select_one('.ln-phone-only'))
+                with self.assertRaisesRegex(ValueError, 'delivery notice'):
+                    gate.check_document(live, rel, *gate.table(gate.ROOT)[rel])
+
+
+if __name__ == '__main__':
+    unittest.main()

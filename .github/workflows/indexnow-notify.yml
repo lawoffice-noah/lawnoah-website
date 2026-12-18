@@ -9,6 +9,9 @@ on:
       - 'en/*.html'
       - 'insights/**/*.html'
       - 'en/insights/**/*.html'
+      - 'ja/**/*.html'
+      - 'de/**/*.html'
+      - 'zh-cn/**/*.html'
       - 'scripts/indexnow_notify.py'
       - 'tests/test_indexnow_notify.py'
       - '.github/workflows/indexnow-notify.yml'
@@ -31,6 +34,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'

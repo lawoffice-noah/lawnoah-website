@@ -1,0 +1,330 @@
+"""Check rendered pages, or exercise them on the live production domain after deployment."""
+from __future__ import annotations
+
+import argparse
+import concurrent.futures
+import json
+from pathlib import Path
+import re
+import time
+from urllib.parse import unquote, urljoin, urlsplit
+from urllib.request import Request, urlopen
+from urllib.robotparser import RobotFileParser
+import xml.etree.ElementTree as ET
+
+from bs4 import BeautifulSoup
+
+from intl_site import BASE, CODES, LANGS, NAMES, PERSON, groups, alternates, split_rel, local_url
+from intl_insights import load_insights
+from indexnow_notify import canonical_url_for_path
+
+ROOT = Path(__file__).resolve().parents[1]
+NS = {'sm':'http://www.sitemaps.org/schemas/sitemap/0.9','x':'http://www.w3.org/1999/xhtml'}
+# Release policy is independent of the markup: a missing form must never select this mode.
+PHONE_ONLY = frozenset({'ja', 'de', 'zh-cn'})
+RETENTION = {
+    'ko': ('최종 회신일부터 1년', '접수일부터 30일'),
+    'en': ('one year from our last reply', '30 days from receipt'),
+    'ja': ('最終返信日から1年', '受付日から30日'),
+    'de': ('ein Jahr ab unserer letzten Antwort', '30 Tage ab Eingang'),
+    'zh-cn': ('最后一次回复之日起保存一年', '收到之日起保存30天'),
+}
+
+
+def ensure(ok, message):
+    if not ok:
+        raise ValueError(message)
+
+
+def table(root):
+    return parse_table(ET.parse(root/'sitemap.xml').getroot())
+
+
+def parse_table(tree):
+    result = {}
+    for row in tree.findall('sm:url',NS):
+        url = row.findtext('sm:loc',namespaces=NS)
+        route = urlsplit(url).path
+        path = route.lstrip('/') + ('index.html' if route.endswith('/') else '.html')
+        ensure(url == BASE + route and path not in result and canonical_url_for_path(path) == url, path)
+        links = row.findall('x:link', NS)
+        variants = {l.get('hreflang'):l.get('href') for l in links}
+        ensure(len(variants)==len(links), path)
+        result[path] = (url, variants)
+    return result
+
+
+def check_phone_contact(soup, rel):
+    forbidden = ('form, input, textarea, select, [contenteditable], [formaction], button[form], '
+                 'button[type=submit], #turnstileMount, #contactForm, .ln-disclosure, '
+                 '.ln-phone-only a[href^="mailto:" i], [href*="/api/contact"], [src*="/api/contact"]')
+    ensure(not soup.select_one(forbidden), f'{rel}: unexpected online intake')
+    ensure(len(soup.select('.ln-phone-only')) == 1 and len(soup.select('#location')) == 1,
+           f'{rel}: missing telephone notice or location')
+    phones = soup.select('.ln-phone-only a[href="tel:+82318854255"]')
+    ensure(len(phones) == 1 and ''.join(phones[0].get_text().split()) == '+82318854255'
+           and not phones[0].has_attr('hidden') and not phones[0].find_parent(hidden=True),
+           f'{rel}: invalid office telephone')
+    ensure('현암로 21-9' in soup.select_one('#location').get_text(), f'{rel}: missing office address')
+
+
+def check_document(soup, rel, url, expected):
+    lang, route = split_rel(rel)
+    ensure(soup.html.get('lang')==CODES[lang], rel)
+    ensure(len(soup.select('h1')) == 1 and soup.title and soup.title.get_text(strip=True), rel)
+    for node,attr,val in [('link[rel=canonical]','href',url),('meta[property="og:url"]','content',url),
+                          ('meta[name=description]','content',None),('meta[property="og:title"]','content',None)]:
+        tags = soup.select(node)
+        ensure(len(tags)==1 and tags[0].get(attr) and (not val or val==tags[0][attr]),f'{rel} {node}')
+    ensure(not any('noindex' in tag.get('content','').lower() for tag in soup.select('meta[name=robots]')), rel)
+    links = soup.select('link[hreflang]')
+    ensure(len(links)==len(expected) and {t['hreflang']: t['href'] for t in links}==expected, rel)
+    switches = soup.select('.ln-language')
+    ensure(len(switches)==2,rel)
+    for switch in switches:
+        links = switch.select('a')
+        ensure([t.get_text(strip=True) for t in links]==list(NAMES.values()),rel)
+        ensure(sum(t.has_attr('aria-current') for t in links)==1,rel)
+        for anchor in links:
+            code=anchor['lang']
+            if code in expected:
+                ensure(urljoin(url,anchor['href'])==expected[code],(rel,code))
+    graph = []
+    for tag in soup.select('script[type="application/ld+json"]'):
+        data=json.loads(tag.string)
+        graph.extend(data.get('@graph',[data]))
+    ensure("knowsLanguage" not in json.dumps(graph), rel)
+    if route == "attorney":
+        ensure(not any(h.get_text(strip=True) in ("언어","Languages","Sprachen","対応言語","语言能力") for h in soup.select(".profile-facts h3")),rel)
+    phone_only = route == 'contact' and lang in PHONE_ONLY
+    if phone_only:
+        check_phone_contact(soup, rel)
+    elif route in {"contact", "privacy"}:
+        anchor = 'form#contactForm .ln-disclosure' if route == 'contact' else 'section#p4'
+        notices = soup.select(anchor + " .ln-routing")
+        ensure(len(notices) == 1 and all(term in notices[0].get_text()
+               for term in ("NAVER WORKS", "Resend", "info@lawnoah.com")), f'{rel}: delivery notice')
+        if route == 'privacy':
+            ensure(len([c for c in soup.select("#p4 tbody tr td:first-child")
+                        if "NAVER WORKS" in c.get_text(strip=True)]) == 1, f'{rel}: receiving service')
+            ensure(len(soup.select("#p4 .ln-mail-settings")) == 1, f'{rel}: group forwarding policy')
+            periods = soup.select("#p2 td.ln-replied-period")
+            ensure(len(periods) == 1 and all(t in periods[0].get_text() for t in RETENTION[lang]),
+                   f'{rel}: retention period')
+            ensure(len(soup.select("#p6 p")) >= 2, f'{rel}: disposal procedure')
+    if route == "contact" and not phone_only:
+        ensure(not soup.select_one('.ln-phone-only'), f'{rel}: unexpected telephone-only mode')
+        ensure(soup.select_one('form#contactForm[method=post][action="/api/contact"]'), rel)
+        for name in ("consentPrivacy","consentTransfer"):
+            boxes=soup.select(f'form input[type=checkbox][name="{name}"][required]')
+            ensure(len(boxes)==1 and not boxes[0].has_attr("checked"),rel)
+    for item in graph:
+        if item.get('@type')=='Person' and item.get('@id')==BASE+'/#attorney':
+            ensure(item.get("name")==PERSON[lang],rel)
+        if item.get('@type')=='Article':
+            ensure(item["author"]["name"]==PERSON[lang],rel)
+    if lang in LANGS:
+        ensure(any(x.get('@id')==BASE+'/#attorney' for x in graph),rel)
+        ensure(all(x.get('knowsLanguage') is None for x in graph),rel)
+        ensure(soup.select_one('meta[property="og:locale"]'),rel)
+        if route=='contact' and not phone_only:
+            ensure(soup.select_one('input[name=lang]')['value']==lang,rel)
+            ensure(len(soup.select('input[type=checkbox][required]'))==2,rel)
+    ensure('\ufffd' not in soup.get_text() and not re.search('Bokyung Kim|Bo-Gyeong Kim',soup.get_text()),rel)
+
+
+def crawl_check(body, pages):
+    parser = RobotFileParser()
+    parser.parse(body.splitlines())
+    ensure(BASE + '/sitemap.xml' in (parser.site_maps() or []), 'robots sitemap')
+    for bot in ['Googlebot','Bingbot','Yeti','Baiduspider']:
+        for url, _ in pages.values():
+            ensure(parser.can_fetch(bot,url),f'Disallowed {bot}: {url}')
+
+
+def _verify_public_payload(payload, error):
+    address = 'info@lawnoah.com'
+    ensure(len(payload) == 2 * (1 + len(address)) and re.fullmatch(r'[0-9a-fA-F]+', payload), error)
+    key = int(payload[:2], 16)
+    ensure(payload[2:].lower() == bytes(b ^ key for b in address.encode('ascii')).hex(), error)
+    return address
+
+
+def _verify_delivery_address(notice, rel):
+    """Recognize the site's published address only in an edge-transformed notice."""
+    protected = notice.select('.__cf_email__, [data-cfemail]')
+    if not protected:
+        return
+    error = f'{rel}: invalid protected delivery address'
+    ensure(len(protected) == 1, error)
+    tag = protected[0]
+    payload = tag.get('data-cfemail', '')
+    ensure(tag.name in ('a', 'span') and '__cf_email__' in tag.get('class', [])
+           and not tag.find(True) and not tag.has_attr('hidden')
+           and ' '.join(tag.get_text().split()) == '[email protected]', error)
+    # Compare against a known public value. Never accept a placeholder by itself.
+    address = _verify_public_payload(payload, error)
+    if tag.name == 'a':
+        endpoint = '/cdn-cgi/l/email-protection'
+        ensure(tag.get('href') in (endpoint, endpoint + '#' + payload), error)
+    tag.replace_with(address)
+    notice.smooth()
+
+
+def verify_live_disclosures(soup, wanted, rel):
+    """Check the live notices against the exact release, without relaxing local validation."""
+    lang, route = split_rel(rel)
+    if route not in ('privacy', 'contact'):
+        return
+    if route == 'privacy':
+        selectors = ('#p2', '#p4', '#p6')
+    elif lang in PHONE_ONLY:
+        selectors = ('.ln-phone-only', '#location')
+        # The office address in the location block can also have a protected mailto link.
+        for block in soup.select('#location'):
+            for link in block.select('a[href^="/cdn-cgi/l/email-protection#"]'):
+                address = _verify_public_payload(link['href'].split('#', 1)[1],
+                                                 f'{rel}: invalid protected office email')
+                link['href'] = 'mailto:' + address
+            _verify_delivery_address(block, rel)
+    else:
+        selectors = ('form#contactForm .ln-disclosure .ln-routing', 'form#contactForm .ln-disclosure > p:first-child')
+    for notice in soup.select('.ln-routing'):
+        _verify_delivery_address(notice, rel)
+
+    def signature(block):
+        def text(node):
+            return ' '.join(node.get_text(' ', strip=True).split())
+        # Retain field boundaries, ordering and link destinations in addition to prose.
+        return (text(block), [(e.name, text(e), e.get('href')) for e in
+                              block.select('h2, p, th, td, a')])
+
+    for selector in selectors:
+        current = soup.select(selector)
+        approved = wanted.select(selector)
+        ensure(len(current) == len(approved) == 1 and signature(current[0]) == signature(approved[0]),
+               f'{rel}: deployed disclosure differs at {selector}')
+
+
+def local(root):
+    pages=table(root)
+    crawl_check((root/'robots.txt').read_text(encoding='utf-8'),pages)
+    keys=set()
+    releases=load_insights(root)
+    grouped=groups(pages.keys(), releases)
+    known={urlsplit(u).path:rel for rel,(u,_) in pages.items()}
+    anchors={}
+    ids={}
+    for rel,(url,variants) in pages.items():
+        expected=alternates(grouped[rel])
+        ensure(variants==expected, f'Sitemap alternates mismatch {rel}')
+        raw=(root/rel).read_text(encoding='utf-8')
+        soup=BeautifulSoup(raw,"lxml")
+        check_document(soup,rel,url,expected)
+        lang, route = split_rel(rel)
+        if route == 'contact' and lang not in PHONE_ONLY:
+            policy = BeautifulSoup((root/rel).with_name('privacy.html').read_text(encoding="utf-8"), "lxml")
+            period = policy.select_one('#p2 .ln-replied-period').get_text(strip=True)
+            ensure(period and period in soup.select_one('.ln-disclosure strong').get_text(), f'{rel}: retention mismatch')
+            ensure(policy.select_one('#p4 .ln-routing').get_text() == soup.select_one('.ln-disclosure .ln-routing').get_text(),
+                   f'{rel}: delivery mismatch')
+            keys.add(soup.select_one('#turnstileMount')['data-sitekey'])
+        ids[rel]={t['id'] for t in soup.select('[id]')}
+        for t in soup.select('a[href],link[href],img[src],script[src]'):
+            link=t.get('href') or t.get('src')
+            if not link:
+                continue
+            ref=urlsplit(urljoin(url,link))
+            if ref.hostname!='lawnoah.com':
+                continue
+            path=unquote(ref.path)
+            if path in known:
+                if ref.fragment:
+                    anchors[(rel,link)]=(known[path],unquote(ref.fragment))
+                continue
+            ensure(path.startswith('/') and '..' not in path.split('/') and
+                   (root / path.lstrip('/')).is_file(),f'Broken link {rel} → {link}')
+    ensure(len(keys)==1 and all(keys), 'Contact form Turnstile site key mismatch')
+    for source,(target,anchor) in anchors.items():
+        ensure(anchor in ids[target],f'Broken id {source} → {target}#{anchor}')
+    for lang in CODES:
+        directory=root if lang=='ko' else root/lang
+        feed=directory/'rss.xml'
+        if lang in LANGS and not releases[lang]:
+            ensure(not feed.exists(),f'Empty or old feed {lang}')
+            continue
+        items=ET.parse(feed).findall('channel/item')
+        ensure(0<len(items)<=30,lang)
+        for item in items:
+            link=item.findtext('link')
+            ensure(urlsplit(link).path in known and item.findtext('guid')==link,link)
+            ensure(item.findtext('{http://purl.org/dc/elements/1.1/}creator')==PERSON[lang],link)
+        if lang in LANGS:
+            ensure([x.findtext("link") for x in items]==[BASE+local_url(lang,'insights/'+a['slug']) for a in releases[lang][:30]], lang)
+    print(json.dumps(dict(pages=len(pages),fragment_links=len(anchors),locales=list(CODES),validation="PASS")))
+
+
+def live(root):
+    pages=table(root)
+    def page_read(item):
+        rel, (url,expected)=item
+        req=Request(url,headers={"User-Agent":"LAW-NOAH-Production-Verify/1.0","Cache-Control":"no-cache"})
+        with urlopen(req,timeout=15) as response:
+            ensure(response.status==200 and response.url==url and 'noindex' not in response.headers.get('X-Robots-Tag','').lower(),rel)
+            soup=BeautifulSoup(response.read().decode("utf-8"),"lxml")
+        wanted=BeautifulSoup((root/rel).read_text(encoding='utf-8'),"lxml")
+        verify_live_disclosures(soup, wanted, rel)
+        check_document(soup,rel,url,expected)
+        ensure(wanted.title.get_text()==soup.title.get_text(),rel)
+        ensure([e.get("href") for e in soup.select('link[type="application/rss+xml"]')]==
+               [e.get("href") for e in wanted.select('link[type="application/rss+xml"]')],rel)
+    def feed_read(lang):
+        rel=lang+"/rss.xml"
+        with urlopen(BASE+'/'+rel,timeout=15) as response:
+            ensure(response.status==200 and 'application/rss+xml' in response.headers.get('Content-Type',''),rel)
+            remote=ET.fromstring(response.read())
+        item_links=lambda t:[x.findtext("link") for x in t.findall('channel/item')]
+        ensure(item_links(remote)==item_links(ET.parse(root/rel)) and item_links(remote),rel)
+    pending = dict(pages)
+    initial=len(pending)
+    feeds={lang for lang in LANGS if (root/lang/'rss.xml').exists()}
+    checked_map=False
+    for attempt in range(10):
+        issues=[]
+        if not checked_map:
+            try:
+                with urlopen(BASE+'/sitemap.xml',timeout=15) as response:
+                    ensure(parse_table(ET.fromstring(response.read()))==pages,'Live alternate links differ from checkout')
+                with urlopen(BASE+'/robots.txt',timeout=15) as response:
+                    crawl_check(response.read().decode('utf-8-sig'),pages)
+                checked_map=True
+            except Exception as exc:
+                issues.append(f'Sitemap or robots: {exc}')
+        with concurrent.futures.ThreadPoolExecutor(3) as pool:
+            tasks={pool.submit(page_read,item):item[0] for item in pending.items()}
+            for task,rel in tasks.items():
+                try:
+                    task.result()
+                    del pending[rel]
+                except Exception as e:
+                    issues.append(f'{rel} {e}')
+        for lang in list(feeds):
+            try:
+                feed_read(lang)
+                feeds.remove(lang)
+            except Exception as e:
+                issues.append(f'{lang} {e}')
+        if not issues:
+            print(json.dumps({'international_gate':'PASS','live_pages':initial,'x_robots':'indexable'}))
+            return
+        print('Waiting for publication',len(issues),issues[:4],flush=True)
+        if attempt<9:
+            time.sleep(20)
+    raise SystemExit(str(issues))
+
+
+if __name__=="__main__":
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--live",action="store_true")
+    args=parser.parse_args()
+    (live if args.live else local)(ROOT)
