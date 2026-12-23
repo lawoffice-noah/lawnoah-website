@@ -14,7 +14,7 @@ import xml.etree.ElementTree as ET
 
 from bs4 import BeautifulSoup
 
-from intl_site import BASE, CODES, LANGS, NAMES, PERSON, groups, alternates, split_rel, local_url, matter_labels
+from intl_site import BASE, CODES, LANGS, NAMES, NAVER_PLACE, PERSON, groups, alternates, split_rel, local_url, matter_labels
 from intl_insights import load_insights
 from indexnow_notify import canonical_url_for_path
 import media_site
@@ -98,6 +98,10 @@ def check_document(soup, rel, url, expected):
         data=json.loads(tag.string)
         graph.extend(data.get('@graph',[data]))
     ensure("knowsLanguage" not in json.dumps(graph), rel)
+    offices = [item for item in graph if item.get('@id') == BASE + '/#organization']
+    if lang in LANGS or route in {'index', 'attorney', 'contact', 'media'}:
+        ensure(len(offices) == 1 and offices[0].get('sameAs', []).count(NAVER_PLACE) == 1,
+               f'{rel}: Naver Place missing or duplicated in office sameAs')
     if route == 'media':
         ensure(expected == alternates({c: local_url(c, 'media') for c in CODES}),
                f'{rel}: missing media translations')
@@ -156,6 +160,10 @@ def check_document(soup, rel, url, expected):
                    f'{rel}: retention period')
             ensure(len(soup.select("#p6 p")) >= 2, f'{rel}: disposal procedure')
     if route == "contact":
+        maps = [a['href'] for a in soup.select('a[href]') if urlsplit(a['href']).hostname == 'map.naver.com']
+        ensure(maps == [NAVER_PLACE], f'{rel}: expected the direct Naver Place link')
+        ensure(offices[0].get('hasMap') and soup.find('a', href=offices[0]['hasMap']),
+               f'{rel}: missing office map link')
         check_matters(soup, lang, rel)
         ensure(not soup.select_one('.ln-phone-only'), f'{rel}: unexpected telephone-only mode')
         ensure(len(soup.select('form'))==1 and soup.select_one('form#contactForm[method=post][action="/api/contact"]'), f'{rel}: intake form')
