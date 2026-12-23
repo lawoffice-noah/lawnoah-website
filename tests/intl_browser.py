@@ -62,8 +62,12 @@ def check_language(page, lang, route, target, screen):
     assert set(choices) == set(LANGS.values()), entries
     if route in COMMON:
         assert all(choices[title] == path_for(code, route) for code, title in LANGS.items()), entries
-    elif route.startswith("practice/") or route == "about":
-        assert all(choices[LANGS[code]] == path_for(code, route) for code in ("ja", "de", "zh-cn")), entries
+    elif route.startswith("practice/"):
+        for code, title in LANGS.items():
+            exists = (ROOT / ("" if code == "ko" else code) / (route + ".html")).is_file()
+            assert choices[title] == path_for(code, route if exists else "practice"), entries
+    elif route == "about":
+        assert all(choices[LANGS[code]] == path_for(code, route) for code in LANGS), entries
     if screen:
         page.screenshot(path=screen, animations="disabled")
     label = LANGS[target]

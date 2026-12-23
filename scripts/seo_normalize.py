@@ -374,7 +374,8 @@ def normalize_html(clusters) -> None:
     for path in files:
         rel = relpath(path)
         text = path.read_text(encoding="utf-8")
-        if intl.split_rel(rel)[0] in intl.LANGS or intl.split_rel(rel)[1] == "media":
+        lang, route = intl.split_rel(rel)
+        if lang in intl.LANGS or route in ("about", "practice", "media") or route.startswith("practice/"):
             continue
         if rel in {"404.html", "en/404.html"}:
             text = intl.enhance_legacy(text, rel, {})

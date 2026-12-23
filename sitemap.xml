@@ -14,6 +14,19 @@
     </image:image>
   </url>
   <url>
+    <loc>https://lawnoah.com/about</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/about" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/about" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/about" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/about" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/home-hero-stone.webp</image:loc>
+      <image:caption>법률사무소 노아</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://lawnoah.com/attorney</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/attorney" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/attorney" />
@@ -54,12 +67,14 @@
   </url>
   <url>
     <loc>https://lawnoah.com/de/about</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/about" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/about" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/about" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/about" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/about" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/about" />
     <image:image>
-      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:loc>https://lawnoah.com/assets/home-hero-stone.webp</image:loc>
       <image:caption>Die Kanzlei LAW NOAH</image:caption>
     </image:image>
   </url>
@@ -829,33 +844,78 @@
     </image:image>
   </url>
   <url>
+    <loc>https://lawnoah.com/de/practice/administrative</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/administrative" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/administrative" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/administrative" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/administrative" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/administrative" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/administrative" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Genehmigungen und Rechtsschutz gegen Behördenentscheidungen in Südkorea</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/de/practice/bankruptcy</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/bankruptcy" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/bankruptcy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/bankruptcy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/bankruptcy" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/bankruptcy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/bankruptcy" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Insolvenz und Restschuldbefreiung für Privatpersonen in Südkorea</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://lawnoah.com/de/practice/civil</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/civil" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/civil" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/civil" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/civil" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/civil" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/civil" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/civil" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
-      <image:caption>Zivilverfahren und Schadensersatz in Südkorea</image:caption>
+      <image:caption>Zivilprozesse, Vertragsansprüche und Schadensersatz in Südkorea</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://lawnoah.com/de/practice/contracts</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/contracts" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/contracts" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/contracts" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/contracts" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/contracts" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/contracts" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/contracts" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
       <image:caption>Verträge mit koreanischen Geschäftspartnern</image:caption>
     </image:image>
   </url>
   <url>
+    <loc>https://lawnoah.com/de/practice/corporate</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/corporate" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/corporate" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/corporate" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/corporate" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/corporate" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/corporate" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Gesellschaftsrecht und laufende Beratung in Südkorea</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://lawnoah.com/de/practice/corporate-disputes</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/corporate-disputes" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/corporate-disputes" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/corporate-disputes" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/corporate-disputes" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/corporate-disputes" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/corporate-disputes" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/corporate-disputes" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
       <image:caption>Handels- und Gesellschaftsstreitigkeiten in Südkorea</image:caption>
@@ -863,10 +923,12 @@
   </url>
   <url>
     <loc>https://lawnoah.com/de/practice/criminal</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/criminal" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/criminal" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/criminal" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/criminal" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/criminal" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/criminal" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/criminal" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
       <image:caption>Strafverteidigung und Vertretung von Geschädigten in Südkorea</image:caption>
@@ -874,10 +936,12 @@
   </url>
   <url>
     <loc>https://lawnoah.com/de/practice/family</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/family" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/family" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/family" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/family" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/family" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/family" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/family" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
       <image:caption>Internationale Scheidung und Familienrecht in Südkorea</image:caption>
@@ -885,21 +949,38 @@
   </url>
   <url>
     <loc>https://lawnoah.com/de/practice/inheritance</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/inheritance" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/inheritance" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/inheritance" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/inheritance" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/inheritance" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/inheritance" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/inheritance" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
       <image:caption>Erbschaft mit Bezug zu Südkorea</image:caption>
     </image:image>
   </url>
   <url>
+    <loc>https://lawnoah.com/de/practice/labor</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/labor" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/labor" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/labor" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/labor" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/labor" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/labor" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Arbeitsverhältnisse, Vergütung und Kündigung in Südkorea</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://lawnoah.com/de/practice/ma</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/ma" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/ma" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/ma" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/ma" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/ma" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/ma" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/ma" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
       <image:caption>Unternehmenskauf und Legal Due Diligence in Südkorea</image:caption>
@@ -907,10 +988,12 @@
   </url>
   <url>
     <loc>https://lawnoah.com/de/practice/market-entry</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/market-entry" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/market-entry" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/market-entry" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/market-entry" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/market-entry" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/market-entry" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/market-entry" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
       <image:caption>Unternehmensgründung und Investitionen in Südkorea</image:caption>
@@ -918,24 +1001,54 @@
   </url>
   <url>
     <loc>https://lawnoah.com/de/practice/real-estate</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/real-estate" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/real-estate" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/real-estate" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/real-estate" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/real-estate" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/real-estate" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/real-estate" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
-      <image:caption>Immobilien- und Mietstreitigkeiten in Südkorea</image:caption>
+      <image:caption>Immobilienkauf, Mietkaution, Räumung und Grundstücksrecht in Südkorea</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://lawnoah.com/de/practice/recovery</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/recovery" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/recovery" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/recovery" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/recovery" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/recovery" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/recovery" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/recovery" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
       <image:caption>Forderungseinzug in Südkorea</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/de/practice/rehabilitation</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/rehabilitation" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/rehabilitation" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/rehabilitation" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/rehabilitation" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/rehabilitation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/rehabilitation" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Gerichtlicher Rückzahlungsplan für Privatpersonen in Südkorea</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/de/practice/school</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/school" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/school" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/school" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/school" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/school" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/school" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Schulische Gewalt und Mobbing in Südkorea</image:caption>
     </image:image>
   </url>
   <url>
@@ -975,6 +1088,19 @@
     <image:image>
       <image:loc>https://lawnoah.com/assets/home-hero-stone.webp</image:loc>
       <image:caption>Clarity shapes the direction of a dispute.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/en/about</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/about" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/about" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/about" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/about" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/home-hero-stone.webp</image:loc>
+      <image:caption>Law Office Noah</image:caption>
     </image:image>
   </url>
   <url>
@@ -1743,6 +1869,214 @@
     </image:image>
   </url>
   <url>
+    <loc>https://lawnoah.com/en/practice/administrative</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/administrative" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/administrative" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/administrative" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/administrative" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/administrative" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/administrative" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Permits and administrative decisions in Korea</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/en/practice/bankruptcy</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/bankruptcy" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/bankruptcy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/bankruptcy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/bankruptcy" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/bankruptcy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/bankruptcy" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Personal bankruptcy and discharge in Korea</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/en/practice/civil</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/civil" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/civil" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/civil" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/civil" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/civil" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/civil" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Civil litigation, contract claims and damages in Korea</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/en/practice/contracts</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/contracts" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/contracts" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/contracts" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/contracts" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/contracts" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/contracts" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Negotiating commercial contracts with Korean counterparties</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/en/practice/corporate</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/corporate" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/corporate" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/corporate" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/corporate" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/corporate" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/corporate" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Korean corporate and commercial advice</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/en/practice/corporate-disputes</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/corporate-disputes" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/corporate-disputes" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/corporate-disputes" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/corporate-disputes" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/corporate-disputes" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/corporate-disputes" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Korean shareholder and joint venture disputes</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/en/practice/criminal</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/criminal" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/criminal" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/criminal" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/criminal" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/criminal" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/criminal" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Criminal investigations and proceedings in Korea</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/en/practice/family</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/family" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/family" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/family" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/family" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/family" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/family" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Divorce and child arrangements in Korea</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/en/practice/inheritance</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/inheritance" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/inheritance" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/inheritance" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/inheritance" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/inheritance" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/inheritance" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Korean estates and cross-border inheritance</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/en/practice/labor</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/labor" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/labor" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/labor" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/labor" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/labor" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/labor" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Employment disputes and workplace advice in Korea</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/en/practice/ma</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/ma" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/ma" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/ma" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/ma" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/ma" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/ma" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>M&amp;A and legal due diligence in Korea</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/en/practice/market-entry</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/market-entry" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/market-entry" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/market-entry" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/market-entry" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/market-entry" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/market-entry" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Setting up a business in Korea</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/en/practice/real-estate</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/real-estate" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/real-estate" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/real-estate" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/real-estate" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/real-estate" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/real-estate" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Korean real estate disputes, lease deposits and eviction</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/en/practice/recovery</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/recovery" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/recovery" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/recovery" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/recovery" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/recovery" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/recovery" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Debt recovery and enforcement of foreign judgments in Korea</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/en/practice/rehabilitation</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/rehabilitation" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/rehabilitation" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/rehabilitation" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/rehabilitation" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/rehabilitation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/rehabilitation" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>Individual debt rehabilitation in Korea</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/en/practice/school</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/school" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/school" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/school" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/school" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/school" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/school" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>School bullying investigations in Korea</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://lawnoah.com/en/privacy</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/privacy" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/privacy" />
@@ -2340,12 +2674,14 @@
   </url>
   <url>
     <loc>https://lawnoah.com/ja/about</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/about" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/about" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/about" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/about" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/about" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/about" />
     <image:image>
-      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:loc>https://lawnoah.com/assets/home-hero-stone.webp</image:loc>
       <image:caption>韓国の法律事務所ノア</image:caption>
     </image:image>
   </url>
@@ -3115,33 +3451,78 @@
     </image:image>
   </url>
   <url>
+    <loc>https://lawnoah.com/ja/practice/administrative</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/administrative" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/administrative" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/administrative" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/administrative" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/administrative" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/administrative" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>韓国の許認可、行政処分と不服申立て</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/ja/practice/bankruptcy</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/bankruptcy" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/bankruptcy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/bankruptcy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/bankruptcy" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/bankruptcy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/bankruptcy" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>韓国での個人破産と免責</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://lawnoah.com/ja/practice/civil</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/civil" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/civil" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/civil" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/civil" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/civil" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/civil" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/civil" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
-      <image:caption>韓国の民事訴訟と損害賠償請求</image:caption>
+      <image:caption>韓国での民事訴訟、契約紛争と損害賠償</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://lawnoah.com/ja/practice/contracts</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/contracts" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/contracts" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/contracts" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/contracts" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/contracts" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/contracts" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/contracts" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
       <image:caption>韓国企業との取引契約と韓国法に関する企業法務</image:caption>
     </image:image>
   </url>
   <url>
+    <loc>https://lawnoah.com/ja/practice/corporate</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/corporate" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/corporate" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/corporate" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/corporate" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/corporate" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/corporate" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>韓国現地法人の運営と企業法務</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://lawnoah.com/ja/practice/corporate-disputes</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/corporate-disputes" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/corporate-disputes" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/corporate-disputes" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/corporate-disputes" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/corporate-disputes" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/corporate-disputes" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/corporate-disputes" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
       <image:caption>韓国での企業間紛争と合弁会社の株主間紛争</image:caption>
@@ -3149,10 +3530,12 @@
   </url>
   <url>
     <loc>https://lawnoah.com/ja/practice/criminal</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/criminal" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/criminal" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/criminal" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/criminal" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/criminal" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/criminal" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/criminal" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
       <image:caption>韓国の刑事事件と警察・検察からの呼出し</image:caption>
@@ -3160,10 +3543,12 @@
   </url>
   <url>
     <loc>https://lawnoah.com/ja/practice/family</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/family" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/family" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/family" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/family" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/family" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/family" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/family" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
       <image:caption>日韓の国際離婚、親権・養育費と財産分与</image:caption>
@@ -3171,21 +3556,38 @@
   </url>
   <url>
     <loc>https://lawnoah.com/ja/practice/inheritance</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/inheritance" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/inheritance" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/inheritance" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/inheritance" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/inheritance" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/inheritance" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/inheritance" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
       <image:caption>韓国に財産がある場合の日韓の国際相続</image:caption>
     </image:image>
   </url>
   <url>
+    <loc>https://lawnoah.com/ja/practice/labor</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/labor" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/labor" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/labor" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/labor" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/labor" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/labor" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>韓国での雇用契約、未払賃金と解雇</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://lawnoah.com/ja/practice/ma</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/ma" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/ma" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/ma" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/ma" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/ma" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/ma" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/ma" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
       <image:caption>韓国企業のM&amp;A・出資と法務デューデリジェンス</image:caption>
@@ -3193,10 +3595,12 @@
   </url>
   <url>
     <loc>https://lawnoah.com/ja/practice/market-entry</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/market-entry" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/market-entry" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/market-entry" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/market-entry" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/market-entry" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/market-entry" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/market-entry" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
       <image:caption>日本企業の韓国進出と現地法人の設立・投資</image:caption>
@@ -3204,24 +3608,54 @@
   </url>
   <url>
     <loc>https://lawnoah.com/ja/practice/real-estate</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/real-estate" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/real-estate" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/real-estate" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/real-estate" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/real-estate" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/real-estate" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/real-estate" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
-      <image:caption>韓国の不動産紛争とチョンセ保証金の返還</image:caption>
+      <image:caption>韓国の不動産売買、賃貸借保証金と土地の紛争</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://lawnoah.com/ja/practice/recovery</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/recovery" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/recovery" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/recovery" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/recovery" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/recovery" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/recovery" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/recovery" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
       <image:caption>韓国での債権回収と売掛金・貸付金の請求</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/ja/practice/rehabilitation</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/rehabilitation" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/rehabilitation" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/rehabilitation" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/rehabilitation" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/rehabilitation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/rehabilitation" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>韓国の個人回生と返済計画</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/ja/practice/school</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/school" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/school" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/school" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/school" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/school" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/school" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>韓国の学校でのいじめ・暴力に関する調査と審議</image:caption>
     </image:image>
   </url>
   <url>
@@ -3394,6 +3828,214 @@
     </image:image>
   </url>
   <url>
+    <loc>https://lawnoah.com/practice/administrative</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/administrative" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/administrative" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/administrative" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/administrative" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/administrative" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/administrative" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>영업정지와 인허가, 행정처분 대응</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/practice/bankruptcy</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/bankruptcy" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/bankruptcy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/bankruptcy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/bankruptcy" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/bankruptcy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/bankruptcy" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>개인파산과 면책</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/practice/civil</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/civil" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/civil" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/civil" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/civil" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/civil" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/civil" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>민사소송과 손해배상, 계약·대금 분쟁</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/practice/contracts</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/contracts" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/contracts" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/contracts" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/contracts" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/contracts" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/contracts" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>국내외 계약서 작성과 협상</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/practice/corporate</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/corporate" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/corporate" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/corporate" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/corporate" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/corporate" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/corporate" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>기업 운영과 거래에 관한 법률자문</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/practice/corporate-disputes</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/corporate-disputes" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/corporate-disputes" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/corporate-disputes" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/corporate-disputes" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/corporate-disputes" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/corporate-disputes" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>기업 간 분쟁과 주주 간 경영권 갈등</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/practice/criminal</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/criminal" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/criminal" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/criminal" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/criminal" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/criminal" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/criminal" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>형사사건 수사 대응과 피해자 고소</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/practice/family</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/family" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/family" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/family" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/family" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/family" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/family" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>이혼과 재산분할, 자녀 양육</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/practice/inheritance</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/inheritance" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/inheritance" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/inheritance" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/inheritance" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/inheritance" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/inheritance" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>상속포기·한정승인과 상속재산분할</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/practice/labor</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/labor" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/labor" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/labor" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/labor" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/labor" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/labor" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>임금체불과 해고, 근로관계 분쟁</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/practice/ma</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/ma" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/ma" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/ma" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/ma" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/ma" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/ma" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>기업 인수·매각과 법률실사</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/practice/market-entry</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/market-entry" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/market-entry" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/market-entry" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/market-entry" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/market-entry" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/market-entry" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>외국인투자와 국내 법인설립</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/practice/real-estate</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/real-estate" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/real-estate" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/real-estate" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/real-estate" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/real-estate" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/real-estate" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>부동산 매매와 등기, 임대차·명도 및 토지 분쟁</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/practice/recovery</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/recovery" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/recovery" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/recovery" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/recovery" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/recovery" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/recovery" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>채권회수와 가압류</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/practice/rehabilitation</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/rehabilitation" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/rehabilitation" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/rehabilitation" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/rehabilitation" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/rehabilitation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/rehabilitation" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>개인회생 신청과 변제계획</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/practice/school</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/school" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/school" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/school" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/school" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/school" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/school" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>학교폭력 조사와 심의위원회 대응</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://lawnoah.com/privacy</loc>
     <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/privacy" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/privacy" />
@@ -3421,12 +4063,14 @@
   </url>
   <url>
     <loc>https://lawnoah.com/zh-cn/about</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/about" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/about" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/about" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/about" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/about" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/about" />
     <image:image>
-      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:loc>https://lawnoah.com/assets/home-hero-stone.webp</image:loc>
       <image:caption>关于 LAW NOAH</image:caption>
     </image:image>
   </url>
@@ -4196,33 +4840,78 @@
     </image:image>
   </url>
   <url>
+    <loc>https://lawnoah.com/zh-cn/practice/administrative</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/administrative" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/administrative" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/administrative" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/administrative" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/administrative" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/administrative" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>韩国许可审批、行政处分与救济程序</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/zh-cn/practice/bankruptcy</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/bankruptcy" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/bankruptcy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/bankruptcy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/bankruptcy" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/bankruptcy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/bankruptcy" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>韩国个人破产申请与债务免责</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://lawnoah.com/zh-cn/practice/civil</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/civil" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/civil" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/civil" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/civil" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/civil" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/civil" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/civil" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
-      <image:caption>韩国民事诉讼与损害赔偿纠纷</image:caption>
+      <image:caption>韩国民事诉讼、合同纠纷与损害赔偿</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://lawnoah.com/zh-cn/practice/contracts</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/contracts" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/contracts" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/contracts" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/contracts" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/contracts" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/contracts" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/contracts" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
       <image:caption>与韩国企业签约及跨境商事合同审查</image:caption>
     </image:image>
   </url>
   <url>
+    <loc>https://lawnoah.com/zh-cn/practice/corporate</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/corporate" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/corporate" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/corporate" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/corporate" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/corporate" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/corporate" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>韩国子公司治理、决议与日常法律顾问服务</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://lawnoah.com/zh-cn/practice/corporate-disputes</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/corporate-disputes" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/corporate-disputes" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/corporate-disputes" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/corporate-disputes" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/corporate-disputes" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/corporate-disputes" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/corporate-disputes" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
       <image:caption>韩国公司股东纠纷与中韩商事争议</image:caption>
@@ -4230,10 +4919,12 @@
   </url>
   <url>
     <loc>https://lawnoah.com/zh-cn/practice/criminal</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/criminal" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/criminal" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/criminal" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/criminal" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/criminal" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/criminal" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/criminal" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
       <image:caption>韩国刑事案件的调查应对、辩护与报案</image:caption>
@@ -4241,10 +4932,12 @@
   </url>
   <url>
     <loc>https://lawnoah.com/zh-cn/practice/family</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/family" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/family" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/family" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/family" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/family" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/family" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/family" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
       <image:caption>中韩跨国离婚、亲权与财产分割</image:caption>
@@ -4252,21 +4945,38 @@
   </url>
   <url>
     <loc>https://lawnoah.com/zh-cn/practice/inheritance</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/inheritance" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/inheritance" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/inheritance" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/inheritance" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/inheritance" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/inheritance" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/inheritance" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
       <image:caption>在韩国办理跨境继承与遗产分割</image:caption>
     </image:image>
   </url>
   <url>
+    <loc>https://lawnoah.com/zh-cn/practice/labor</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/labor" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/labor" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/labor" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/labor" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/labor" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/labor" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>韩国劳动合同、欠薪与解雇纠纷</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://lawnoah.com/zh-cn/practice/ma</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/ma" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/ma" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/ma" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/ma" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/ma" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/ma" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/ma" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
       <image:caption>收购韩国企业与并购法律尽职调查（M&amp;A）</image:caption>
@@ -4274,10 +4984,12 @@
   </url>
   <url>
     <loc>https://lawnoah.com/zh-cn/practice/market-entry</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/market-entry" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/market-entry" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/market-entry" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/market-entry" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/market-entry" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/market-entry" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/market-entry" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
       <image:caption>中国企业进入韩国市场与在韩设立公司</image:caption>
@@ -4285,24 +4997,54 @@
   </url>
   <url>
     <loc>https://lawnoah.com/zh-cn/practice/real-estate</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/real-estate" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/real-estate" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/real-estate" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/real-estate" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/real-estate" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/real-estate" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/real-estate" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
-      <image:caption>韩国房地产纠纷与租赁保证金返还</image:caption>
+      <image:caption>韩国房产买卖、租赁保证金、房屋腾退与土地纠纷</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://lawnoah.com/zh-cn/practice/recovery</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/recovery" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/recovery" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/recovery" />
     <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/recovery" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/recovery" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/ja/practice/recovery" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/recovery" />
     <image:image>
       <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
       <image:caption>韩国客户拖欠货款与在韩债权回收</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/zh-cn/practice/rehabilitation</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/rehabilitation" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/rehabilitation" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/rehabilitation" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/rehabilitation" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/rehabilitation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/rehabilitation" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>韩国个人回生程序与债务偿还计划</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lawnoah.com/zh-cn/practice/school</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lawnoah.com/practice/school" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lawnoah.com/en/practice/school" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lawnoah.com/ja/practice/school" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://lawnoah.com/de/practice/school" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lawnoah.com/zh-cn/practice/school" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lawnoah.com/practice/school" />
+    <image:image>
+      <image:loc>https://lawnoah.com/assets/hero-profile.jpg</image:loc>
+      <image:caption>韩国校园暴力调查、学生保护与审议程序</image:caption>
     </image:image>
   </url>
   <url>

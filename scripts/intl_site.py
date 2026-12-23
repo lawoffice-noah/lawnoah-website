@@ -10,6 +10,8 @@ from urllib.parse import urlparse
 
 from bs4 import BeautifulSoup
 
+import practice_site
+
 from intl_insights import AUTHORS, BASE, LANGS, _render_insights, load_insights
 
 CODES = {"ko": "ko", "en": "en", **LANGS}
@@ -18,13 +20,9 @@ CAPTION = {"ko": "언어 선택", "en": "Language", "ja": "言語", "de": "Sprac
 OG = dict(ko="ko_KR", en="en_US", ja="ja_JP", de="de_DE", **{"zh-cn": "zh_CN"})
 PERSON = {"ko": "김보경", "en": "Bo Gyeong Kim", **AUTHORS}
 ALIASES = ["김보경", "金寶京", "Bo Gyeong Kim", "キム・ボギョン", "金宝京"]
-PRIMARY = ["home", "about", "practice", "attorney", "note", "contact"]
-REGULAR = PRIMARY + ["privacy", "disclaimer"]
-DETAILS = ("family", "inheritance", "civil", "real-estate", "criminal", "recovery",
-           "market-entry", "contracts", "corporate-disputes", "ma")
-FRAGMENT = dict(family="family", inheritance="inheritance", criminal="criminal", recovery="civil",
-                civil="civil", **{"real-estate": "civil", "market-entry": "corporate",
-                                 "contracts": "corporate", "corporate-disputes": "corporate", "ma": "corporate"})
+PRIMARY = ["home", "practice", "attorney", "note", "contact"]
+# Keep direct links to the office pages working independently of the main menu.
+REGULAR = PRIMARY + ["about", "privacy", "disclaimer"]
 INTL_CSS = '<link rel="stylesheet" href="/assets/languages.css?v=1"/>'
 MEASURE = '<script src="/assets/noah-metrics.js?v=1" defer></script>'
 NAVER_PLACE = "https://map.naver.com/p/entry/place/2043112605"
@@ -119,7 +117,8 @@ def fallback(lang, route):
     if route.startswith(("insights/", "note-page-")):
         return local_url(lang, "note")
     if route.startswith("practice/"):
-        return local_url(lang, "practice") + "#" + FRAGMENT[route.split("/")[1]]
+        # No fabricated alternate URLs for areas without a translation.
+        return local_url(lang, "practice")
     return local_url(lang)
 
 
@@ -134,6 +133,17 @@ def picker(lang, route, cluster):
             'fill="none" stroke-width="1.5"><circle cx="12" cy="12" r="10"/>'
             '<ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 12h20"/></svg>'
             f'<span>{NAMES[lang]}</span></summary><div>{"".join(anchors)}</div></details>')
+
+
+def primary_links(lang, route):
+    labels = (("홈", "업무분야", "대표변호사", "인사이트", "상담문의")
+              if lang == "ko" else ("Home", "Practice", "Attorney", "Insights", "Contact"))
+    links = []
+    for key, label in zip(PRIMARY, labels, strict=True):
+        active = key == route and key != "home"
+        attrs = ' aria-current="page" class="active"' if active else ""
+        links.append(f'<a href="{local_url(lang, key)}"{attrs}>{label}</a>')
+    return "".join(links)
 
 
 def enhance_legacy(text, rel, cluster):
@@ -192,12 +202,14 @@ def enhance_legacy(text, rel, cluster):
     text, n = re.subn(r'(<button\b[^>]*class="mobile-menu-button")', lambda m: control + m[1], text, count=1)
     if n != 1:
         raise ValueError(f"Missing mobile header {rel}")
-    def mobile(m):
-        links = re.sub(r'<a\b[^>]*>\s*(?:KR|EN)\s*</a>', '', m[2])
-        if '/note"' not in links:
-            links = f'<a href="{local_url(lang, "note")}">' + ("인사이트" if lang == "ko" else "Insights") + '</a>' + links
-        return m[1] + links + "</nav>"
-    text = re.sub(r'(<nav\b[^>]*class="mobile-nav"[^>]*>)(.*?)</nav>', mobile, text, flags=re.S)
+    # The media decorator re-inserts its link after Insights when the catalogue is active.
+    links = primary_links(lang, route)
+    for marker in ('aside', 'header'):
+        region = 'sidebar' if marker == 'aside' else 'mobile-header'
+        pattern = rf'(<{marker}\b[^>]*class="{region}"[^>]*>(?:(?!</{marker}>).)*?<nav\b[^>]*>).*?</nav>'
+        text, count = re.subn(pattern, lambda m: m[1] + links + "</nav>", text, count=1, flags=re.S)
+        if count != 1:
+            raise ValueError(f"Missing {region} navigation in {rel}")
     if INTL_CSS not in text:
         text = text.replace("</head>", INTL_CSS + "\n</head>", 1)
     text = re.sub(r'<script src="/assets/noah-metrics.js[^"]*"[^>]*></script>',MEASURE,text)
@@ -207,8 +219,10 @@ def enhance_legacy(text, rel, cluster):
 
 
 def language_copy(root, lang):
-    data = json.loads((root / "locales" / (lang + ".json")).read_text(encoding="utf-8"))
-    if set(data["services"]) != set(DETAILS) or set(data["meta"]) != set(REGULAR):
+    data = json.loads((root / "locales" / (lang + ".json")).read_text(encoding="utf-8"),
+                      object_pairs_hook=practice_site.unique)
+    practice_site.validate(data, lang)
+    if set(data["meta"]) != set(REGULAR):
         raise ValueError("Incomplete translated content " + lang)
     for key in ("privacy", "disclaimer"):
         doc = BeautifulSoup(data[key], "html.parser")
@@ -238,8 +252,9 @@ class Edition:
         self.labels = {k: esc(v) for k, v in copy["labels"].items()}
         self.name = PERSON[lang]
         self.office, self.person = entities
-        self.office.update(name="LAW NOAH", alternateName=["법률사무소 노아","LAW OFFICE NOAH"],
-                           areaServed={"@type":"Country","name":"KR"})
+        if lang in LANGS:
+            self.office.update(name="LAW NOAH", alternateName=["법률사무소 노아","LAW OFFICE NOAH"],
+                               areaServed={"@type":"Country","name":"KR"})
         self.person.pop("knowsLanguage", None)
         self.person.update(name=self.name, alternateName=[a for a in ALIASES if a != self.name],
                            url=BASE + self.url("attorney"), jobTitle=copy["labels"]["representative"])
@@ -257,10 +272,15 @@ class Edition:
         page = {"@type":kind, "@id":here+"#webpage", "url":here, "name":title,
                 "inLanguage":CODES[self.lang], "description":desc, "isPartOf":{"@id":BASE+"/#website"},
                 "publisher":firm}
-        graph = [page, self.office, self.person]
+        person = self.person.copy()
+        if route == "about":
+            person.pop("image", None)
+        graph = [page, self.office, person]
         if route == "home":
             graph.append({"@type":"WebSite","@id":BASE+"/#website","name":"LAW NOAH","url":BASE+"/",
                           "publisher":firm,"inLanguage":list(CODES.values())})
+        elif route == "about":
+            page["mainEntity"] = firm
         elif route == "attorney":
             page["mainEntity"] = profile
         elif route.startswith("practice/"):
@@ -295,20 +315,23 @@ class Edition:
             here = ' aria-current="page" class="active"' if key == current else ""
             nav += f'<a href="{url(key)}"{here}>{n[key]}</a>'
         logo = f'<a class="brand" aria-label="LAW NOAH" href="{url()}"><img src="/assets/logo-burgundy-horizontal.png" width="218" height="42" alt="LAW NOAH"></a>'
-        image = BASE + "/assets/" + ("home-hero-stone.webp" if route == "home" else "hero-profile.jpg")
-        title_tag = esc(title) + " | LAW NOAH"
+        image = BASE + "/assets/" + ("home-hero-stone.webp" if route in ("home", "about") else "hero-profile.jpg")
+        brand = l.get("brand", "LAW NOAH")
+        title_tag = esc(title) + " | " + brand
         article_meta = ""
         if article:
             article_meta = (f'<meta name="author" content="{esc(self.name)}">\n'
                             f'<meta property="article:published_time" content="{article["date"]}">\n'
                             f'<meta property="article:modified_time" content="{article["modified"]}">\n')
         styles = ["styles.css?v=14.9", "assets/top-navigation.css?v=1.2"]
+        if current in ("practice", "about"):
+            styles.append("assets/practice-sections.css?v=2")
         if current == "home":
             styles.extend(["assets/home-hero.css?v=1.0","assets/home-editorial.css?v=1.0","assets/home-classic-polish.css?v=1.1"])
         if current == "note":
             styles += ["assets/insights.css?v=15.0","assets/insight-editions.css?v=1"]
         css = "\n".join(f'<link rel="stylesheet" href="/{p}">' for p in styles)
-        feed = f'<link rel="alternate" type="application/rss+xml" title="{n["rss"]}" href="{BASE}{url("rss.xml")}">' if self.items else ""
+        feed = f'<link rel="alternate" type="application/rss+xml" title="{n["rss"]}" href="{BASE}{url("rss.xml")}">' if self.items or lang in ("ko", "en") else ""
         extra = '<script src="/assets/insights.js?v=15.0"></script>' if current == "note" else ""
         cls = "ln-local" + (" insights-page" if current == "note" else "")
         return f'''<!doctype html>
@@ -324,7 +347,7 @@ class Edition:
 <meta property="og:locale" content="{OG[lang]}">
 <meta property="og:title" content="{title_tag}">
 <meta property="og:description" content="{esc(description)}">
-<meta property="og:site_name" content="LAW NOAH">
+<meta property="og:site_name" content="{brand}">
 <meta property="og:url" content="{BASE}{url(route)}">
 <meta property="og:image" content="{image}">
 <meta property="og:image:alt" content="LAW NOAH">
@@ -382,12 +405,12 @@ class Edition:
         return f'''<section class="hero hero-home"><div class="hero-copy reveal">
 <picture class="hero-logo"><img src="/assets/logo-burgundy-horizontal.png" alt="LAW NOAH" decoding="async"></picture>
 <h1>{h["title"].replace("|","<br>")}</h1><p>{h["lead"]}</p>
-<div class="hero-actions">{self.action()}<a class="text-link" href="{url("about")}">{n["about"]} →</a></div></div></section>
+<div class="hero-actions">{self.action()}<a class="text-link" href="{url("attorney")}">{n["attorney"]} →</a></div></div></section>
 <section class="home-practice-editorial">
 <header class="home-editorial-heading"><span class="eyebrow">LAW NOAH</span><h2>{n["practice"]}</h2><p>{h["serviceLead"]}</p></header>
 <div class="home-practice-layout"><figure class="home-practice-visual"><img src="/assets/lawnoah-practice-editorial.webp" alt="" width="640" height="480" loading="lazy"><figcaption>{l["tagline"]}</figcaption></figure>
-<div><nav class="home-practice-list" aria-label="{n["practice"]}">{self.service_links(list(self.copy["services"])[:6])}</nav>
-<a href="{url("practice")}" class="text-link">{n["all"]} →</a></div></div></section>
+<div><nav class="home-practice-list" aria-label="{n["practice"]}">{self.service_links(practice_site.FEATURED)}</nav>
+<a href="{url("practice")}" class="text-link">{esc(self.copy["practice"]["all"])} →</a></div></div></section>
 <section class="home-attorney-editorial">
 <figure class="home-attorney-photo"><img src="/assets/attorney-profile.jpg" alt="{self.name}" loading="lazy"></figure>
 <div class="home-attorney-copy"><span class="eyebrow">{l["representative"]} · {self.name}</span><h2>{h["introTitle"]}</h2>
@@ -408,13 +431,6 @@ class Edition:
 <section class="profile-content"><div class="profile-story"><span class="eyebrow">LAW NOAH</span>
 <h2>{esc(a["title"])}</h2>{paragraphs}{self.action()}</div><aside class="profile-facts">{sections}</aside></section>'''
 
-    def practice(self):
-        data = self.copy["practice"]
-        cards = ''.join(f'''<a class="practice-card" id="{key}" href="{self.url("practice/"+key)}">
-<span>{i:02d}</span><h2>{esc(s["name"])} →</h2><p>{esc(s["summary"])}</p></a>'''
-                        for i,(key,s) in enumerate(self.copy["services"].items(),1))
-        return self.hero(data["title"], data["lead"]) + f'<section class="practice-list">{cards}</section>'
-
     def prose(self, title, lead, rows, service=None):
         copy = self.copy
         tag = copy["nav"]["practice" if service else "about"]
@@ -427,11 +443,23 @@ class Edition:
             back = f'<a class="text-link" href="{self.url("practice")}">← {self.nav["all"]}</a>'
         else:
             out += '<div class="ln-content"><div>'
-            side = f'<img src="/assets/attorney-profile.jpg" alt="{self.name}"><p>{self.name}</p>'
+            labels = self.labels
+            side = (f'<h2>{labels["address"]}</h2><p>{labels["addressValue"]}</p>'
+                    f'<p>{labels["appointment"]}</p>'
+                    f'<p>{labels["representative"]} · {esc(self.name)}</p>')
             back = f'<a class="text-link" href="{self.url("attorney")}">{self.nav["attorney"]} →</a>'
+        extended = service in practice_site.EXPANDED
+        if extended:
+            links = "".join(f'<a href="#issue-{i}">{esc(h)}</a>' for i, (h, _) in enumerate(rows, 1))
+            out += f'<nav class="practice-jump" aria-label="{self.labels["keyIssues"]}">{links}</nav>'
+        if service in practice_site.RELATED:
+            related = "".join(f'<a href="{self.url("practice/"+k)}">{esc(copy["services"][k]["name"])} →</a>'
+                              for k in practice_site.RELATED if k != service)
+            side += f'<nav class="practice-related"><h3>{self.labels["related"]}</h3>{related}</nav>'
         level = "h3" if service else "h2"
         for i, (heading, text) in enumerate(rows,1):
-            out += f'<section><span class="ln-seq">{i:02d}</span><{level}>{esc(heading)}</{level}><p>{esc(text)}</p></section>'
+            anchor = f' id="issue-{i}" tabindex="-1"' if extended else ""
+            out += f'<section{anchor}><span class="ln-seq">{i:02d}</span><{level}>{esc(heading)}</{level}><p>{esc(text)}</p></section>'
         return out + f'</div><aside>{side}{back}{self.action()}</aside></div>'
 
     def policy(self, page):
@@ -498,7 +526,7 @@ class Edition:
         dest = self.root / self.lang
         (dest / "practice").mkdir(parents=True, exist_ok=True)
         about = self.copy["about"]
-        pages = {"home": self.home(), "practice": self.practice(), "attorney": self.attorney(),
+        pages = {"home": self.home(), "practice": practice_site.listing(self), "attorney": self.attorney(),
                  "about":self.prose(about["title"], about["lead"], about["sections"]),
                  "privacy":self.policy("privacy"),"disclaimer":self.policy("disclaimer"), "contact":self.contact()}
         for route, body in pages.items():
@@ -521,6 +549,9 @@ def render_editions(root, entities, legacy_paths, releases):
     outputs={}
     for lang in LANGS:
         Edition(root,lang,language_copy(root,lang),releases[lang],entities(True)).generate(outputs)
+    for lang in ("ko", "en"):
+        practice = Edition(root, lang, practice_site.copy_for(root, lang), [], entities(lang == "en"))
+        practice_site.generate(practice, outputs)
     files={p for p in outputs if p.suffix=='.html'}
     extra={p for lang in LANGS for p in (root/lang).rglob("*.html")} - files
     # Media collections are rendered separately after the five homepages.

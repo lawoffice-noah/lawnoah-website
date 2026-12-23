@@ -38,8 +38,8 @@
       "Kanzleiinhaberin Bo Gyeong Kim stellt ihre Tätigkeit in der Prozessführung, im Unternehmensrecht und im Bereich internationaler Streitigkeiten vor."
     ],
     "practice": [
-      "Koreanisches Recht für Unternehmen und Privatpersonen",
-      "Von der Unternehmensgründung und Vertragsprüfung bis zur Durchsetzung von Forderungen und zur Regelung eines Nachlasses in Südkorea."
+      "16 Rechtsgebiete in Südkorea",
+      "Von Zivilprozessen und Immobilienrecht über Forderungseinzug und Familienrecht bis zu Unternehmensfragen in Korea. Hinweise zur Vorbereitung der Beratung."
     ],
     "note": [
       "Aktuelles zum koreanischen Recht",
@@ -131,14 +131,17 @@
   },
   "practice": {
     "title": "Rechtsgebiete",
-    "lead": "Sie planen ein Geschäft in Südkorea oder müssen auf ein Schreiben aus Korea reagieren? Hier erfahren Sie, welche Fragen sich je nach Ausgangslage stellen und welche Unterlagen für die Prüfung hilfreich sind."
+    "lead": "Hier finden Sie unsere 16 Rechtsgebiete in Südkorea. Zu jedem Gebiet erläutern wir die wichtigsten Fragen und die Unterlagen für ein Erstgespräch.",
+    "all": "Alle 16 Rechtsgebiete ansehen",
+    "more": "Ihre Anfrage",
+    "note": "Bitte nennen Sie die beteiligten Länder, das Ziel Ihrer Anfrage und anstehende Fristen, Gerichts- oder Vertragstermine."
   },
   "services": {
     "market-entry": {
       "name": "Markteintritt und Gründung",
       "title": "Unternehmensgründung und Investitionen in Südkorea",
-      "summary": "Wie soll der Vertrieb in Südkorea organisiert werden? Wir prüfen die rechtlichen Bedingungen für den Markteintritt, die Gründung und die Beteiligung an einem Unternehmen.",
-      "intro": "Wer zunächst über einen Vertriebspartner verkauft, möchte später vielleicht eigenes Personal in Korea beschäftigen oder einen lokalen Investor beteiligen. Schon der erste Vertriebsvertrag kann beeinflussen, ob und zu welchen Kosten dieser Wechsel möglich ist.",
+      "summary": "Wir beraten zur Wahl der Geschäftsform, zu Investitionen und zur Aufnahme der Geschäftstätigkeit in Südkorea.",
+      "intro": "Wir klären, welche Aufgaben die koreanische Niederlassung übernehmen soll, wer Verträge schließt und wie das Vorhaben finanziert wird. Davon hängen die Wahl der Geschäftsform sowie die erforderlichen Meldungen und Genehmigungen ab.",
       "issues": [
         [
           "Vertriebspartner, Zweigniederlassung oder Tochtergesellschaft",
@@ -162,8 +165,8 @@
     "contracts": {
       "name": "Handelsverträge",
       "title": "Verträge mit koreanischen Geschäftspartnern",
-      "summary": "Für Liefer-, Vertriebs- und Kooperationsverträge prüfen wir die koreanischen Rechtsfragen. Besonderes Augenmerk gilt Leistungsumfang, Haftung und Vertragsende.",
-      "intro": "Der Rahmenvertrag nennt einen Liefertermin, die Bestellung verweist auf andere Bedingungen und die technische Freigabe erfolgt später per E-Mail. Bei einer Verzögerung hängt viel davon ab, welche Fassung die Parteien tatsächlich vereinbart haben.",
+      "summary": "Wir prüfen Liefer-, Vertriebs- und Lizenzverträge mit Bezug zu Südkorea und begleiten Vertragsverhandlungen.",
+      "intro": "Bei grenzüberschreitenden Verträgen gleichen wir die Sprachfassungen, Anlagen und Bestellungen miteinander ab. Wir prüfen die Voraussetzungen für Abnahme und Zahlung, die Haftungsverteilung und die Folgen einer Vertragsbeendigung.",
       "issues": [
         [
           "Vertragspartner und Dokumente",
@@ -187,8 +190,8 @@
     "corporate-disputes": {
       "name": "Unternehmensstreitigkeiten",
       "title": "Handels- und Gesellschaftsstreitigkeiten in Südkorea",
-      "summary": "Wenn eine Kooperation stockt oder ein Gesellschafterbeschluss umstritten ist, prüfen wir die nächsten Schritte. Dabei zählen auch Fristen und laufende Geschäfte.",
-      "intro": "Ein koreanischer Geschäftspartner kündigt eine langjährige Zusammenarbeit, während noch Aufträge ausstehen. Die zentrale Frage kann sein, wie sich eine bestimmte Lieferung sichern lässt, bevor über die finanziellen Folgen der Kündigung verhandelt wird.",
+      "summary": "Wir beraten bei Streitigkeiten zwischen Unternehmen sowie bei Konflikten unter Gesellschaftern koreanischer Gesellschaften.",
+      "intro": "Bei der Durchsetzung vertraglicher Ansprüche und der Ausübung von Gesellschafterrechten prüfen wir die maßgeblichen Vereinbarungen, Beschlüsse und Fristen. Dabei berücksichtigen wir, wie sich einzelne Maßnahmen auf den laufenden Geschäftsbetrieb auswirken.",
       "issues": [
         [
           "Beendigung einer Geschäftsbeziehung",
@@ -212,8 +215,8 @@
     "recovery": {
       "name": "Forderungseinzug",
       "title": "Forderungseinzug in Südkorea",
-      "summary": "Ein Kunde in Korea zahlt eine fällige Rechnung nicht. Wir prüfen die Forderung, die Sicherung von Vermögen und die Möglichkeiten der Vollstreckung in Südkorea.",
-      "intro": "Die Bestellung stammt von einer Konzerngesellschaft, die Ware ging an eine andere und eine dritte hat die erste Rate gezahlt. Vor einer Zahlungsaufforderung gilt es zu klären, gegen welches Unternehmen der Anspruch besteht.",
+      "summary": "Wir prüfen offene Forderungen, die Sicherung von Vermögen in Korea und die Vollstreckung ausländischer Urteile.",
+      "intro": "Wir ermitteln anhand der Vertrags- und Zahlungsunterlagen, wer zur Zahlung verpflichtet ist und in welcher Höhe Forderungen bestehen. Für die Wahl des Verfahrens sind auch die Verjährung, das in Korea vorhandene Vermögen und die Kosten der Vollstreckung maßgeblich.",
       "issues": [
         [
           "Offener Betrag und Fälligkeit",
@@ -237,8 +240,8 @@
     "ma": {
       "name": "M&A und Due Diligence",
       "title": "Unternehmenskauf und Legal Due Diligence in Südkorea",
-      "summary": "Beim Erwerb einer Beteiligung oder eines Betriebs in Südkorea prüfen wir rechtliche Risiken. Die Ergebnisse fließen in die Verhandlung des Kaufvertrags ein.",
-      "intro": "Ein Vertriebsvertrag macht einen erheblichen Teil des Umsatzes der Zielgesellschaft aus. Kann der Vertragspartner bei einem Kontrollwechsel kündigen, muss der Käufer vor der Unterzeichnung wissen, ob eine Zustimmung erforderlich ist und wann sie vorliegen sollte.",
+      "summary": "Wir begleiten Unternehmensübernahmen in Südkorea von der rechtlichen Due Diligence bis zum Vollzug.",
+      "intro": "Wir prüfen die für den Erwerb wesentlichen Beteiligungen, Verträge, Genehmigungen und Rechtsstreitigkeiten. Die Ergebnisse fließen in die Verhandlung über Kaufpreis, Vollzugsbedingungen, Garantien und Freistellungen ein.",
       "issues": [
         [
           "Was wird übernommen?",
@@ -262,8 +265,8 @@
     "inheritance": {
       "name": "Internationales Erbrecht",
       "title": "Erbschaft mit Bezug zu Südkorea",
-      "summary": "Gehören koreanische Konten oder Immobilien zum Nachlass? Wir prüfen das anwendbare Recht, die Stellung der Erben und den Umgang mit möglichen Nachlassschulden.",
-      "intro": "Eine Familie lebt in Europa und erfährt erst nach dem Todesfall von einem Grundstück in Südkorea. Neben dem Eigentumsnachweis stellt sich die Frage, welche Dokumente die Erbenstellung gegenüber einer koreanischen Bank oder einem Register belegen.",
+      "summary": "Wir prüfen die Erbenstellung, die Ermittlung und Aufteilung des Nachlasses sowie den Umgang mit Nachlassverbindlichkeiten in Korea.",
+      "intro": "Bei Erbfällen mit Bezug zu mehreren Staaten klären wir das anwendbare Recht und die in Korea erforderlichen Nachweise. Wir prüfen Fristen für Erklärungen der Erben und die Unterlagen, die aus dem Ausland beschafft werden müssen.",
       "issues": [
         [
           "Anwendbares Recht und Erbenstellung",
@@ -287,8 +290,8 @@
     "family": {
       "name": "Scheidung und Familie",
       "title": "Internationale Scheidung und Familienrecht in Südkorea",
-      "summary": "Bei einer Trennung mit Koreabezug prüfen wir Zuständigkeit und Vermögensaufteilung. Für Kinder geht es um elterliche Sorge, Betreuung, Umgang und Unterhalt.",
-      "intro": "Ein Elternteil lebt in Südkorea, der andere plant einen Umzug nach Europa. Wo das Kind zur Schule geht, wie es den Kontakt zu beiden Eltern hält und wie Reisekosten getragen werden, sollte möglichst früh geklärt werden.",
+      "summary": "Wir beraten zu Scheidung, elterlicher Sorge, Unterhalt und Vermögensaufteilung mit Bezug zu Südkorea.",
+      "intro": "Wir prüfen die internationale Zuständigkeit und das anwendbare Recht für die einzelnen familienrechtlichen Fragen. Bei der Betreuung der Kinder beziehen wir den gewöhnlichen Aufenthalt, bestehende Regelungen und die praktische Gestaltung des Umgangs ein.",
       "issues": [
         [
           "Zuständigkeit und laufende Verfahren",
@@ -311,34 +314,56 @@
     },
     "civil": {
       "name": "Zivilrecht und Schadensersatz",
-      "title": "Zivilverfahren und Schadensersatz in Südkorea",
-      "summary": "Wer für einen Schaden haftet und in welcher Höhe, hängt vom Einzelfall ab. Wir prüfen Ansprüche und vertreten Kläger und Beklagte vor koreanischen Zivilgerichten.",
-      "intro": "Nach einer mangelhaften Leistung entstehen neben den Reparaturkosten weitere Ausgaben. Für jede Position ist zu klären, worauf sie zurückgeht und welche Unterlagen den Zusammenhang mit dem beanstandeten Verhalten belegen.",
+      "title": "Zivilprozesse, Vertragsansprüche und Schadensersatz in Südkorea",
+      "summary": "Wir vertreten Kläger und Beklagte bei Streit über Darlehen, Lieferungen, Werklohn, die Rückabwicklung von Verträgen und Schadensersatz.",
+      "intro": "Wir klären, welche Ansprüche vor koreanischen Gerichten geltend gemacht werden können und welche Einwendungen in Betracht kommen. Bei grenzüberschreitenden Verträgen prüfen wir die Gerichtsstands- und Rechtswahlklauseln sowie die Beweiskraft der verschiedenen Sprachfassungen.",
       "issues": [
         [
-          "Anspruch und Einwendungen",
-          "Wir prüfen vertragliche Pflichten und eine mögliche außervertragliche Haftung. Dazu gehört, welche Tatsachen die jeweilige Seite vortragen und beweisen muss."
+          "Erfüllung und Rückabwicklung",
+          "Wir gleichen die vertraglichen Pflichten mit den tatsächlich erbrachten Leistungen ab. Wir prüfen Nachfristen, den Zugang von Erklärungen und die Voraussetzungen für einen Rücktritt und die Rückgewähr bereits erbrachter Leistungen."
         ],
         [
-          "Schadenshöhe",
-          "Wir unterscheiden zwischen bereits gezahlten Beträgen, Kostenvoranschlägen und künftig erwarteten Verlusten. Für jede Position prüfen wir vorhandene Belege, mögliche Gegenargumente und die Notwendigkeit eines Gutachtens."
+          "Darlehen, Zahlungszusagen und Bürgschaften",
+          "Wir ordnen Überweisungen den einzelnen Vereinbarungen zu und prüfen Fälligkeit, Zinsen und Tilgungen. Bei Bürgschaften klären wir die Form der Erklärung, die gesicherte Forderung und die Haftungsgrenze."
         ],
         [
-          "Reaktion auf eine Klage",
-          "Bei gerichtlichen Schreiben sind Zustellungsdatum, Verfahrensart und Fristen besonders wichtig. Wir bereiten mit Ihnen die Erwiderung vor und prüfen, ob sich einzelne Streitpunkte durch eine Vereinbarung erledigen lassen."
+          "Kaufpreis und Vergütung für Dienstleistungen",
+          "Wir vergleichen Bestellungen mit Lieferscheinen, Abnahmeprotokollen und Rechnungen. Dabei berücksichtigen wir geänderte Leistungsbeschreibungen, Rücksendungen, Gutschriften und Zahlungen in unterschiedlichen Währungen."
+        ],
+        [
+          "Bauleistungen, Nachträge und Mängel",
+          "Wir prüfen, welche Leistungen vom Auftrag erfasst waren und wer Nachträge freigegeben hat. Bei einem Baustopp untersuchen wir den Leistungsstand, Verzögerungen, Mängelbeseitigungskosten und die Notwendigkeit einer frühzeitigen Beweissicherung."
+        ],
+        [
+          "Schadensersatz aus Vertrag und unerlaubter Handlung",
+          "Wir prüfen den Zusammenhang zwischen Pflichtverletzung und Schaden. Reparaturkosten, Behandlungskosten, Verdienstausfall und entgangenen Gewinn belegen wir getrennt. Auch ein mögliches Mitverschulden beziehen wir ein."
+        ],
+        [
+          "Ungerechtfertigte Bereicherung und Ausgleich",
+          "Wir prüfen, wem eine Zahlung zugutekam und auf welcher Grundlage der Empfänger sie behalten darf. Bei gemeinsamen Verbindlichkeiten klären wir, welchen Anteil die Beteiligten im Innenverhältnis tragen sollen."
+        ],
+        [
+          "Klageerwiderung, Aufrechnung und Widerklage",
+          "Wir prüfen Zustellung und Fristen, trennen unstreitige Tatsachen von streitigen Behauptungen und beurteilen Einreden wie Verjährung. Für Gegenforderungen vergleichen wir die Aufrechnung mit einer eigenständigen Widerklage."
+        ],
+        [
+          "Beweise, Vergleich und Vollstreckung",
+          "Wir bestimmen, welche Unterlagen zu übersetzen und welche Beweise über das Gericht zu beschaffen sind. Bei einem Vergleich prüfen wir Zahlungsfristen und Sicherheiten, nach einem Urteil die Rechtsmittelfristen und Vollstreckungsmöglichkeiten in Korea."
         ]
       ],
       "prepare": [
-        "Notieren Sie, wann Sie welches gerichtliche Schreiben erhalten haben.",
-        "Ordnen Sie die Ereignisse zeitlich und kennzeichnen Sie strittige Punkte.",
-        "Stellen Sie die Schadenspositionen mit Betrag, Datum und Belegen zusammen."
+        "Vertragsfassungen, Nachträge und Korrespondenz im Original",
+        "Aufstellung der Zahlungen mit Datum, Währung und Restbetrag",
+        "Nachweise zu Schäden, Reparaturen oder entgangenem Gewinn",
+        "Gerichtliche Schreiben und Zustellungsnachweise",
+        "Sitz der Beteiligten und Übersicht der streitigen Punkte"
       ]
     },
     "criminal": {
       "name": "Strafrecht",
       "title": "Strafverteidigung und Vertretung von Geschädigten in Südkorea",
-      "summary": "Eine koreanische Ermittlungsbehörde hat Sie kontaktiert oder Sie möchten eine Straftat anzeigen. Wir klären Ihre Rolle und bereiten die nächsten Verfahrensschritte vor.",
-      "intro": "Bei einer polizeilichen Kontaktaufnahme ist zuerst zu klären, in welcher Eigenschaft Sie angesprochen werden. Für Beschuldigte stellen sich vor einer Vernehmung andere Fragen als für Zeugen oder Geschädigte.",
+      "summary": "Wir beraten und vertreten Beschuldigte und Geschädigte in koreanischen Strafverfahren.",
+      "intro": "Wir klären die Verfahrensstellung, den Gegenstand der Ermittlungen und anstehende Termine. Je nach Auftrag bereiten wir die Verteidigung oder die Anzeige einer Straftat vor und prüfen den Bedarf an Dolmetschleistungen.",
       "issues": [
         [
           "Vor einer Vernehmung",
@@ -360,28 +385,200 @@
       ]
     },
     "real-estate": {
-      "name": "Immobilien und Miete",
-      "title": "Immobilien- und Mietstreitigkeiten in Südkorea",
-      "summary": "Die Rückzahlung einer Mietkaution steht aus oder das Eigentum an einem Grundstück ist umstritten. Wir prüfen Vertragslage, Registereinträge und Ansprüche in Korea.",
-      "intro": "Gerade bei einer hohen koreanischen Mietkaution, etwa im Rahmen eines Jeonse-Vertrags (전세), können sich Auszug, Schlüsselübergabe und Rückzahlung zeitlich überschneiden. Vor dem Auszug sollte geklärt werden, wie die Rückzahlung gesichert werden kann.",
+      "name": "Immobilien- und Mietrecht",
+      "title": "Immobilienkauf, Mietkaution, Räumung und Grundstücksrecht in Südkorea",
+      "summary": "Wir beraten zu Immobilienkauf und Eigentum, Wohn- und Gewerbemiete, Kautionen, Räumung, Grundstücksgrenzen und der Aufteilung von Miteigentum.",
+      "intro": "Wir gleichen die Eintragungen für Grundstück und Gebäude mit den Verträgen und der tatsächlichen Nutzung ab. Vor Kaufpreiszahlung, Auszug oder Rückkehr ins Ausland klären wir, welche Rechte vorher gesichert werden sollten.",
       "issues": [
         [
-          "Mietende und Rückgabe",
-          "Wir prüfen Kündigung, Verlängerung und die Vereinbarungen zur Rückgabe. Für streitige Abzüge von der Kaution vergleichen wir den Zustand bei Einzug und Auszug mit den vertraglichen Pflichten."
+          "Immobilienkauf und Anzahlung",
+          "Wir prüfen, welche Bedeutung die Anzahlung hat, ob die Vertragserfüllung begonnen hat und wann Restzahlung und Eigentumsumschreibung anstehen. Wir untersuchen die Folgen eines Rücktritts sowie Ansprüche wegen Mängeln."
         ],
         [
-          "Eigentum und Belastungen",
-          "Bei einem Streit um ein Grundstück oder eine Wohnung prüfen wir den koreanischen Registerauszug, die Erwerbsunterlagen und bestehende Sicherungsrechte. Dabei berücksichtigen wir auch Veränderungen seit Vertragsabschluss."
+          "Eigentumsübertragung und Registerberichtigung",
+          "Wir verfolgen frühere Übertragungen, Belastungen und Löschungen anhand der Registerauszüge. Bei streitigem Eigentum prüfen wir die erforderlichen Erklärungen und vorläufige Maßnahmen gegen eine Weiterveräußerung."
         ],
         [
-          "Durchsetzung in Korea",
-          "Je nach Lage besprechen wir die Rückforderung der Kaution, die Räumung oder Maßnahmen zur vorläufigen Sicherung. Bei einer bereits eingeleiteten Versteigerung prüfen wir zunächst die anstehenden Fristen."
+          "Wohnraummiete und Jeonse",
+          "Beim koreanischen Jeonse-Modell steht eine hohe Einmalzahlung im Mittelpunkt. Wir prüfen Einzug, Wohnsitzmeldung, amtliche Datierung des Vertrags und den Rang anderer Rechte. Vor dem Auszug klären wir die gerichtliche Eintragung des Mietrechts und Ansprüche aus einer Garantie."
+        ],
+        [
+          "Gewerbemiete und Geschäftswert",
+          "Wir untersuchen Mietrückstände, Verlängerungsverlangen und Ablehnungsgründe. Bei einer Geschäftsübernahme prüfen wir, ob der Vermieter die Vereinbarung einer Ablöse für den Geschäftswert mit einem Nachmieter unzulässig erschwert hat."
+        ],
+        [
+          "Räumung und Herausgabe",
+          "Wir klären, wer die Räume tatsächlich nutzt und ob das Nutzungsrecht beendet ist. Wir prüfen die Sicherung gegen einen Besitzwechsel, die Rückgabe Zug um Zug gegen Auszahlung der Kaution und die Vollstreckung eines Räumungstitels."
+        ],
+        [
+          "Instandsetzung und Abrechnung",
+          "Übergabeprotokolle und Fotos helfen, Vorschäden, gewöhnliche Abnutzung und neue Schäden zu unterscheiden. Wir bewerten Rückbaupflichten, Kostenvoranschläge und Abzüge für offene Mieten oder Nebenkosten."
+        ],
+        [
+          "Grenzen, Überbau und Zugang",
+          "Wir vergleichen Katasterpläne mit Vermessungsdaten und dem Verlauf von Mauern oder Wegen. Wir prüfen Beseitigungsansprüche sowie Verlauf, Breite und Entschädigung für einen notwendigen Zugang zur öffentlichen Straße."
+        ],
+        [
+          "Miteigentum und Versteigerung",
+          "Wir vergleichen eine Teilung des Grundstücks mit der Übernahme einzelner Anteile gegen Ausgleich oder einer gerichtlichen Versteigerung. Im laufenden Verfahren prüfen wir Rangfolge, Anmeldefristen und Einwendungen gegen den Verteilungsplan."
         ]
       ],
       "prepare": [
-        "Stellen Sie Miet- oder Kaufvertrag und Nachträge zusammen.",
-        "Notieren Sie Zahlungs-, Kündigungs-, Auszugs- und Übergabetermine.",
-        "Halten Sie vorhandene Registerauszüge, Übergabeprotokolle und Fotos bereit."
+        "Koreanische Anschrift, Flurstück, Einheit und Registerauszüge",
+        "Kauf- oder Mietvertrag, Nachträge und Zahlungsbelege",
+        "Nachweise zu Einzug, Meldung und Zugang von Kündigungen",
+        "Übergabeprotokolle, Fotos, Pläne und Kostenvoranschläge",
+        "Termine für Restzahlung, Umzug, Abreise oder Versteigerung"
+      ]
+    },
+    "school": {
+      "name": "Gewalt und Mobbing an Schulen",
+      "title": "Schulische Gewalt und Mobbing in Südkorea",
+      "summary": "Wir begleiten Familien bei der Aufklärung von Vorfällen, bei Schutzmaßnahmen und bei der Stellungnahme zu Vorwürfen gegen ihr Kind.",
+      "intro": "Wir klären, welche Stelle das Verfahren führt, wann die Familie Stellung nehmen kann und ob eine Sprachmittlung erforderlich ist. Dabei berücksichtigen wir die Sicherheit des Kindes und seine weitere Teilnahme am Unterricht.",
+      "issues": [
+        [
+          "Schutz im Schulalltag",
+          "Wir dokumentieren Kontakte, Fehlzeiten und gesundheitliche Folgen und prüfen, welche Schutzmaßnahmen gegenüber der Schule angeregt werden können."
+        ],
+        [
+          "Anhörung und Unterlagen",
+          "Wir trennen eigene Beobachtungen von Berichten Dritter und bereiten die Stellungnahme für das zuständige Gremium anhand vollständiger Nachrichtenverläufe vor."
+        ],
+        [
+          "Entscheidung und Rechtsbehelfe",
+          "Wir prüfen Inhalt und Folgen der Maßnahmen, Fristen für Rechtsbehelfe und mögliche zivilrechtliche Ansprüche."
+        ]
+      ],
+      "prepare": [
+        "Schreiben der Schule und Termine",
+        "Zeitlicher Ablauf und vollständige Nachrichten",
+        "Gesprächsnotizen, Fehlzeiten und ärztliche Befunde"
+      ]
+    },
+    "labor": {
+      "name": "Arbeitsrecht",
+      "title": "Arbeitsverhältnisse, Vergütung und Kündigung in Südkorea",
+      "summary": "Wir beraten Beschäftigte und Unternehmen zu Arbeitsverträgen, Entsendungen, offenen Vergütungsansprüchen und Kündigungen.",
+      "intro": "Bei einer Entsendung nach Korea prüfen wir, welche Gesellschaft Weisungen erteilt, die Vergütung zahlt und über personelle Maßnahmen entscheidet. Wir gleichen die Verträge mit der tatsächlichen Beschäftigung ab.",
+      "issues": [
+        [
+          "Vertrag und Einsatzort",
+          "Wir prüfen die Aufgabenverteilung zwischen Heimatgesellschaft und koreanischer Gesellschaft, den Einsatzort und die Regeln für eine Rückkehr."
+        ],
+        [
+          "Lohn und Leistungen bei Ausscheiden",
+          "Wir vergleichen Abrechnungen mit der erfassten Arbeitszeit und prüfen Zulagen, offene Beträge und Ansprüche auf koreanische Leistungen bei Beendigung des Arbeitsverhältnisses."
+        ],
+        [
+          "Kündigung und Disziplinarmaßnahmen",
+          "Wir prüfen Gründe, Form und Ablauf der Beendigung sowie Fristen und mögliche Verfahren vor der koreanischen Arbeitskommission oder den Gerichten."
+        ]
+      ],
+      "prepare": [
+        "Arbeitsvertrag, Entsendevereinbarung und Betriebsregeln",
+        "Abrechnungen und Arbeitszeitnachweise",
+        "Schriftverkehr zur Beendigung und Datum des Zugangs"
+      ]
+    },
+    "corporate": {
+      "name": "Gesellschaftsrecht und Unternehmensberatung",
+      "title": "Gesellschaftsrecht und laufende Beratung in Südkorea",
+      "summary": "Wir begleiten koreanische Tochtergesellschaften bei Geschäftsführungsfragen, Beschlüssen und laufenden Geschäftsbeziehungen.",
+      "intro": "Wir klären das Zusammenspiel zwischen Konzernvorgaben und den Befugnissen der koreanischen Gesellschaft. Für geplante Entscheidungen bestimmen wir die zuständigen Organe und die erforderlichen Unterlagen.",
+      "issues": [
+        [
+          "Vertretung und Zeichnungsbefugnis",
+          "Wir prüfen Register, Satzung und Vollmachten und gleichen die Vertretungsbefugnisse mit den internen Freigaben ab."
+        ],
+        [
+          "Gesellschafter und Leitungsorgane",
+          "Wir untersuchen Einberufung, Tagesordnung, Stimmrechte und Beschlussanforderungen und bereiten die Dokumentation der Entscheidungen vor."
+        ],
+        [
+          "Geschäftsabläufe und Richtlinien",
+          "Wir vergleichen Einkaufs-, Vertriebs- und Geheimhaltungsregeln mit bestehenden Verträgen und identifizieren Anpassungsbedarf im Tagesgeschäft."
+        ]
+      ],
+      "prepare": [
+        "Registerauszug und Satzung",
+        "Beteiligungsstruktur und Vollmachten",
+        "Beschlussentwürfe und geplante Termine"
+      ]
+    },
+    "administrative": {
+      "name": "Verwaltungsrecht",
+      "title": "Genehmigungen und Rechtsschutz gegen Behördenentscheidungen in Südkorea",
+      "summary": "Wir beraten bei der Ablehnung oder Aufhebung von Genehmigungen, Betriebsuntersagungen und anderen behördlichen Maßnahmen.",
+      "intro": "Wir unterscheiden zwischen angekündigten Maßnahmen und einem bereits erlassenen Bescheid. Wir klären den Zugang, den Beginn der Wirkung und die Fristen für Stellungnahmen oder Rechtsbehelfe.",
+      "issues": [
+        [
+          "Rechtsgrundlage und Feststellungen",
+          "Wir gleichen die Begründung der Behörde mit Genehmigungsauflagen, Prüfberichten und tatsächlichen Betriebsabläufen ab."
+        ],
+        [
+          "Anhörung und Stellungnahme",
+          "Wir ordnen den Beanstandungen jeweils Nachweise und ergriffene Abhilfemaßnahmen zu und stellen die Folgen für den Betrieb dar."
+        ],
+        [
+          "Rechtsbehelfe und Eilrechtsschutz",
+          "Wir prüfen, welches Verfahren eröffnet ist, ob ein Vorverfahren erforderlich ist und ob eine Aussetzung der Vollziehung in Betracht kommt."
+        ]
+      ],
+      "prepare": [
+        "Vollständiger Bescheid und Zugangsnachweis",
+        "Genehmigungen und Prüfberichte",
+        "Bisherige Antworten und Nachweise der Abhilfe"
+      ]
+    },
+    "rehabilitation": {
+      "name": "Schuldenregulierung für Privatpersonen",
+      "title": "Gerichtlicher Rückzahlungsplan für Privatpersonen in Südkorea",
+      "summary": "Wir prüfen das koreanische Verfahren zur Schuldenregulierung bei regelmäßigem Einkommen und begleiten die Erstellung eines Rückzahlungsplans.",
+      "intro": "Im koreanischen Verfahren 개인회생 klären wir zunächst die Zuständigkeit und die persönlichen Voraussetzungen. Wir beziehen auch Einkünfte und Vermögenswerte außerhalb Koreas in die Prüfung ein.",
+      "issues": [
+        [
+          "Einkommen und Lebensunterhalt",
+          "Wir erfassen regelmäßige und schwankende Einkünfte, Wohnkosten und Unterhaltspflichten, um eine tragfähige monatliche Zahlung zu ermitteln."
+        ],
+        [
+          "Vermögen und Gläubiger",
+          "Wir ordnen gesicherte und ungesicherte Forderungen, Bürgschaften, Steuerschulden und Vermögen in verschiedenen Währungen."
+        ],
+        [
+          "Plan und gerichtliche Prüfung",
+          "Wir prüfen Liquidationswert, Raten und Laufzeit, bereiten Antworten auf gerichtliche Rückfragen vor und erläutern die Schritte bis zur möglichen Restschuldbefreiung."
+        ]
+      ],
+      "prepare": [
+        "Wohnsitz und Nachweise der Erwerbstätigkeit",
+        "Einnahmen, laufende Kosten und Unterhaltspflichten",
+        "Liste aller Gläubiger, Sicherheiten und Vermögenswerte"
+      ]
+    },
+    "bankruptcy": {
+      "name": "Privatinsolvenz und Restschuldbefreiung",
+      "title": "Insolvenz und Restschuldbefreiung für Privatpersonen in Südkorea",
+      "summary": "Wir prüfen Zahlungsunfähigkeit, die Offenlegung von Vermögen und die Reichweite einer möglichen Restschuldbefreiung.",
+      "intro": "Wir prüfen, ob die Verbindlichkeiten aus Einkommen und Vermögen noch bedient werden können. Bei ausländischen Gläubigern unterscheiden wir die Angaben im koreanischen Verfahren von der Wirkung einer Entscheidung im Ausland.",
+      "issues": [
+        [
+          "Wahl des Verfahrens",
+          "Wir erfassen Entstehung und Fälligkeit der Schulden, die Entwicklung des Einkommens und die Möglichkeiten eines Rückzahlungsplans."
+        ],
+        [
+          "Vermögensbewegungen",
+          "Wir prüfen Verkäufe, Überweisungen an Angehörige und Zahlungen an einzelne Gläubiger und bereiten Belege für Rückfragen des Insolvenzverwalters vor."
+        ],
+        [
+          "Umfang der Entschuldung",
+          "Wir untersuchen mögliche Gründe für eine Versagung der Restschuldbefreiung sowie Forderungen, die trotz einer Befreiung fortbestehen können."
+        ]
+      ],
+      "prepare": [
+        "Gläubigerliste, Mahnungen und Vollstreckungsunterlagen",
+        "Kontoauszüge und Nachweise über Vermögensverkäufe",
+        "Einkommensnachweise und laufende Ausgaben"
       ]
     }
   },
