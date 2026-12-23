@@ -27,7 +27,7 @@ FRAGMENT = dict(family="family", inheritance="inheritance", criminal="criminal",
                                  "contracts": "corporate", "corporate-disputes": "corporate", "ma": "corporate"})
 INTL_CSS = '<link rel="stylesheet" href="/assets/languages.css?v=1"/>'
 MEASURE = '<script src="/assets/noah-metrics.js?v=1" defer></script>'
-MAP_SEARCH = "https://map.naver.com/p/search/경기도%20여주시%20현암로%2021-9%20401호"
+NAVER_PLACE = "https://map.naver.com/p/entry/place/2043112605"
 
 
 # The Korean intake list determines both order and the values delivered to the office.
@@ -142,6 +142,11 @@ def enhance_legacy(text, rel, cluster):
     if route == 'attorney':
         text = re.sub(r'[ \t]*<section>\s*<h3>(?:언어|Languages)</h3>\s*<ul>.*?</ul>\s*</section>', '', text, flags=re.S)
     if route == 'contact':
+        # Keep the Korean and English directions on the same listing as the generated editions.
+        text, count = re.subn(r'(<a\b[^>]*\bhref=")https://map\.naver\.com/p/(?:search|entry/place)/[^"]+"',
+                              lambda m: m[1] + NAVER_PLACE + '"', text)
+        if count != 1:
+            raise ValueError(f"Expected one Naver Map link in {rel}")
         # Keep the localized placeholder and replace only the matter choices.
         text, count = re.subn(
             r'(<select\b[^>]*\bname="matter"[^>]*>\s*<option value="">[^<]*</option>).*?(</select>)',
@@ -485,7 +490,7 @@ class Edition:
 <button class="button button-dark form-submit" type="submit">{c["submit"]}</button><p aria-live="polite" class="form-status" id="formStatus" role="status">{c["status"]}</p>
 </form><aside class="contact-side" id="location"><span class="eyebrow">LAW NOAH</span><h2>{l["location"]}</h2>
 <p>{l["addressValue"]}</p><p lang="ko">경기도 여주시 현암로 21-9, 401호</p>
-<a class="text-link" href="{MAP_SEARCH}" rel="noopener noreferrer" target="_blank">Naver Map ↗</a><br>
+<a class="text-link" href="{NAVER_PLACE}" rel="noopener noreferrer" target="_blank">Naver Map ↗</a><br>
 <a class="text-link" href="{esc(self.office["hasMap"])}" rel="noopener noreferrer" target="_blank">Google Maps ↗</a>
 <div class="contact-direct"><a href="tel:+82318854255">+82 31 885 4255</a><br><a href="mailto:info@lawnoah.com">info@lawnoah.com</a><p>{l["appointment"]}</p></div></aside></section>'''
 

@@ -50,6 +50,22 @@ class CrawlPolicyTests(unittest.TestCase):
 
 
 class IntakeAndIdentityTests(unittest.TestCase):
+    def test_naver_listing_is_consistent_across_locales(self):
+        pages = gate.table(gate.ROOT)
+        place = 'https://map.naver.com/p/entry/place/2043112605'
+        for lang in gate.CODES:
+            rel = gate.local_url(lang, 'contact').lstrip('/') + '.html'
+            with self.subTest(lang=lang):
+                page, stale = fixtures(rel)
+                gate.check_document(page, rel, *pages[rel])
+                page.find('a', href=place)['href'] = 'https://map.naver.com/p/search/old'
+                with self.assertRaisesRegex(ValueError, 'direct Naver Place link'):
+                    gate.check_document(page, rel, *pages[rel])
+                for tag in stale.select('script[type="application/ld+json"]'):
+                    tag.string = tag.string.replace(place, 'https://map.naver.com/p/entry/place/1')
+                with self.assertRaisesRegex(ValueError, 'office sameAs'):
+                    gate.check_document(stale, rel, *pages[rel])
+
     def test_localized_names_keep_official_alias(self):
         pages = gate.table(gate.ROOT)
         for lang, display in (('ja', '金宝京（キム・ボギョン）'), ('zh-cn', '金宝京')):

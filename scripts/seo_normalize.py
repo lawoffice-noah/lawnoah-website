@@ -211,6 +211,7 @@ def office_entities(english: bool) -> tuple[dict, dict]:
         "founder": {"@id": f"{BASE}/#attorney"},
         "employee": {"@id": f"{BASE}/#attorney"},
         "sameAs": [
+            intl.NAVER_PLACE,
             "https://blog.naver.com/lawoffice_noah",
             "https://www.youtube.com/@lawoffice_noah",
             "https://www.instagram.com/lawoffice_noah/",
