@@ -1,0 +1,32 @@
+/* All editions share a flat 16-item catalogue. */
+.ln-local:lang(ko) :is(.subhero, .practice-card, .ln-content, .practice-note, .footer) {
+  word-break:keep-all;
+  overflow-wrap:anywhere;
+}
+.ln-local .ln-content .button {text-align:center; line-height:1.5; padding:13px 16px}
+.ln-local .ln-content aside .text-link {line-height:1.6}
+.ln-local .practice-note h2 {font-size:clamp(24px,2.25vw,34px);line-height:1.4}
+.ln-local .practice-card:focus-visible {outline-offset:-4px}
+.practice-jump {
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 22px;
+  margin:0 0 34px; counter-reset:topic;
+}
+.practice-jump a, .ln-content .practice-related a {
+  display:flex; gap:9px; align-items:center; min-height:44px; padding:10px 0;
+  line-height:1.55; color:var(--burgundy); font-size:15px; font-weight:600;
+  border-top:1px solid #d9cfc3;
+}
+.practice-jump a::before {counter-increment:topic;content:counter(topic, decimal-leading-zero);color:#825b2b;font:italic 16px Georgia,serif}
+.practice-jump a:hover, .practice-related a:hover {text-decoration:underline;text-underline-offset:4px}
+.ln-content section[id] {scroll-margin-top:86px}
+.ln-content aside .practice-related {margin-top:30px}
+.ln-content .practice-related h3 {font-size:19px;margin-bottom:12px}
+.ln-content aside .practice-related a {margin-top:0}
+@media(max-width:820px) {
+  .ln-local .practice-card h2 {margin-top:26px}
+  .ln-local .practice-card {min-height:auto}
+  .ln-local .practice-note {padding:42px 24px}
+}
+@media(max-width:550px),(min-width:821px) and (max-width:1000px) {
+  .practice-jump {grid-template-columns:1fr}
+}

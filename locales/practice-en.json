@@ -1,0 +1,502 @@
+{
+  "nav": {
+    "home": "Home",
+    "practice": "Practice",
+    "attorney": "Attorney",
+    "note": "Insights",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "disclaimer": "Disclaimer",
+    "rss": "Law Office Noah Insights",
+    "skip": "Skip to content",
+    "menu": "Menu",
+    "all": "All practice areas",
+    "about": "About"
+  },
+  "labels": {
+    "representative": "Managing Attorney",
+    "tagline": "Clarity before action.",
+    "registration": "Business Reg. No.",
+    "address": "Office",
+    "addressValue": "401, 21-9 Hyeonam-ro, Yeoju-si, Gyeonggi-do 12638, Republic of Korea",
+    "appointment": "Consultations by appointment.",
+    "inquire": "Request a consultation",
+    "keyIssues": "What we review",
+    "prepare": "Before your consultation",
+    "brand": "Law Office Noah",
+    "related": "Related services"
+  },
+  "practice": {
+    "title": "Practice Areas",
+    "lead": "Explore our 16 practice areas. Each page explains the issues we review under Korean law and the records to gather before a consultation.",
+    "summary": "Explore 16 practice areas in Korea, including civil litigation, real estate, debt recovery, family and employment disputes, corporate advice and investment.",
+    "more": "Cross-border inquiries",
+    "note": "Please tell us which countries are involved, what needs to happen in Korea and whether a hearing, filing or transaction date is approaching.",
+    "all": "View all 16 practice areas"
+  },
+  "services": {
+    "family": {
+      "name": "Family & Divorce",
+      "title": "Divorce and child arrangements in Korea",
+      "summary": "We advise on divorce, financial arrangements, parental responsibility and child support in Korea, including cases where family members live in different countries.",
+      "intro": "We review the family’s ties to Korea, the arrangements already in place and the decisions that need to be made about children, housing and financial support. For cross-border matters, we consider where proceedings can be brought and how to give effect to the outcome.",
+      "issues": [
+        [
+          "Where the case can be heard",
+          "We map where each spouse and child has lived and check for proceedings elsewhere. Jurisdiction and applicable law can differ for divorce, parental responsibility and financial claims. We identify issues that may require advice in another country."
+        ],
+        [
+          "A workable parenting plan",
+          "School dates, travel costs and time zones shape what contact can look like. We examine who will make major decisions, where the children will live, how visits will work and what interim arrangements may be needed."
+        ],
+        [
+          "Property and financial support",
+          "We trace contributions to property, housing deposits, loan payments and transfers between countries. We examine the basis for financial claims and how to record and enforce payment terms in a settlement."
+        ]
+      ],
+      "prepare": [
+        "A timeline of where the family has lived and any proposed move",
+        "Existing orders or agreements and the children’s school calendar",
+        "A list of assets, deposits and debts by country and currency"
+      ]
+    },
+    "civil": {
+      "name": "Civil Litigation & Damages",
+      "title": "Civil litigation, contract claims and damages in Korea",
+      "summary": "We represent claimants and defendants in disputes over loans, goods and services, construction, breaches of contract, damages and restitution.",
+      "intro": "We identify the parties to each obligation, the amounts in dispute and the evidence a Korean court can assess. For clients abroad, we also review jurisdiction, applicable law, service of documents and which steps require attendance or a representative in Korea.",
+      "issues": [
+        [
+          "Performance, cancellation and repayment",
+          "We compare the signed versions of the agreement, later amendments and the parties’ conduct. We assess whether to seek performance, bring the contract to an end or recover payments already made. We check the wording and delivery of any notice allowing time to cure a breach."
+        ],
+        [
+          "Loans, payment agreements and guarantees",
+          "We trace transfers to the borrower and examine the agreed purpose, due dates, interest and repayments. Where the recipient differs from the contracting party, we identify who undertook to repay the money. We check the form, scope and limits of any guarantee separately."
+        ],
+        [
+          "Sales, services and unpaid fees",
+          "We reconcile purchase orders with delivery records, acceptance tests and invoices. For ongoing work, we identify changes in scope, credits, returns and disputed milestones. We prepare a breakdown of the balance in each contractual currency."
+        ],
+        [
+          "Construction costs, delays and defects",
+          "We compare drawings, bids and site instructions to distinguish the original work from variations. We assess payment for completed work, responsibility for delays, repair costs and whether an independent inspection or court appraisal is needed before conditions on site change."
+        ],
+        [
+          "Damages for breach of contract or wrongful conduct",
+          "We link each alleged breach or wrongful act to the loss claimed. We examine repair and medical expenses, lost earnings or profits, and possible compensation for non-financial harm. We also assess evidentiary gaps, pre-existing damage and the injured party’s contribution to the loss."
+        ],
+        [
+          "Restitution and contribution",
+          "We trace the benefit received and examine the legal basis for retaining it. If one party has paid a debt shared with others, we review the underlying obligations, allocation of liability and the amount that may be recovered from each party."
+        ],
+        [
+          "Defending a claim and bringing a counterclaim",
+          "We check the date and method of service and the response deadline. We separate disputed facts from admissions, assess payment and limitation defenses, and consider whether a related claim can reduce the amount sought by setoff or warrants a counterclaim."
+        ],
+        [
+          "Evidence, settlement and enforcement",
+          "We identify records requiring translation and assess whether documents held by others can be obtained through the court. We compare settlement terms with likely enforcement costs and review payment schedules, security, appeal deadlines and assets available for enforcement."
+        ]
+      ],
+      "prepare": [
+        "Agreements, amendments and relevant messages in the original language",
+        "A dated breakdown of invoices, transfers, currencies and outstanding sums",
+        "Records of the loss, including accounts, repair estimates or medical records",
+        "Notices, court papers and the date and place of service",
+        "The names and locations of the parties, witnesses and relevant assets"
+      ]
+    },
+    "criminal": {
+      "name": "Criminal Defense & Victim Representation",
+      "title": "Criminal investigations and proceedings in Korea",
+      "summary": "We advise suspects, defendants and people reporting a crime in Korea on interviews, evidence, court proceedings and protective measures.",
+      "intro": "We identify the person’s role in the proceedings, the allegations under investigation and the next procedural step. For clients who use another language, we consider interpretation, the accuracy of translated records and arrangements for participating from outside Korea.",
+      "issues": [
+        [
+          "Before an interview",
+          "We review the request and distinguish an invitation to give information as a witness from questioning as a suspect. We discuss the scope of the interview, interpretation needs and the arrangements for counsel to attend where available."
+        ],
+        [
+          "Statements and translations",
+          "We compare original messages with translations, check time stamps and separate what you witnessed from what others told you. We flag missing context or ambiguous language that could change the meaning of a statement."
+        ],
+        [
+          "Defense or support for a complainant",
+          "For a person under investigation, we consider how to address each allegation and when to submit evidence. For someone reporting harm, we assess how to document the incident, preserve evidence and request protection where needed."
+        ]
+      ],
+      "prepare": [
+        "The name of the agency, its notice and any interview date",
+        "A short chronology with locations and the languages used",
+        "Available original messages, records or video and any safety concerns"
+      ]
+    },
+    "school": {
+      "name": "School Violence & Bullying",
+      "title": "School bullying investigations in Korea",
+      "summary": "We advise families on school violence reports, investigations and committee decisions in Korea, including issues involving interpretation and student safety.",
+      "intro": "We review the school’s notice, the conduct attributed to each student and the procedures available to the family. For multilingual households, we compare original records with translations and identify the support needed for a student to give an accurate account.",
+      "issues": [
+        [
+          "The school and the procedure",
+          "We check the school type, the rules it is applying, who issued the notice and when a response is due. For international or foreign schools, we first establish which school procedures and statutory processes apply."
+        ],
+        [
+          "Each student’s account",
+          "We compare messages in the original language with the school’s account. We distinguish direct observations from secondhand accounts and consider how a student can explain events without circulating sensitive material about classmates."
+        ],
+        [
+          "Safety, review and next steps",
+          "We assess immediate support or separation needs, preparation for a committee meeting and the reasons given for any measures. We check what options and deadlines apply if a family wishes to challenge a decision."
+        ]
+      ],
+      "prepare": [
+        "The school type and the full notice, including its response date",
+        "A timeline in the language your child is most comfortable using",
+        "Any measures already taken and their effect on attendance or safety"
+      ]
+    },
+    "inheritance": {
+      "name": "Inheritance",
+      "title": "Korean estates and cross-border inheritance",
+      "summary": "We assist heirs abroad with Korean estate assets, debts, family records and time-sensitive decisions about accepting or renouncing an inheritance.",
+      "intro": "We review succession to assets in Korea, including real estate, bank deposits and debts. For families living in different countries, we check the applicable law, how to establish each heir’s identity and which steps can be taken from abroad.",
+      "issues": [
+        [
+          "Heirs and applicable law",
+          "We consider the deceased’s nationality and residence, family relationships, wills and proceedings abroad. We identify the records required to establish inheritance rights and address differences in names or dates across national registers."
+        ],
+        [
+          "Debts and time-sensitive choices",
+          "We establish when you learned of the death and your position as an heir. Where Korean law applies, we consider renunciation or acceptance limited to the value of the inherited assets, including the effect of any action already taken with estate funds."
+        ],
+        [
+          "Dealing with Korean assets",
+          "We examine the title, outstanding loans and each heir’s position. We check what a bank, registry or court may require from an overseas heir, including powers of attorney, translations and authentication of foreign documents."
+        ]
+      ],
+      "prepare": [
+        "A family tree and a timeline of the death and later notifications",
+        "Details of any will, foreign probate proceeding or earlier renunciation",
+        "Korean assets, debts and transactions since the death"
+      ]
+    },
+    "labor": {
+      "name": "Employment & Labor",
+      "title": "Employment disputes and workplace advice in Korea",
+      "summary": "We advise employees and employers on employment status, unpaid wages, dismissal and workplace policies involving work performed in Korea.",
+      "intro": "For Korean employment matters involving an overseas employer or an international assignment, we examine the working relationship as well as the written agreement. We identify the employing entity, the terms that govern pay and the procedures for resolving a dispute.",
+      "issues": [
+        [
+          "The employment relationship",
+          "We trace hiring, supervision, payment and control of work. We examine the place of work, the size of the workplace, the contract terms and which Korean employment protections may apply."
+        ],
+        [
+          "Pay and the end of employment",
+          "We compare payroll records with hours worked, leave and agreed benefits. We check whether the communications describe a dismissal, a resignation or the expiry of a fixed term, and review any proposed release before signature."
+        ],
+        [
+          "Choosing a response",
+          "An unpaid wage claim and a request for reinstatement may follow different procedures. We check deadlines and available routes through the labor authorities, the Labor Relations Commission or the courts, and assess what evidence each side would need."
+        ]
+      ],
+      "prepare": [
+        "Contracts, assignment letters and the entities involved",
+        "Payslips, time records and a breakdown of disputed amounts",
+        "The termination notice, any proposed release and key dates"
+      ]
+    },
+    "corporate": {
+      "name": "Corporate & Commercial",
+      "title": "Korean corporate and commercial advice",
+      "summary": "We advise on the Korean legal aspects of local operations, authority to sign, internal approvals and commercial relationships with customers and suppliers.",
+      "intro": "We work with management and in-house legal teams on governance, commercial decisions and day-to-day operations in Korea. We clarify how responsibilities are divided among a foreign parent, its Korean affiliate and local partners.",
+      "issues": [
+        [
+          "Authority and approvals",
+          "We examine the Korean company’s registration, articles, internal delegations and existing agreements. We identify decisions that may require local approval and documents needed from directors or shareholders outside Korea."
+        ],
+        [
+          "Customers and counterparties",
+          "We review the allocation of duties under customer and supplier agreements, including delivery, payment, warranties and refunds. We identify any consent or notice required to change those arrangements or transfer a contract."
+        ],
+        [
+          "Putting the decision into effect",
+          "We align signatures, notices and internal instructions with the intended start date. We flag matters that need separate regulatory, tax or employment advice before the new arrangement takes effect."
+        ]
+      ],
+      "prepare": [
+        "A corporate chart and a description of who signs and invoices",
+        "Key agreements, proposed changes and internal approval rules",
+        "The decision date and the first commitments to customers"
+      ]
+    },
+    "administrative": {
+      "name": "Administrative Law",
+      "title": "Permits and administrative decisions in Korea",
+      "summary": "We review licensing decisions, inspection findings and regulatory sanctions in Korea, including opportunities to respond and options for challenging a decision.",
+      "intro": "We assess the legal effect of the original Korean notice, the authority’s reasons and the deadlines for responding. We distinguish procedures available before a final decision from appeals, court proceedings and applications for interim relief.",
+      "issues": [
+        [
+          "Reading the original notice",
+          "We identify the authority, the legal entity addressed and the exact action proposed or taken. We check the date of receipt, any hearing or submission date and when a measure would take effect."
+        ],
+        [
+          "Evidence for a response",
+          "We compare the inspection findings with the permit terms, operating records and corrective steps already taken. We identify what the Korean office can establish locally and which records need to come from headquarters."
+        ],
+        [
+          "Review and interim relief",
+          "We assess whether an administrative appeal or court action is available and whether any prior procedure is required. If operations are at risk, we examine the evidence needed for a separate request to suspend enforcement."
+        ]
+      ],
+      "prepare": [
+        "The complete Korean notice, attachments and proof of receipt",
+        "Licenses, inspection records and responses already made",
+        "Key operating dates and the likely impact of an interruption"
+      ]
+    },
+    "rehabilitation": {
+      "name": "Individual Rehabilitation",
+      "title": "Individual debt rehabilitation in Korea",
+      "summary": "We review eligibility for individual rehabilitation in Korea and the income, living expenses and assets relevant to a court repayment plan.",
+      "intro": "Individual rehabilitation in Korea involves a proposed repayment plan based on continuing income and the debtor’s financial position. We assess income in different currencies, assets held in Korea and overseas, and the documents needed to support the figures.",
+      "issues": [
+        [
+          "Eligibility and connections to Korea",
+          "We examine residence, work, sources of income and the nature and amount of the debts. We identify which court may hear the matter and what further records are needed to assess eligibility."
+        ],
+        [
+          "Building a repayment budget",
+          "We separate recurring earnings from reimbursements and transfers. We examine necessary expenses and supporting records, including records of support for dependents, and consider how asset values affect the proposed plan."
+        ],
+        [
+          "Creditors and ongoing enforcement",
+          "We review secured loans, guarantees and any debts outside Korea. We check what can be addressed in the Korean proceedings, whether separate relief from enforcement is needed and which issues require advice abroad."
+        ]
+      ],
+      "prepare": [
+        "Income and recurring expenses by currency, with recent changes",
+        "Creditors, current balances, collateral and collection notices",
+        "Housing deposits, other assets and dependents you support"
+      ]
+    },
+    "bankruptcy": {
+      "name": "Personal Bankruptcy",
+      "title": "Personal bankruptcy and discharge in Korea",
+      "summary": "We review personal insolvency, bankruptcy filings and the scope of a Korean discharge, including issues involving creditors or property outside Korea.",
+      "intro": "We examine the ability to pay debts, the history of major transactions and which liabilities are personal. When assets or creditors are in several countries, we identify how to document them and which questions need to be addressed in each jurisdiction.",
+      "issues": [
+        [
+          "Personal exposure and ability to pay",
+          "We review guarantees, unpaid balances, income and necessary expenses. We consider the basis for filing in Korea and whether a repayment plan is a realistic alternative."
+        ],
+        [
+          "Assets and past transfers",
+          "We trace the proceeds of sales, returned lease deposits and transfers to relatives or selected creditors. We identify which records may explain each transaction and how to document property outside Korea."
+        ],
+        [
+          "What a discharge may cover",
+          "We distinguish the bankruptcy process from the decision on discharge. We identify debts that may survive, including certain taxes, and flag questions about recognition or collection in other countries for local advice."
+        ]
+      ],
+      "prepare": [
+        "Business closure records and any personal guarantees",
+        "Assets sold or transferred, dates and use of the proceeds",
+        "Debts by country, including taxes and any pending collection action"
+      ]
+    },
+    "recovery": {
+      "name": "Debt Recovery & Enforcement",
+      "title": "Debt recovery and enforcement of foreign judgments in Korea",
+      "summary": "We assess unpaid invoices and loans, provisional attachment of assets and the steps required to enforce a foreign judgment in Korea.",
+      "intro": "We advise creditors on recovering debts from individuals and companies in Korea. We assess the legal basis and value of the claim, identify available evidence of assets and compare the likely cost of proceedings with the prospects of collection.",
+      "issues": [
+        [
+          "The debtor and the outstanding balance",
+          "We match each purchase order to delivery records, invoices and payments. We review returns, credits and disputed items, then check due dates, limitation periods and any choice of court or arbitration clause."
+        ],
+        [
+          "Preserving assets in Korea",
+          "We review available information on the debtor’s real estate, bank deposits and receivables in Korea. We assess the risk to future enforcement, the evidence supporting provisional attachment and the cost of any security the court may require."
+        ],
+        [
+          "Proceedings in Korea and foreign judgments",
+          "For an unpaid claim, we compare a Korean payment order with a lawsuit. For a foreign judgment, we assess finality, jurisdiction, service, public policy and reciprocity before reviewing the procedure for obtaining a Korean enforcement judgment."
+        ]
+      ],
+      "prepare": [
+        "The debtor’s registered name and any identified Korean assets",
+        "An invoice schedule with due dates, currencies and partial payments",
+        "Any judgment, proof of service and evidence that it is final"
+      ]
+    },
+    "real-estate": {
+      "name": "Real Estate, Leases & Possession",
+      "title": "Korean real estate disputes, lease deposits and eviction",
+      "summary": "We advise buyers, sellers, owners, landlords and tenants on title, purchases, deposit recovery, possession, property boundaries and co-ownership in Korea.",
+      "intro": "We compare the Korean property register with the contract and the way the premises or land are actually used. We identify deadlines tied to closing, moving out or auction proceedings and review the documents needed to act from outside Korea.",
+      "issues": [
+        [
+          "Purchases, deposits and closing",
+          "We review the sale agreement, special terms and payment milestones. We assess whether performance has begun, whether either party may withdraw and what happens to the contract deposit. We also examine title transfer, outstanding security interests and claims over undisclosed defects."
+        ],
+        [
+          "Title transfers and disputed registrations",
+          "We trace ownership and security interests through the land and building registers. We identify the basis for transferring or cancelling an entry and whether an interim court order restricting disposal is needed. For owners abroad, we check signing authority and document formalities."
+        ],
+        [
+          "Residential leases and jeonse deposits",
+          "A jeonse lease involves a substantial lump-sum deposit. We check possession, residence reporting, the official fixed date on the lease and competing rights. Before a move or departure, we assess lease termination, deposit guarantees and whether a court-ordered lease registration should be completed first."
+        ],
+        [
+          "Commercial leases, renewals and goodwill",
+          "We review renewal requests, rent arrears, notices and the grounds for refusing renewal. For a proposed transfer of a business, we examine negotiations with the incoming tenant and whether the landlord interfered with an opportunity to recover a goodwill premium (gwonrigeum)."
+        ],
+        [
+          "Possession, eviction and handover",
+          "We identify the actual occupant, the basis for possession and the precise area to be returned. We assess the grounds for eviction, the link between handover and repayment of the deposit, an interim order against a change of occupant and the steps needed to enforce a judgment."
+        ],
+        [
+          "Repairs, reinstatement and deductions",
+          "We compare move-in records, inventories and photographs with the condition at handover. We separate ordinary wear from pre-existing and new damage, then review repair obligations, reasonable costs and proposed deductions for unpaid rent or charges."
+        ],
+        [
+          "Boundaries, encroachments and access",
+          "We compare cadastral plans with survey results, structures and routes to public roads. We assess claims for removal, possession or compensation for use. Where access is disputed, we consider alternative routes, necessary width, impact on neighboring land and compensation."
+        ],
+        [
+          "Co-ownership, auctions and distribution",
+          "We review ownership shares and actual use, then assess division in kind, a buyout or a court-ordered sale. In an auction, we check priority, the deadline to claim a share of the proceeds and possible objections to the distribution schedule."
+        ]
+      ],
+      "prepare": [
+        "The Korean street or lot address, unit number and registry records",
+        "Purchase or lease documents, rent and deposit payment records",
+        "Residence reporting records, notices of renewal or termination and delivery dates",
+        "Move-in photographs, repair estimates, plans or survey reports",
+        "Closing or moving dates, auction notices and any planned departure from Korea"
+      ]
+    },
+    "contracts": {
+      "name": "Commercial Contracts",
+      "title": "Negotiating commercial contracts with Korean counterparties",
+      "summary": "We draft, review and negotiate supply, distribution, licensing and services agreements involving Korean counterparties.",
+      "intro": "We compare the Korean and English versions of commercial agreements and check them against the intended transaction. We clarify which terms govern, what each party must deliver and how the agreement allocates cost and risk.",
+      "issues": [
+        [
+          "Scope and commercial commitments",
+          "We reconcile the two language versions, order forms and schedules. We define products, territory, reserved accounts and sales targets, and examine who bears the cost of returns or unsold stock."
+        ],
+        [
+          "Performance and exposure",
+          "We review delivery and inspection requirements, payment triggers and remedies for delays or defects. We examine the scope of warranties, indemnities and limits on liability for customer claims."
+        ],
+        [
+          "Exit and dispute resolution",
+          "We check termination rights, sell-off periods, use of trademarks and the treatment of open orders. We consider language priority, governing law and the practical consequences of a court or arbitration clause."
+        ]
+      ],
+      "prepare": [
+        "Current drafts in each language, including schedules and order forms",
+        "The intended sales channels, payment flow and key commercial terms",
+        "Open negotiating points and any commitment already made"
+      ]
+    },
+    "corporate-disputes": {
+      "name": "Shareholder & Business Disputes",
+      "title": "Korean shareholder and joint venture disputes",
+      "summary": "We advise on voting rights, shareholder meetings, management disputes and contractual remedies in Korean companies and joint ventures.",
+      "intro": "We assess shareholder and investor rights under Korean company law, the articles of incorporation and agreements between the parties. For overseas shareholders, we consider the steps available before a vote, remedies after a resolution and options for negotiating an exit.",
+      "issues": [
+        [
+          "Voting rights and contractual rights",
+          "We compare the shareholder register, articles, investment terms and amendments. We examine the votes required for the proposal and the consequences of a breach of any separate agreement."
+        ],
+        [
+          "Decisions before a meeting",
+          "We review notice, agenda, representation by proxy and access to relevant records. We assess whether urgent relief is available and which objections should be documented before or at the meeting."
+        ],
+        [
+          "After the vote or a breakdown in relations",
+          "We assess challenges to resolutions, contractual remedies and their deadlines. If the parties are considering a buyout, we examine valuation terms, transfer restrictions, funding and the release of continuing guarantees."
+        ]
+      ],
+      "prepare": [
+        "The articles, ownership history and investment agreements",
+        "Meeting papers, voting records and the next decision date",
+        "Your preferred outcome and any buyout or settlement proposal"
+      ]
+    },
+    "market-entry": {
+      "name": "Market Entry & Incorporation",
+      "title": "Setting up a business in Korea",
+      "summary": "We help overseas businesses compare operating structures in Korea, plan investment and incorporation steps, and identify approvals needed before trading.",
+      "intro": "We advise foreign founders and companies on establishing a presence in Korea. We examine the activities planned in Korea, who will contract with customers and how the operation will be funded and managed.",
+      "issues": [
+        [
+          "Choosing an operating structure",
+          "We compare direct sales, a Korean subsidiary, a branch and arrangements with a distributor. A liaison office is limited to non-revenue activities, so we distinguish market research from plans to make sales in Korea."
+        ],
+        [
+          "Ownership, funding and registration",
+          "We examine the proposed owners and whether the funds will be equity or a loan. We identify the relevant investment or foreign exchange filings and sequence the documents, remittance and registration steps."
+        ],
+        [
+          "Readiness to trade",
+          "We check sector-specific licenses and review the first lease, employment arrangements and customer terms. Where a founder or parent has already signed, we assess what is needed for the local company to take over the agreement."
+        ]
+      ],
+      "prepare": [
+        "A description of activities in Korea and where contracts will be signed",
+        "The proposed owners, funding source and intended ownership shares",
+        "The first hiring, lease and customer delivery dates"
+      ]
+    },
+    "ma": {
+      "name": "M&A and Due Diligence",
+      "title": "M&A and legal due diligence in Korea",
+      "summary": "We advise on Korean acquisitions and divestments, from transaction structure and legal due diligence to purchase agreements and closing.",
+      "intro": "We assess how Korean law and the target’s existing obligations affect a proposed acquisition or sale. Our review connects legal findings to valuation assumptions, closing requirements and the allocation of liability between buyer and seller.",
+      "issues": [
+        [
+          "Structure and scope of review",
+          "We compare a share purchase with an acquisition of selected business assets. We identify key assumptions in the letter of intent, review exclusivity and confidentiality terms, and focus diligence on what the buyer needs to acquire."
+        ],
+        [
+          "Findings that affect the deal",
+          "We examine ownership, material contracts, permits, employment matters, intellectual property and disputes. We distinguish confirmed issues from unanswered questions and identify findings that could change the price or the decision to proceed."
+        ],
+        [
+          "From signing to closing",
+          "We assess required approvals and filings, including whether merger notification is relevant. We use the findings to negotiate closing conditions, covenants, warranties or specific indemnities and identify who must deliver each document."
+        ]
+      ],
+      "prepare": [
+        "The proposed structure, timetable and latest term sheet",
+        "An ownership chart and the assumptions behind the valuation",
+        "Critical contracts, licenses and known disputes or missing records"
+      ]
+    }
+  },
+  "about": {
+    "title": "Law Office Noah",
+    "summary": "Law Office Noah is a Korean law practice in Yeoju, South Korea. Managing attorney Bo Gyeong Kim advises individuals and businesses on Korean disputes and transactions.",
+    "lead": "Law Office Noah (법률사무소 노아) is based in Yeoju, Gyeonggi Province, South Korea. Managing attorney Bo Gyeong Kim handles consultations and represents individuals and businesses in disputes and transactions involving Korean law.",
+    "sections": [
+      [
+        "Working with Korean counsel",
+        "We start by identifying your objectives, the parties involved and the decisions that cannot wait. We review the original records alongside any translations to clarify what the evidence shows and where the parties disagree."
+      ],
+      [
+        "Matters that cross borders",
+        "We consider where the parties and assets are located, which proceedings are already under way and where an agreement or judgment will need to take effect. We explain the steps available in Korea and flag questions that require advice in other jurisdictions."
+      ],
+      [
+        "From inquiry to engagement",
+        "Consultations are by appointment. Please begin with a short description of the matter, the countries involved and any upcoming dates. We check for conflicts of interest and discuss the scope of work, fees and expenses before you engage the office."
+      ]
+    ]
+  }
+}
