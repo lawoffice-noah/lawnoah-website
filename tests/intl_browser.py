@@ -128,7 +128,10 @@ def check_media(page, lang, mobile, counts, screen):
     assert page.locator(".press-list h1").inner_text().strip() == labels["title"]
     assert page.locator('.press-nav[aria-current="page"]').count() == 2
     assert page.locator(".press-crumb a").get_attribute("href") == home
-    assert page.locator(".press-credit a").get_attribute("href") == path_for(lang, "attorney")
+    credits = page.locator(".press-credit a")
+    assert credits.count() == 2
+    assert credits.nth(0).get_attribute("href") == home
+    assert credits.nth(1).get_attribute("href") == path_for(lang, "attorney")
     counts["media menu clicks"] += 1
 
     graph = json.loads(page.locator('script[type="application/ld+json"]').text_content())["@graph"]

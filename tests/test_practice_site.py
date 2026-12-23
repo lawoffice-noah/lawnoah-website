@@ -82,3 +82,34 @@ class NavigationTests(unittest.TestCase):
                                       if a['hreflang'] != 'x-default'}, alternatives)
                     for picker in doc.select('.ln-language'):
                         self.assertEqual({a['lang']: a['href'] for a in picker.select('a')}, switches)
+
+
+class DiscoveryTests(unittest.TestCase):
+    def test_shared_office_and_website(self):
+        for lang in CODES:
+            home = ROOT / local_url(lang).strip('/') / 'index.html'
+            page = BeautifulSoup(home.read_text(encoding='utf-8'), 'lxml')
+            graph = json.loads(page.select_one('script[type="application/ld+json"]').string)['@graph']
+            for fragment in ('#website', '#organization'):
+                node, = [item for item in graph if item.get('@id') == BASE + '/' + fragment]
+                self.assertEqual(node['name'], '법률사무소 노아')
+                self.assertEqual(set(node['alternateName']), {'LAW OFFICE NOAH', 'LAW NOAH'})
+            self.assertNotEqual(*document(lang, 'about').title.get_text(strip=True).split(' | ', 1))
+
+    def test_bidirectional_local_links(self):
+        from practice_site import READING
+        for lang in CODES:
+            pairs = set()
+            for service, slugs in READING.items():
+                page = document(lang, 'practice/' + service)
+                self.assertEqual([a['href'] for a in page.select('main .practice-reading a')],
+                                 [local_url(lang, 'insights/'+s) for s in slugs])
+                pairs.update((s, local_url(lang, 'practice/'+service)) for s in slugs)
+            seen = set()
+            for slug in {slug for slug, _ in pairs}:
+                article = document(lang, 'insights/' + slug)
+                self.assertFalse(article.select('article.ni-body .ni-practice'))
+                anchors = article.select('main .ni-practice a')
+                self.assertEqual(len(anchors), len({a['href'] for a in anchors}))
+                seen.update((slug, a['href']) for a in anchors)
+            self.assertEqual(seen, pairs)

@@ -190,8 +190,9 @@ def enhance_legacy(text, rel, cluster):
             notice = {'ko': 'Resend는 상담 메일을 일본 도쿄에서 발송하고, 미국에 메일 본문과 전송 로그를 30일간 보관합니다. 백업 보관기간은 7일입니다.', 'en': 'Resend sends your inquiry from Tokyo, Japan, and stores the email content and delivery logs in the United States for 30 days. It retains backups for 7 days.'}[lang]
             pos = text.index('</p>', text.index('class="ln-routing"')) + 4
             text = text[:pos] + f'<p class="ln-mail-transfer">{notice}</p>' + text[pos:]
+    text=text.replace("/assets/insight-editions.css?v=1\"", "/assets/insight-editions.css?v=2\"")
     if route.startswith(("insights/", "note")) and "/assets/insight-editions.css?" not in text:
-        text=text.replace("</head>", '<link rel="stylesheet" href="/assets/insight-editions.css?v=1"/>\n</head>', 1)
+        text=text.replace("</head>", '<link rel="stylesheet" href="/assets/insight-editions.css?v=2"/>\n</head>', 1)
     control = picker(lang, route, cluster)
     text = text.replace("Bokyung Kim", "Bo Gyeong Kim").replace("Bo-Gyeong Kim", "Bo Gyeong Kim")
     text = re.sub(r'<details class="ln-language">.*?</details>', '', text, flags=re.S)
@@ -252,9 +253,6 @@ class Edition:
         self.labels = {k: esc(v) for k, v in copy["labels"].items()}
         self.name = PERSON[lang]
         self.office, self.person = entities
-        if lang in LANGS:
-            self.office.update(name="LAW NOAH", alternateName=["법률사무소 노아","LAW OFFICE NOAH"],
-                               areaServed={"@type":"Country","name":"KR"})
         self.person.pop("knowsLanguage", None)
         self.person.update(name=self.name, alternateName=[a for a in ALIASES if a != self.name],
                            url=BASE + self.url("attorney"), jobTitle=copy["labels"]["representative"])
@@ -277,7 +275,8 @@ class Edition:
             person.pop("image", None)
         graph = [page, self.office, person]
         if route == "home":
-            graph.append({"@type":"WebSite","@id":BASE+"/#website","name":"LAW NOAH","url":BASE+"/",
+            graph.append({"@type":"WebSite","@id":BASE+"/#website","name":self.office["name"],"url":BASE+"/",
+                          "alternateName":self.office["alternateName"],
                           "publisher":firm,"inLanguage":list(CODES.values())})
         elif route == "about":
             page["mainEntity"] = firm
@@ -325,11 +324,11 @@ class Edition:
                             f'<meta property="article:modified_time" content="{article["modified"]}">\n')
         styles = ["styles.css?v=14.9", "assets/top-navigation.css?v=1.2"]
         if current in ("practice", "about"):
-            styles.append("assets/practice-sections.css?v=2")
+            styles.append("assets/practice-sections.css?v=3")
         if current == "home":
             styles.extend(["assets/home-hero.css?v=1.0","assets/home-editorial.css?v=1.0","assets/home-classic-polish.css?v=1.1"])
         if current == "note":
-            styles += ["assets/insights.css?v=15.0","assets/insight-editions.css?v=1"]
+            styles += ["assets/insights.css?v=15.0","assets/insight-editions.css?v=2"]
         css = "\n".join(f'<link rel="stylesheet" href="/{p}">' for p in styles)
         feed = f'<link rel="alternate" type="application/rss+xml" title="{n["rss"]}" href="{BASE}{url("rss.xml")}">' if self.items or lang in ("ko", "en") else ""
         extra = '<script src="/assets/insights.js?v=15.0"></script>' if current == "note" else ""
@@ -456,6 +455,8 @@ class Edition:
             related = "".join(f'<a href="{self.url("practice/"+k)}">{esc(copy["services"][k]["name"])} →</a>'
                               for k in practice_site.RELATED if k != service)
             side += f'<nav class="practice-related"><h3>{self.labels["related"]}</h3>{related}</nav>'
+        if service:
+            side += practice_site.reading_links(self, service)
         level = "h3" if service else "h2"
         for i, (heading, text) in enumerate(rows,1):
             anchor = f' id="issue-{i}" tabindex="-1"' if extended else ""
@@ -549,8 +550,10 @@ def render_editions(root, entities, legacy_paths, releases):
     outputs={}
     for lang in LANGS:
         Edition(root,lang,language_copy(root,lang),releases[lang],entities(True)).generate(outputs)
+    from insight_corpus import source
     for lang in ("ko", "en"):
-        practice = Edition(root, lang, practice_site.copy_for(root, lang), [], entities(lang == "en"))
+        articles = [source(root, row["slug"], lang) for row in releases["ja"] if "rich" in row]
+        practice = Edition(root, lang, practice_site.copy_for(root, lang), articles, entities(lang == "en"))
         practice_site.generate(practice, outputs)
     files={p for p in outputs if p.suffix=='.html'}
     extra={p for lang in LANGS for p in (root/lang).rglob("*.html")} - files

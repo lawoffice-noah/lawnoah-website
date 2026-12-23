@@ -5,6 +5,7 @@ from html import escape as esc
 from pathlib import Path
 from bs4 import BeautifulSoup
 
+import practice_site
 from insight_corpus import TOPIC, NAMES, label, source
 from intl_insights import PER_PAGE, MARK, _check
 
@@ -32,13 +33,14 @@ def link_set(items, article):
     return (before+after)[:3]
 
 
-def related(code, items, article):
+def related(code, items, article, services):
+    practice=practice_site.service_links(code,article["slug"],services,url)
     rows=link_set(items,article)
     if not rows:
-        return ''
+        return practice
     links=''.join(f'<li><a href="{url(code,"insights/"+r["slug"])}">{esc(r["title"])}</a></li>'
                   for r in rows)
-    return f'<nav class="ni-related" aria-labelledby="ni-related-title"><h2 id="ni-related-title">{label(code,"more")}</h2><ul>{links}</ul></nav>'
+    return practice+f'<nav class="ni-related" aria-labelledby="ni-related-title"><h2 id="ni-related-title">{label(code,"more")}</h2><ul>{links}</ul></nav>'
 
 
 def controls(code, article, labels):
@@ -69,6 +71,7 @@ def legacy(root, releases):
         ko=code=='ko'
         base=root if ko else root/'en'
         items=[source(root,s,code) for s in order]
+        services=practice_site.copy_for(root,code)['services']
         cards={}
         top=base/'note.html'
         for path in [top,*sorted(base.glob('note-page-*.html'))]:
@@ -78,9 +81,9 @@ def legacy(root, releases):
             slug=a['slug']
             path=base/'insights'/(slug+'.html')
             old=path.read_text(encoding='utf-8')
-            cleaned=re.sub(r'<nav class="ni-related".*?</nav>', '', old, flags=re.S)
+            cleaned=re.sub(r'<nav class="ni-(?:related|practice)".*?</nav>', '', old, flags=re.S)
             _check(cleaned.count('</main>')==1,slug)
-            updated=cleaned.replace('</main>',related(code,items,a)+'</main>')
+            updated=cleaned.replace('</main>',related(code,items,a,services)+'</main>')
             body=lambda s:re.search(r'<article\b[^>]*class="ni-body".*?</article>',s,re.S)[0]
             _check(body(old)==body(updated),slug+' protected body')
             write_changed(path,updated)

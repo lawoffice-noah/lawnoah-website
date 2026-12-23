@@ -253,7 +253,7 @@ def collection(home, lang, l, items):
 <nav class="press-crumb" aria-label="{l['home']} / {title}"><a href="{local_url(lang)}">{l['home']}</a> <span aria-hidden="true">/</span> {title}</nav>
 <h1>{title}</h1>
 {entries}
-<p class="press-credit">{l["credit"]} <a href="{local_url(lang,'attorney')}">{esc(PERSON[lang])}</a></p>
+<p class="press-credit"><a href="{local_url(lang)}">{esc(brand)}</a> · {l["credit"]} <a href="{local_url(lang,'attorney')}">{esc(PERSON[lang])}</a></p>
 </div>
 {footer}'''
 

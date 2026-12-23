@@ -71,3 +71,58 @@ def generate(edition, outputs):
     unexpected = set((dest / "practice").rglob("*.html")) - outputs.keys()
     if unexpected:
         raise ValueError(f"Unmanaged practice pages {unexpected}")
+
+
+# Only name a service where the subject of a published report warrants it.
+# Unpublished articles must never produce a link, including on partial builds.
+READING = {
+    'civil': ('2026-supreme-court-litigation-enforcement-costs-default-interest',
+              '2026-supreme-court-time-barred-debt-partial-payment'),
+    'real-estate': ('2026-jeonse-fraud-minimum-guarantee', '2026-specific-building-regularization',
+                    '2027-vacant-buildings-special-act'),
+    'recovery': ('2026-supreme-court-attachment-mutual-rescission',
+                 '2026-supreme-court-time-barred-debt-partial-payment',
+                 '2026-supreme-court-litigation-enforcement-costs-default-interest'),
+    'family': ('2026-child-support-advance-amendments',),
+    'inheritance': ('2026-inheritance-reserved-share-amendments',),
+    'criminal': ('2027-stalking-victim-protection-order', '2026-stalking-field-investigation-amendments',
+                 '2026-voice-phishing-virtual-asset-refund'),
+    'school': ('2026-school-violence-disabled-students',),
+    'labor': ('2026-2027-labor-standards-rest-annual-leave', '2026-equal-employment-amendments',
+              '2026-occupational-safety-health-amendments'),
+    'administrative': ('2026-specific-building-regularization', '2027-fair-trade-evidence-reinvestigation',
+                       '2026-public-hygiene-lodging-platform-amendments'),
+    'corporate': ('2026-treasury-shares-amendments', '2026-pipa-amendments', '2026-ai-basic-act'),
+    'contracts': ('2026-subcontract-energy-indexation-amendments',
+                  '2026-sports-leisure-standard-agency-agreement', '2027-large-retail-payment-deadlines'),
+    'corporate-disputes': ('electronic-shareholders-meeting-2027', 'trade-secret-brokerage-hacking-2027'),
+    'market-entry': ('2027-game-industry-domestic-agent-user-protection',),
+}
+READING_LABELS = {
+    'ko': ('관련 인사이트', '관련 업무분야'),
+    'en': ('Related insights', 'Related practice areas'),
+    'ja': ('関連する解説', '関連する取扱分野'),
+    'de': ('Passende Beiträge', 'Passende Rechtsgebiete'),
+    'zh-cn': ('相关解读', '相关业务领域'),
+}
+
+
+def reading_links(ed, service):
+    articles = {a['slug']: a['title'] for a in ed.items}
+    links = ''.join(f'<a href="{ed.url("insights/"+s)}">{esc(articles[s])}</a>'
+                    for s in READING.get(service, ()) if s in articles)
+    if not links:
+        return ''
+    heading = READING_LABELS[ed.lang][0]
+    return (f'<nav class="practice-reading" aria-labelledby="reading-title">'
+            f'<h3 id="reading-title">{heading}</h3>{links}</nav>')
+
+
+def service_links(code, slug, services, url):
+    links = ''.join(f'<li><a href="{url(code,"practice/"+k)}">{esc(services[k]["name"])} →</a></li>'
+                    for k, slugs in READING.items() if slug in slugs)
+    if not links:
+        return ''
+    heading = READING_LABELS[code][1]
+    return (f'<nav class="ni-practice" aria-labelledby="ni-practice-title">'
+            f'<h2 id="ni-practice-title">{heading}</h2><ul>{links}</ul></nav>')

@@ -280,7 +280,7 @@ def _render_insights(root, language, copy, articles, render, buffer=None):
                 outputs[base/(route+".html")]=render(route,title,title+" — "+copy["note"]["lead"],MARK+content)
     for a in articles:
         route = "insights/" + a["slug"]
-        links=related(language,articles,a) if 'rich' in a else ''
+        links=related(language,articles,a,copy["services"]) if 'rich' in a else ''
         outputs[base / (route + ".html")] = render(route, a["title"], a["summary"],
                                                   MARK + _article(a, copy["nav"]) + links, article=a)
     if articles:

@@ -27,7 +27,7 @@ EXCLUDED_HTML = {
 }
 KO_HOME_DESCRIPTION = (
     "법률사무소 노아의 김보경 대표변호사가 민사·부동산, 이혼·가사, 형사, 상속 사건과 기업 법률자문을 직접 맡습니다. "
-    "업무분야와 변호사 소개, 상담 예약 방법을 확인하세요."
+    "경기도 여주시 현암로 21-9, 401호. 상담 예약 031-885-4255."
 )
 EN_HOME_DESCRIPTION = (
     "At Law Office Noah, managing attorney Bo Gyeong Kim advises clients on Korean law and handles civil, "
@@ -286,7 +286,8 @@ def update_article_jsonld(text: str, english: bool) -> str:
             data["publisher"] = {
                 "@type": "Organization",
                 "@id": f"{BASE}/#organization",
-                "name": "LAW OFFICE NOAH" if english else "법률사무소 노아",
+                "name": "법률사무소 노아",
+                "alternateName": ["LAW OFFICE NOAH", "LAW NOAH"],
                 "url": f"{BASE}/",
                 "logo": {"@type": "ImageObject", "url": f"{BASE}/assets/logo-burgundy-horizontal.png"},
             }
@@ -332,10 +333,11 @@ def set_page_jsonld(text: str, path: Path, canonical: str, english: bool) -> str
             for index, (name, url) in enumerate(crumbs, 1)
         ],
     }]
+    office, person = office_entities(english)
+    graph.append(office)
     if rel in {"attorney.html", "en/attorney.html", "contact.html", "en/contact.html"}:
-        office, person = office_entities(english)
         profile = path.name == "attorney.html"
-        graph.extend([office, person, {
+        graph.extend([person, {
             "@type": "ProfilePage" if profile else "ContactPage",
             "@id": canonical + "#webpage",
             "url": canonical,

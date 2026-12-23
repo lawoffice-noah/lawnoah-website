@@ -99,9 +99,14 @@ def check_document(soup, rel, url, expected):
         graph.extend(data.get('@graph',[data]))
     ensure("knowsLanguage" not in json.dumps(graph), rel)
     offices = [item for item in graph if item.get('@id') == BASE + '/#organization']
-    if lang in LANGS or route in {'index', 'attorney', 'contact', 'media'}:
-        ensure(len(offices) == 1 and offices[0].get('sameAs', []).count(NAVER_PLACE) == 1,
-               f'{rel}: Naver Place missing or duplicated in office sameAs')
+    ensure(len(offices) == 1 and offices[0].get('sameAs', []).count(NAVER_PLACE) == 1,
+           f'{rel}: Naver Place missing or duplicated in office sameAs')
+    ensure(offices[0]['name'] == offices[0]['legalName'] == '법률사무소 노아',
+           f'{rel}: inconsistent organization name')
+    for item in graph:
+        publisher = item.get('publisher', {})
+        if publisher.get('@id') == BASE + '/#organization' and 'name' in publisher:
+            ensure(publisher['name'] == offices[0]['name'], f'{rel}: conflicting publisher')
     if route == 'media':
         ensure(expected == alternates({c: local_url(c, 'media') for c in CODES}),
                f'{rel}: missing media translations')
@@ -456,7 +461,7 @@ def live(root):
         wanted=BeautifulSoup((root/rel).read_text(encoding='utf-8'),"lxml")
         verify_live_disclosures(soup, wanted, rel)
         verify_live_media(soup, wanted, rel)
-        for selector in ('.ni-article-head', 'article.ni-body', '.ni-related', '.ni-list'):
+        for selector in ('.ni-article-head', 'article.ni-body', '.ni-related', '.ni-practice', '.practice-reading', '.ni-list'):
             if wanted.select_one(selector):
                 def value(s):
                     el=s.select_one(selector)
