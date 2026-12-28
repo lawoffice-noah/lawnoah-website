@@ -6,12 +6,325 @@
 <description>Analysis of changes to Korean law and regulation by LAW OFFICE NOAH.</description>
 <language>en</language>
 <atom:link href="https://lawnoah.com/en/rss.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 18 Dec 2026 09:00:00 +0900</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 09:00:00 +0900</lastBuildDate>
 <image>
 <url>https://lawnoah.com/assets/logo-burgundy-horizontal.png</url>
 <title>LAW NOAH Insights</title>
 <link>https://lawnoah.com/en/note</link>
 </image>
+<item>
+<title>Must Korean Police Refer a Sexual Violence Case to a Prosecutor Even If They Find Insufficient Evidence?</title>
+<link>https://lawnoah.com/en/insights/2026-sexual-violence-mandatory-referral</link>
+<guid isPermaLink="true">https://lawnoah.com/en/insights/2026-sexual-violence-mandatory-referral</guid>
+<pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
+<dc:date>2026-12-28T09:00:00+09:00</dc:date>
+<dc:creator>Bo Gyeong Kim</dc:creator>
+<dc:publisher>법률사무소 노아</dc:publisher>
+<category>Criminal Law</category>
+<description><![CDATA[<p><img src="https://lawnoah.com/assets/lawnoah-insights-editorial.webp" alt="Must Korean Police Refer a Sexual Violence Case to a Prosecutor Even If They Find Insufficient Evidence?"/></p><p>Suppose the police review footage and witness statements in a case involving an indecent act by compulsion and find too little evidence to support the allegation. A few days later, both the complainant and the suspect receive a notice of referral. Have the police changed their minds?</p>
+<p><strong>The case goes to a prosecutor even if the police consider the evidence insufficient.</strong> Since October 2, 2026, judicial police officers in South Korea have been required to promptly investigate sexual violence offenses covered by the Act on Special Cases Concerning the Punishment of Sexual Crimes and refer the cases to a prosecutor. The word “referral” alone does not reveal whether the police considered the allegation substantiated. The prosecutor makes a separate decision on whether to bring charges.</p>
+<h2 id="section-1">01. How does this differ from a decision not to refer an ordinary case?</h2>
+<p>As part of reforms separating investigation and prosecution, Act No. 21997, promulgated on September 29, 2026, added Article 26-2 to the Act on Special Cases Concerning the Punishment of Sexual Crimes. The difference is clearest when the police find insufficient grounds to support the allegation.</p>
+<div aria-label="Table 1" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Police assessment</th>
+<th scope="col">Ordinary criminal case</th>
+<th scope="col">Case covered by Article 26-2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The evidence supports the allegation</td>
+<td>Refer the case to a prosecutor</td>
+<td>Refer the case to a prosecutor</td>
+</tr>
+<tr>
+<td>The evidence is insufficient to support the allegation</td>
+<td>As a rule, decline referral and send the prosecutor written reasons, the file and the evidence</td>
+<td>Record that assessment in the referral decision and refer the case to a prosecutor</td>
+</tr>
+</tbody>
+</table></div><p class="ni-table-hint">Scroll horizontally to see the full table.</p>
+<p>Even in an ordinary case, the prosecutor can review the file to determine whether a decision against referral was unlawful or improper and request a reinvestigation. Korean procedure distinguishes <strong>transmitting the file</strong> from <strong>referring the case</strong>.</p>
+<p>Under Article 227-4 of the Korean National Police Agency’s Criminal Investigation Rules, in cases subject to mandatory referral, the police must record in the referral decision any finding that the allegation is unsupported, the conduct does not constitute a crime, prosecution is legally barred or grounds exist for procedural dismissal. In the example above, the case reaches a prosecutor without the complainant having to file an objection.</p>
+<h2 id="section-2">02. Does the rule cover cases involving adult victims?</h2>
+<p>Yes. Examples under Article 2 of the Act include rape, indecent act by compulsion, quasi-rape and quasi-indecent act by compulsion. The Act also covers offenses involving unlawful filming, distribution of fabricated images and threats or coercion using recordings or edited material. If a workplace complaint describes conduct as sexual harassment, the question is whether the acts under police investigation fall within one of the offenses listed in Article 2.</p>
+<p>Article 25-11 of the Act on the Protection of Children and Youth Against Sex Offenses also requires referral of sexual offenses against children and adolescents. A separate rule applies when a child <strong>aged 10 or older but under 14 at the time of the act</strong> engages in conduct prohibited by criminal law. The police station chief refers the case directly to the juvenile division of the court with jurisdiction.</p>
+<p>The police rules also list stalking, offenses related to abuse of persons with disabilities or older people, child abuse and domestic violence among the categories subject to referral to a prosecutor.</p>
+<p class="ni-reading"><a href="https://lawnoah.com/en/insights/2027-stalking-victim-protection-order">Related insight · Korea’s 2027 protection orders for stalking victims and direct applications to court</a></p>
+<h2 id="section-3">03. What if you received a notice of non-referral before the change?</h2>
+<p>Under Article 2 of the supplementary provisions to Act No. 21997, the duty also applies to <strong>sexual violence cases under investigation on October 2, 2026</strong>. This includes cases meeting either of the following conditions.</p>
+<ul>
+<li>Fewer than 90 days had elapsed since the prosecutor received the file and evidence following a decision against referral.</li>
+<li>The prosecutor had requested a reinvestigation under Article 245-8(1) of the Criminal Procedure Act.</li>
+</ul>
+<p>Suppose the police decided against referral in early September and the prosecutor received the file on September 15. As of October 2, the 90-day period had yet to expire, so the referral requirement applies. The amendment does not automatically reopen every earlier case of non-referral.</p>
+<p><strong>The 90 days in the transitional rule and the current time limit for requesting a reinvestigation serve different purposes.</strong></p>
+<div aria-label="Table 2" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Procedure</th>
+<th scope="col">Starting point</th>
+<th scope="col">Time limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prosecutor returns the file following non-referral</td>
+<td>Date the prosecutor receives the file and evidence</td>
+<td>Within 90 days</td>
+</tr>
+<tr>
+<td>Prosecutor first requests reinvestigation</td>
+<td>Date the prosecutor receives the file and evidence</td>
+<td>Generally within 3 months</td>
+</tr>
+<tr>
+<td>Complainant or another eligible person objects to non-referral</td>
+<td>Date the person receives notice of non-referral</td>
+<td>Generally within 3 months</td>
+</tr>
+</tbody>
+</table></div><p class="ni-table-hint">Scroll horizontally to see the full table.</p>
+<p>The amended rules on reinvestigation apply when the prosecutor receives the file and evidence on or after the effective date. The objection deadline applies when the police give notice under the amended law on or after that date. Under Article 63 of the General Investigation Rules, a prosecutor may request reinvestigation after 3 months on specified grounds, including the discovery of new evidence or facts that affect the case.</p>
+<h2 id="section-4">04. What should you check in a notice of investigation results?</h2>
+<p>The <strong>referral decision</strong> sent to the prosecutor and the <strong>notice of investigation results</strong> sent to the parties are separate documents. Check the case number, the decision on each allegation, the receiving office and the police assessment in the notice or its attachments. If the reasons are unclear, ask the investigating officer what information is available.</p>
+<p>For example, the police might refer an allegation of an indecent act by compulsion while declining to refer a separate allegation of property damage. The complainant may file an objection with the police regarding <strong>the decision not to refer the property damage allegation</strong>.</p>
+<p>Article 245-6 of the Criminal Procedure Act governs notice of non-referral. Article 245-7 governs objections. File the objection with the head of the police office to which the investigating officer belongs. For good cause, that official may extend the deadline <strong>up to 6 months from the date the police sent the file</strong>. Counting on an additional 6 months could result in missing the deadline.</p>
+<p>A person who filed a criminal accusation (a separate category under Korean law) may object only after receiving notice of non-referral for a qualifying offense specified by presidential decree, where a direct interest places that person in a position comparable to a victim. An example is a party to the underlying case who reports someone for making a false criminal accusation.</p>
+<h2 id="section-5">05. Will a supplementary investigation be over in one month?</h2>
+<p>After referral, the prosecutor may bring charges or decide against prosecution. The prosecutor may ask the police to investigate further if necessary to decide whether to bring charges or to maintain the prosecution.</p>
+<p>As a rule, the police must complete the supplementary work and report back <strong>within 1 month</strong> of receiving the request. Before reporting back, they send the prosecutor their overall findings and the case file. The period from that transmission to the day the prosecutor gives comments is excluded from the calculation of the supplementary investigation period.</p>
+<p>The prosecutor may set a different period to reflect urgency or other circumstances and may grant an extension of up to 1 month for sufficient reason. Article 60-3 of the General Investigation Rules requires the police to <strong>report results within 3 months</strong> of receiving the request. The prosecutor may then request further investigation. There is no specific limit on the number of requests, so these periods alone cannot tell you when the case will end.</p>
+<h2 id="section-6">06. Where should you submit new evidence after referral?</h2>
+<p>Victims, complainants and other eligible persons may request a meeting with the prosecutor under Article 245-13(2) of the Criminal Procedure Act. The prosecutor considers whether the facts need clarification and decides whether to grant the request.</p>
+<p>Under paragraph 3, <strong>the prosecutor may not use statements or materials obtained through the statutory procedure for verifying facts or through interviews with complainants and other eligible persons as evidence at trial.</strong> Receiving written submissions may also form part of that procedure. Practitioners continue to debate whether materials a victim submits voluntarily always fall outside the restriction.</p>
+<div aria-label="Table 3" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Situation</th>
+<th scope="col">Suggested steps</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>You have obtained original messages or payment records since referral</td>
+<td>Give the referring police unit the case number. Ask how it can accept the material and forward it to the prosecutor as a supplement to the file.</td>
+</tr>
+<tr>
+<td>Further investigation is needed, for example to obtain a third party’s CCTV footage</td>
+<td>Tell the prosecutor where the footage is held, which time interval matters and when deletion is expected. Explain why further investigation is needed. If deletion is imminent, also ask the police to secure the footage immediately.</td>
+</tr>
+<tr>
+<td>You already showed the material to the prosecutor during a meeting</td>
+<td>Check how it entered the case file and whether investigators separately obtained the original.</td>
+</tr>
+</tbody>
+</table></div><p class="ni-table-hint">Scroll horizontally to see the full table.</p>
+<p>Article 58(3) of the General Investigation Rules sets out how police forward additional materials after referral. The submission process and restrictions on use at trial were discussed at a National Assembly seminar in November 2026 and a Ministry of Justice meeting in December. Routing material through the police alone does not guarantee its admissibility at trial.</p>
+<h2 id="section-7">07. When will you receive notice, and how can you challenge a decision not to prosecute?</h2>
+<div aria-label="Table 4" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Procedure</th>
+<th scope="col">Time limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Police notify the suspect, complainant and other eligible persons of referral</td>
+<td>Generally within 7 days of referral</td>
+</tr>
+<tr>
+<td>Prosecutor gives written notice of the decision on prosecution to the person who filed the complaint or accusation</td>
+<td>Within 7 days of the decision</td>
+</tr>
+<tr>
+<td>Prosecutor provides written reasons for non-prosecution at the request of the person who filed the complaint or accusation</td>
+<td>Within 7 days of receiving the request</td>
+</tr>
+</tbody>
+</table></div><p class="ni-table-hint">Scroll horizontally to see the full table.</p>
+<p>If the police lack contact details or cannot locate the recipient, they must give notice within 7 days of learning the contact information or whereabouts. The prosecutor must notify the suspect immediately of a decision against prosecution. Victims who have not personally filed a complaint and their legal representatives may also ask the prosecutor for notice of the charging decision, hearing dates, trial outcome and other matters.</p>
+<p><strong>An appeal within the prosecution service</strong> generally must be filed <strong>within 30 days</strong> of the complainant or the person who filed the accusation receiving notice of non-prosecution. Address the written appeal to the head of the competent regional prosecution office through the district prosecution office or branch to which the prosecutor belongs.</p>
+<p><strong>An application for judicial review of non-prosecution</strong> allows a victim who exercised the right to file a criminal complaint to ask a court to review the prosecutor’s decision, generally after an appeal within the prosecution service. Submit the application to the head of the district prosecution office or branch <strong>within 10 days</strong> of receiving notice that the appeal has been dismissed. In some circumstances you can apply without waiting for that notice.</p>
+<ul>
+<li>If the case is reopened after an appeal and you receive a fresh notice of non-prosecution, or if 3 months pass without a decision on the appeal, apply within 10 days of the relevant event.</li>
+<li>If the prosecutor has not brought charges by 30 days before the limitation period for prosecution expires, you may apply up to the day before it expires.</li>
+</ul>
+<h2 id="faq">Frequently asked questions</h2>
+<p><strong>Can I wait for written reasons before appealing?</strong></p>
+<p>If you have received notice of the decision, calculate the appeal deadline from that date. Requesting reasons does not automatically pause the clock. Under the former Prosecutors’ Office Act, the Supreme Court of Korea distinguished between failure to give notice of the decision, which prevents the appeal period from starting, and failure to give reasons, which calls for a separate inquiry into whether the delay was beyond the appellant’s control. Under Article 57(4) of the current Public Prosecution Office Act, if the appellant shows that a circumstance beyond their control prevented timely filing, the period runs from the time that circumstance ceased.</p>
+<p><strong>Can a lawyer participate after referral?</strong></p>
+<p>Counsel for a sexual violence victim may participate in factual inquiries, interviews and questioning. The prosecutor’s or judicial police officer’s approval is required to express an opinion during the procedure. When the prosecutor hears the suspect’s views to clarify facts, the prosecutor must also ensure access to legal assistance, including by allowing defense counsel to participate.</p>
+<h2 id="law-noah-analysis">LAW NOAH Analysis</h2>
+<h3>Victims and complainants — Check which footage investigators obtained</h3>
+<p>If you hear that the police secured CCTV footage, ask which cameras and time intervals it covers. Footage from the entrance alone may not show where people went inside the building. Identify any missing locations and times so you can request the footage before it is overwritten.</p>
+<h3>Suspects — Identify the facts in dispute separately from the police assessment</h3>
+<p>A referral notice alone gives you no reason to assume the police rejected your account. If the time of arrival is disputed, compare your recollection with payment and entry records. A transaction at 9:10 p.m. may support a finding that a payment was made at a particular location. It tells you little about movements before and after the transaction. Keep the originals and identify the intervals that still need to be checked.</p>
+<h2 id="checklist">Three things to check when you receive notice</h2>
+<ul>
+<li>Match each case number and allegation to the decision on referral, non-referral or non-prosecution.</li>
+<li>Note the date of receipt, the available review procedure and the filing deadline.</li>
+<li>Keep original materials and records of submission. Check when any outstanding material is due for deletion.</li>
+</ul>
+<h2 id="sources">Sources</h2>
+<ol class="ni-sources"><li id="source-1"><a href="https://www.moj.go.kr/bbs/moj/159/611582/artclView.do" rel="noopener noreferrer" target="_blank">Ministry of Justice notice of promulgation and entry into force</a></li><li id="source-2"><a href="https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&amp;efYd=20261002&amp;lsiSeq=289993" rel="noopener noreferrer" target="_blank">Act on Special Cases Concerning the Punishment of Sexual Crimes, Articles 2, 26-2 and 27 and supplementary provisions to Act No. 21997</a></li><li id="source-3"><a href="https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&amp;chrClsCd=010202&amp;efYd=20261002&amp;lsiSeq=290189" rel="noopener noreferrer" target="_blank">Criminal Procedure Act, Articles 197-2, 245-5 to 245-8, 245-13 and 258 to 260</a></li><li id="source-4"><a href="https://www.law.go.kr/lsRvsDocListP.do?lsId=001671" rel="noopener noreferrer" target="_blank">Supplementary provisions to Act No. 21857, Articles 7 and 8</a></li><li id="source-5"><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=171876423#page=37" rel="noopener noreferrer" target="_blank">Korean National Police Agency Directive No. 1236, Criminal Investigation Rules, Article 227-4</a></li><li id="source-6"><a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1026227321" rel="noopener noreferrer" target="_blank">Police Investigation Rules, Article 97</a></li><li id="source-7"><a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1033744921" rel="noopener noreferrer" target="_blank">Article 103</a></li><li id="source-8"><a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1035096707" rel="noopener noreferrer" target="_blank">General Investigation Rules, Article 51</a></li><li id="source-9"><a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1029233155" rel="noopener noreferrer" target="_blank">Article 58(3)</a></li><li id="source-10"><a href="https://www.law.go.kr/법령/검사와사법경찰관의상호협력과일반적수사준칙에관한규정" rel="noopener noreferrer" target="_blank">Articles 53-2, 60-3 and 63, among others</a></li><li id="source-11"><a href="https://www.law.go.kr/LSW/lsInfoR.do?efYd=20261210&amp;lsiSeq=286829" rel="noopener noreferrer" target="_blank">Act on the Protection of Children and Youth Against Sex Offenses, Article 25-11</a></li><li id="source-12"><a href="https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=900434550" rel="noopener noreferrer" target="_blank">Juvenile Act, Article 4</a></li><li id="source-13"><a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1035298851" rel="noopener noreferrer" target="_blank">Public Prosecution Office Act, Article 57</a></li><li id="source-14"><a href="https://www.law.go.kr/precInfoP.do?precSeq=203781" rel="noopener noreferrer" target="_blank">Supreme Court of Korea, September 28, 2018, Case 2017두47465</a></li><li id="source-15"><a href="https://www2.edaily.co.kr/News/Read?mediaCodeNo=257&amp;newsId=04280406645649656" rel="noopener noreferrer" target="_blank">Edaily report on the National Assembly seminar, November 26, 2026</a></li><li id="source-16"><a href="https://www.moj.go.kr/bbs/moj/182/613547/artclView.do" rel="noopener noreferrer" target="_blank">Ministry of Justice meeting with lawyers working in victims’ rights and human rights, December 23, 2026</a></li></ol>]]></description>
+<content:encoded><![CDATA[<p><img src="https://lawnoah.com/assets/lawnoah-insights-editorial.webp" alt="Must Korean Police Refer a Sexual Violence Case to a Prosecutor Even If They Find Insufficient Evidence?"/></p><p>Suppose the police review footage and witness statements in a case involving an indecent act by compulsion and find too little evidence to support the allegation. A few days later, both the complainant and the suspect receive a notice of referral. Have the police changed their minds?</p>
+<p><strong>The case goes to a prosecutor even if the police consider the evidence insufficient.</strong> Since October 2, 2026, judicial police officers in South Korea have been required to promptly investigate sexual violence offenses covered by the Act on Special Cases Concerning the Punishment of Sexual Crimes and refer the cases to a prosecutor. The word “referral” alone does not reveal whether the police considered the allegation substantiated. The prosecutor makes a separate decision on whether to bring charges.</p>
+<h2 id="section-1">01. How does this differ from a decision not to refer an ordinary case?</h2>
+<p>As part of reforms separating investigation and prosecution, Act No. 21997, promulgated on September 29, 2026, added Article 26-2 to the Act on Special Cases Concerning the Punishment of Sexual Crimes. The difference is clearest when the police find insufficient grounds to support the allegation.</p>
+<div aria-label="Table 1" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Police assessment</th>
+<th scope="col">Ordinary criminal case</th>
+<th scope="col">Case covered by Article 26-2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The evidence supports the allegation</td>
+<td>Refer the case to a prosecutor</td>
+<td>Refer the case to a prosecutor</td>
+</tr>
+<tr>
+<td>The evidence is insufficient to support the allegation</td>
+<td>As a rule, decline referral and send the prosecutor written reasons, the file and the evidence</td>
+<td>Record that assessment in the referral decision and refer the case to a prosecutor</td>
+</tr>
+</tbody>
+</table></div><p class="ni-table-hint">Scroll horizontally to see the full table.</p>
+<p>Even in an ordinary case, the prosecutor can review the file to determine whether a decision against referral was unlawful or improper and request a reinvestigation. Korean procedure distinguishes <strong>transmitting the file</strong> from <strong>referring the case</strong>.</p>
+<p>Under Article 227-4 of the Korean National Police Agency’s Criminal Investigation Rules, in cases subject to mandatory referral, the police must record in the referral decision any finding that the allegation is unsupported, the conduct does not constitute a crime, prosecution is legally barred or grounds exist for procedural dismissal. In the example above, the case reaches a prosecutor without the complainant having to file an objection.</p>
+<h2 id="section-2">02. Does the rule cover cases involving adult victims?</h2>
+<p>Yes. Examples under Article 2 of the Act include rape, indecent act by compulsion, quasi-rape and quasi-indecent act by compulsion. The Act also covers offenses involving unlawful filming, distribution of fabricated images and threats or coercion using recordings or edited material. If a workplace complaint describes conduct as sexual harassment, the question is whether the acts under police investigation fall within one of the offenses listed in Article 2.</p>
+<p>Article 25-11 of the Act on the Protection of Children and Youth Against Sex Offenses also requires referral of sexual offenses against children and adolescents. A separate rule applies when a child <strong>aged 10 or older but under 14 at the time of the act</strong> engages in conduct prohibited by criminal law. The police station chief refers the case directly to the juvenile division of the court with jurisdiction.</p>
+<p>The police rules also list stalking, offenses related to abuse of persons with disabilities or older people, child abuse and domestic violence among the categories subject to referral to a prosecutor.</p>
+<p class="ni-reading"><a href="https://lawnoah.com/en/insights/2027-stalking-victim-protection-order">Related insight · Korea’s 2027 protection orders for stalking victims and direct applications to court</a></p>
+<h2 id="section-3">03. What if you received a notice of non-referral before the change?</h2>
+<p>Under Article 2 of the supplementary provisions to Act No. 21997, the duty also applies to <strong>sexual violence cases under investigation on October 2, 2026</strong>. This includes cases meeting either of the following conditions.</p>
+<ul>
+<li>Fewer than 90 days had elapsed since the prosecutor received the file and evidence following a decision against referral.</li>
+<li>The prosecutor had requested a reinvestigation under Article 245-8(1) of the Criminal Procedure Act.</li>
+</ul>
+<p>Suppose the police decided against referral in early September and the prosecutor received the file on September 15. As of October 2, the 90-day period had yet to expire, so the referral requirement applies. The amendment does not automatically reopen every earlier case of non-referral.</p>
+<p><strong>The 90 days in the transitional rule and the current time limit for requesting a reinvestigation serve different purposes.</strong></p>
+<div aria-label="Table 2" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Procedure</th>
+<th scope="col">Starting point</th>
+<th scope="col">Time limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prosecutor returns the file following non-referral</td>
+<td>Date the prosecutor receives the file and evidence</td>
+<td>Within 90 days</td>
+</tr>
+<tr>
+<td>Prosecutor first requests reinvestigation</td>
+<td>Date the prosecutor receives the file and evidence</td>
+<td>Generally within 3 months</td>
+</tr>
+<tr>
+<td>Complainant or another eligible person objects to non-referral</td>
+<td>Date the person receives notice of non-referral</td>
+<td>Generally within 3 months</td>
+</tr>
+</tbody>
+</table></div><p class="ni-table-hint">Scroll horizontally to see the full table.</p>
+<p>The amended rules on reinvestigation apply when the prosecutor receives the file and evidence on or after the effective date. The objection deadline applies when the police give notice under the amended law on or after that date. Under Article 63 of the General Investigation Rules, a prosecutor may request reinvestigation after 3 months on specified grounds, including the discovery of new evidence or facts that affect the case.</p>
+<h2 id="section-4">04. What should you check in a notice of investigation results?</h2>
+<p>The <strong>referral decision</strong> sent to the prosecutor and the <strong>notice of investigation results</strong> sent to the parties are separate documents. Check the case number, the decision on each allegation, the receiving office and the police assessment in the notice or its attachments. If the reasons are unclear, ask the investigating officer what information is available.</p>
+<p>For example, the police might refer an allegation of an indecent act by compulsion while declining to refer a separate allegation of property damage. The complainant may file an objection with the police regarding <strong>the decision not to refer the property damage allegation</strong>.</p>
+<p>Article 245-6 of the Criminal Procedure Act governs notice of non-referral. Article 245-7 governs objections. File the objection with the head of the police office to which the investigating officer belongs. For good cause, that official may extend the deadline <strong>up to 6 months from the date the police sent the file</strong>. Counting on an additional 6 months could result in missing the deadline.</p>
+<p>A person who filed a criminal accusation (a separate category under Korean law) may object only after receiving notice of non-referral for a qualifying offense specified by presidential decree, where a direct interest places that person in a position comparable to a victim. An example is a party to the underlying case who reports someone for making a false criminal accusation.</p>
+<h2 id="section-5">05. Will a supplementary investigation be over in one month?</h2>
+<p>After referral, the prosecutor may bring charges or decide against prosecution. The prosecutor may ask the police to investigate further if necessary to decide whether to bring charges or to maintain the prosecution.</p>
+<p>As a rule, the police must complete the supplementary work and report back <strong>within 1 month</strong> of receiving the request. Before reporting back, they send the prosecutor their overall findings and the case file. The period from that transmission to the day the prosecutor gives comments is excluded from the calculation of the supplementary investigation period.</p>
+<p>The prosecutor may set a different period to reflect urgency or other circumstances and may grant an extension of up to 1 month for sufficient reason. Article 60-3 of the General Investigation Rules requires the police to <strong>report results within 3 months</strong> of receiving the request. The prosecutor may then request further investigation. There is no specific limit on the number of requests, so these periods alone cannot tell you when the case will end.</p>
+<h2 id="section-6">06. Where should you submit new evidence after referral?</h2>
+<p>Victims, complainants and other eligible persons may request a meeting with the prosecutor under Article 245-13(2) of the Criminal Procedure Act. The prosecutor considers whether the facts need clarification and decides whether to grant the request.</p>
+<p>Under paragraph 3, <strong>the prosecutor may not use statements or materials obtained through the statutory procedure for verifying facts or through interviews with complainants and other eligible persons as evidence at trial.</strong> Receiving written submissions may also form part of that procedure. Practitioners continue to debate whether materials a victim submits voluntarily always fall outside the restriction.</p>
+<div aria-label="Table 3" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Situation</th>
+<th scope="col">Suggested steps</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>You have obtained original messages or payment records since referral</td>
+<td>Give the referring police unit the case number. Ask how it can accept the material and forward it to the prosecutor as a supplement to the file.</td>
+</tr>
+<tr>
+<td>Further investigation is needed, for example to obtain a third party’s CCTV footage</td>
+<td>Tell the prosecutor where the footage is held, which time interval matters and when deletion is expected. Explain why further investigation is needed. If deletion is imminent, also ask the police to secure the footage immediately.</td>
+</tr>
+<tr>
+<td>You already showed the material to the prosecutor during a meeting</td>
+<td>Check how it entered the case file and whether investigators separately obtained the original.</td>
+</tr>
+</tbody>
+</table></div><p class="ni-table-hint">Scroll horizontally to see the full table.</p>
+<p>Article 58(3) of the General Investigation Rules sets out how police forward additional materials after referral. The submission process and restrictions on use at trial were discussed at a National Assembly seminar in November 2026 and a Ministry of Justice meeting in December. Routing material through the police alone does not guarantee its admissibility at trial.</p>
+<h2 id="section-7">07. When will you receive notice, and how can you challenge a decision not to prosecute?</h2>
+<div aria-label="Table 4" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Procedure</th>
+<th scope="col">Time limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Police notify the suspect, complainant and other eligible persons of referral</td>
+<td>Generally within 7 days of referral</td>
+</tr>
+<tr>
+<td>Prosecutor gives written notice of the decision on prosecution to the person who filed the complaint or accusation</td>
+<td>Within 7 days of the decision</td>
+</tr>
+<tr>
+<td>Prosecutor provides written reasons for non-prosecution at the request of the person who filed the complaint or accusation</td>
+<td>Within 7 days of receiving the request</td>
+</tr>
+</tbody>
+</table></div><p class="ni-table-hint">Scroll horizontally to see the full table.</p>
+<p>If the police lack contact details or cannot locate the recipient, they must give notice within 7 days of learning the contact information or whereabouts. The prosecutor must notify the suspect immediately of a decision against prosecution. Victims who have not personally filed a complaint and their legal representatives may also ask the prosecutor for notice of the charging decision, hearing dates, trial outcome and other matters.</p>
+<p><strong>An appeal within the prosecution service</strong> generally must be filed <strong>within 30 days</strong> of the complainant or the person who filed the accusation receiving notice of non-prosecution. Address the written appeal to the head of the competent regional prosecution office through the district prosecution office or branch to which the prosecutor belongs.</p>
+<p><strong>An application for judicial review of non-prosecution</strong> allows a victim who exercised the right to file a criminal complaint to ask a court to review the prosecutor’s decision, generally after an appeal within the prosecution service. Submit the application to the head of the district prosecution office or branch <strong>within 10 days</strong> of receiving notice that the appeal has been dismissed. In some circumstances you can apply without waiting for that notice.</p>
+<ul>
+<li>If the case is reopened after an appeal and you receive a fresh notice of non-prosecution, or if 3 months pass without a decision on the appeal, apply within 10 days of the relevant event.</li>
+<li>If the prosecutor has not brought charges by 30 days before the limitation period for prosecution expires, you may apply up to the day before it expires.</li>
+</ul>
+<h2 id="faq">Frequently asked questions</h2>
+<p><strong>Can I wait for written reasons before appealing?</strong></p>
+<p>If you have received notice of the decision, calculate the appeal deadline from that date. Requesting reasons does not automatically pause the clock. Under the former Prosecutors’ Office Act, the Supreme Court of Korea distinguished between failure to give notice of the decision, which prevents the appeal period from starting, and failure to give reasons, which calls for a separate inquiry into whether the delay was beyond the appellant’s control. Under Article 57(4) of the current Public Prosecution Office Act, if the appellant shows that a circumstance beyond their control prevented timely filing, the period runs from the time that circumstance ceased.</p>
+<p><strong>Can a lawyer participate after referral?</strong></p>
+<p>Counsel for a sexual violence victim may participate in factual inquiries, interviews and questioning. The prosecutor’s or judicial police officer’s approval is required to express an opinion during the procedure. When the prosecutor hears the suspect’s views to clarify facts, the prosecutor must also ensure access to legal assistance, including by allowing defense counsel to participate.</p>
+<h2 id="law-noah-analysis">LAW NOAH Analysis</h2>
+<h3>Victims and complainants — Check which footage investigators obtained</h3>
+<p>If you hear that the police secured CCTV footage, ask which cameras and time intervals it covers. Footage from the entrance alone may not show where people went inside the building. Identify any missing locations and times so you can request the footage before it is overwritten.</p>
+<h3>Suspects — Identify the facts in dispute separately from the police assessment</h3>
+<p>A referral notice alone gives you no reason to assume the police rejected your account. If the time of arrival is disputed, compare your recollection with payment and entry records. A transaction at 9:10 p.m. may support a finding that a payment was made at a particular location. It tells you little about movements before and after the transaction. Keep the originals and identify the intervals that still need to be checked.</p>
+<h2 id="checklist">Three things to check when you receive notice</h2>
+<ul>
+<li>Match each case number and allegation to the decision on referral, non-referral or non-prosecution.</li>
+<li>Note the date of receipt, the available review procedure and the filing deadline.</li>
+<li>Keep original materials and records of submission. Check when any outstanding material is due for deletion.</li>
+</ul>
+<h2 id="sources">Sources</h2>
+<ol class="ni-sources"><li id="source-1"><a href="https://www.moj.go.kr/bbs/moj/159/611582/artclView.do" rel="noopener noreferrer" target="_blank">Ministry of Justice notice of promulgation and entry into force</a></li><li id="source-2"><a href="https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&amp;efYd=20261002&amp;lsiSeq=289993" rel="noopener noreferrer" target="_blank">Act on Special Cases Concerning the Punishment of Sexual Crimes, Articles 2, 26-2 and 27 and supplementary provisions to Act No. 21997</a></li><li id="source-3"><a href="https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&amp;chrClsCd=010202&amp;efYd=20261002&amp;lsiSeq=290189" rel="noopener noreferrer" target="_blank">Criminal Procedure Act, Articles 197-2, 245-5 to 245-8, 245-13 and 258 to 260</a></li><li id="source-4"><a href="https://www.law.go.kr/lsRvsDocListP.do?lsId=001671" rel="noopener noreferrer" target="_blank">Supplementary provisions to Act No. 21857, Articles 7 and 8</a></li><li id="source-5"><a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=171876423#page=37" rel="noopener noreferrer" target="_blank">Korean National Police Agency Directive No. 1236, Criminal Investigation Rules, Article 227-4</a></li><li id="source-6"><a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1026227321" rel="noopener noreferrer" target="_blank">Police Investigation Rules, Article 97</a></li><li id="source-7"><a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1033744921" rel="noopener noreferrer" target="_blank">Article 103</a></li><li id="source-8"><a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1035096707" rel="noopener noreferrer" target="_blank">General Investigation Rules, Article 51</a></li><li id="source-9"><a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1029233155" rel="noopener noreferrer" target="_blank">Article 58(3)</a></li><li id="source-10"><a href="https://www.law.go.kr/법령/검사와사법경찰관의상호협력과일반적수사준칙에관한규정" rel="noopener noreferrer" target="_blank">Articles 53-2, 60-3 and 63, among others</a></li><li id="source-11"><a href="https://www.law.go.kr/LSW/lsInfoR.do?efYd=20261210&amp;lsiSeq=286829" rel="noopener noreferrer" target="_blank">Act on the Protection of Children and Youth Against Sex Offenses, Article 25-11</a></li><li id="source-12"><a href="https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=900434550" rel="noopener noreferrer" target="_blank">Juvenile Act, Article 4</a></li><li id="source-13"><a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1035298851" rel="noopener noreferrer" target="_blank">Public Prosecution Office Act, Article 57</a></li><li id="source-14"><a href="https://www.law.go.kr/precInfoP.do?precSeq=203781" rel="noopener noreferrer" target="_blank">Supreme Court of Korea, September 28, 2018, Case 2017두47465</a></li><li id="source-15"><a href="https://www2.edaily.co.kr/News/Read?mediaCodeNo=257&amp;newsId=04280406645649656" rel="noopener noreferrer" target="_blank">Edaily report on the National Assembly seminar, November 26, 2026</a></li><li id="source-16"><a href="https://www.moj.go.kr/bbs/moj/182/613547/artclView.do" rel="noopener noreferrer" target="_blank">Ministry of Justice meeting with lawyers working in victims’ rights and human rights, December 23, 2026</a></li></ol>]]></content:encoded>
+<media:content url="https://lawnoah.com/assets/lawnoah-insights-editorial.webp" medium="image" type="image/webp"/>
+<media:thumbnail url="https://lawnoah.com/assets/lawnoah-insights-editorial.webp"/>
+<media:title>Must Korean Police Refer a Sexual Violence Case to a Prosecutor Even If They Find Insufficient Evidence?</media:title>
+</item>
 <item>
 <title>Korea’s 2027 Electronic Shareholders’ Meeting Mandate — The KRW 2 Trillion Threshold and the Validity of Resolutions After a Connection Failure</title>
 <link>https://lawnoah.com/en/insights/electronic-shareholders-meeting-2027</link>
@@ -5904,245 +6217,6 @@ I request a refund of the additional amount or cancellation without a fee.</code
 <media:content url="https://lawnoah.com/assets/hero-profile.jpg" medium="image" type="image/jpeg"/>
 <media:thumbnail url="https://lawnoah.com/assets/hero-profile.jpg"/>
 <media:title>South Korea’s 2027 Vacant Buildings Special Act — Integrated Management from One-Year Vacant Homes to Two-Year Stalled Construction</media:title>
-</item>
-<item>
-<title>South Korea’s 2026 Voice-Phishing Refund Reform — Virtual Assets Can Be Frozen and Recovered</title>
-<link>https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund</link>
-<guid isPermaLink="true">https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund</guid>
-<pubDate>Fri, 13 Nov 2026 09:00:00 +0900</pubDate>
-<dc:date>2026-11-13T09:00:00+09:00</dc:date>
-<dc:creator>Bo Gyeong Kim</dc:creator>
-<dc:publisher>법률사무소 노아</dc:publisher>
-<category>Individuals, Family &amp; Property</category>
-<description><![CDATA[<p><img src="https://lawnoah.com/assets/hero-profile.jpg" alt="South Korea’s 2026 Voice-Phishing Refund Reform — Virtual Assets Can Be Frozen and Recovered"/></p><aside class="ni-keypoints"><h2>Key points</h2><ul>
-<li>The virtual-asset relief expansion has applied since <strong>1 October 2026</strong>.</li>
-<li>Virtual-asset exchanges are now part of the suspicious-transaction detection, temporary restriction, freezing and refund framework.</li>
-<li>If stolen cash is converted into crypto, the refund analysis can follow the <strong>asset remaining when the freeze takes effect</strong>.</li>
-<li>Crypto may be refunded by type and quantity, or sold for cash at the victim’s request.</li>
-<li>Not every crypto scam falls within the Act; the conduct must qualify as statutory <strong>telecommunications financial fraud</strong>.</li>
-<li>Speed remains critical before assets leave a regulated bank or exchange account for an external wallet.</li>
-</ul></aside>
-<h2 id="section-1">01. Virtual-asset relief has applied since 1 October 2026</h2>
-<p>Act No. 21503, promulgated on 31 March 2026, took effect on <strong>1 October 2026</strong>.<sup><a href="https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund#source-1">[1]</a></sup></p>
-<p>The statute’s title was also changed from a law focused on refunding “victim funds” to one addressing <strong>“victim assets”</strong>, reflecting the expansion beyond money to virtual assets.</p>
-<h2 id="section-2">02. Why the law was amended</h2>
-<p>The earlier system was built mainly around bank-account freezes, extinguishment of claims and refunds.</p>
-<p>Fraud increasingly involved victims being told to buy and transfer crypto, account takeovers, rapid cash-to-crypto conversion and movement through banks and exchanges. The reform connects those channels within one relief framework.<sup><a href="https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund#source-5">[5]</a></sup></p>
-<h2 id="section-3">03. “Victim assets” now include virtual assets</h2>
-<p>The amended Act includes not only money transferred from a victim’s bank account but also <strong>virtual assets transferred from the victim’s exchange account</strong> and other statutorily defined assets.<sup><a href="https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund#source-2">[2]</a></sup></p>
-<p>This allows the procedure to address both direct crypto theft and cases that begin with cash but are converted into crypto during the fraud.</p>
-<h2 id="section-4">04. Voice phishing that tells victims to transfer crypto is covered</h2>
-<p>Statutory telecommunications financial fraud now expressly includes deceiving or threatening a person into <strong>transferring virtual assets</strong>, not only sending or remitting money.<sup><a href="https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund#source-2">[2]</a></sup></p>
-<h2 id="section-5">05. Not every crypto scam falls within this Act</h2>
-<p>The Act does not automatically cover every fraud involving crypto.</p>
-<p>It generally excludes conduct disguised as the supply of goods or services. In Supreme Court case 2024Do6831, the Court explained that this exclusion ordinarily concerns situations where the supposed goods or services and the transferred economic benefit stand in a genuine <strong>exchange relationship</strong>.<sup><a href="https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund#source-4">[4]</a></sup></p>
-<p>A transaction-like appearance without such a reciprocal exchange does not necessarily remove the case from the Act. The statute also expressly brings <strong>conduct disguised as providing, arranging or brokering a loan</strong> back within the scope of telecommunications financial fraud.</p>
-<p>Ordinary investment losses, price declines after legitimate crypto trading and routine contractual disputes therefore should not be treated as automatic refund cases.</p>
-<h2 id="section-6">06. Virtual-asset exchanges are now part of the relief framework</h2>
-<p>The reform extends statutory duties beyond conventional financial institutions to <strong>virtual-asset exchanges</strong>.</p>
-<p>Depending on the circumstances, exchanges must participate in suspicious-transaction detection, temporary account restrictions, identity checks, relief applications, freezes, information sharing and refunds.<sup><a href="https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund#source-5">[5]</a></sup></p>
-<h2 id="section-7">07. Exchanges can take temporary measures based on internal detection or external information</h2>
-<p>Article 2-5 addresses temporary measures where a financial institution or exchange identifies a suspected victim transaction through its own monitoring or receives relevant information under the Act.<sup><a href="https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund#source-2">[2]</a></sup></p>
-<p>For an exchange, the measure may include delaying or temporarily stopping transfers from the relevant virtual-asset account while identity and other checks are performed.</p>
-<h2 id="section-8">08. Freezing now reaches both bank accounts and exchange accounts</h2>
-<p>The amended concept of a fraudulent account extends beyond bank accounts to relevant <strong>virtual-asset exchange accounts</strong>.</p>
-<p>It can also reach follow-on accounts used to move money or virtual assets onward from earlier fraudulent accounts, subject to the statutory definition.</p>
-<h2 id="section-9">09. Victims can seek relief from exchanges</h2>
-<p>A victim may apply to the institution managing the account from which the victim asset was transferred or to the institution managing the fraudulent account.</p>
-<p>Where the case involves virtual assets, the relevant exchange may therefore receive the application, and the framework allows follow-on freezing requests when assets move to another institution or exchange.</p>
-<h2 id="section-10">10. Urgent applications may be made first by phone or orally</h2>
-<p>Ordinarily, the victim files a written relief application with identification documents.</p>
-<p>Where the circumstances are urgent or unavoidable, the victim may first apply <strong>by telephone or orally</strong> and must submit the formal documents within <strong>three business days</strong>.<sup><a href="https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund#source-3">[3]</a></sup></p>
-<p>If the documents are not filed within that period, the institution may grant an additional 14-day submission period before treating the initial oral or telephone application as not having been made.</p>
-<h2 id="section-11">11. A formal freeze can follow the relief application</h2>
-<p>A freeze may follow a victim application, investigative request, statutory information sharing or other facts supporting suspicion that the account is being used for the fraud.</p>
-<p>For virtual assets, the record includes the asset type, quantity, price at the time of freezing and converted amount.</p>
-<h2 id="section-12">12. What remains at the moment of freezing matters</h2>
-<p>If the asset lost by the victim differs from the asset remaining in the frozen account, the Enforcement Decree treats the <strong>asset existing in the account at the time of the freeze</strong> as the refund asset.<sup><a href="https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund#source-3">[3]</a></sup></p>
-<p>Cash stolen from a victim may therefore be refunded as crypto if the fraudster converted it before the freeze; conversely, stolen crypto may be refunded as cash if it had already been sold and cash remained.</p>
-<h2 id="section-13">13. Virtual assets are valued using the price at the time of freezing</h2>
-<p>Where different assets must be compared for proportional allocation, the Enforcement Decree uses a structure based on <strong>asset quantity multiplied by the price at the time of freezing</strong>.<sup><a href="https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund#source-3">[3]</a></sup></p>
-<h2 id="section-14">14. Crypto refunds are determined by asset type and quantity</h2>
-<p>Where the refund asset itself is virtual currency, the system determines it by <strong>asset type and quantity</strong>, rather than fixing a single won amount.</p>
-<h2 id="section-15">15. Victims may request sale and payment in cash</h2>
-<p>A victim receiving a virtual-asset refund may ask for the asset to be sold and the proceeds paid in cash. The exchange may sell the refund asset and transfer the cash proceeds to the victim.<sup><a href="https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund#source-6">[6]</a></sup></p>
-<h2 id="section-16">16. Full recovery is not guaranteed</h2>
-<p>The system does not make the state or exchange an insurer of the full loss.</p>
-<p>If little remains when the freeze occurs, recovery is correspondingly limited. Where several victims share insufficient remaining assets, the statutory proportional-allocation rules apply.</p>
-<h2 id="section-17">17. Mixed cash and crypto losses can be allocated proportionally</h2>
-<p>The Enforcement Decree allows cash losses and virtual assets valued at the freeze-time price to be compared when calculating each victim’s share of the total loss.</p>
-<h2 id="section-18">18. The claim-extinguishment procedure follows the freeze</h2>
-<p>After freezing, the relevant institution generally asks the Financial Supervisory Service to commence the <strong>claim-extinguishment public-notice procedure</strong>.</p>
-<p>For virtual assets, the notice may include the asset type and quantity. Ordinarily, two months after the initial notice, the relevant claim is extinguished within the announced scope and the refund determination follows.</p>
-<h2 id="section-19">19. Additional victims may apply within two months after public notice</h2>
-<p>A victim who did not apply before the claim-extinguishment notice may generally submit an additional relief application <strong>within two months after the notice</strong>.</p>
-<p>This is not a reason to delay the first report because the assets may leave the regulated account before any freeze occurs.</p>
-<h2 id="section-20">20. The Financial Supervisory Service determines the recipient and refund asset</h2>
-<p>After the relevant claim is extinguished, the Financial Supervisory Service generally determines the person entitled to receive the refund and the amount, type or quantity <strong>within 14 days</strong> and notifies the parties.</p>
-<h2 id="section-21">21. Full prior compensation or participation in the crime can bar payment</h2>
-<p>A victim who has already received full compensation, a person who obtained improper benefit from the fraud, or a participant in the crime may be excluded from payment under the statutory rules.</p>
-<h2 id="section-22">22. False victim applications may create civil and criminal liability</h2>
-<p>A person who falsely seeks relief and causes loss to the account holder may face <strong>civil damages liability</strong>.</p>
-<p>Article 16 also punishes a false relief application by up to <strong>three years’ imprisonment or a KRW 30 million criminal fine</strong>.<sup><a href="https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund#source-2">[2]</a></sup></p>
-<h2 id="section-23">23. Account holders may object and litigate</h2>
-<p>The holder of a frozen bank or exchange account has procedural rights as well.</p>
-<p>The holder may object on statutory grounds, including by presenting objective evidence that the account is not a fraudulent account or that the asset was acquired under a legitimate legal basis. Related civil litigation can also affect the commencement or progress of the claim-extinguishment procedure.</p>
-<h2 id="section-24">24. Pre-1 October 2026 virtual-asset losses may also require review</h2>
-<p>Article 2 of the supplementary provisions to Act No. 21503 applies the amended definition in Article 2(2) and the victim-relief application rules in Article 3 to <strong>qualifying virtual-asset fraud occurring before commencement and its victims</strong>.<sup><a href="https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund#source-1">[1]</a></sup></p>
-<p>Accordingly, a pre-1 October 2026 loss should not be rejected solely because of its date. Actual recovery, however, may be impossible if no asset remains in an account that can still be frozen.</p>
-<h2 id="section-25">25. Crypto already moved to a private wallet presents practical limits</h2>
-<p>The amendment does not give an exchange power to recover every asset anywhere on a blockchain.</p>
-<p>If the assets have already left regulated bank or exchange accounts for an external private wallet and no freezeable asset remains, the Act’s rapid refund procedure has practical limits.</p>
-<p>Blockchain tracing, criminal investigation and confiscation or collection of criminal proceeds may still arise under separate criminal-law procedures.</p>
-<h2 id="section-26">26. What victims should do immediately</h2>
-<p>Victims should preserve bank details, exchange information, the recipient’s account information, asset type and quantity, wallet addresses, transaction hashes, timestamps, messages, call records, phone numbers, IDs, URLs and exchange deposit/withdrawal records.</p>
-<p>They should notify the relevant bank, exchange and investigative authorities promptly and ask whether a freeze or transfer restriction is still possible.</p>
-<h2 id="section-27">27. Key distinctions for victims</h2>
-<div class="ni-table-wrap"><table><thead><tr><th>Situation</th><th>What to check</th></tr></thead><tbody>
-<tr><td>Cash sent to a voice-phishing account</td><td>Conventional refund procedure</td></tr>
-<tr><td>Victim directly transfers crypto on the fraudster’s instruction</td><td>Virtual-asset relief route</td></tr>
-<tr><td>Victim’s crypto is stolen into an exchange account</td><td>Exchange-account freeze and refund</td></tr>
-<tr><td>Stolen cash is converted into crypto</td><td>Refund based on the asset remaining at freeze</td></tr>
-<tr><td>Stolen crypto is sold for cash</td><td>Cash remaining at freeze may become the refund asset</td></tr>
-<tr><td>Refund asset is crypto</td><td>Refund by type and quantity</td></tr>
-<tr><td>Victim prefers cash</td><td>Sale and cash payment may be requested</td></tr>
-<tr><td>Several victims share one account</td><td>Proportional allocation</td></tr>
-<tr><td>Assets already moved entirely to a private wallet</td><td>Rapid statutory refund may be practically unavailable</td></tr>
-<tr><td>Virtual-asset fraud before 1 October 2026</td><td>Review transitional application under the supplementary provisions</td></tr>
-</tbody></table></div>
-<h2 id="section-28">28. Exchanges also need stronger internal controls</h2>
-<p>Exchanges need operational controls for suspicious-transaction detection, temporary restrictions, identity verification, formal freezes, inter-institution information sharing, refunds and record keeping.</p>
-<p>Because virtual assets can move to other accounts or external wallets rapidly, delayed detection can sharply reduce recovery prospects.</p>
-<h2 id="section-29">29. LAW NOAH Analysis — the reform closes the bank-to-crypto gap</h2>
-<p>The reform matters because it follows <strong>where the criminal proceeds move</strong>, rather than focusing only on the form of the victim’s original loss.</p>
-<p>It connects <strong>bank account → virtual-asset exchange → exchange account</strong> within one relief framework and permits the refund asset to reflect what remains when the freeze occurs.</p>
-<p>But the reform does not automatically recover crypto that has already escaped to an external wallet. Speed remains decisive: victims should notify the <strong>bank, exchange and investigative authorities</strong> while the asset is still in a controllable account.</p>
-<section class="ni-sources" id="sources"><h2>Sources</h2><ol>
-<li id="source-1"><a href="https://www.law.go.kr/lsInfoP.do?lsiSeq=285053&amp;viewCls=lsRvsDocInfoR" rel="noopener noreferrer" target="_blank">Korean Law Information Center — Act No. 21503 amendment and supplementary provisions ↗</a></li>
-<li id="source-2"><a href="https://www.law.go.kr/법령/전기통신금융사기피해방지및피해자산환급에관한특별법" rel="noopener noreferrer" target="_blank">Korean Law Information Center — Special Act on the Prevention of Telecommunications Financial Fraud and Refund of Victim Assets ↗</a></li>
-<li id="source-3"><a href="https://www.law.go.kr/법령/전기통신금융사기피해방지및피해자산환급에관한특별법시행령" rel="noopener noreferrer" target="_blank">Korean Law Information Center — Enforcement Decree ↗</a></li>
-<li id="source-4"><a href="https://www.law.go.kr/LSW/precInfoP.do?evtNo=2024%EB%8F%846831" rel="noopener noreferrer" target="_blank">Supreme Court of Korea, 25 Oct. 2024, 2024Do6831 ↗</a></li>
-<li id="source-5"><a href="https://www.fsc.go.kr/no010101/86446" rel="noopener noreferrer" target="_blank">Financial Services Commission — “Closing Gaps in Voice-Phishing Responses Involving Virtual Assets” (13 Mar. 2026) ↗</a></li>
-<li id="source-6"><a href="https://www.fsc.go.kr/no010101/87333" rel="noopener noreferrer" target="_blank">Financial Services Commission — “Voice-Phishing Losses in Virtual Assets Can Now Be Recovered” (15 July 2026) ↗</a></li>
-</ol></section>
-<div class="ni-editor-note"><p>This article provides general legal information based on legislation, regulations, government materials and reported decisions available as of 13 November 2026. Actual relief depends on the fraud method, asset path, remaining assets when the freeze occurs, the institutions and exchanges involved, and the specific facts.</p></div>
-<div class="ni-article-bottom"><a href="https://lawnoah.com/en/note">← Insights</a><a href="https://lawnoah.com/en/contact">Contact LAW NOAH →</a></div>]]></description>
-<content:encoded><![CDATA[<p><img src="https://lawnoah.com/assets/hero-profile.jpg" alt="South Korea’s 2026 Voice-Phishing Refund Reform — Virtual Assets Can Be Frozen and Recovered"/></p><aside class="ni-keypoints"><h2>Key points</h2><ul>
-<li>The virtual-asset relief expansion has applied since <strong>1 October 2026</strong>.</li>
-<li>Virtual-asset exchanges are now part of the suspicious-transaction detection, temporary restriction, freezing and refund framework.</li>
-<li>If stolen cash is converted into crypto, the refund analysis can follow the <strong>asset remaining when the freeze takes effect</strong>.</li>
-<li>Crypto may be refunded by type and quantity, or sold for cash at the victim’s request.</li>
-<li>Not every crypto scam falls within the Act; the conduct must qualify as statutory <strong>telecommunications financial fraud</strong>.</li>
-<li>Speed remains critical before assets leave a regulated bank or exchange account for an external wallet.</li>
-</ul></aside>
-<h2 id="section-1">01. Virtual-asset relief has applied since 1 October 2026</h2>
-<p>Act No. 21503, promulgated on 31 March 2026, took effect on <strong>1 October 2026</strong>.<sup><a href="https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund#source-1">[1]</a></sup></p>
-<p>The statute’s title was also changed from a law focused on refunding “victim funds” to one addressing <strong>“victim assets”</strong>, reflecting the expansion beyond money to virtual assets.</p>
-<h2 id="section-2">02. Why the law was amended</h2>
-<p>The earlier system was built mainly around bank-account freezes, extinguishment of claims and refunds.</p>
-<p>Fraud increasingly involved victims being told to buy and transfer crypto, account takeovers, rapid cash-to-crypto conversion and movement through banks and exchanges. The reform connects those channels within one relief framework.<sup><a href="https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund#source-5">[5]</a></sup></p>
-<h2 id="section-3">03. “Victim assets” now include virtual assets</h2>
-<p>The amended Act includes not only money transferred from a victim’s bank account but also <strong>virtual assets transferred from the victim’s exchange account</strong> and other statutorily defined assets.<sup><a href="https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund#source-2">[2]</a></sup></p>
-<p>This allows the procedure to address both direct crypto theft and cases that begin with cash but are converted into crypto during the fraud.</p>
-<h2 id="section-4">04. Voice phishing that tells victims to transfer crypto is covered</h2>
-<p>Statutory telecommunications financial fraud now expressly includes deceiving or threatening a person into <strong>transferring virtual assets</strong>, not only sending or remitting money.<sup><a href="https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund#source-2">[2]</a></sup></p>
-<h2 id="section-5">05. Not every crypto scam falls within this Act</h2>
-<p>The Act does not automatically cover every fraud involving crypto.</p>
-<p>It generally excludes conduct disguised as the supply of goods or services. In Supreme Court case 2024Do6831, the Court explained that this exclusion ordinarily concerns situations where the supposed goods or services and the transferred economic benefit stand in a genuine <strong>exchange relationship</strong>.<sup><a href="https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund#source-4">[4]</a></sup></p>
-<p>A transaction-like appearance without such a reciprocal exchange does not necessarily remove the case from the Act. The statute also expressly brings <strong>conduct disguised as providing, arranging or brokering a loan</strong> back within the scope of telecommunications financial fraud.</p>
-<p>Ordinary investment losses, price declines after legitimate crypto trading and routine contractual disputes therefore should not be treated as automatic refund cases.</p>
-<h2 id="section-6">06. Virtual-asset exchanges are now part of the relief framework</h2>
-<p>The reform extends statutory duties beyond conventional financial institutions to <strong>virtual-asset exchanges</strong>.</p>
-<p>Depending on the circumstances, exchanges must participate in suspicious-transaction detection, temporary account restrictions, identity checks, relief applications, freezes, information sharing and refunds.<sup><a href="https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund#source-5">[5]</a></sup></p>
-<h2 id="section-7">07. Exchanges can take temporary measures based on internal detection or external information</h2>
-<p>Article 2-5 addresses temporary measures where a financial institution or exchange identifies a suspected victim transaction through its own monitoring or receives relevant information under the Act.<sup><a href="https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund#source-2">[2]</a></sup></p>
-<p>For an exchange, the measure may include delaying or temporarily stopping transfers from the relevant virtual-asset account while identity and other checks are performed.</p>
-<h2 id="section-8">08. Freezing now reaches both bank accounts and exchange accounts</h2>
-<p>The amended concept of a fraudulent account extends beyond bank accounts to relevant <strong>virtual-asset exchange accounts</strong>.</p>
-<p>It can also reach follow-on accounts used to move money or virtual assets onward from earlier fraudulent accounts, subject to the statutory definition.</p>
-<h2 id="section-9">09. Victims can seek relief from exchanges</h2>
-<p>A victim may apply to the institution managing the account from which the victim asset was transferred or to the institution managing the fraudulent account.</p>
-<p>Where the case involves virtual assets, the relevant exchange may therefore receive the application, and the framework allows follow-on freezing requests when assets move to another institution or exchange.</p>
-<h2 id="section-10">10. Urgent applications may be made first by phone or orally</h2>
-<p>Ordinarily, the victim files a written relief application with identification documents.</p>
-<p>Where the circumstances are urgent or unavoidable, the victim may first apply <strong>by telephone or orally</strong> and must submit the formal documents within <strong>three business days</strong>.<sup><a href="https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund#source-3">[3]</a></sup></p>
-<p>If the documents are not filed within that period, the institution may grant an additional 14-day submission period before treating the initial oral or telephone application as not having been made.</p>
-<h2 id="section-11">11. A formal freeze can follow the relief application</h2>
-<p>A freeze may follow a victim application, investigative request, statutory information sharing or other facts supporting suspicion that the account is being used for the fraud.</p>
-<p>For virtual assets, the record includes the asset type, quantity, price at the time of freezing and converted amount.</p>
-<h2 id="section-12">12. What remains at the moment of freezing matters</h2>
-<p>If the asset lost by the victim differs from the asset remaining in the frozen account, the Enforcement Decree treats the <strong>asset existing in the account at the time of the freeze</strong> as the refund asset.<sup><a href="https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund#source-3">[3]</a></sup></p>
-<p>Cash stolen from a victim may therefore be refunded as crypto if the fraudster converted it before the freeze; conversely, stolen crypto may be refunded as cash if it had already been sold and cash remained.</p>
-<h2 id="section-13">13. Virtual assets are valued using the price at the time of freezing</h2>
-<p>Where different assets must be compared for proportional allocation, the Enforcement Decree uses a structure based on <strong>asset quantity multiplied by the price at the time of freezing</strong>.<sup><a href="https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund#source-3">[3]</a></sup></p>
-<h2 id="section-14">14. Crypto refunds are determined by asset type and quantity</h2>
-<p>Where the refund asset itself is virtual currency, the system determines it by <strong>asset type and quantity</strong>, rather than fixing a single won amount.</p>
-<h2 id="section-15">15. Victims may request sale and payment in cash</h2>
-<p>A victim receiving a virtual-asset refund may ask for the asset to be sold and the proceeds paid in cash. The exchange may sell the refund asset and transfer the cash proceeds to the victim.<sup><a href="https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund#source-6">[6]</a></sup></p>
-<h2 id="section-16">16. Full recovery is not guaranteed</h2>
-<p>The system does not make the state or exchange an insurer of the full loss.</p>
-<p>If little remains when the freeze occurs, recovery is correspondingly limited. Where several victims share insufficient remaining assets, the statutory proportional-allocation rules apply.</p>
-<h2 id="section-17">17. Mixed cash and crypto losses can be allocated proportionally</h2>
-<p>The Enforcement Decree allows cash losses and virtual assets valued at the freeze-time price to be compared when calculating each victim’s share of the total loss.</p>
-<h2 id="section-18">18. The claim-extinguishment procedure follows the freeze</h2>
-<p>After freezing, the relevant institution generally asks the Financial Supervisory Service to commence the <strong>claim-extinguishment public-notice procedure</strong>.</p>
-<p>For virtual assets, the notice may include the asset type and quantity. Ordinarily, two months after the initial notice, the relevant claim is extinguished within the announced scope and the refund determination follows.</p>
-<h2 id="section-19">19. Additional victims may apply within two months after public notice</h2>
-<p>A victim who did not apply before the claim-extinguishment notice may generally submit an additional relief application <strong>within two months after the notice</strong>.</p>
-<p>This is not a reason to delay the first report because the assets may leave the regulated account before any freeze occurs.</p>
-<h2 id="section-20">20. The Financial Supervisory Service determines the recipient and refund asset</h2>
-<p>After the relevant claim is extinguished, the Financial Supervisory Service generally determines the person entitled to receive the refund and the amount, type or quantity <strong>within 14 days</strong> and notifies the parties.</p>
-<h2 id="section-21">21. Full prior compensation or participation in the crime can bar payment</h2>
-<p>A victim who has already received full compensation, a person who obtained improper benefit from the fraud, or a participant in the crime may be excluded from payment under the statutory rules.</p>
-<h2 id="section-22">22. False victim applications may create civil and criminal liability</h2>
-<p>A person who falsely seeks relief and causes loss to the account holder may face <strong>civil damages liability</strong>.</p>
-<p>Article 16 also punishes a false relief application by up to <strong>three years’ imprisonment or a KRW 30 million criminal fine</strong>.<sup><a href="https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund#source-2">[2]</a></sup></p>
-<h2 id="section-23">23. Account holders may object and litigate</h2>
-<p>The holder of a frozen bank or exchange account has procedural rights as well.</p>
-<p>The holder may object on statutory grounds, including by presenting objective evidence that the account is not a fraudulent account or that the asset was acquired under a legitimate legal basis. Related civil litigation can also affect the commencement or progress of the claim-extinguishment procedure.</p>
-<h2 id="section-24">24. Pre-1 October 2026 virtual-asset losses may also require review</h2>
-<p>Article 2 of the supplementary provisions to Act No. 21503 applies the amended definition in Article 2(2) and the victim-relief application rules in Article 3 to <strong>qualifying virtual-asset fraud occurring before commencement and its victims</strong>.<sup><a href="https://lawnoah.com/en/insights/2026-voice-phishing-virtual-asset-refund#source-1">[1]</a></sup></p>
-<p>Accordingly, a pre-1 October 2026 loss should not be rejected solely because of its date. Actual recovery, however, may be impossible if no asset remains in an account that can still be frozen.</p>
-<h2 id="section-25">25. Crypto already moved to a private wallet presents practical limits</h2>
-<p>The amendment does not give an exchange power to recover every asset anywhere on a blockchain.</p>
-<p>If the assets have already left regulated bank or exchange accounts for an external private wallet and no freezeable asset remains, the Act’s rapid refund procedure has practical limits.</p>
-<p>Blockchain tracing, criminal investigation and confiscation or collection of criminal proceeds may still arise under separate criminal-law procedures.</p>
-<h2 id="section-26">26. What victims should do immediately</h2>
-<p>Victims should preserve bank details, exchange information, the recipient’s account information, asset type and quantity, wallet addresses, transaction hashes, timestamps, messages, call records, phone numbers, IDs, URLs and exchange deposit/withdrawal records.</p>
-<p>They should notify the relevant bank, exchange and investigative authorities promptly and ask whether a freeze or transfer restriction is still possible.</p>
-<h2 id="section-27">27. Key distinctions for victims</h2>
-<div class="ni-table-wrap"><table><thead><tr><th>Situation</th><th>What to check</th></tr></thead><tbody>
-<tr><td>Cash sent to a voice-phishing account</td><td>Conventional refund procedure</td></tr>
-<tr><td>Victim directly transfers crypto on the fraudster’s instruction</td><td>Virtual-asset relief route</td></tr>
-<tr><td>Victim’s crypto is stolen into an exchange account</td><td>Exchange-account freeze and refund</td></tr>
-<tr><td>Stolen cash is converted into crypto</td><td>Refund based on the asset remaining at freeze</td></tr>
-<tr><td>Stolen crypto is sold for cash</td><td>Cash remaining at freeze may become the refund asset</td></tr>
-<tr><td>Refund asset is crypto</td><td>Refund by type and quantity</td></tr>
-<tr><td>Victim prefers cash</td><td>Sale and cash payment may be requested</td></tr>
-<tr><td>Several victims share one account</td><td>Proportional allocation</td></tr>
-<tr><td>Assets already moved entirely to a private wallet</td><td>Rapid statutory refund may be practically unavailable</td></tr>
-<tr><td>Virtual-asset fraud before 1 October 2026</td><td>Review transitional application under the supplementary provisions</td></tr>
-</tbody></table></div>
-<h2 id="section-28">28. Exchanges also need stronger internal controls</h2>
-<p>Exchanges need operational controls for suspicious-transaction detection, temporary restrictions, identity verification, formal freezes, inter-institution information sharing, refunds and record keeping.</p>
-<p>Because virtual assets can move to other accounts or external wallets rapidly, delayed detection can sharply reduce recovery prospects.</p>
-<h2 id="section-29">29. LAW NOAH Analysis — the reform closes the bank-to-crypto gap</h2>
-<p>The reform matters because it follows <strong>where the criminal proceeds move</strong>, rather than focusing only on the form of the victim’s original loss.</p>
-<p>It connects <strong>bank account → virtual-asset exchange → exchange account</strong> within one relief framework and permits the refund asset to reflect what remains when the freeze occurs.</p>
-<p>But the reform does not automatically recover crypto that has already escaped to an external wallet. Speed remains decisive: victims should notify the <strong>bank, exchange and investigative authorities</strong> while the asset is still in a controllable account.</p>
-<section class="ni-sources" id="sources"><h2>Sources</h2><ol>
-<li id="source-1"><a href="https://www.law.go.kr/lsInfoP.do?lsiSeq=285053&amp;viewCls=lsRvsDocInfoR" rel="noopener noreferrer" target="_blank">Korean Law Information Center — Act No. 21503 amendment and supplementary provisions ↗</a></li>
-<li id="source-2"><a href="https://www.law.go.kr/법령/전기통신금융사기피해방지및피해자산환급에관한특별법" rel="noopener noreferrer" target="_blank">Korean Law Information Center — Special Act on the Prevention of Telecommunications Financial Fraud and Refund of Victim Assets ↗</a></li>
-<li id="source-3"><a href="https://www.law.go.kr/법령/전기통신금융사기피해방지및피해자산환급에관한특별법시행령" rel="noopener noreferrer" target="_blank">Korean Law Information Center — Enforcement Decree ↗</a></li>
-<li id="source-4"><a href="https://www.law.go.kr/LSW/precInfoP.do?evtNo=2024%EB%8F%846831" rel="noopener noreferrer" target="_blank">Supreme Court of Korea, 25 Oct. 2024, 2024Do6831 ↗</a></li>
-<li id="source-5"><a href="https://www.fsc.go.kr/no010101/86446" rel="noopener noreferrer" target="_blank">Financial Services Commission — “Closing Gaps in Voice-Phishing Responses Involving Virtual Assets” (13 Mar. 2026) ↗</a></li>
-<li id="source-6"><a href="https://www.fsc.go.kr/no010101/87333" rel="noopener noreferrer" target="_blank">Financial Services Commission — “Voice-Phishing Losses in Virtual Assets Can Now Be Recovered” (15 July 2026) ↗</a></li>
-</ol></section>
-<div class="ni-editor-note"><p>This article provides general legal information based on legislation, regulations, government materials and reported decisions available as of 13 November 2026. Actual relief depends on the fraud method, asset path, remaining assets when the freeze occurs, the institutions and exchanges involved, and the specific facts.</p></div>
-<div class="ni-article-bottom"><a href="https://lawnoah.com/en/note">← Insights</a><a href="https://lawnoah.com/en/contact">Contact LAW NOAH →</a></div>]]></content:encoded>
-<media:content url="https://lawnoah.com/assets/hero-profile.jpg" medium="image" type="image/jpeg"/>
-<media:thumbnail url="https://lawnoah.com/assets/hero-profile.jpg"/>
-<media:title>South Korea’s 2026 Voice-Phishing Refund Reform — Virtual Assets Can Be Frozen and Recovered</media:title>
 </item>
 </channel>
 </rss>

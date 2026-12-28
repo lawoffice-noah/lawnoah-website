@@ -64,6 +64,9 @@ def _check_url(url):
            and not re.search(r'[\s\x00-\x1f<>"\\]|jsessionid|utm_source=chatgpt',url,re.I),'source URL')
 
 
+# Only direct, same-edition links to individual Insights may use this form.
+READING_PATH = re.compile(r'/insights/[a-z0-9]+(?:-[a-z0-9]+)*')
+
 def _prepare(soup):
     body = soup.select_one('article.ni-body')
     _check(body is not None, 'missing original body')
@@ -71,6 +74,8 @@ def _prepare(soup):
         node.decompose()
     for a in body.select('a[href]'):
         url = a['href']
+        if READING_PATH.fullmatch(url.removeprefix('/en')) and a.parent.name == 'p' and 'ni-reading' in a.parent.get('class', []):
+            continue
         if not url.startswith('#') and url.removeprefix('/en') not in ('/disclaimer','/contact','/note'):
             _check_url(url)
     for tag in body.find_all(True):
@@ -188,7 +193,12 @@ def _localized_body(article, code, values, nav):
             if chunks[-1]:
                 unit.append(NavigableString(chunks[-1]))
             continue
-        if len(links)==1 and (unit.name=='li' and unit.find_parent(class_='ni-sources') or
+        if (unit.name == 'p' and 'ni-reading' in unit.get('class', [])):
+            _check(len(links) == 1 and READING_PATH.fullmatch(links[0]['href']), 'invalid related Insight')
+            links[0]['href'] = '/' + code + links[0]['href']
+            links[0].string = dst
+            unit.append(links[0])
+        elif len(links)==1 and (unit.name=='li' and unit.find_parent(class_='ni-sources') or
                              unit.name=='p' and unit.find_parent(class_='ni-sources')):
             links[0].string = dst
             unit.append(links[0])

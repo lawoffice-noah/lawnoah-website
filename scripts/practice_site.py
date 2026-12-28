@@ -85,7 +85,7 @@ READING = {
                  '2026-supreme-court-litigation-enforcement-costs-default-interest'),
     'family': ('2026-child-support-advance-amendments',),
     'inheritance': ('2026-inheritance-reserved-share-amendments',),
-    'criminal': ('2027-stalking-victim-protection-order', '2026-stalking-field-investigation-amendments',
+    'criminal': ('2026-sexual-violence-mandatory-referral', '2027-stalking-victim-protection-order', '2026-stalking-field-investigation-amendments',
                  '2026-voice-phishing-virtual-asset-refund'),
     'school': ('2026-school-violence-disabled-students',),
     'labor': ('2026-2027-labor-standards-rest-annual-leave', '2026-equal-employment-amendments',
