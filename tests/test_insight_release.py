@@ -59,6 +59,22 @@ class FiveEditions(unittest.TestCase):
     def install(self):
         pub.materialize(self.root,self.work,self.day,self.approval)
 
+    def test_related_insight_is_localized_without_rewriting_sources(self):
+        self.sample(body='<a href="/insights/example-2">Related</a>')
+        path=self.root/'insights'/'sample.html'
+        path.write_text(path.read_text().replace('<p><a href="/insights/', '<p class="ni-reading"><a href="/insights/'))
+        article=source(self.root,self.slug)
+        from insight_corpus import localized
+        for code,word in self.rows.items():
+            rec=dict(language=code,slug=self.slug,date=self.day,modified=self.day,
+                     source=article['sha256'],units=[word]*len(article['units']))
+            result=localized(article,rec,{'disclaimer':word})
+            self.assertIn(f'href="/{code}/insights/example-2">{word}</a>',result['rich'])
+            self.assertEqual(result['sources'],[{'url':'https://www.law.go.kr/'}])
+        path.write_text(path.read_text().replace('/insights/example-2','/insights/../contact'))
+        with self.assertRaisesRegex(ValueError,'source URL'):
+            source(self.root,self.slug)
+
     def test_one_missing_language_blocks_all(self):
         (self.work/self.slug/'de.txt').unlink()
         with self.assertRaisesRegex(ValueError,'unfinished editions'):
