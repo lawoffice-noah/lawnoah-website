@@ -6,12 +6,541 @@
 <description>Analysis of changes to Korean law and regulation by LAW OFFICE NOAH.</description>
 <language>en</language>
 <atom:link href="https://lawnoah.com/en/rss.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 28 Dec 2026 09:00:00 +0900</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0900</lastBuildDate>
 <image>
 <url>https://lawnoah.com/assets/logo-burgundy-horizontal.png</url>
 <title>LAW NOAH Insights</title>
 <link>https://lawnoah.com/en/note</link>
 </image>
+<item>
+<title>South Korea’s 2027 split deposit rules — Why only KRW 500,000 of a KRW 3,000,000 salary goes into a living expenses account with a KRW 0 balance</title>
+<link>https://lawnoah.com/en/insights/2027-living-expenses-account-split-deposits</link>
+<guid isPermaLink="true">https://lawnoah.com/en/insights/2027-living-expenses-account-split-deposits</guid>
+<pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+<dc:date>2026-12-30T09:00:00+09:00</dc:date>
+<dc:creator>Bo Gyeong Kim</dc:creator>
+<dc:publisher>법률사무소 노아</dc:publisher>
+<category>Civil Enforcement · Attachment of Claims</category>
+<description><![CDATA[<p><img src="https://lawnoah.com/assets/lawnoah-insights-editorial.webp" alt="South Korea’s 2027 split deposit rules — Why only KRW 500,000 of a KRW 3,000,000 salary goes into a living expenses account with a KRW 0 balance"/></p><p>Suppose A’s payday is January 25, 2027. A received KRW 2,000,000 in a living expenses account earlier this month and spent it all on living expenses. The balance is KRW 0. If A’s employer sends a salary of KRW 3,000,000 to this account in a single transfer, how much will reach it?</p>
+<p><strong>KRW 500,000 goes into the living expenses account and KRW 2,500,000 into a designated secondary account.</strong> This assumes A has already designated a secondary account that can receive the excess. The KRW 2,000,000 already spent still counts toward this month’s deposits, leaving room for just KRW 500,000 more in the living expenses account.</p>
+<p>If A has not designated a secondary account or it cannot receive the excess, <strong>the entire salary payment of KRW 3,000,000 goes back to the employer.</strong></p>
+<p>Is the KRW 2,500,000 in the secondary account also protected from attachment? The starting point is the balance in each account at the time of attachment.</p>
+<h2 id="overview">At a glance</h2>
+<div aria-label="Table 1" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Item</th>
+<th scope="col">Details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scheduled start of split deposits</td>
+<td>January 1, 2027</td>
+</tr>
+<tr>
+<td>Legal basis</td>
+<td>Article 8(6) and (7) and the supplementary provisions of the Enforcement Decree of the Civil Execution Act</td>
+</tr>
+<tr>
+<td>Limits on the living expenses account</td>
+<td>KRW 2,500,000 balance and KRW 2,500,000 in total monthly deposits</td>
+</tr>
+<tr>
+<td>Secondary account</td>
+<td>One demand deposit account in the depositor’s own name at the same financial institution</td>
+</tr>
+<tr>
+<td>When a limit would be exceeded</td>
+<td>The excess goes to the secondary account. If none is designated or it cannot receive the excess, the sender gets the entire transfer back.</td>
+</tr>
+<tr>
+<td>Protection of the secondary account</td>
+<td>Check the exemption for ordinary deposits and the source of the funds, such as wages, separately.</td>
+</tr>
+</tbody>
+</table></div><p class="ni-table-hint">Scroll sideways to see the full table.</p>
+<h2 id="new-rules">01. What changes on January 1, 2027?</h2>
+<p>South Korea introduced the living expenses account on February 1, 2026. Each person may open only one across all financial institutions. Deposits in this account are generally exempt from attachment under the Civil Execution Act. According to the Ministry of Justice, 687,241 accounts had been opened at 56 financial institutions as of September 15, 2026.</p>
+<p>Under the previous rules, a transfer that would have exceeded a limit by even KRW 10,000 failed in full. Under <strong>Presidential Decree No. 36748</strong>, promulgated on October 13, 2026, financial institutions must split incoming transfers starting January 1, 2027 if the secondary account can receive the excess. This applies to transfers other than salary payments as well. The KRW 2,500,000 limits stay in place.</p>
+<h2 id="two-limits">02. Two figures to check on payday</h2>
+<p>Check the <strong>balance immediately before the transfer</strong> and <strong>the total already deposited this month</strong>. Once either limit is reached, the living expenses account cannot accept any more of the transfer.</p>
+<blockquote>
+<p>① Balance limit — KRW 2,500,000 − the balance just before the transfer</p><p>② Monthly deposit limit — KRW 2,500,000 − deposits so far this month</p><p>The smaller figure is the most the account can now receive.</p>
+</blockquote>
+<p>Hana Bank’s special account terms and Shinhan Bank’s product guide count deposits from the first through the last day of each calendar month. Spending reduces the balance but leaves that month’s deposit total unchanged. The deposit counter resets on the first day of the next month. Any money left over still counts toward the balance limit.</p>
+<h3>Four examples of a single KRW 3,000,000 salary payment</h3>
+<p>Each row is a separate example. The secondary account can receive the excess in all four cases. The last two columns show the new amounts credited from this salary payment.</p>
+<div aria-label="Table 2" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Before the transfer</th>
+<th scope="col">Balance</th>
+<th scope="col">Deposits this month</th>
+<th scope="col">To living expenses account</th>
+<th scope="col">To secondary account</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No carryover or deposits</td>
+<td>KRW 0</td>
+<td>KRW 0</td>
+<td>KRW 2,500,000</td>
+<td>KRW 500,000</td>
+</tr>
+<tr>
+<td>Only last month’s balance carried over</td>
+<td>KRW 800,000</td>
+<td>KRW 0</td>
+<td>KRW 1,700,000</td>
+<td>KRW 1,300,000</td>
+</tr>
+<tr>
+<td><strong>A’s case</strong> · Received and spent KRW 2,000,000 this month</td>
+<td>KRW 0</td>
+<td>KRW 2,000,000</td>
+<td><strong>KRW 500,000</strong></td>
+<td><strong>KRW 2,500,000</strong></td>
+</tr>
+<tr>
+<td>Received and spent KRW 2,500,000 this month</td>
+<td>KRW 0</td>
+<td>KRW 2,500,000</td>
+<td>KRW 0</td>
+<td>KRW 3,000,000</td>
+</tr>
+</tbody>
+</table></div><p class="ni-table-hint">Scroll sideways to see the full table.</p>
+<p>The examples assume no interest. Article 8(3) of the Enforcement Decree allows the financial institution to credit interest earned on the living expenses account even if that payment takes the account over a limit. Do not deduct previously credited interest from the balance yourself. Check how much more the institution says the account can receive.</p>
+<div id="living-expenses-calculator"></div><h2 id="secondary-account">03. What if you have not designated a secondary account?</h2>
+<p>The depositor may designate <strong>one demand deposit account in their own name at the financial institution where they opened the living expenses account</strong>. A demand deposit account, such as an ordinary bank account, allows the depositor to withdraw funds on request. Neither your own account at another bank nor an account in your spouse’s name qualifies.</p>
+<p>The Ministry of Justice explains that existing account holders can use split deposits once the new rules take effect by accepting the updated terms and designating a secondary account. Check with your institution about how to apply and when the designation takes effect.</p>
+<p>Suppose the living expenses account can still receive KRW 2,000,000.</p>
+<div aria-label="Table 3" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Transfer</th>
+<th scope="col">Secondary account</th>
+<th scope="col">Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>KRW 2,000,000</td>
+<td>None designated</td>
+<td>KRW 2,000,000 credited to the living expenses account</td>
+</tr>
+<tr>
+<td>KRW 2,100,000</td>
+<td>Can receive the excess</td>
+<td>KRW 2,000,000 to the living expenses account and KRW 100,000 to the secondary account</td>
+</tr>
+<tr>
+<td>KRW 2,100,000</td>
+<td>None designated or cannot receive the excess</td>
+<td><strong>All KRW 2,100,000 returned</strong></td>
+</tr>
+</tbody>
+</table></div><p class="ni-table-hint">Scroll sideways to see the full table.</p>
+<p>In the last example, the sender gets back the KRW 2,100,000 just sent. The pre-existing balance in the living expenses account stays where it is.</p>
+<h2 id="attachment">04. How much of the KRW 2,500,000 in A’s secondary account is protected?</h2>
+<p>Article 246(1), item 8 of the Civil Execution Act protects deposits in the living expenses account. Item 9 protects an amount needed for living expenses out of other deposits. The secondary account falls under item 9. The two accounts do not each have a separate exemption of KRW 2,500,000 that would give A a total exemption of KRW 5,000,000.</p>
+<p>Under Article 7 of the Enforcement Decree, ordinary deposits and equivalent funds at different financial institutions are aggregated per person. To find the exemption limit for ordinary deposits, deduct from KRW 2,500,000 both ① the protected deposit in the living expenses account and ② any cash separately exempt from attachment under Article 195, item 3 of the Civil Execution Act.</p>
+<p>Suppose A’s deposits are attached immediately after the salary payment. The secondary account previously held KRW 0, and A has no other deposits or separately protected cash.</p>
+<div aria-label="Table 4" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">At the time of attachment</th>
+<th scope="col">Amount</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total deposited in the living expenses account this month</td>
+<td>KRW 2,000,000 + KRW 500,000 = KRW 2,500,000</td>
+</tr>
+<tr>
+<td>Protected balance in the living expenses account</td>
+<td>KRW 500,000</td>
+</tr>
+<tr>
+<td>Secondary account balance</td>
+<td>KRW 2,500,000</td>
+</tr>
+<tr>
+<td>Exemption limit for ordinary deposits</td>
+<td>KRW 2,500,000 − KRW 500,000 = <strong>KRW 2,000,000</strong></td>
+</tr>
+</tbody>
+</table></div><p class="ni-table-hint">Scroll sideways to see the full table.</p>
+<p><strong>The KRW 2,000,000 already spent counts toward the monthly deposit limit. For the ordinary deposit exemption, deduct only the KRW 500,000 still protected in the living expenses account.</strong> In this example the exemption for ordinary deposits covers KRW 2,000,000 in the secondary account.</p>
+<p>The creditor does not immediately receive the remaining KRW 500,000. Check what the attachment order covers. If the protected portion of a wage claim was transferred to the secondary account, the debtor can apply under Article 246(2) to have the order lifted to that extent. The figures alone do not establish that all of the remaining KRW 500,000 qualifies for additional protection.</p>
+<p><strong>For earlier cases, check when the court received the application.</strong> The higher KRW 2,500,000 limit for ordinary deposits applies to applications for attachment orders received by a court on or after February 1, 2026. Article 2 of the supplementary provisions of Presidential Decree No. 36056 expressly covers Article 7 of the Enforcement Decree.</p>
+<h2 id="faq">05. Frequently asked questions</h2>
+<h3>Q1. Can a salary of just KRW 2,000,000 be split?</h3>
+<p>If there was no carryover and you received and spent KRW 1,000,000 this month, the account can still receive KRW 1,500,000. A designated secondary account that can receive the excess will take the other KRW 500,000.</p>
+<h3>Q2. Must I give my employer two sets of account details?</h3>
+<p>The financial institution splits the deposit. This amendment does not require employers to calculate each employee’s remaining allowance and make two salary transfers. If the employer has been served with an order attaching wages, first check separately how much the employer may pay.</p>
+<h3>Q3. If the secondary account is under attachment, will my entire salary be returned?</h3>
+<p>Attachment alone does not answer that question. The Ministry of Justice explains that the transfer is returned if restrictions on normal transactions <strong>prevent the secondary account from accepting the excess</strong>. An account may still accept deposits while withdrawals are restricted. Ask the institution about both.</p>
+<h3>Q4. Can I transfer money back from the secondary account after reaching the monthly deposit limit?</h3>
+<p>This will not increase the balance in the living expenses account that month. The remaining deposit allowance is KRW 0, so the entire transfer would go back to the secondary account if the split deposit rules apply. Ask your institution how it processes transfers when the sending account is itself the designated secondary account.</p>
+<h3>Q5. Does opening a living expenses account lift an attachment on an existing account?</h3>
+<p>The existing order remains in effect. Check what was attached, when the court received the application and where the funds came from. If appropriate, apply to the court to lift the attachment or adjust its scope.</p>
+<h2 id="law-noah-analysis">LAW NOAH Analysis</h2>
+<h3>1. Who bears the burden of proof — the depositor or the creditor?</h3>
+<p>Even for the same deposit, the answer depends on who is suing the bank and what they are claiming.</p>
+<div aria-label="Table 5" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Action</th>
+<th scope="col">Who must prove it</th>
+<th scope="col">What must be proved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The depositor sues the bank for payment of the deposit</td>
+<td>The debtor who holds the account</td>
+<td>The amount claimed was within the per-person exemption at the time of attachment</td>
+</tr>
+<tr>
+<td>A creditor with an attachment and collection order sues the bank to collect</td>
+<td>The collecting creditor</td>
+<td>The amount sought falls outside the exemption</td>
+</tr>
+</tbody>
+</table></div><p class="ni-table-hint">Scroll sideways to see the full table.</p>
+<p>The Supreme Court of Korea held that a depositor seeking payment could establish the exemption without first obtaining a court decision lifting the attachment under Article 246(3) (2021Da206356). In a collection action, the creditor’s claim failed because the creditor had not proved that the deposits exceeded the exemption (2013Da40476).</p>
+<p>Both judgments concerned ordinary deposits before living expenses accounts were introduced. Former Article 246(1), item 8 cited in the judgments corresponds to today’s item 9. Neither case decided how the new split deposit rules apply.</p>
+<p>In a dispute, organize the records by the question they help answer.</p>
+<ul>
+<li>To identify <strong>what was attached and when</strong>, obtain the attachment and collection order and the record of service on the bank.</li>
+<li>To establish <strong>the exemption for ordinary deposits</strong>, prepare a consolidated account search report and transaction histories showing the balances of all accounts at the time of attachment.</li>
+<li>To establish <strong>how the salary was split</strong>, compare the payslip, monthly deposit totals for the living expenses account, transaction histories for both accounts and the financial institution’s split deposit records.</li>
+</ul>
+<h3>2. If the account received wages, check first whether collection is complete</h3>
+<p>When the exempt portion of a wage claim is paid into an ordinary account, the exemption for wages does not automatically carry over to the claim against the bank. In addition to the exemption for ordinary deposits, consider these two procedures.</p>
+<div aria-label="Table 6" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Issue</th>
+<th scope="col">Article 246(2) of the Civil Execution Act</th>
+<th scope="col">Article 246(3)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Applicant</td>
+<td>Debtor</td>
+<td>Creditor or debtor</td>
+</tr>
+<tr>
+<td>Test</td>
+<td>Were funds exempt under paragraph (1), items 1 through 7 transferred to the account?</td>
+<td>The living circumstances of both parties and other relevant factors</td>
+</tr>
+<tr>
+<td>Court’s role</td>
+<td><strong>Mandatory</strong> · The court must lift the order to the extent the conditions are met</td>
+<td><strong>Discretionary</strong> · The court may narrow or expand the scope of attachment</td>
+</tr>
+<tr>
+<td>Examples of records</td>
+<td>Payslips, salary transfer and split deposit records</td>
+<td>Proof of income, assets, rent, medical expenses and support costs</td>
+</tr>
+</tbody>
+</table></div><p class="ni-table-hint">Scroll sideways to see the full table.</p>
+<p>In a case involving a lump-sum disability payment, the Supreme Court of Korea held that lifting an attachment under paragraph (2) takes effect only prospectively (2013Da25552). <strong>That decision alone cannot undo a completed collection.</strong> If withdrawals from a secondary account that received your salary are blocked, check promptly whether the bank has already paid the creditor.</p>
+<h3>3. What if the salary arrives but the rent payment fails the next day?</h3>
+<p>Suppose there is no attachment and A’s salary is split as expected. If an automatic rent payment of KRW 700,000 is due from the living expenses account on January 26, its balance of KRW 500,000 leaves a <strong>shortfall of KRW 200,000</strong>.</p>
+<p>Deposits this month have already reached KRW 2,500,000. A cannot cover the rent by sending the missing KRW 200,000 back from the secondary account to the living expenses account.</p>
+<p>First check whether the automatic payment went through and, if it failed, whether another attempt is scheduled. If withdrawals from the secondary account are available, A can prevent a duplicate debit by adjusting the automatic payment instructions before paying the landlord directly from that account. When considering a different payment account for next month, take into account the different attachment rules for the secondary account.</p>
+<h2 id="checklist">Checklist before your first payday</h2>
+<ul>
+<li>If you already hold an account, confirm that you have accepted the updated terms and designated a secondary account.</li>
+<li>Check both the living expenses account balance and deposits so far this month just before payday.</li>
+<li>Check separately whether the secondary account can receive the excess and whether you can withdraw it.</li>
+<li>Compare the expected balance in each payment account with the dates rent, card bills and utilities are due.</li>
+<li>If there is an attachment, identify whether it affects wages payable by the employer or deposits payable by the bank. Check how far collection has progressed.</li>
+</ul>
+<h2 id="sources">Sources</h2>
+<ol class="ni-sources">
+<li id="source-1"><a href="https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&amp;efYd=20260201&amp;lsiSeq=268837" rel="noopener noreferrer" target="_blank">Civil Execution Act, Article 195, item 3 and Articles 246 and 246-2</a></li>
+<li id="source-2"><a href="https://www.law.go.kr/LSW/lsInfoR.do?efYd=20270101&amp;lsiSeq=291173" rel="noopener noreferrer" target="_blank">Enforcement Decree of the Civil Execution Act, Articles 7 and 8 and supplementary provisions, version scheduled to take effect January 1, 2027</a></li>
+<li id="source-3"><a href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=291173" rel="noopener noreferrer" target="_blank">Presidential Decree No. 36748, promulgation text and supplementary provisions, October 13, 2026</a></li>
+<li id="source-4"><a href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=283025" rel="noopener noreferrer" target="_blank">Presidential Decree No. 36056, promulgation text and Articles 1 and 2 of the supplementary provisions, January 27, 2026</a></li>
+<li id="source-5"><a href="https://immigration.go.kr/bbs/moj/182/500423/download.do" rel="noopener noreferrer" target="_blank">Ministry of Justice, press release on the introduction of split deposits for living expenses accounts in 2027, October 6, 2026</a></li>
+<li id="source-6"><a href="https://image.kebhana.com/cont/download/documents/provide/0100333000101_20260202.pdf" rel="noopener noreferrer" target="_blank">Hana Bank, Special Terms for the Hana Living Expenses Account, Articles 4 and 5</a></li>
+<li id="source-7"><a href="https://img.shinhan.com/sbank2016/seol/20260120000000320003LC000030.PDF" rel="noopener noreferrer" target="_blank">Shinhan Bank, Product Guide to the Shinhan Living Expenses Account</a></li>
+<li id="source-8"><a href="https://www.law.go.kr/precInfoP.do?precSeq=239475" rel="noopener noreferrer" target="_blank">Supreme Court of Korea, February 8, 2024, 2021다206356 (Payment of a Deposit)</a></li>
+<li id="source-9"><a href="https://www.law.go.kr/LSW/precInfoP.do?precSeq=178180" rel="noopener noreferrer" target="_blank">Supreme Court of Korea, June 11, 2015, 2013다40476 (Collection)</a></li>
+<li id="source-10"><a href="https://www.law.go.kr/LSW/precInfoP.do?evtNo=2013%EB%8B%A425552" rel="noopener noreferrer" target="_blank">Supreme Court of Korea, July 10, 2014, 2013다25552 (Objection to a Claim)</a></li>
+</ol>]]></description>
+<content:encoded><![CDATA[<p><img src="https://lawnoah.com/assets/lawnoah-insights-editorial.webp" alt="South Korea’s 2027 split deposit rules — Why only KRW 500,000 of a KRW 3,000,000 salary goes into a living expenses account with a KRW 0 balance"/></p><p>Suppose A’s payday is January 25, 2027. A received KRW 2,000,000 in a living expenses account earlier this month and spent it all on living expenses. The balance is KRW 0. If A’s employer sends a salary of KRW 3,000,000 to this account in a single transfer, how much will reach it?</p>
+<p><strong>KRW 500,000 goes into the living expenses account and KRW 2,500,000 into a designated secondary account.</strong> This assumes A has already designated a secondary account that can receive the excess. The KRW 2,000,000 already spent still counts toward this month’s deposits, leaving room for just KRW 500,000 more in the living expenses account.</p>
+<p>If A has not designated a secondary account or it cannot receive the excess, <strong>the entire salary payment of KRW 3,000,000 goes back to the employer.</strong></p>
+<p>Is the KRW 2,500,000 in the secondary account also protected from attachment? The starting point is the balance in each account at the time of attachment.</p>
+<h2 id="overview">At a glance</h2>
+<div aria-label="Table 1" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Item</th>
+<th scope="col">Details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scheduled start of split deposits</td>
+<td>January 1, 2027</td>
+</tr>
+<tr>
+<td>Legal basis</td>
+<td>Article 8(6) and (7) and the supplementary provisions of the Enforcement Decree of the Civil Execution Act</td>
+</tr>
+<tr>
+<td>Limits on the living expenses account</td>
+<td>KRW 2,500,000 balance and KRW 2,500,000 in total monthly deposits</td>
+</tr>
+<tr>
+<td>Secondary account</td>
+<td>One demand deposit account in the depositor’s own name at the same financial institution</td>
+</tr>
+<tr>
+<td>When a limit would be exceeded</td>
+<td>The excess goes to the secondary account. If none is designated or it cannot receive the excess, the sender gets the entire transfer back.</td>
+</tr>
+<tr>
+<td>Protection of the secondary account</td>
+<td>Check the exemption for ordinary deposits and the source of the funds, such as wages, separately.</td>
+</tr>
+</tbody>
+</table></div><p class="ni-table-hint">Scroll sideways to see the full table.</p>
+<h2 id="new-rules">01. What changes on January 1, 2027?</h2>
+<p>South Korea introduced the living expenses account on February 1, 2026. Each person may open only one across all financial institutions. Deposits in this account are generally exempt from attachment under the Civil Execution Act. According to the Ministry of Justice, 687,241 accounts had been opened at 56 financial institutions as of September 15, 2026.</p>
+<p>Under the previous rules, a transfer that would have exceeded a limit by even KRW 10,000 failed in full. Under <strong>Presidential Decree No. 36748</strong>, promulgated on October 13, 2026, financial institutions must split incoming transfers starting January 1, 2027 if the secondary account can receive the excess. This applies to transfers other than salary payments as well. The KRW 2,500,000 limits stay in place.</p>
+<h2 id="two-limits">02. Two figures to check on payday</h2>
+<p>Check the <strong>balance immediately before the transfer</strong> and <strong>the total already deposited this month</strong>. Once either limit is reached, the living expenses account cannot accept any more of the transfer.</p>
+<blockquote>
+<p>① Balance limit — KRW 2,500,000 − the balance just before the transfer</p><p>② Monthly deposit limit — KRW 2,500,000 − deposits so far this month</p><p>The smaller figure is the most the account can now receive.</p>
+</blockquote>
+<p>Hana Bank’s special account terms and Shinhan Bank’s product guide count deposits from the first through the last day of each calendar month. Spending reduces the balance but leaves that month’s deposit total unchanged. The deposit counter resets on the first day of the next month. Any money left over still counts toward the balance limit.</p>
+<h3>Four examples of a single KRW 3,000,000 salary payment</h3>
+<p>Each row is a separate example. The secondary account can receive the excess in all four cases. The last two columns show the new amounts credited from this salary payment.</p>
+<div aria-label="Table 2" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Before the transfer</th>
+<th scope="col">Balance</th>
+<th scope="col">Deposits this month</th>
+<th scope="col">To living expenses account</th>
+<th scope="col">To secondary account</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No carryover or deposits</td>
+<td>KRW 0</td>
+<td>KRW 0</td>
+<td>KRW 2,500,000</td>
+<td>KRW 500,000</td>
+</tr>
+<tr>
+<td>Only last month’s balance carried over</td>
+<td>KRW 800,000</td>
+<td>KRW 0</td>
+<td>KRW 1,700,000</td>
+<td>KRW 1,300,000</td>
+</tr>
+<tr>
+<td><strong>A’s case</strong> · Received and spent KRW 2,000,000 this month</td>
+<td>KRW 0</td>
+<td>KRW 2,000,000</td>
+<td><strong>KRW 500,000</strong></td>
+<td><strong>KRW 2,500,000</strong></td>
+</tr>
+<tr>
+<td>Received and spent KRW 2,500,000 this month</td>
+<td>KRW 0</td>
+<td>KRW 2,500,000</td>
+<td>KRW 0</td>
+<td>KRW 3,000,000</td>
+</tr>
+</tbody>
+</table></div><p class="ni-table-hint">Scroll sideways to see the full table.</p>
+<p>The examples assume no interest. Article 8(3) of the Enforcement Decree allows the financial institution to credit interest earned on the living expenses account even if that payment takes the account over a limit. Do not deduct previously credited interest from the balance yourself. Check how much more the institution says the account can receive.</p>
+<div id="living-expenses-calculator"></div><h2 id="secondary-account">03. What if you have not designated a secondary account?</h2>
+<p>The depositor may designate <strong>one demand deposit account in their own name at the financial institution where they opened the living expenses account</strong>. A demand deposit account, such as an ordinary bank account, allows the depositor to withdraw funds on request. Neither your own account at another bank nor an account in your spouse’s name qualifies.</p>
+<p>The Ministry of Justice explains that existing account holders can use split deposits once the new rules take effect by accepting the updated terms and designating a secondary account. Check with your institution about how to apply and when the designation takes effect.</p>
+<p>Suppose the living expenses account can still receive KRW 2,000,000.</p>
+<div aria-label="Table 3" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Transfer</th>
+<th scope="col">Secondary account</th>
+<th scope="col">Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>KRW 2,000,000</td>
+<td>None designated</td>
+<td>KRW 2,000,000 credited to the living expenses account</td>
+</tr>
+<tr>
+<td>KRW 2,100,000</td>
+<td>Can receive the excess</td>
+<td>KRW 2,000,000 to the living expenses account and KRW 100,000 to the secondary account</td>
+</tr>
+<tr>
+<td>KRW 2,100,000</td>
+<td>None designated or cannot receive the excess</td>
+<td><strong>All KRW 2,100,000 returned</strong></td>
+</tr>
+</tbody>
+</table></div><p class="ni-table-hint">Scroll sideways to see the full table.</p>
+<p>In the last example, the sender gets back the KRW 2,100,000 just sent. The pre-existing balance in the living expenses account stays where it is.</p>
+<h2 id="attachment">04. How much of the KRW 2,500,000 in A’s secondary account is protected?</h2>
+<p>Article 246(1), item 8 of the Civil Execution Act protects deposits in the living expenses account. Item 9 protects an amount needed for living expenses out of other deposits. The secondary account falls under item 9. The two accounts do not each have a separate exemption of KRW 2,500,000 that would give A a total exemption of KRW 5,000,000.</p>
+<p>Under Article 7 of the Enforcement Decree, ordinary deposits and equivalent funds at different financial institutions are aggregated per person. To find the exemption limit for ordinary deposits, deduct from KRW 2,500,000 both ① the protected deposit in the living expenses account and ② any cash separately exempt from attachment under Article 195, item 3 of the Civil Execution Act.</p>
+<p>Suppose A’s deposits are attached immediately after the salary payment. The secondary account previously held KRW 0, and A has no other deposits or separately protected cash.</p>
+<div aria-label="Table 4" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">At the time of attachment</th>
+<th scope="col">Amount</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total deposited in the living expenses account this month</td>
+<td>KRW 2,000,000 + KRW 500,000 = KRW 2,500,000</td>
+</tr>
+<tr>
+<td>Protected balance in the living expenses account</td>
+<td>KRW 500,000</td>
+</tr>
+<tr>
+<td>Secondary account balance</td>
+<td>KRW 2,500,000</td>
+</tr>
+<tr>
+<td>Exemption limit for ordinary deposits</td>
+<td>KRW 2,500,000 − KRW 500,000 = <strong>KRW 2,000,000</strong></td>
+</tr>
+</tbody>
+</table></div><p class="ni-table-hint">Scroll sideways to see the full table.</p>
+<p><strong>The KRW 2,000,000 already spent counts toward the monthly deposit limit. For the ordinary deposit exemption, deduct only the KRW 500,000 still protected in the living expenses account.</strong> In this example the exemption for ordinary deposits covers KRW 2,000,000 in the secondary account.</p>
+<p>The creditor does not immediately receive the remaining KRW 500,000. Check what the attachment order covers. If the protected portion of a wage claim was transferred to the secondary account, the debtor can apply under Article 246(2) to have the order lifted to that extent. The figures alone do not establish that all of the remaining KRW 500,000 qualifies for additional protection.</p>
+<p><strong>For earlier cases, check when the court received the application.</strong> The higher KRW 2,500,000 limit for ordinary deposits applies to applications for attachment orders received by a court on or after February 1, 2026. Article 2 of the supplementary provisions of Presidential Decree No. 36056 expressly covers Article 7 of the Enforcement Decree.</p>
+<h2 id="faq">05. Frequently asked questions</h2>
+<h3>Q1. Can a salary of just KRW 2,000,000 be split?</h3>
+<p>If there was no carryover and you received and spent KRW 1,000,000 this month, the account can still receive KRW 1,500,000. A designated secondary account that can receive the excess will take the other KRW 500,000.</p>
+<h3>Q2. Must I give my employer two sets of account details?</h3>
+<p>The financial institution splits the deposit. This amendment does not require employers to calculate each employee’s remaining allowance and make two salary transfers. If the employer has been served with an order attaching wages, first check separately how much the employer may pay.</p>
+<h3>Q3. If the secondary account is under attachment, will my entire salary be returned?</h3>
+<p>Attachment alone does not answer that question. The Ministry of Justice explains that the transfer is returned if restrictions on normal transactions <strong>prevent the secondary account from accepting the excess</strong>. An account may still accept deposits while withdrawals are restricted. Ask the institution about both.</p>
+<h3>Q4. Can I transfer money back from the secondary account after reaching the monthly deposit limit?</h3>
+<p>This will not increase the balance in the living expenses account that month. The remaining deposit allowance is KRW 0, so the entire transfer would go back to the secondary account if the split deposit rules apply. Ask your institution how it processes transfers when the sending account is itself the designated secondary account.</p>
+<h3>Q5. Does opening a living expenses account lift an attachment on an existing account?</h3>
+<p>The existing order remains in effect. Check what was attached, when the court received the application and where the funds came from. If appropriate, apply to the court to lift the attachment or adjust its scope.</p>
+<h2 id="law-noah-analysis">LAW NOAH Analysis</h2>
+<h3>1. Who bears the burden of proof — the depositor or the creditor?</h3>
+<p>Even for the same deposit, the answer depends on who is suing the bank and what they are claiming.</p>
+<div aria-label="Table 5" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Action</th>
+<th scope="col">Who must prove it</th>
+<th scope="col">What must be proved</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The depositor sues the bank for payment of the deposit</td>
+<td>The debtor who holds the account</td>
+<td>The amount claimed was within the per-person exemption at the time of attachment</td>
+</tr>
+<tr>
+<td>A creditor with an attachment and collection order sues the bank to collect</td>
+<td>The collecting creditor</td>
+<td>The amount sought falls outside the exemption</td>
+</tr>
+</tbody>
+</table></div><p class="ni-table-hint">Scroll sideways to see the full table.</p>
+<p>The Supreme Court of Korea held that a depositor seeking payment could establish the exemption without first obtaining a court decision lifting the attachment under Article 246(3) (2021Da206356). In a collection action, the creditor’s claim failed because the creditor had not proved that the deposits exceeded the exemption (2013Da40476).</p>
+<p>Both judgments concerned ordinary deposits before living expenses accounts were introduced. Former Article 246(1), item 8 cited in the judgments corresponds to today’s item 9. Neither case decided how the new split deposit rules apply.</p>
+<p>In a dispute, organize the records by the question they help answer.</p>
+<ul>
+<li>To identify <strong>what was attached and when</strong>, obtain the attachment and collection order and the record of service on the bank.</li>
+<li>To establish <strong>the exemption for ordinary deposits</strong>, prepare a consolidated account search report and transaction histories showing the balances of all accounts at the time of attachment.</li>
+<li>To establish <strong>how the salary was split</strong>, compare the payslip, monthly deposit totals for the living expenses account, transaction histories for both accounts and the financial institution’s split deposit records.</li>
+</ul>
+<h3>2. If the account received wages, check first whether collection is complete</h3>
+<p>When the exempt portion of a wage claim is paid into an ordinary account, the exemption for wages does not automatically carry over to the claim against the bank. In addition to the exemption for ordinary deposits, consider these two procedures.</p>
+<div aria-label="Table 6" class="ni-table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Issue</th>
+<th scope="col">Article 246(2) of the Civil Execution Act</th>
+<th scope="col">Article 246(3)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Applicant</td>
+<td>Debtor</td>
+<td>Creditor or debtor</td>
+</tr>
+<tr>
+<td>Test</td>
+<td>Were funds exempt under paragraph (1), items 1 through 7 transferred to the account?</td>
+<td>The living circumstances of both parties and other relevant factors</td>
+</tr>
+<tr>
+<td>Court’s role</td>
+<td><strong>Mandatory</strong> · The court must lift the order to the extent the conditions are met</td>
+<td><strong>Discretionary</strong> · The court may narrow or expand the scope of attachment</td>
+</tr>
+<tr>
+<td>Examples of records</td>
+<td>Payslips, salary transfer and split deposit records</td>
+<td>Proof of income, assets, rent, medical expenses and support costs</td>
+</tr>
+</tbody>
+</table></div><p class="ni-table-hint">Scroll sideways to see the full table.</p>
+<p>In a case involving a lump-sum disability payment, the Supreme Court of Korea held that lifting an attachment under paragraph (2) takes effect only prospectively (2013Da25552). <strong>That decision alone cannot undo a completed collection.</strong> If withdrawals from a secondary account that received your salary are blocked, check promptly whether the bank has already paid the creditor.</p>
+<h3>3. What if the salary arrives but the rent payment fails the next day?</h3>
+<p>Suppose there is no attachment and A’s salary is split as expected. If an automatic rent payment of KRW 700,000 is due from the living expenses account on January 26, its balance of KRW 500,000 leaves a <strong>shortfall of KRW 200,000</strong>.</p>
+<p>Deposits this month have already reached KRW 2,500,000. A cannot cover the rent by sending the missing KRW 200,000 back from the secondary account to the living expenses account.</p>
+<p>First check whether the automatic payment went through and, if it failed, whether another attempt is scheduled. If withdrawals from the secondary account are available, A can prevent a duplicate debit by adjusting the automatic payment instructions before paying the landlord directly from that account. When considering a different payment account for next month, take into account the different attachment rules for the secondary account.</p>
+<h2 id="checklist">Checklist before your first payday</h2>
+<ul>
+<li>If you already hold an account, confirm that you have accepted the updated terms and designated a secondary account.</li>
+<li>Check both the living expenses account balance and deposits so far this month just before payday.</li>
+<li>Check separately whether the secondary account can receive the excess and whether you can withdraw it.</li>
+<li>Compare the expected balance in each payment account with the dates rent, card bills and utilities are due.</li>
+<li>If there is an attachment, identify whether it affects wages payable by the employer or deposits payable by the bank. Check how far collection has progressed.</li>
+</ul>
+<h2 id="sources">Sources</h2>
+<ol class="ni-sources">
+<li id="source-1"><a href="https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&amp;efYd=20260201&amp;lsiSeq=268837" rel="noopener noreferrer" target="_blank">Civil Execution Act, Article 195, item 3 and Articles 246 and 246-2</a></li>
+<li id="source-2"><a href="https://www.law.go.kr/LSW/lsInfoR.do?efYd=20270101&amp;lsiSeq=291173" rel="noopener noreferrer" target="_blank">Enforcement Decree of the Civil Execution Act, Articles 7 and 8 and supplementary provisions, version scheduled to take effect January 1, 2027</a></li>
+<li id="source-3"><a href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=291173" rel="noopener noreferrer" target="_blank">Presidential Decree No. 36748, promulgation text and supplementary provisions, October 13, 2026</a></li>
+<li id="source-4"><a href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=283025" rel="noopener noreferrer" target="_blank">Presidential Decree No. 36056, promulgation text and Articles 1 and 2 of the supplementary provisions, January 27, 2026</a></li>
+<li id="source-5"><a href="https://immigration.go.kr/bbs/moj/182/500423/download.do" rel="noopener noreferrer" target="_blank">Ministry of Justice, press release on the introduction of split deposits for living expenses accounts in 2027, October 6, 2026</a></li>
+<li id="source-6"><a href="https://image.kebhana.com/cont/download/documents/provide/0100333000101_20260202.pdf" rel="noopener noreferrer" target="_blank">Hana Bank, Special Terms for the Hana Living Expenses Account, Articles 4 and 5</a></li>
+<li id="source-7"><a href="https://img.shinhan.com/sbank2016/seol/20260120000000320003LC000030.PDF" rel="noopener noreferrer" target="_blank">Shinhan Bank, Product Guide to the Shinhan Living Expenses Account</a></li>
+<li id="source-8"><a href="https://www.law.go.kr/precInfoP.do?precSeq=239475" rel="noopener noreferrer" target="_blank">Supreme Court of Korea, February 8, 2024, 2021다206356 (Payment of a Deposit)</a></li>
+<li id="source-9"><a href="https://www.law.go.kr/LSW/precInfoP.do?precSeq=178180" rel="noopener noreferrer" target="_blank">Supreme Court of Korea, June 11, 2015, 2013다40476 (Collection)</a></li>
+<li id="source-10"><a href="https://www.law.go.kr/LSW/precInfoP.do?evtNo=2013%EB%8B%A425552" rel="noopener noreferrer" target="_blank">Supreme Court of Korea, July 10, 2014, 2013다25552 (Objection to a Claim)</a></li>
+</ol>]]></content:encoded>
+<media:content url="https://lawnoah.com/assets/lawnoah-insights-editorial.webp" medium="image" type="image/webp"/>
+<media:thumbnail url="https://lawnoah.com/assets/lawnoah-insights-editorial.webp"/>
+<media:title>South Korea’s 2027 split deposit rules — Why only KRW 500,000 of a KRW 3,000,000 salary goes into a living expenses account with a KRW 0 balance</media:title>
+</item>
 <item>
 <title>Must Korean Police Refer a Sexual Violence Case to a Prosecutor Even If They Find Insufficient Evidence?</title>
 <link>https://lawnoah.com/en/insights/2026-sexual-violence-mandatory-referral</link>
@@ -6108,115 +6637,6 @@ I request a refund of the additional amount or cancellation without a fee.</code
 <media:content url="https://lawnoah.com/assets/hero-profile.jpg" medium="image" type="image/jpeg"/>
 <media:thumbnail url="https://lawnoah.com/assets/hero-profile.jpg"/>
 <media:title>South Korea’s 2026 Personal Data Safeguards Guide — APIs, Encryption Keys, Passkeys and Penetration Testing</media:title>
-</item>
-<item>
-<title>South Korea’s 2027 Vacant Buildings Special Act — Integrated Management from One-Year Vacant Homes to Two-Year Stalled Construction</title>
-<link>https://lawnoah.com/en/insights/2027-vacant-buildings-special-act</link>
-<guid isPermaLink="true">https://lawnoah.com/en/insights/2027-vacant-buildings-special-act</guid>
-<pubDate>Mon, 16 Nov 2026 09:00:00 +0900</pubDate>
-<dc:date>2026-11-16T09:00:00+09:00</dc:date>
-<dc:creator>Bo Gyeong Kim</dc:creator>
-<dc:publisher>법률사무소 노아</dc:publisher>
-<category>Regulation &amp; Institutions</category>
-<description><![CDATA[<p><img src="https://lawnoah.com/assets/hero-profile.jpg" alt="South Korea’s 2027 Vacant Buildings Special Act — Integrated Management from One-Year Vacant Homes to Two-Year Stalled Construction"/></p><aside class="ni-keypoints"><h2>Key points</h2><ul><li>The Act takes effect on <strong>9 September 2027</strong>.</li><li>A home can qualify after one year of non-use; qualifying non-residential buildings generally require at least 20 years since completion plus one year of non-use.</li><li>Construction stalled for <strong>at least two years</strong> is brought into the same framework.</li><li>High-risk buildings can face mandatory orders, ex officio demolition and repeated enforcement charges.</li><li>Promotion zones may receive relief up to <strong>130% of statutory planning maxima</strong>, while new reuse mechanisms include urban infill facilities.</li><li>Delegated details must be rechecked once subordinate legislation is issued.</li></ul></aside><h2 id="section-1">01. The new Special Act takes effect on 9 September 2027</h2><p>Act No. 21901, the <strong>Special Act on the Maintenance and Support of Vacant Buildings</strong>, was enacted and promulgated on 8 September 2026.</p><p>It takes effect on <strong>9 September 2027</strong>, one year after promulgation.<sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-1">[1]</a></sup></p><p>From that date, rules previously dispersed across statutes governing vacant homes, other vacant buildings and stalled construction will be reorganised around the new Special Act.</p>
-<h2 id="section-2">02. Why a separate Vacant Buildings Special Act was enacted</h2><p>The government’s legislative explanation notes that, as of 2024, South Korea had about 134,000 vacant homes and potentially about 61,000 other vacant buildings.<sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-2">[2]</a></sup></p><p>Long-term vacancy can create collapse, fire and crime risks, damage the streetscape, depress nearby property values and accelerate neighbourhood decline.</p><p>In population-loss areas, this can become a cycle of depopulation, more vacancy, worsening living conditions and further population outflow.</p><p>The Act therefore moves beyond after-the-fact demolition and creates an integrated framework for <strong>survey, planning, maintenance, reuse and support</strong>.</p>
-<h2 id="section-3">03. The law is not limited to vacant homes</h2><p>Under the previous framework, vacant homes, other vacant buildings and long-stalled construction sites could fall under different statutes.</p><p>The new Act brings qualifying residential, non-residential and stalled-construction properties into one category of <strong>“vacant buildings.”</strong></p><p>It also creates a category of <strong>buildings subject to management</strong> for underused buildings that have not yet become vacant buildings but require preventive management or maintenance.</p>
-<h2 id="section-4">04. A home may qualify after at least one year of non-use</h2><p>A residential building may qualify when the competent local authority confirms that <strong>no one has resided in or used it for at least one year</strong>.</p><p>Residential buildings are not subject to a separate 20-year age requirement.</p><p>Unsold housing and public administrative facilities, among other buildings to be prescribed by Presidential Decree, are excluded. The detailed exclusions must therefore be checked once subordinate legislation is issued.<sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-1">[1]</a></sup></p>
-<h2 id="section-5">05. Non-residential buildings require 20 years since completion plus one year of non-use</h2><p>The threshold differs for shops, offices and other non-residential buildings.</p><p>A non-residential building may qualify if it is <strong>at least 20 years old from completion</strong> and the local authority confirms that <strong>no one has used it for at least one year</strong>.</p><p>Age alone is not enough, and one year of non-use alone is not enough if the 20-year requirement is not met.<sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-1">[1]</a></sup></p>
-<h2 id="section-6">06. Construction stalled for at least two years is also covered</h2><p>Unfinished buildings can also fall within the Act.</p><p>A building under construction or major repair after a commencement report under the Building Act, or construction begun under the Housing Act, is treated as a stalled-construction building if the local authority confirms that work has been suspended for <strong>at least two years</strong>.</p><p>This brings long-abandoned construction sites into the same integrated management framework.<sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-1">[1]</a></sup></p>
-<h2 id="section-7">07. The existing long-stalled construction statute will be repealed</h2><p>When the new Act takes effect, the existing special statute on long-stalled construction will be repealed.</p><p>Vacant-home provisions are also separated from the Act on Special Cases Concerning Unoccupied House or Small-Scale Housing Redevelopment, whose title changes to the <strong>Act on Special Cases Concerning Small-Scale Housing Redevelopment</strong>.</p><p>Accordingly, from 9 September 2027 the core urban rules for vacant buildings and stalled construction will be reorganised around the new Act.<sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-1">[1]</a></sup><sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-5">[5]</a></sup><sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-6">[6]</a></sup></p>
-<h2 id="section-8">08. Separate rural and fishing-village legislation may take priority</h2><p>Not every vacant home is governed only by the new Act.</p><p>In certain <strong>eup and myeon areas</strong> defined under Korea’s agriculture and fisheries framework statutes, the Special Act on the Maintenance and Management of Vacant Houses in Rural and Fishing Villages generally takes priority.</p><p>The new Act may still apply where needed for matters such as surveys and basic maintenance planning.</p><p>The first practical question is therefore which statutory regime applies to the property’s location.<sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-1">[1]</a></sup><sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-3">[3]</a></sup></p>
-<h2 id="section-9">09. Underused buildings may become buildings subject to management</h2><p>A notable feature is that the Act does not wait until a building is fully vacant.</p><p>Underused buildings requiring preventive maintenance or management may qualify as <strong>buildings subject to management</strong> if statutory conditions are met.</p><p>This can include properties entered into the information system by owners seeking disposal or maintenance, or by local authorities for residential-environment or public-safety purposes.</p><p>Detailed eligibility criteria are delegated to Presidential Decree.</p>
-<h2 id="section-10">10. Full surveys every five years and status surveys every year</h2><p>Local authorities must conduct a <strong>full survey every five years</strong> of vacant buildings and buildings presumed to be vacant.</p><p>The survey covers matters such as vacancy status, grade, maintenance history and administrative measures.</p><p>For stalled construction, it also covers construction progress, suspension periods and direct or indirect causes of the stoppage.</p><p>A separate <strong>annual status survey</strong> covers vacancy status, maintenance performance and administrative measures.</p>
-<h2 id="section-11">11. Owners are notified and may request re-verification</h2><p>If an on-site check confirms a vacant building, the owner must be notified.</p><p>An owner who disputes the result may request <strong>re-verification within 14 days</strong>, and the authority must notify the owner of the re-verification result within 14 days after receiving the request.</p><p>If no request is made, or the building remains confirmed as vacant, it is entered into the statutory information system.</p><p>Owners should therefore treat a vacancy-classification notice as a substantive legal event rather than a routine administrative notice.</p>
-<h2 id="section-12">12. A nationwide vacant-building information system will be established</h2><p>The Minister of Land, Infrastructure and Transport must establish and operate an information system for efficient vacant-building management.</p><p>Survey results, maintenance projects and administrative measures can thereby be managed systematically.</p><p>Even a building that <strong>does not qualify as vacant</strong> may be entered ex officio if maintenance or management is needed to improve the residential environment or protect residents.</p><p>Buildings presenting a <strong>significant risk of safety accidents, crime or sanitary harm must be entered</strong> into the system.</p><p>The framework therefore moves local vacancy policy toward data-based management.</p>
-<h2 id="section-13">13. A 10-year national framework and five-year regional plans</h2><p>The Act creates a layered planning system.</p><p>The national government establishes a <strong>10-year basic policy</strong> for vacant-building maintenance, with review where necessary every five years.</p><p>Provinces and metropolitan-level governments prepare <strong>five-year strategic plans</strong>, while local governments prepare and implement <strong>five-year basic maintenance plans</strong>.</p><p>Those plans address survey results, regional vacancy characteristics, promotion zones, maintenance projects, safety measures and financing.</p>
-<h2 id="section-14">14. Local basic plans require public participation</h2><p>Local basic maintenance plans are subject to procedural safeguards.</p><p>As a rule, the local authority must consult the relevant higher-level local government, make the plan available for public inspection for <strong>at least 14 days</strong>, collect residents’ views and obtain joint review by the urban-planning and building committees.</p><p>The designation of promotion zones and maintenance strategy is therefore not an entirely internal administrative process.</p>
-<h2 id="section-15">15. Areas with concentrated vacancy may become maintenance-promotion zones</h2><p>When establishing or amending a basic plan, local authorities may designate qualifying areas as <strong>vacant-building maintenance-promotion zones</strong>.</p><p>The Act identifies, among others, areas where the number of vacant buildings is increasing or the vacancy ratio is high.</p><p>Areas already undergoing certain maintenance projects under other statutes are excluded.</p><p>Detailed designation criteria are delegated to Presidential Decree.</p>
-<h2 id="section-16">16. Some promotion zones are deemed urban-regeneration activation areas</h2><p>If a promotion zone satisfies the statutory requirements under the Special Act on the Promotion of and Support for Urban Regeneration, it is <strong>deemed designated as an urban-regeneration activation area</strong> without duplicating the full process.</p><p>This allows vacancy policy to connect with broader urban-regeneration projects rather than remaining limited to demolition or repair of individual buildings.</p>
-<h2 id="section-17">17. Building coverage and floor-area ratios may be relaxed up to 130% of statutory maxima</h2><p>Designation as a promotion zone does not automatically increase building coverage or floor-area ratios to 130%.</p><p>Where a promotion zone satisfies requirements to be prescribed by Presidential Decree, the applicable limits may be relaxed up to <strong>130% of the statutory maximum limits</strong> under Articles 77 and 78 of the National Land Planning and Utilization Act.<sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-1">[1]</a></sup><sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-4">[4]</a></sup></p><p>The reference point is therefore the statutory maximum, not an automatic 130% multiplication of whatever ratio currently applies to a specific parcel.</p><p>Actual use of the relaxation will depend on subordinate legislation and the specific project plan.</p>
-<h2 id="section-18">18. Maintenance projects are not limited to demolition</h2><p>Vacant-building maintenance projects can include interior works, rebuilding, extension, major repair, completion of stalled construction, change of use, demolition, new construction after demolition, and installation of infrastructure or community facilities.</p><p>Within promotion zones, the Act also allows links with other redevelopment, urban-development and urban-regeneration programmes.</p>
-<h2 id="section-19">19. Multiple public and private actors may implement projects</h2><p>Projects may be implemented by local authorities or vacant-building owners.</p><p>Where appropriate, local authorities may also implement projects directly or designate entities such as the Korea Land and Housing Corporation, local public corporations, construction businesses, qualifying housing businesses, real-estate investment companies, social enterprises, cooperatives and non-profit corporations.</p><p>The system therefore contemplates redevelopment and regeneration involving public and private actors, not only owner-funded demolition.</p>
-<h2 id="section-20">20. Owners may request purchase by the local authority or project implementer</h2><p>Local authorities and qualifying project implementers may acquire needed properties through agreement, expropriation, auction or public sale.</p><p>Conversely, a <strong>vacant-building owner may request purchase</strong> by the competent local authority or project implementer.</p><p>As a rule, the recipient must notify the owner whether it will purchase the property <strong>within 30 days</strong>.</p><p>Detailed purchase methods and procedures are delegated to Presidential Decree.</p>
-<h2 id="section-21">21. Urgent projects may be designated as leading projects</h2><p>The Minister of Land, Infrastructure and Transport and metropolitan-level local governments may promote projects as <strong>leading projects</strong> where maintenance is urgent or the expected policy impact is substantial.</p><p>Administrative and financial support may be provided to participating project implementers.</p>
-<h2 id="section-22">22. Owners may be ordered to take safety measures</h2><p>Local authorities must order vacant-building owners to take safety measures in accordance with the basic plan.</p><p>Measures may include preventing cracks, falling materials or collapse of exterior walls, roofs and retaining walls; removing stored combustible materials; managing fire, electricity and gas risks; closing entrances; installing safety fencing; and posting crime-prevention warnings.</p><p>A building not included in the basic plan may still become subject to safety measures after review by the building committee.</p>
-<h2 id="section-23">23. Demolition orders can become mandatory for high-risk buildings</h2><p>Not every demolition order has the same legal character.</p><p>Where abandonment is inappropriate for the surrounding living environment or seriously harms the streetscape, the authority <strong>may</strong> order necessary measures including demolition.</p><p>Where there is a high risk of collapse or fire, a high risk of crime, or a sanitary-harm risk, the authority <strong>must</strong> order necessary measures including demolition.<sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-1">[1]</a></sup></p><p>For these high-risk categories, the law therefore moves beyond administrative discretion to a statutory duty to act.</p>
-<h2 id="section-24">24. The standard compliance period is 60 days</h2><p>An owner receiving a safety or demolition order must generally comply <strong>within 60 days</strong>, unless a special reason prescribed by Presidential Decree applies.</p><p>If compliance within 60 days is substantially difficult because of unavoidable circumstances such as disaster or technical difficulty, the period may be extended once for up to another <strong>60 days</strong>.</p><p>The details of qualifying special reasons will need to be checked in subordinate legislation.</p>
-<h2 id="section-25">25. Unknown ownership does not prevent demolition after a 60-day public notice process</h2><p>If the location of the owner cannot be determined, the process does not stop indefinitely.</p><p>The authority must announce the demolition order and the possibility of ex officio demolition at least once in the local government’s <strong>official gazette or website, and in a daily newspaper</strong>.</p><p>If the owner does not submit an opinion within <strong>60 days from the announcement</strong>, the authority must carry out ex officio demolition.<sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-1">[1]</a></sup></p><p>The statutory structure is “gazette or website” plus “daily newspaper,” not a mandatory publication in all three channels.</p>
-<h2 id="section-26">26. Ex officio demolition generally requires just compensation</h2><p>Where a local authority demolishes a vacant building ex officio, it must generally pay the owner <strong>just compensation as prescribed by Presidential Decree</strong>.</p><p>Demolition costs may be deducted from the compensation.</p><p>If demolition costs exceed the compensation amount, the authority may <strong>collect the difference additionally</strong> as prescribed by Presidential Decree.<sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-1">[1]</a></sup></p><p>Compensation may be deposited where the owner refuses payment, cannot be located or payment is prevented by attachment or provisional attachment.</p><p>The detailed valuation method must be confirmed once subordinate legislation is issued.</p>
-<h2 id="section-27">27. Urgent risks can justify bypassing ordinary administrative-execution steps</h2><p>Where disaster risk is imminent, structural safety creates a serious collapse risk, road passage is materially obstructed or similar statutory conditions exist, ordinary administrative execution procedures may be too slow.</p><p>If the purpose cannot be achieved through the ordinary procedures under Article 3(1) and (2) of the Administrative Vicarious Execution Act, the new Act permits <strong>urgent execution without those steps</strong>.<sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-1">[1]</a></sup></p><p>That power is not unlimited: the Act requires measures to remain within the <strong>minimum extent necessary for building management</strong>.</p>
-<h2 id="section-28">28. Repeated enforcement charges may apply until an order is obeyed</h2><p>Failure to comply with a safety, demolition or other statutory order can trigger enforcement charges.</p><p>For completed vacant buildings, the base amount uses <strong>50% of the standard value per square metre multiplied by total floor area</strong>, with a percentage prescribed by Presidential Decree depending on the order.</p><p>For stalled-construction buildings, the amount is set by local ordinance within a ceiling of <strong>KRW 10 million</strong>.</p><p>Taking into account the duration and reasons for noncompliance, the amount <strong>must be increased under local ordinance by up to 100% of the initially calculated charge</strong>.<sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-1">[1]</a></sup></p><p>Charges may be imposed and collected <strong>up to twice per year until compliance</strong>, measured from the date of the first order.</p><p>This is therefore not a one-off administrative fine that ends the matter.</p>
-<h2 id="section-29">29. Public funding can support maintenance projects and surveys</h2><p>The national and local governments may cover all or part of costs needed for vacant-building management and maintenance.</p><p>Support may include subsidies, investment or financing for maintenance projects, full and annual surveys, and other management or maintenance costs prescribed by Presidential Decree.</p><p>The Act therefore combines stronger owner obligations with public financing tools.</p>
-<h2 id="section-30">30. Metropolitan-level governments must establish vacant-building maintenance funds</h2><p>Metropolitan-level local governments must establish and operate <strong>vacant-building maintenance funds</strong> to support maintenance projects.</p><p>Lower-level local governments may also establish funds where needed for projects within their jurisdictions.</p><p>Practical project activity will therefore depend not only on the statute but also on how local governments capitalise and deploy those funds.</p>
-<h2 id="section-31">31. Individual projects can receive building-regulation relaxations</h2><p>The Act allows qualifying maintenance projects to receive regulatory relaxations as prescribed by Presidential Decree.</p><p>Potential areas include use restrictions by zoning district, building coverage and floor-area ratios, landscaping, building lines, open-space setbacks, building height, urban parks and green space, and certain ancillary or welfare-facility requirements.</p><p>The statute does not itself prescribe one uniform relaxation level for every project.</p><p>Detailed requirements must be checked against subordinate legislation and the individual project plan.</p>
-<h2 id="section-32">32. Older vacant buildings may be repurposed as ‘urban infill facilities’</h2><p>Vacant buildings whose exterior can be preserved while fitting the surrounding streetscape may be designated as <strong>urban infill facilities</strong> after review by the local building committee.</p><p>The concept allows reuse rather than assuming that every old building must first be demolished and rebuilt.</p><p>For such facilities, the designating authority may determine use notwithstanding ordinary zoning-use restrictions under Article 76 of the National Land Planning and Utilization Act.<sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-1">[1]</a></sup><sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-4">[4]</a></sup></p><p>However, <strong>harmful facilities and other uses prescribed by Presidential Decree are excluded</strong>, so the actual permissible-use envelope must be checked once subordinate legislation is issued.</p>
-<h2 id="section-33">33. Vacant buildings may also be used for emergency housing</h2><p>Local governments may temporarily use qualifying vacant buildings for people requiring urgent housing support, including disaster victims and certain emergency-welfare recipients.</p><p>This can include buildings owned directly by the local government or properties made available under a lease or agreement with the owner.</p><p>The basic temporary-use period for privately owned property is <strong>six months</strong>, extendable by agreement with the owner.</p><p>Local governments may support all or part of necessary alteration, repair and maintenance costs.</p>
-<h2 id="section-34">34. A new vacant-building management business sector is formalised</h2><p>The Act creates a regulated <strong>vacant-building management business</strong>.</p><p>It distinguishes a responsibility-based model, in which the operator leases and subleases or operates the property on its own responsibility, from an agency model, in which the operator receives fees to collect rent and manage facilities for the owner.</p><p>Operators must register with the competent local authority and satisfy statutory capital and professional-staff requirements.</p><p>Within statutory limits, management may include lease administration, rent collection, maintenance and repair, and changes to tenant business categories.</p>
-<h2 id="section-35">35. Existing vacant-home concentration zones generally transition into promotion zones</h2><p>Vacant-home concentration zones designated under the previous vacant-home statute when the new Act takes effect are <strong>deemed vacant-building maintenance-promotion zones</strong>.</p><p>That status is not indefinite.</p><p>If an existing zone is not reflected in the basic maintenance plan prepared after the new Act takes effect, the promotion-zone designation is <strong>deemed revoked</strong>.<sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-1">[1]</a></sup><sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-6">[6]</a></sup></p><p>The supplementary provisions also preserve, in principle, prior dispositions, procedures and acts by deeming them taken under the corresponding provisions of the new Act.</p>
-<h2 id="section-36">36. Owners should look beyond the yes-or-no question of vacancy</h2><p>Owners should check not only whether a property is legally vacant but also whether it is a building subject to management, what survey and safety grades apply, whether it has been entered into the information system, and whether any safety or demolition order has been issued.</p><p>If the property lies in a promotion zone or project area, options such as sale, participation in a maintenance project, renovation, change of use or professional management should be considered alongside demolition.</p>
-<h2 id="section-37">37. A demolition order should not be left unanswered</h2><p>Many statutory orders use a basic <strong>60-day</strong> compliance period.</p><p>If compliance is genuinely impossible or technically difficult, owners should preserve objective evidence and assess whether an extension is available.</p><p>Doing nothing can lead to ex officio demolition and repeated enforcement charges.</p><p>For high-risk buildings, the authority itself may be under a duty to act, so delay based on the assumption that the local government will not move quickly is particularly risky.</p>
-<h2 id="section-38">38. Developers should examine area-wide incentives, not only the individual building</h2><p>For developers, the acquisition price of one vacant building is only part of the analysis. Whether the property falls within a <strong>maintenance-promotion zone</strong> can materially affect the project.</p><p>Promotion zones can connect with urban regeneration, building coverage and floor-area ratio relief, and other project-structure rules.</p><p>Individual maintenance projects may also receive building-regulation relief and may use the urban infill facility mechanism for change of use.</p><p>Actual feasibility must still be tested against Presidential Decrees, local ordinances, basic plans and project-specific permitting conditions.</p>
-<h2 id="section-39">39. Subordinate legislation remains a major implementation issue</h2><p>As of 16 November 2026, the Act has been promulgated but is not yet in force, and many delegated details remain to be specified in Presidential Decrees or ministerial rules.</p><p>These include exclusions from the vacant-building definition, detailed criteria for buildings subject to management, promotion-zone designation, conditions for the 130% planning relaxation, other building-regulation relaxations, special reasons for extending safety or demolition orders, compensation valuation, certain support and registration procedures, and excluded harmful uses for urban infill facilities.</p><p>It is therefore essential to distinguish <strong>rules already fixed by the statute from matters that remain for subordinate legislation</strong>.</p>
-<h2 id="section-40">40. The policy shift is from post-abandonment demolition to early management and reuse</h2><p>The Act is not simply a measure to make demolition of long-vacant buildings easier.</p><p>It creates one framework under which homes unused for at least one year, qualifying non-residential buildings at least 20 years old and unused for at least one year, and construction stalled for at least two years can be surveyed and managed.</p><p>High-risk buildings may face safety orders, demolition, ex officio action and enforcement charges, while reusable buildings gain new options through maintenance support, regulatory relief, urban infill facilities and professional management.</p><p>For owners, developers and local governments, the practical question after 2027 will increasingly be not merely <strong>“Should this building be demolished?”</strong> but <strong>“When does management begin, and how should the building be maintained or reused?”</strong></p>
-<section class="ni-sources" id="sources"><h2>Sources</h2><ol>
-<li id="source-1"><a href="https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289319&amp;efYd=20270909" rel="noopener noreferrer" target="_blank">Korean Law Information Center — Special Act on the Maintenance and Support of Vacant Buildings, Act No. 21901 and supplementary provisions ↗</a></li>
-<li id="source-2"><a href="https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289319&amp;viewCls=lsRvsDocInfoR" rel="noopener noreferrer" target="_blank">Korean Law Information Center / Ministry of Government Legislation — legislative purpose and principal provisions ↗</a></li>
-<li id="source-3"><a href="https://www.law.go.kr/법령/농어촌빈집정비및관리에관한특별법" rel="noopener noreferrer" target="_blank">Korean Law Information Center — Special Act on the Maintenance and Management of Vacant Houses in Rural and Fishing Villages ↗</a></li>
-<li id="source-4"><a href="https://www.law.go.kr/법령/국토의계획및이용에관한법률" rel="noopener noreferrer" target="_blank">Korean Law Information Center — National Land Planning and Utilization Act ↗</a></li>
-<li id="source-5"><a href="https://www.law.go.kr/법령/공사중단장기방치건축물의정비등에관한특별조치법" rel="noopener noreferrer" target="_blank">Korean Law Information Center — existing special statute on long-stalled construction ↗</a></li>
-<li id="source-6"><a href="https://www.law.go.kr/법령/빈집및소규모주택정비에관한특례법" rel="noopener noreferrer" target="_blank">Korean Law Information Center — Act on Special Cases Concerning Unoccupied House or Small-Scale Housing Redevelopment ↗</a></li>
-</ol></section><div class="ni-editor-note"><p>This article is general legal information based on legislation promulgated as of 16 November 2026. Many detailed standards are delegated to Presidential Decree or ministerial rules and may be specified before the Act takes effect. Current statutes, local ordinances and maintenance plans should therefore be checked before applying the rules to a particular property.</p></div><div class="ni-article-bottom"><a href="https://lawnoah.com/en/note">← Insights</a><a href="https://lawnoah.com/en/contact">Contact LAW NOAH →</a></div>]]></description>
-<content:encoded><![CDATA[<p><img src="https://lawnoah.com/assets/hero-profile.jpg" alt="South Korea’s 2027 Vacant Buildings Special Act — Integrated Management from One-Year Vacant Homes to Two-Year Stalled Construction"/></p><aside class="ni-keypoints"><h2>Key points</h2><ul><li>The Act takes effect on <strong>9 September 2027</strong>.</li><li>A home can qualify after one year of non-use; qualifying non-residential buildings generally require at least 20 years since completion plus one year of non-use.</li><li>Construction stalled for <strong>at least two years</strong> is brought into the same framework.</li><li>High-risk buildings can face mandatory orders, ex officio demolition and repeated enforcement charges.</li><li>Promotion zones may receive relief up to <strong>130% of statutory planning maxima</strong>, while new reuse mechanisms include urban infill facilities.</li><li>Delegated details must be rechecked once subordinate legislation is issued.</li></ul></aside><h2 id="section-1">01. The new Special Act takes effect on 9 September 2027</h2><p>Act No. 21901, the <strong>Special Act on the Maintenance and Support of Vacant Buildings</strong>, was enacted and promulgated on 8 September 2026.</p><p>It takes effect on <strong>9 September 2027</strong>, one year after promulgation.<sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-1">[1]</a></sup></p><p>From that date, rules previously dispersed across statutes governing vacant homes, other vacant buildings and stalled construction will be reorganised around the new Special Act.</p>
-<h2 id="section-2">02. Why a separate Vacant Buildings Special Act was enacted</h2><p>The government’s legislative explanation notes that, as of 2024, South Korea had about 134,000 vacant homes and potentially about 61,000 other vacant buildings.<sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-2">[2]</a></sup></p><p>Long-term vacancy can create collapse, fire and crime risks, damage the streetscape, depress nearby property values and accelerate neighbourhood decline.</p><p>In population-loss areas, this can become a cycle of depopulation, more vacancy, worsening living conditions and further population outflow.</p><p>The Act therefore moves beyond after-the-fact demolition and creates an integrated framework for <strong>survey, planning, maintenance, reuse and support</strong>.</p>
-<h2 id="section-3">03. The law is not limited to vacant homes</h2><p>Under the previous framework, vacant homes, other vacant buildings and long-stalled construction sites could fall under different statutes.</p><p>The new Act brings qualifying residential, non-residential and stalled-construction properties into one category of <strong>“vacant buildings.”</strong></p><p>It also creates a category of <strong>buildings subject to management</strong> for underused buildings that have not yet become vacant buildings but require preventive management or maintenance.</p>
-<h2 id="section-4">04. A home may qualify after at least one year of non-use</h2><p>A residential building may qualify when the competent local authority confirms that <strong>no one has resided in or used it for at least one year</strong>.</p><p>Residential buildings are not subject to a separate 20-year age requirement.</p><p>Unsold housing and public administrative facilities, among other buildings to be prescribed by Presidential Decree, are excluded. The detailed exclusions must therefore be checked once subordinate legislation is issued.<sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-1">[1]</a></sup></p>
-<h2 id="section-5">05. Non-residential buildings require 20 years since completion plus one year of non-use</h2><p>The threshold differs for shops, offices and other non-residential buildings.</p><p>A non-residential building may qualify if it is <strong>at least 20 years old from completion</strong> and the local authority confirms that <strong>no one has used it for at least one year</strong>.</p><p>Age alone is not enough, and one year of non-use alone is not enough if the 20-year requirement is not met.<sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-1">[1]</a></sup></p>
-<h2 id="section-6">06. Construction stalled for at least two years is also covered</h2><p>Unfinished buildings can also fall within the Act.</p><p>A building under construction or major repair after a commencement report under the Building Act, or construction begun under the Housing Act, is treated as a stalled-construction building if the local authority confirms that work has been suspended for <strong>at least two years</strong>.</p><p>This brings long-abandoned construction sites into the same integrated management framework.<sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-1">[1]</a></sup></p>
-<h2 id="section-7">07. The existing long-stalled construction statute will be repealed</h2><p>When the new Act takes effect, the existing special statute on long-stalled construction will be repealed.</p><p>Vacant-home provisions are also separated from the Act on Special Cases Concerning Unoccupied House or Small-Scale Housing Redevelopment, whose title changes to the <strong>Act on Special Cases Concerning Small-Scale Housing Redevelopment</strong>.</p><p>Accordingly, from 9 September 2027 the core urban rules for vacant buildings and stalled construction will be reorganised around the new Act.<sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-1">[1]</a></sup><sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-5">[5]</a></sup><sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-6">[6]</a></sup></p>
-<h2 id="section-8">08. Separate rural and fishing-village legislation may take priority</h2><p>Not every vacant home is governed only by the new Act.</p><p>In certain <strong>eup and myeon areas</strong> defined under Korea’s agriculture and fisheries framework statutes, the Special Act on the Maintenance and Management of Vacant Houses in Rural and Fishing Villages generally takes priority.</p><p>The new Act may still apply where needed for matters such as surveys and basic maintenance planning.</p><p>The first practical question is therefore which statutory regime applies to the property’s location.<sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-1">[1]</a></sup><sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-3">[3]</a></sup></p>
-<h2 id="section-9">09. Underused buildings may become buildings subject to management</h2><p>A notable feature is that the Act does not wait until a building is fully vacant.</p><p>Underused buildings requiring preventive maintenance or management may qualify as <strong>buildings subject to management</strong> if statutory conditions are met.</p><p>This can include properties entered into the information system by owners seeking disposal or maintenance, or by local authorities for residential-environment or public-safety purposes.</p><p>Detailed eligibility criteria are delegated to Presidential Decree.</p>
-<h2 id="section-10">10. Full surveys every five years and status surveys every year</h2><p>Local authorities must conduct a <strong>full survey every five years</strong> of vacant buildings and buildings presumed to be vacant.</p><p>The survey covers matters such as vacancy status, grade, maintenance history and administrative measures.</p><p>For stalled construction, it also covers construction progress, suspension periods and direct or indirect causes of the stoppage.</p><p>A separate <strong>annual status survey</strong> covers vacancy status, maintenance performance and administrative measures.</p>
-<h2 id="section-11">11. Owners are notified and may request re-verification</h2><p>If an on-site check confirms a vacant building, the owner must be notified.</p><p>An owner who disputes the result may request <strong>re-verification within 14 days</strong>, and the authority must notify the owner of the re-verification result within 14 days after receiving the request.</p><p>If no request is made, or the building remains confirmed as vacant, it is entered into the statutory information system.</p><p>Owners should therefore treat a vacancy-classification notice as a substantive legal event rather than a routine administrative notice.</p>
-<h2 id="section-12">12. A nationwide vacant-building information system will be established</h2><p>The Minister of Land, Infrastructure and Transport must establish and operate an information system for efficient vacant-building management.</p><p>Survey results, maintenance projects and administrative measures can thereby be managed systematically.</p><p>Even a building that <strong>does not qualify as vacant</strong> may be entered ex officio if maintenance or management is needed to improve the residential environment or protect residents.</p><p>Buildings presenting a <strong>significant risk of safety accidents, crime or sanitary harm must be entered</strong> into the system.</p><p>The framework therefore moves local vacancy policy toward data-based management.</p>
-<h2 id="section-13">13. A 10-year national framework and five-year regional plans</h2><p>The Act creates a layered planning system.</p><p>The national government establishes a <strong>10-year basic policy</strong> for vacant-building maintenance, with review where necessary every five years.</p><p>Provinces and metropolitan-level governments prepare <strong>five-year strategic plans</strong>, while local governments prepare and implement <strong>five-year basic maintenance plans</strong>.</p><p>Those plans address survey results, regional vacancy characteristics, promotion zones, maintenance projects, safety measures and financing.</p>
-<h2 id="section-14">14. Local basic plans require public participation</h2><p>Local basic maintenance plans are subject to procedural safeguards.</p><p>As a rule, the local authority must consult the relevant higher-level local government, make the plan available for public inspection for <strong>at least 14 days</strong>, collect residents’ views and obtain joint review by the urban-planning and building committees.</p><p>The designation of promotion zones and maintenance strategy is therefore not an entirely internal administrative process.</p>
-<h2 id="section-15">15. Areas with concentrated vacancy may become maintenance-promotion zones</h2><p>When establishing or amending a basic plan, local authorities may designate qualifying areas as <strong>vacant-building maintenance-promotion zones</strong>.</p><p>The Act identifies, among others, areas where the number of vacant buildings is increasing or the vacancy ratio is high.</p><p>Areas already undergoing certain maintenance projects under other statutes are excluded.</p><p>Detailed designation criteria are delegated to Presidential Decree.</p>
-<h2 id="section-16">16. Some promotion zones are deemed urban-regeneration activation areas</h2><p>If a promotion zone satisfies the statutory requirements under the Special Act on the Promotion of and Support for Urban Regeneration, it is <strong>deemed designated as an urban-regeneration activation area</strong> without duplicating the full process.</p><p>This allows vacancy policy to connect with broader urban-regeneration projects rather than remaining limited to demolition or repair of individual buildings.</p>
-<h2 id="section-17">17. Building coverage and floor-area ratios may be relaxed up to 130% of statutory maxima</h2><p>Designation as a promotion zone does not automatically increase building coverage or floor-area ratios to 130%.</p><p>Where a promotion zone satisfies requirements to be prescribed by Presidential Decree, the applicable limits may be relaxed up to <strong>130% of the statutory maximum limits</strong> under Articles 77 and 78 of the National Land Planning and Utilization Act.<sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-1">[1]</a></sup><sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-4">[4]</a></sup></p><p>The reference point is therefore the statutory maximum, not an automatic 130% multiplication of whatever ratio currently applies to a specific parcel.</p><p>Actual use of the relaxation will depend on subordinate legislation and the specific project plan.</p>
-<h2 id="section-18">18. Maintenance projects are not limited to demolition</h2><p>Vacant-building maintenance projects can include interior works, rebuilding, extension, major repair, completion of stalled construction, change of use, demolition, new construction after demolition, and installation of infrastructure or community facilities.</p><p>Within promotion zones, the Act also allows links with other redevelopment, urban-development and urban-regeneration programmes.</p>
-<h2 id="section-19">19. Multiple public and private actors may implement projects</h2><p>Projects may be implemented by local authorities or vacant-building owners.</p><p>Where appropriate, local authorities may also implement projects directly or designate entities such as the Korea Land and Housing Corporation, local public corporations, construction businesses, qualifying housing businesses, real-estate investment companies, social enterprises, cooperatives and non-profit corporations.</p><p>The system therefore contemplates redevelopment and regeneration involving public and private actors, not only owner-funded demolition.</p>
-<h2 id="section-20">20. Owners may request purchase by the local authority or project implementer</h2><p>Local authorities and qualifying project implementers may acquire needed properties through agreement, expropriation, auction or public sale.</p><p>Conversely, a <strong>vacant-building owner may request purchase</strong> by the competent local authority or project implementer.</p><p>As a rule, the recipient must notify the owner whether it will purchase the property <strong>within 30 days</strong>.</p><p>Detailed purchase methods and procedures are delegated to Presidential Decree.</p>
-<h2 id="section-21">21. Urgent projects may be designated as leading projects</h2><p>The Minister of Land, Infrastructure and Transport and metropolitan-level local governments may promote projects as <strong>leading projects</strong> where maintenance is urgent or the expected policy impact is substantial.</p><p>Administrative and financial support may be provided to participating project implementers.</p>
-<h2 id="section-22">22. Owners may be ordered to take safety measures</h2><p>Local authorities must order vacant-building owners to take safety measures in accordance with the basic plan.</p><p>Measures may include preventing cracks, falling materials or collapse of exterior walls, roofs and retaining walls; removing stored combustible materials; managing fire, electricity and gas risks; closing entrances; installing safety fencing; and posting crime-prevention warnings.</p><p>A building not included in the basic plan may still become subject to safety measures after review by the building committee.</p>
-<h2 id="section-23">23. Demolition orders can become mandatory for high-risk buildings</h2><p>Not every demolition order has the same legal character.</p><p>Where abandonment is inappropriate for the surrounding living environment or seriously harms the streetscape, the authority <strong>may</strong> order necessary measures including demolition.</p><p>Where there is a high risk of collapse or fire, a high risk of crime, or a sanitary-harm risk, the authority <strong>must</strong> order necessary measures including demolition.<sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-1">[1]</a></sup></p><p>For these high-risk categories, the law therefore moves beyond administrative discretion to a statutory duty to act.</p>
-<h2 id="section-24">24. The standard compliance period is 60 days</h2><p>An owner receiving a safety or demolition order must generally comply <strong>within 60 days</strong>, unless a special reason prescribed by Presidential Decree applies.</p><p>If compliance within 60 days is substantially difficult because of unavoidable circumstances such as disaster or technical difficulty, the period may be extended once for up to another <strong>60 days</strong>.</p><p>The details of qualifying special reasons will need to be checked in subordinate legislation.</p>
-<h2 id="section-25">25. Unknown ownership does not prevent demolition after a 60-day public notice process</h2><p>If the location of the owner cannot be determined, the process does not stop indefinitely.</p><p>The authority must announce the demolition order and the possibility of ex officio demolition at least once in the local government’s <strong>official gazette or website, and in a daily newspaper</strong>.</p><p>If the owner does not submit an opinion within <strong>60 days from the announcement</strong>, the authority must carry out ex officio demolition.<sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-1">[1]</a></sup></p><p>The statutory structure is “gazette or website” plus “daily newspaper,” not a mandatory publication in all three channels.</p>
-<h2 id="section-26">26. Ex officio demolition generally requires just compensation</h2><p>Where a local authority demolishes a vacant building ex officio, it must generally pay the owner <strong>just compensation as prescribed by Presidential Decree</strong>.</p><p>Demolition costs may be deducted from the compensation.</p><p>If demolition costs exceed the compensation amount, the authority may <strong>collect the difference additionally</strong> as prescribed by Presidential Decree.<sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-1">[1]</a></sup></p><p>Compensation may be deposited where the owner refuses payment, cannot be located or payment is prevented by attachment or provisional attachment.</p><p>The detailed valuation method must be confirmed once subordinate legislation is issued.</p>
-<h2 id="section-27">27. Urgent risks can justify bypassing ordinary administrative-execution steps</h2><p>Where disaster risk is imminent, structural safety creates a serious collapse risk, road passage is materially obstructed or similar statutory conditions exist, ordinary administrative execution procedures may be too slow.</p><p>If the purpose cannot be achieved through the ordinary procedures under Article 3(1) and (2) of the Administrative Vicarious Execution Act, the new Act permits <strong>urgent execution without those steps</strong>.<sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-1">[1]</a></sup></p><p>That power is not unlimited: the Act requires measures to remain within the <strong>minimum extent necessary for building management</strong>.</p>
-<h2 id="section-28">28. Repeated enforcement charges may apply until an order is obeyed</h2><p>Failure to comply with a safety, demolition or other statutory order can trigger enforcement charges.</p><p>For completed vacant buildings, the base amount uses <strong>50% of the standard value per square metre multiplied by total floor area</strong>, with a percentage prescribed by Presidential Decree depending on the order.</p><p>For stalled-construction buildings, the amount is set by local ordinance within a ceiling of <strong>KRW 10 million</strong>.</p><p>Taking into account the duration and reasons for noncompliance, the amount <strong>must be increased under local ordinance by up to 100% of the initially calculated charge</strong>.<sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-1">[1]</a></sup></p><p>Charges may be imposed and collected <strong>up to twice per year until compliance</strong>, measured from the date of the first order.</p><p>This is therefore not a one-off administrative fine that ends the matter.</p>
-<h2 id="section-29">29. Public funding can support maintenance projects and surveys</h2><p>The national and local governments may cover all or part of costs needed for vacant-building management and maintenance.</p><p>Support may include subsidies, investment or financing for maintenance projects, full and annual surveys, and other management or maintenance costs prescribed by Presidential Decree.</p><p>The Act therefore combines stronger owner obligations with public financing tools.</p>
-<h2 id="section-30">30. Metropolitan-level governments must establish vacant-building maintenance funds</h2><p>Metropolitan-level local governments must establish and operate <strong>vacant-building maintenance funds</strong> to support maintenance projects.</p><p>Lower-level local governments may also establish funds where needed for projects within their jurisdictions.</p><p>Practical project activity will therefore depend not only on the statute but also on how local governments capitalise and deploy those funds.</p>
-<h2 id="section-31">31. Individual projects can receive building-regulation relaxations</h2><p>The Act allows qualifying maintenance projects to receive regulatory relaxations as prescribed by Presidential Decree.</p><p>Potential areas include use restrictions by zoning district, building coverage and floor-area ratios, landscaping, building lines, open-space setbacks, building height, urban parks and green space, and certain ancillary or welfare-facility requirements.</p><p>The statute does not itself prescribe one uniform relaxation level for every project.</p><p>Detailed requirements must be checked against subordinate legislation and the individual project plan.</p>
-<h2 id="section-32">32. Older vacant buildings may be repurposed as ‘urban infill facilities’</h2><p>Vacant buildings whose exterior can be preserved while fitting the surrounding streetscape may be designated as <strong>urban infill facilities</strong> after review by the local building committee.</p><p>The concept allows reuse rather than assuming that every old building must first be demolished and rebuilt.</p><p>For such facilities, the designating authority may determine use notwithstanding ordinary zoning-use restrictions under Article 76 of the National Land Planning and Utilization Act.<sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-1">[1]</a></sup><sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-4">[4]</a></sup></p><p>However, <strong>harmful facilities and other uses prescribed by Presidential Decree are excluded</strong>, so the actual permissible-use envelope must be checked once subordinate legislation is issued.</p>
-<h2 id="section-33">33. Vacant buildings may also be used for emergency housing</h2><p>Local governments may temporarily use qualifying vacant buildings for people requiring urgent housing support, including disaster victims and certain emergency-welfare recipients.</p><p>This can include buildings owned directly by the local government or properties made available under a lease or agreement with the owner.</p><p>The basic temporary-use period for privately owned property is <strong>six months</strong>, extendable by agreement with the owner.</p><p>Local governments may support all or part of necessary alteration, repair and maintenance costs.</p>
-<h2 id="section-34">34. A new vacant-building management business sector is formalised</h2><p>The Act creates a regulated <strong>vacant-building management business</strong>.</p><p>It distinguishes a responsibility-based model, in which the operator leases and subleases or operates the property on its own responsibility, from an agency model, in which the operator receives fees to collect rent and manage facilities for the owner.</p><p>Operators must register with the competent local authority and satisfy statutory capital and professional-staff requirements.</p><p>Within statutory limits, management may include lease administration, rent collection, maintenance and repair, and changes to tenant business categories.</p>
-<h2 id="section-35">35. Existing vacant-home concentration zones generally transition into promotion zones</h2><p>Vacant-home concentration zones designated under the previous vacant-home statute when the new Act takes effect are <strong>deemed vacant-building maintenance-promotion zones</strong>.</p><p>That status is not indefinite.</p><p>If an existing zone is not reflected in the basic maintenance plan prepared after the new Act takes effect, the promotion-zone designation is <strong>deemed revoked</strong>.<sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-1">[1]</a></sup><sup><a href="https://lawnoah.com/en/insights/2027-vacant-buildings-special-act#source-6">[6]</a></sup></p><p>The supplementary provisions also preserve, in principle, prior dispositions, procedures and acts by deeming them taken under the corresponding provisions of the new Act.</p>
-<h2 id="section-36">36. Owners should look beyond the yes-or-no question of vacancy</h2><p>Owners should check not only whether a property is legally vacant but also whether it is a building subject to management, what survey and safety grades apply, whether it has been entered into the information system, and whether any safety or demolition order has been issued.</p><p>If the property lies in a promotion zone or project area, options such as sale, participation in a maintenance project, renovation, change of use or professional management should be considered alongside demolition.</p>
-<h2 id="section-37">37. A demolition order should not be left unanswered</h2><p>Many statutory orders use a basic <strong>60-day</strong> compliance period.</p><p>If compliance is genuinely impossible or technically difficult, owners should preserve objective evidence and assess whether an extension is available.</p><p>Doing nothing can lead to ex officio demolition and repeated enforcement charges.</p><p>For high-risk buildings, the authority itself may be under a duty to act, so delay based on the assumption that the local government will not move quickly is particularly risky.</p>
-<h2 id="section-38">38. Developers should examine area-wide incentives, not only the individual building</h2><p>For developers, the acquisition price of one vacant building is only part of the analysis. Whether the property falls within a <strong>maintenance-promotion zone</strong> can materially affect the project.</p><p>Promotion zones can connect with urban regeneration, building coverage and floor-area ratio relief, and other project-structure rules.</p><p>Individual maintenance projects may also receive building-regulation relief and may use the urban infill facility mechanism for change of use.</p><p>Actual feasibility must still be tested against Presidential Decrees, local ordinances, basic plans and project-specific permitting conditions.</p>
-<h2 id="section-39">39. Subordinate legislation remains a major implementation issue</h2><p>As of 16 November 2026, the Act has been promulgated but is not yet in force, and many delegated details remain to be specified in Presidential Decrees or ministerial rules.</p><p>These include exclusions from the vacant-building definition, detailed criteria for buildings subject to management, promotion-zone designation, conditions for the 130% planning relaxation, other building-regulation relaxations, special reasons for extending safety or demolition orders, compensation valuation, certain support and registration procedures, and excluded harmful uses for urban infill facilities.</p><p>It is therefore essential to distinguish <strong>rules already fixed by the statute from matters that remain for subordinate legislation</strong>.</p>
-<h2 id="section-40">40. The policy shift is from post-abandonment demolition to early management and reuse</h2><p>The Act is not simply a measure to make demolition of long-vacant buildings easier.</p><p>It creates one framework under which homes unused for at least one year, qualifying non-residential buildings at least 20 years old and unused for at least one year, and construction stalled for at least two years can be surveyed and managed.</p><p>High-risk buildings may face safety orders, demolition, ex officio action and enforcement charges, while reusable buildings gain new options through maintenance support, regulatory relief, urban infill facilities and professional management.</p><p>For owners, developers and local governments, the practical question after 2027 will increasingly be not merely <strong>“Should this building be demolished?”</strong> but <strong>“When does management begin, and how should the building be maintained or reused?”</strong></p>
-<section class="ni-sources" id="sources"><h2>Sources</h2><ol>
-<li id="source-1"><a href="https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289319&amp;efYd=20270909" rel="noopener noreferrer" target="_blank">Korean Law Information Center — Special Act on the Maintenance and Support of Vacant Buildings, Act No. 21901 and supplementary provisions ↗</a></li>
-<li id="source-2"><a href="https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289319&amp;viewCls=lsRvsDocInfoR" rel="noopener noreferrer" target="_blank">Korean Law Information Center / Ministry of Government Legislation — legislative purpose and principal provisions ↗</a></li>
-<li id="source-3"><a href="https://www.law.go.kr/법령/농어촌빈집정비및관리에관한특별법" rel="noopener noreferrer" target="_blank">Korean Law Information Center — Special Act on the Maintenance and Management of Vacant Houses in Rural and Fishing Villages ↗</a></li>
-<li id="source-4"><a href="https://www.law.go.kr/법령/국토의계획및이용에관한법률" rel="noopener noreferrer" target="_blank">Korean Law Information Center — National Land Planning and Utilization Act ↗</a></li>
-<li id="source-5"><a href="https://www.law.go.kr/법령/공사중단장기방치건축물의정비등에관한특별조치법" rel="noopener noreferrer" target="_blank">Korean Law Information Center — existing special statute on long-stalled construction ↗</a></li>
-<li id="source-6"><a href="https://www.law.go.kr/법령/빈집및소규모주택정비에관한특례법" rel="noopener noreferrer" target="_blank">Korean Law Information Center — Act on Special Cases Concerning Unoccupied House or Small-Scale Housing Redevelopment ↗</a></li>
-</ol></section><div class="ni-editor-note"><p>This article is general legal information based on legislation promulgated as of 16 November 2026. Many detailed standards are delegated to Presidential Decree or ministerial rules and may be specified before the Act takes effect. Current statutes, local ordinances and maintenance plans should therefore be checked before applying the rules to a particular property.</p></div><div class="ni-article-bottom"><a href="https://lawnoah.com/en/note">← Insights</a><a href="https://lawnoah.com/en/contact">Contact LAW NOAH →</a></div>]]></content:encoded>
-<media:content url="https://lawnoah.com/assets/hero-profile.jpg" medium="image" type="image/jpeg"/>
-<media:thumbnail url="https://lawnoah.com/assets/hero-profile.jpg"/>
-<media:title>South Korea’s 2027 Vacant Buildings Special Act — Integrated Management from One-Year Vacant Homes to Two-Year Stalled Construction</media:title>
 </item>
 </channel>
 </rss>
