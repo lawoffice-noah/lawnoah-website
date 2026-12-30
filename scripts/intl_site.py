@@ -332,6 +332,10 @@ class Edition:
         css = "\n".join(f'<link rel="stylesheet" href="/{p}">' for p in styles)
         feed = f'<link rel="alternate" type="application/rss+xml" title="{n["rss"]}" href="{BASE}{url("rss.xml")}">' if self.items or lang in ("ko", "en") else ""
         extra = '<script src="/assets/insights.js?v=15.0"></script>' if current == "note" else ""
+        if article and article.get("slug") == '2027-living-expenses-account-split-deposits':
+            body = body.replace("<span>LAW NOAH INSIGHTS</span>", "<span>LAW NOAH INSIGHTS #39</span>", 1)
+            css += '\n<link rel="stylesheet" href="/assets/living-expenses.css?v=1">'
+            extra += '\n<script src="/assets/living-expenses.js?v=1"></script>'
         cls = "ln-local" + (" insights-page" if current == "note" else "")
         return f'''<!doctype html>
 <html lang="{CODES[lang]}">

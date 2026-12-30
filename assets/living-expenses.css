@@ -1,0 +1,79 @@
+/* Scope all calculator styles to the single article widget. */
+#living-expenses-calculator:not(:empty) {
+  box-sizing: border-box;
+  container-type: inline-size;
+  max-width: 100%;
+  margin: 32px 0;
+  padding: clamp(16px, 3vw, 28px);
+  border: 1px solid #cdd9df;
+  border-top: 3px solid #153448;
+  background: #edf2f3;
+  color: #263644;
+  font-size: 15px;
+  line-height: 1.75;
+  text-align: start;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+#living-expenses-calculator * { box-sizing: border-box; min-width: 0; }
+#living-expenses-calculator .le-kicker { color: #785729; font-size: 13px; font-weight: 600; letter-spacing: .045em; }
+#living-expenses-calculator h3 { margin: 6px 0; font-size: 1.43em; line-height: 1.5; color: #102e43; }
+#living-expenses-calculator p { margin: 7px 0; color: inherit; font-size: inherit; line-height: inherit; }
+#living-expenses-calculator .le-demos { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 16px; }
+#living-expenses-calculator button {
+  cursor: pointer;
+  border: 1px solid #415e70;
+  border-radius: 3px;
+  background: transparent;
+  color: #102e43;
+  padding: 8px 12px;
+  margin: 6px 0;
+  max-width: 100%;
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.5;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-transform: none;
+}
+#living-expenses-calculator .le-demos button { margin: 0; background: #fafcfd; border-color: #647989; font-size: 13px; }
+#living-expenses-calculator button:hover { background: #d2e1e6; }
+#living-expenses-calculator :is(button, input):focus-visible { outline: 3px solid #897044; outline-offset: 2px; }
+#living-expenses-calculator .le-grid { display: grid; gap: 12px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#living-expenses-calculator label { font-size: 14px; line-height: 1.55; color: inherit; }
+#living-expenses-calculator .le-grid > :is(label, div) { display: flex; flex-direction: column; justify-content: space-between; gap: 6px; }
+#living-expenses-calculator input[type=text] {
+  display: block;
+  margin: 0;
+  width: 100%;
+  padding: 11px 9px;
+  border: 1px solid #8e9fab;
+  border-radius: 3px;
+  background: white;
+  color: #102e43;
+  font: inherit;
+  font-size: 17px;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+#living-expenses-calculator input[aria-invalid=true] { border-color: #992c37; }
+#living-expenses-calculator .le-check { display: flex; align-items: center; gap: 8px; margin: 18px 0; }
+#living-expenses-calculator input[type=checkbox] { flex: none; margin: 0; width: 18px; height: 18px; accent-color: #153448; }
+#living-expenses-calculator #out { background: #102e43; color: #dfebef; padding: 18px 16px; font-size: 14px; line-height: 1.5; }
+#living-expenses-calculator #out strong { display: block; color: white; font-size: 20px; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+#living-expenses-calculator #out > div:first-child strong { color: #f4d7a0; }
+#living-expenses-calculator #why { font-weight: 500; }
+#living-expenses-calculator .le-note { color: #4c616d; font-size: 13px; margin-top: 12px; }
+@container (max-width: 615px) {
+  #living-expenses-calculator h3 { font-size: 19px; }
+  #living-expenses-calculator .le-grid { grid-template-columns: 1fr; gap: 10px; }
+  #living-expenses-calculator .le-grid > :is(label, div) { flex-flow: row wrap; align-items: center; gap: 4px 8px; }
+  #living-expenses-calculator .le-grid label { font-size: 13px; }
+  #living-expenses-calculator input[type=text] { width: max(52%, 142px); max-width: 100%; padding: 8px; margin-inline-start: auto; }
+  #living-expenses-calculator #out strong { font-size: 17px; text-align: right; margin-inline-start: auto; }
+}
+@supports not (container-type: inline-size) {
+  #living-expenses-calculator .le-grid { grid-template-columns: 1fr; }
+}
+@media print { #living-expenses-calculator { display: none !important; } }
